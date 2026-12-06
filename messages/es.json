@@ -1,0 +1,1088 @@
+{
+  "_meta": {
+    "locale": "es",
+    "reviewed": false
+  },
+  "common": {
+    "brandName": "Tveezal BG",
+    "badgeBg": "BG",
+    "tagline": "Quitafondos de imágenes en 100% HD original y editor de estudio con integración para bot de Telegram.",
+    "copyright": "© {year} Tveezal BG. Todos los derechos reservados.",
+    "madeBy": "Un producto de Tveezal • Diseñado para creadores y negocios de todo el mundo",
+    "searchLanguagePlaceholder": "Buscar idioma...",
+    "noLanguageMatch": "No se encontraron idiomas coincidentes",
+    "selectLanguageAria": "Seleccionar idioma",
+    "languagesListAria": "Idiomas",
+    "closeMenuAria": "Cerrar menú",
+    "closeSignInAria": "Cerrar inicio de sesión",
+    "menuTitle": "Menú",
+    "languageHeading": "Idioma",
+    "rtlTag": "RTL",
+    "uploadImage": "Subir imagen",
+    "uploadYourImage": "Sube tu imagen",
+    "backToHome": "Volver al inicio",
+    "openTool": "Abrir herramienta",
+    "compareAllFeatures": "Comparar todas las funciones",
+    "navPagesTitle": "Páginas de navegación",
+    "popularToolsTitle": "Herramientas populares y Telegram",
+    "legalSupportTitle": "Legal y soporte",
+    "telegramBotLink": "Bot de Telegram (@TveezalBgBot)",
+    "claimChannelReward": "Reclamar premio del canal (+2)",
+    "navTelegramBot": "Bot de Telegram",
+    "breadcrumbAria": "Ruta de navegación",
+    "cookieBannerText": "Usamos una cookie esencial de preferencias para recordar el idioma elegido y mantener fluido tu espacio de edición. Las fotos subidas se borran automáticamente tras procesarlas.",
+    "cookieAccept": "Aceptar preferencias",
+    "cookieLearnMore": "Política de privacidad",
+    "softAppDesc": "Quitafondos online gratuito que ofrece recortes PNG transparente en 100% HD original, fondos Blanco Puro para comercio electrónico, foto de pasaporte Azul Pasaporte y carga masiva de 10 imágenes."
+  },
+  "meta": {
+    "home": {
+      "title": "Tveezal BG – Quitafondos HD Gratis Online",
+      "metaDescription": "Elimina fondos de fotos gratis en 100% HD original con Tveezal BG. Sin registro: exporta PNG transparente, catálogo Blanco Puro o foto de pasaporte en segundos.",
+      "breadcrumbLabel": "Inicio"
+    },
+    "features": {
+      "title": "Funciones del Quitafondos y Lotes – Tveezal BG",
+      "metaDescription": "Descubre las funciones de Tveezal BG: recortes HD 100% original, carga masiva de 10 fotos, Blanco Puro y Azul Pasaporte, desenfoque DSLR y lista de espera API.",
+      "breadcrumbLabel": "Funciones"
+    },
+    "pricing": {
+      "title": "Precios VIP de Estudio Económicos – Tveezal BG",
+      "metaDescription": "Desbloquea lotes en 100% HD original, de 1,000 a 5,000 recortes al mes y sincronización con Telegram desde ₹69/mes sin cobros automáticos en Tveezal BG web.",
+      "breadcrumbLabel": "Precios"
+    },
+    "blog": {
+      "title": "Blog y Guías de Edición de Estudio – Tveezal BG",
+      "metaDescription": "Lee guías de Tveezal BG sobre PNG transparente nítido, cumplimiento Blanco Puro en tiendas, encuadre para foto de pasaporte y consejos de edición rápida en lote.",
+      "breadcrumbLabel": "Blog"
+    },
+    "about": {
+      "title": "Acerca del Estudio y Misión de Tveezal BG",
+      "metaDescription": "Conoce cómo Tveezal BG ayuda a tiendas online, estudios fotográficos y creadores a exportar recortes en 100% HD original directo en tu navegador y bot de Telegram.",
+      "breadcrumbLabel": "Nosotros"
+    },
+    "contact": {
+      "title": "Contacto, Soporte y Alianzas – Tveezal BG",
+      "metaDescription": "Escribe al equipo de soporte de Tveezal BG para ayuda con pases VIP, créditos en Telegram, comentarios o patrocinios comerciales con respuesta en menos de 24 horas.",
+      "breadcrumbLabel": "Contacto"
+    },
+    "privacy": {
+      "title": "Política de Privacidad y Borrado – Tveezal BG",
+      "metaDescription": "Consulta el compromiso de privacidad cero retención de Tveezal BG. Tus fotos se procesan sobre conexiones cifradas y se eliminan automáticamente sin guardarse.",
+      "breadcrumbLabel": "Privacidad"
+    },
+    "terms": {
+      "title": "Términos y Condiciones – Estudio Tveezal BG",
+      "metaDescription": "Revisa los términos de Tveezal BG sobre créditos gratuitos diarios, pases VIP de pago único sin cobro automático, propiedad total de imágenes y normas de uso justo.",
+      "breadcrumbLabel": "Términos"
+    },
+    "remove-white-background": {
+      "title": "Quitar Fondo Blanco Online Gratis – Tveezal BG",
+      "metaDescription": "Elimina fondos blancos sólidos de logotipos, firmas y productos en segundos. Descarga recortes PNG transparente en 100% HD original gratis con Tveezal BG online.",
+      "breadcrumbLabel": "Quitar Fondo Blanco"
+    },
+    "transparent-png-maker": {
+      "title": "Creador de PNG Transparente Full HD – Tveezal BG",
+      "metaDescription": "Convierte cualquier imagen JPG o WEBP en un PNG transparente limpio online sin registro. Conserva cabello fino y nitidez HD original gratis en Tveezal BG web.",
+      "breadcrumbLabel": "Creador PNG Transparente"
+    },
+    "passport-photo-maker": {
+      "title": "Creador de Foto de Pasaporte Online – Tveezal BG",
+      "metaDescription": "Prepara fotos de pasaporte para India 35x45mm, EE. UU. 2x2in, Reino Unido y Schengen con fondo Blanco Puro o Azul Pasaporte en 100% HD original gratis online.",
+      "breadcrumbLabel": "Foto de Pasaporte"
+    },
+    "passport-photo-blue": {
+      "title": "Foto con Fondo Azul Pasaporte Online – Tveezal BG",
+      "metaDescription": "Cambia el fondo de retratos a Azul Pasaporte (#0066CC) o blanco suave de estudio en segundos. Descarga recortes de identificación nítidos gratis en Tveezal BG.",
+      "breadcrumbLabel": "Fondo Azul Pasaporte"
+    },
+    "bulk-background-remover": {
+      "title": "Quitafondos por Lotes (10 Fotos) – Tveezal BG",
+      "metaDescription": "Procesa hasta 10 fotos de productos, vehículos o retratos en un solo lote a resolución 100% HD original. Ahorra horas de catálogo con el modo lote VIP Tveezal BG.",
+      "breadcrumbLabel": "Edición por Lotes"
+    },
+    "blur-background": {
+      "title": "Desenfocar Fondo Tipo Cámara DSLR – Tveezal BG",
+      "metaDescription": "Suaviza habitaciones o calles con distracciones manteniendo retratos ultra nítidos. Aplica desenfoque de fondo tipo lente DSLR gratis en segundos con Tveezal BG.",
+      "breadcrumbLabel": "Desenfocar Fondo"
+    },
+    "ecommerce-background-remover": {
+      "title": "Quitafondos para Tiendas E-Commerce – Tveezal BG",
+      "metaDescription": "Prepara fotos de producto en Blanco Puro #FFFFFF para Amazon, Flipkart, Shopify y Etsy en segundos. Exporta recortes en 100% HD original gratis en Tveezal BG.",
+      "breadcrumbLabel": "Recortes E-Commerce"
+    },
+    "logo-background-remover": {
+      "title": "Quitar Fondo a Logotipos Online – Tveezal BG",
+      "metaDescription": "Extrae emblemas, insignias y calcomanías a capas PNG transparente sin pérdida y bordes tipográficos nítidos. Descarga logotipos HD gratis mediante Tveezal BG.",
+      "breadcrumbLabel": "Recorte de Logos"
+    },
+    "car-background-remover": {
+      "title": "Quitafondos de Autos y Vehículos – Tveezal BG",
+      "metaDescription": "Aísla autos, camionetas y motos de patios concurridos conservando el brillo metálico y detalles de rines. Exporta recortes de concesionario HD en Tveezal BG web.",
+      "breadcrumbLabel": "Recorte de Autos"
+    },
+    "signature-background-remover": {
+      "title": "Quitar Fondo a Firmas Digitales HD – Tveezal BG",
+      "metaDescription": "Convierte firmas escaneadas a bolígrafo en PNG transparente nítido para contratos, facturas y formularios oficiales en 100% HD original gratis en Tveezal BG.",
+      "breadcrumbLabel": "Recorte de Firmas"
+    }
+  },
+  "auth": {
+    "welcomeSignIn": "Bienvenido, inicia sesión para continuar",
+    "signInSub": "Sincroniza tus créditos en 100% HD original entre Web y Telegram.",
+    "continueGoogle": "Continuar con Google",
+    "continueTelegram": "Continuar con Telegram",
+    "planLabel": "Tu plan:",
+    "hdCreditsLabel": "Créditos HD:",
+    "creditsLeft": "{count, plural, =0 {Quedan 0 créditos HD} one {Queda 1 crédito HD} other {Quedan # créditos HD}}",
+    "walletLabel": "Billetera de referidos:",
+    "channelClaimed": "Canal de Telegram reclamado (+2)",
+    "joinChannelBtn": "Unirse al canal de Telegram (+2 créditos)",
+    "referralsMenuBtn": "Mis referidos y recompensas",
+    "upgradeVipBtn": "Actualizar a VIP Pro",
+    "logout": "Cerrar sesión"
+  },
+  "toasts": {
+    "loggedInGoogle": "¡Sesión iniciada con Google! +5 créditos HD gratis añadidos.",
+    "loggedInTelegram": "¡Sesión iniciada con Telegram! +5 créditos HD gratis sincronizados con @TveezalBgBot.",
+    "loggedOut": "Sesión cerrada correctamente",
+    "bgRemovedSuccess": "¡Fondo eliminado con precisión en 100% HD original!",
+    "batchProcessed": "{count, plural, one {¡Se procesó 1 imagen en lote a 100% HD original!} other {¡Se procesaron # imágenes en lote a 100% HD original!}}",
+    "editsReset": "Ajustes restablecidos a los valores originales",
+    "paymentSuccess": "¡Pago exitoso! VIP Pro activado al instante.",
+    "channelAlreadyClaimed": "¡Ya reclamaste tu recompensa del canal de Telegram!",
+    "channelClaimedToast": "¡Te uniste al canal de Telegram! +2 créditos HD añadidos a tu cuenta.",
+    "downloadedHd": "¡Imagen HD descargada con éxito!",
+    "subscribed": "¡Suscripción completada! Gracias por unirte a Tveezal BG.",
+    "apiWaitlistToast": "¡Añadido a la lista de espera de acceso anticipado de la API!",
+    "videoWaitlistToast": "¡Añadido a la lista de espera de eliminación de fondo en video!",
+    "contactSentToast": "¡Mensaje enviado con éxito! Te responderemos dentro de 24 horas.",
+    "inviteCopied": "¡Enlace de invitación copiado al portapapeles!",
+    "supportSent": "¡Mensaje de soporte enviado! Responderemos en un plazo de 24 horas."
+  },
+  "home": {
+    "heroBadge": "100% HD Original • Cero Marcas de Agua • Web y Telegram",
+    "heroH1": "Quita Fondos de Imágenes Gratis en 100% HD Original",
+    "heroSubtitle": "Convierte cualquier retrato, foto de producto, auto o logotipo en un PNG transparente nítido o fondo Blanco Puro y Azul Pasaporte directo en tu navegador, sin cuentas.",
+    "dropHint": "Arrastra una foto aquí o pega con",
+    "uploadBtn": "Subir imagen",
+    "telegramReward": "Únete al canal @EMOTCH en Telegram (+2 créditos)",
+    "originalLabel": "Original",
+    "removedLabel": "Fondo eliminado",
+    "heroImageAlt": "Comparación antes y después de quitar fondo a retrato en Tveezal BG",
+    "sampleHeading": "O prueba al instante con una foto de ejemplo:",
+    "samples": {
+      "portraitTitle": "Retrato Femenino",
+      "portraitDesc": "Detalles de cabello y tonos reales",
+      "productTitle": "Caja E-Commerce",
+      "productDesc": "Bordes limpios para tiendas",
+      "carTitle": "Auto Moderno",
+      "carDesc": "Reflejos y brillo metálico",
+      "dogTitle": "Perro Tierno",
+      "dogDesc": "Recorte fino de pelaje y bigotes"
+    },
+    "trustItems": [
+      { "label": "Sin registro", "highlight": false },
+      { "label": "Descarga HD gratis", "highlight": false },
+      { "label": "Fotos borradas automáticamente", "highlight": false },
+      { "label": "125,400+ recortes procesados (dato de muestra)", "highlight": true }
+    ],
+    "categoryHeading": "Un Estudio de Recorte. Diseñado para Cada Sujeto.",
+    "categorySub": "Aísla personas, productos de catálogo, vehículos, objetos y logotipos automáticamente con nitidez original intacta.",
+    "categoryTabs": {
+      "people": "Personas",
+      "products": "Productos",
+      "cars": "Autos",
+      "objects": "Objetos",
+      "logos": "Logotipos"
+    },
+    "categoryAlts": {
+      "peopleBefore": "Grupo de amigos sonriendo en una cafetería antes de quitar el fondo",
+      "peopleAfter": "Grupo de amigos sonriendo aislado limpiamente sobre cuadrícula transparente",
+      "productsBefore": "Frasco de perfume negro mate NOIR en pedestal antes de quitar el fondo",
+      "productsAfter": "Frasco de perfume negro mate NOIR aislado en recorte sobre fondo transparente",
+      "carsBefore": "Camioneta SUV roja todoterreno en valle montañoso antes de quitar el fondo",
+      "carsAfter": "Camioneta SUV roja todoterreno recortada sobre cuadrícula transparente",
+      "objectsBefore": "Tres jarrones florales sobre mesa de madera antes de quitar el fondo",
+      "objectsAfter": "Tres jarrones florales separados limpiamente sobre cuadrícula transparente",
+      "logosBefore": "Emblema de corona dorada sobre telón antes de extraer el fondo",
+      "logosAfter": "Logotipo de corona dorada extraído sobre lienzo transparente"
+    },
+    "scanInProgress": "Escáner láser 1.0s...",
+    "replayScan": "Repetir ↻",
+    "row1Title": "Separación de bordes limpia en un clic",
+    "row1Body": "Elimina habitaciones desordenadas o exteriores de tu sujeto en segundos sin trazado manual. Tveezal BG delimita mechones de cabello suelto, pelaje de mascotas, lentes y bordes metálicos sin halos de color.",
+    "row1Alt": "Vista previa de recorte preciso de cabello y retrato",
+    "row1PillLeft": "Quitafondos",
+    "row1PillRight": "100% HD",
+    "row2Title": "Guarda archivos PNG transparente listos para diseñar",
+    "row2BodyBeforeLink": "Exporta tu recorte aislado como ",
+    "row2LinkText": "PNG transparente",
+    "row2BodyAfterLink": " sin pérdida listo para colocar en carteles, miniaturas o banners de tienda. Recorta un producto o retrato una sola vez y reutiliza ese recurso limpio sin bordes borrosos.",
+    "row2Alt": "Descarga recortes de producto reutilizables en PNG transparente sin pérdida",
+    "row2DownloadBtn": "Descargar HD",
+    "row3Title": "Cambia fondos dentro del Editor de Estudio",
+    "row3Body": "Ve más allá de la transparencia en segundos: aplica Blanco Puro (#FFFFFF) para catálogos de Amazon y Flipkart, Azul Pasaporte (#0066CC) oficial, colores hex personalizados, desenfoque de fondo DSLR o sombra paralela realista.",
+    "row3Alt": "Cambia el fondo de foto a Blanco Puro de tienda o Azul Pasaporte",
+    "row3ChipsPreview": "Blanco Puro #FFFFFF • Azul Pasaporte • Desenfoque DSLR...",
+    "row3Apply": "Aplicar",
+    "row4Title": "Trabaja sin fricciones en navegador y Telegram",
+    "row4BodyBeforeLink": "Edita directo en Chrome o Safari desde tu computadora o teléfono, o envía tus fotos directo a ",
+    "row4BodyAfterLink": " en Telegram. Conecta Google y Telegram una vez para sincronizar tus créditos extra y tu cuota de lote VIP en todas partes.",
+    "row4MobileLabel": "Móvil",
+    "row4MobileAlt": "Vista previa del quitafondos en navegador móvil",
+    "row4SyncPill": "Sincronía Web + Telegram",
+    "row4DesktopAlt": "Vista previa de recorte transparente en editor de escritorio",
+    "stepsHeading": "Tres pasos rápidos para un recorte impecable",
+    "steps": [
+      {
+        "title": "Elige o pega una foto",
+        "desc": "Selecciona un archivo JPG, PNG o WEBP de hasta 15 MB desde tu dispositivo, arrástralo al cuadro superior o presiona Ctrl+V sin registro."
+      },
+      {
+        "title": "Aislamiento automático del sujeto",
+        "desc": "Tveezal BG detecta tu sujeto principal en segundos. Mantén pulsado Comparar cuando quieras para revisar los detalles del borde original."
+      },
+      {
+        "title": "Ajusta el fondo o guarda en HD",
+        "desc": "Haz clic en Descargar HD para un PNG transparente nítido, o elige Blanco Puro, Azul Pasaporte, desenfoque de fondo y sombra paralela."
+      }
+    ],
+    "whyHeading": "Por qué los creadores eligen Tveezal BG",
+    "whySub": "Recortes a resolución completa sin bloqueos de pago",
+    "whyBody": "Muchos quitafondos reducen las imágenes gratuitas a vistas pequeñas o cobran renovaciones mensuales elevadas por descargar píxeles completos. Tveezal BG entrega archivos en 100% HD original directo en tu navegador, se integra con @TveezalBgBot y ofrece pases VIP de pago único desde ₹69/mes sin cobros automáticos.",
+    "useCasesHeading": "Pensado para usos diarios y comerciales",
+    "useCasesSub": "Abre un flujo especializado adaptado exactamente a tu tarea fotográfica.",
+    "useCases": [
+      {
+        "slug": "ecommerce-background-remover",
+        "tag": "Tiendas Online",
+        "title": "Recortes para E-Commerce",
+        "desc": "Crea fotos en Blanco Puro (#FFFFFF) que cumplen los requisitos de Amazon, Flipkart, Shopify y Meesho."
+      },
+      {
+        "slug": "passport-photo-blue",
+        "tag": "Documentos Oficiales",
+        "title": "Fondos de Pasaporte y Visa",
+        "desc": "Cambia retratos a Azul Pasaporte uniforme o blanco neutro para credenciales y trámites oficiales."
+      },
+      {
+        "slug": "logo-background-remover",
+        "tag": "Identidad de Marca",
+        "title": "Creador de Logos Transparentes",
+        "desc": "Separa emblemas, stickers y gráficos de fondos blancos u oscuros hacia capas PNG transparente."
+      },
+      {
+        "slug": "car-background-remover",
+        "tag": "Concesionarios",
+        "title": "Exhibición de Autos y Vehículos",
+        "desc": "Separa SUVs, motos e inventario de lotes exteriores concurridos conservando reflejos metálicos nítidos."
+      },
+      {
+        "slug": "signature-background-remover",
+        "tag": "Documentos",
+        "title": "Firmas Manuscritas en Tinta",
+        "desc": "Extrae firmas de papel blanco para que contratos PDF, presupuestos y facturas digitales luzcan profesionales."
+      }
+    ],
+    "altHeading": "¿Buscas una alternativa a herramientas de recorte de pago?",
+    "altSub": "Cámbiate a Tveezal BG si buscas máxima nitidez sin vistas previas bloqueadas ni cargos automáticos recurrentes.",
+    "altCta": "Probar HD Gratis Ahora",
+    "altPoints": [
+      {
+        "title": "Sin reducción en exportaciones gratis",
+        "desc": "Obtén 5 recortes diarios en 100% HD original en lugar de miniaturas borrosas de baja resolución."
+      },
+      {
+        "title": "Fondos y lente integrados en un lugar",
+        "desc": "Aplica Blanco Puro, Azul Pasaporte, sombra paralela realista y desenfoque de fondo DSLR."
+      },
+      {
+        "title": "Sincronía Web + Bot de Telegram",
+        "desc": "Edita desde cualquier navegador de escritorio o envía fotos directo a @TveezalBgBot con créditos unificados."
+      },
+      {
+        "title": "VIP de pago único desde ₹69",
+        "desc": "Desbloquea lotes masivos de 10 fotos sin suscripciones con cobro automático."
+      }
+    ],
+    "bulkHeading": "Procesa hasta 10 fotos en un solo lote",
+    "bulkBody": "Deja de subir tus fotos de catálogo una por una. Limpia hasta 10 imágenes de producto, retrato o inventario juntas en un único lote VIP preservando el 100% de la resolución original.",
+    "bulkBtn": "Subir imágenes (VIP)",
+    "bulkGridAlt": "Cuadrícula demostrativa de eliminación de fondo masiva para 10 productos",
+    "testimonialsHeading": "Con la confianza de vendedores, estudios y creadores",
+    "testimonialsSub": "Historias de muestra de la comunidad sobre cómo los equipos usan Tveezal BG cada día.",
+    "testimonials": [
+      {
+        "name": "Creador de muestra — Aarav Mehta",
+        "role": "Reseña de muestra • Vendedor en Tienda Online",
+        "quote": "Convertir fotos de almacén en listados Blanco Puro para Shopify toma menos de diez segundos por lote sin perder nitidez en etiquetas."
+      },
+      {
+        "name": "Estudio de muestra — Priya Nair",
+        "role": "Reseña de muestra • Laboratorio de Retratos y Visas",
+        "quote": "Cambiar retratos de estudio a Azul Pasaporte uniforme en el navegador mantiene rizos y anteojos definidos para impresiones nítidas."
+      },
+      {
+        "name": "Diseñador de muestra — Kabir Sharma",
+        "role": "Reseña de muestra • Creador de Video",
+        "quote": "Los archivos PNG transparente encajan genial en carteles y miniaturas; además sincronizar créditos vía @TveezalBgBot en Telegram ahorra mucho tiempo."
+      }
+    ],
+    "faqHeading": "Preguntas frecuentes",
+    "faqSub": "Respuestas rápidas sobre resolución, límites gratuitos diarios, herramientas de estudio y privacidad.",
+    "faqs": [
+      {
+        "q": "1. ¿Qué es Tveezal BG y cómo funciona?",
+        "a": "Tveezal BG es un estudio instantáneo en navegador que detecta el sujeto principal de tu foto y borra el fondo en 100% HD original en segundos sin trazado manual."
+      },
+      {
+        "q": "2. ¿Se puede usar Tveezal BG gratis sin registrarse?",
+        "a": "Sí. Puedes empezar a editar al instante sin cuenta. Los visitantes reciben 5 recortes gratuitos al día en 100% HD original directamente en la web."
+      },
+      {
+        "q": "3. ¿Cómo elimino el fondo de una imagen en Tveezal BG?",
+        "a": "Haz clic en Subir imagen, arrastra un archivo a la zona de carga o pega con Ctrl+V. En 3 a 6 segundos tu recorte estará listo para editar o descargar en HD."
+      },
+      {
+        "q": "4. ¿Por qué Tveezal BG ofrece resultados gratis más nítidos que otras opciones?",
+        "a": "En lugar de encoger las descargas gratuitas a vistas pequeñas, Tveezal BG exporta recortes a resolución original completa y sincroniza con nuestro bot de Telegram."
+      },
+      {
+        "q": "5. ¿Puedo utilizar Tveezal BG también desde Telegram?",
+        "a": "Sí. Envía tus fotos directo a @TveezalBgBot en Telegram y vincula tu perfil para compartir cuotas VIP y créditos entre web y móvil."
+      },
+      {
+        "q": "6. ¿Cómo consigo créditos HD gratis adicionales sin pagar?",
+        "a": "Inicia sesión con Google o Telegram, comparte tu enlace personal de invitación y recibe +2 créditos HD permanentes cada vez que se una un amigo."
+      },
+      {
+        "q": "7. ¿Qué tipos de fotos funcionan mejor con Tveezal BG?",
+        "a": "Retratos, cabello rizado, productos de tienda, vehículos, mascotas, logotipos de marca, firmas y gráficos limpios se separan con gran exactitud."
+      },
+      {
+        "q": "8. ¿Puedo crear fotos de producto con fondo blanco o foto de pasaporte azul?",
+        "a": "Sí. Abre la pestaña Fondo en el Editor de Estudio para aplicar Blanco Puro (#FFFFFF), Azul Pasaporte, colores personalizados, desenfoque o sombras en un clic."
+      },
+      {
+        "q": "9. ¿Se mantienen privadas y seguras mis fotografías personales?",
+        "a": "Sí. Todas las fotos viajan mediante conexiones cifradas y se eliminan automáticamente inmediatamente después del procesamiento."
+      },
+      {
+        "q": "10. ¿Necesito descargar algún software o aplicación móvil?",
+        "a": "No hace falta instalar nada. Tveezal BG funciona directo en Chrome, Safari, Edge y navegadores móviles."
+      },
+      {
+        "q": "11. ¿Qué hago si necesito quitar el fondo a muchas fotos a la vez?",
+        "a": "Los pases VIP desde ₹69/mes activan el modo de carga masiva de 10 imágenes para procesar hasta 10 fotos juntas en una sola ejecución."
+      },
+      {
+        "q": "12. ¿Cómo contacto con soporte si tengo dudas o sugerencias?",
+        "a": "Usa la página de Contacto en el menú o pie de página para escribir directo a nuestro equipo, o escríbenos por @TveezalBgBot para atención ágil."
+      }
+    ],
+    "exploreHeading": "Explora más funciones del Editor de Estudio",
+    "exploreLinks": [
+      { "label": "Quitar Fondo Blanco", "href": "/es/quitar-fondo-blanco" },
+      { "label": "Creador PNG Transparente", "href": "/es/creador-png-transparente" },
+      { "label": "Fondo Azul Pasaporte", "href": "/es/foto-pasaporte-azul" },
+      { "label": "Desenfocar Fondo", "href": "/es/desenfocar-fondo" },
+      { "label": "Modo Lote de 10 Fotos", "href": "/es/quitar-fondo-por-lotes" },
+      { "label": "Blog del Estudio", "href": "/es/blog" }
+    ]
+  },
+  "editor": {
+    "processingAlt": "Procesando",
+    "processingHeading": "Eliminando fondo...",
+    "processingSub": "Procesando con precisión de estudio en 100% HD original",
+    "uploadNewBtn": "+ Subir nueva",
+    "showingOriginal": "Mostrando original",
+    "holdToCompare": "Mantener para comparar",
+    "resetBtn": "Restablecer",
+    "remainingCredits": "Créditos HD restantes:",
+    "downloadHdBtn": "Descargar HD",
+    "cutoutPreviewAlt": "Vista previa del recorte",
+    "badgeOriginal": "Imagen original",
+    "badgeCutout": "Recorte 100% HD original",
+    "tabBackground": "Fondo",
+    "tabBlurShadow": "Desenfoque y sombra",
+    "chooseBgHeading": "Elegir fondo",
+    "swatchTransparent": "Transparente",
+    "swatchPureWhite": "Blanco Puro",
+    "swatchPassportBlue": "Azul Pasaporte",
+    "swatchGoldenYellow": "Amarillo Dorado",
+    "swatchVibrantRed": "Rojo Vibrante",
+    "swatchEmeraldGreen": "Verde Esmeralda",
+    "swatchCharcoalBlack": "Negro Carbón",
+    "swatchCustom": "Personalizado",
+    "dslrBlurLabel": "Desenfoque de fondo DSLR",
+    "pxUnit": "{value}px",
+    "dropShadowLabel": "Sombra paralela realista",
+    "downloadFullHdBtn": "Descargar en 100% HD original",
+    "adBadge": "Anuncio",
+    "adText": "¡Actualiza a VIP Pro para descargas HD ilimitadas, cero anuncios y edición por lotes!",
+    "goVipBtn": "Hazte VIP",
+    "compactFaqHeading": "Preguntas frecuentes",
+    "compactFaq1Q": "1. ¿Qué es Tveezal BG y cómo funciona?",
+    "compactFaq1A": "Tveezal BG es una herramienta de estudio instantánea en navegador que detecta automáticamente al sujeto principal y elimina el fondo en 100% HD original en segundos.",
+    "compactFaq2Q": "2. ¿Puedo crear fotos de producto blancas o foto de pasaporte azul?",
+    "compactFaq2A": "¡Sí! Haz clic en la pestaña Fondo del Editor de Estudio para aplicar Blanco Puro (#FFFFFF), Azul Pasaporte o cualquier color personalizado."
+  },
+  "subscribe": {
+    "heading": "Recibe créditos gratis y novedades",
+    "sub": "Suscríbete para recibir actualizaciones, consejos de edición de fondo y códigos de descuento VIP exclusivos.",
+    "emailPlaceholder": "Ingresa tu correo electrónico",
+    "submitting": "Suscribiendo...",
+    "submit": "Suscribirse",
+    "success": "¡Suscripción completada! Gracias por unirte a Tveezal BG."
+  },
+  "modals": {
+    "vipTitle": "Función exclusiva VIP",
+    "vipDesc": "El procesamiento por lotes de 10 fotos, descargas HD ilimitadas y estudio sin anuncios están reservados para miembros VIP Pro.",
+    "vipBtn": "Ver página de precios VIP",
+    "refTitle": "Referidos y recompensas",
+    "refSub": "¡Únete a nuestro canal de Telegram @EMOTCH para reclamar +2 créditos!",
+    "refChannelStatus": "Estado del canal de Telegram:",
+    "refJoined": "Unido (+2 créditos añadidos)",
+    "refNotJoined": "Aún no te has unido",
+    "refClaimBtn": "Unirse al canal (@EMOTCH) y reclamar +2 créditos",
+    "refInviteLabel": "Tu enlace exclusivo de invitación:",
+    "copyBtn": "Copiar",
+    "payTitle": "Completar compra VIP",
+    "payPlanPrefix": "Plan elegido:",
+    "paySimHeading": "Simulación de pasarela de pago:",
+    "paySimInr": "Pagar de forma segura con UPI / tarjetas de India (Razorpay)",
+    "paySimUsd": "Pagar de forma segura con tarjeta internacional / PayPal",
+    "paySimBtn": "Simular pago exitoso",
+    "supportTitle": "Contactar soporte",
+    "supportSub": "Estamos aquí para ayudarte 24/7. Escríbenos por Telegram o envíanos un mensaje.",
+    "supportChannelTitle": "Canal de Telegram",
+    "supportEmailTitle": "Soporte por correo",
+    "supportNamePh": "Tu nombre",
+    "supportEmailPh": "Tu correo electrónico",
+    "supportSubjectPh": "Asunto (ej. Consulta de créditos / Error)",
+    "supportMsgPh": "¿Cómo podemos ayudarte?",
+    "supportSendBtn": "Enviar mensaje de soporte"
+  },
+  "features": {
+    "badge": "Capacidades avanzadas de estudio",
+    "h1": "Funciones de Quitafondos: Recorte HD, Lotes y Fotos de Pasaporte",
+    "oldSubtitle": "Diseñado para perfección de estudio",
+    "description": "Descubre cómo Tveezal BG logra eliminar fondos al píxel en 100% HD original mediante nuestro motor de precisión de estudio.",
+    "toolsDirectoryHeading": "Herramientas y ajustes predefinidos de recorte",
+    "toolsDirectorySub": "Abre cualquier flujo especializado con resultados de estudio preconfigurados y guías HD.",
+    "openPageLabel": "Abrir página de herramienta",
+    "block1Alt": "Demostración de recorte de cabello y pelaje",
+    "block1Badge": "Recorte 100% HD Original",
+    "block1Title": "Precisión quirúrgica en cabello, pelaje y bordes complejos",
+    "block1P1": "Nuestro motor de recorte de alta resolución detecta mechones individuales de cabello, anteojos, telas semitransparentes y bordes finos de ropa con exactitud.",
+    "block1P2": "Olvídate de bordes dentados, halos de color y retoques manuales. Cada píxel se analiza y aísla al instante con acabado de estudio profesional.",
+    "block1Bullets": [
+      "Aislamiento subpíxel en cabello y pelaje fino",
+      "Manejo preciso de vidrio translúcido, velos y telas",
+      "Cero necesidad de pinceles, calado o máscaras manuales",
+      "Supresión automática de halos de color en contornos"
+    ],
+    "block1CtaPrimary": "Abrir Creador PNG Transparente",
+    "block1CtaSecondary": "Quitar Fondo Blanco",
+    "block2Alt": "Demostración de producto para comercio electrónico",
+    "block2Badge": "Listo para E-Commerce y Pasaporte",
+    "block2Title": "Fondos de estudio al instante para tiendas y documentos",
+    "block2P1": "Vendedores en Amazon, Flipkart, Shopify y Etsy confían en recortes de producto nítidos para generar confianza, cumplir reglas estrictas y elevar sus ventas.",
+    "block2P2": "Cambia al instante fondos transparentes a Blanco Puro, Azul Pasaporte o colores de marca, o añade desenfoque de fondo DSLR y sombra paralela en un clic.",
+    "block2Bullets": [
+      "Recortes instantáneos en Blanco Puro para catálogos",
+      "Fondos oficiales para foto de pasaporte y visa (Blanco Puro y Azul Pasaporte)",
+      "Simulación profesional de desenfoque de fondo tipo DSLR",
+      "Sombra paralela realista para mayor profundidad 3D"
+    ],
+    "block2CtaPrimary": "Abrir Creador de Foto de Pasaporte",
+    "block2CtaSecondary": "Desenfocar Fondo de Foto",
+    "block3Alt": "Demostración de recorte grupal",
+    "block3Badge": "Recorte 100% HD Original",
+    "block3Title": "Calidad real 100% HD original y modo lote VIP de 10 fotos",
+    "block3P1": "A diferencia de utilidades gratis que encogen, desenfocan o comprimen tus archivos, Tveezal BG conserva el 100% de la resolución original (Full-HD y 4K).",
+    "block3P2": "Los miembros VIP pueden subir hasta 10 fotos simultáneas para carga masiva rápida y sincronizar créditos entre web y @TveezalBgBot en Telegram.",
+    "block3Bullets": [
+      "Retención original Full-HD y 4K sin reducción de tamaño",
+      "Carga masiva simultánea y proceso de hasta 10 imágenes",
+      "Sincronización multiplataforma con bot de Telegram y bonos diarios",
+      "Editor de estudio sin anuncios con cola de renderizado prioritaria"
+    ],
+    "block3Cta": "Abrir Quitafondos por Lotes",
+    "comparisonHeading": "Plan Gratis vs. Pases VIP — Comparativa de funciones",
+    "comparisonSub": "Compara el acceso diario gratuito en navegador frente a los pases VIP de pago único (sin cobro automático).",
+    "comparisonCol1": "Capacidad de estudio",
+    "comparisonCol2": "Estudio gratis en navegador",
+    "comparisonCol3": "Pase VIP (desde ₹69/mes)",
+    "comparisonRows": [
+      { "cap": "Cuota diaria / mensual", "free": "5 recortes HD gratis cada día + bono por referidos", "vip": "300 a 5,000+ créditos/mes (pase de pago único)" },
+      { "cap": "Resolución de salida", "free": "100% HD original (sin bloqueo a miniatura)", "vip": "Prioridad 100% original Full-HD y 4K" },
+      { "cap": "Carga masiva simultánea", "free": "1 foto a la vez", "vip": "Hasta 10 fotos por lote" },
+      { "cap": "Marcas de agua al descargar", "free": "Cero marcas de agua", "vip": "Cero marcas de agua + espacio sin anuncios" },
+      { "cap": "Fondos de estudio, desenfoque y sombra", "free": "Incluido (Blanco Puro, Azul Pasaporte, desenfoque, sombra)", "vip": "Incluido + sincronía con @TveezalBgBot en Telegram" },
+      { "cap": "Modelo de cobro", "free": "Gratis para siempre (sin tarjeta)", "vip": "Cero cobro automático — solo renovación manual" }
+    ],
+    "formatsHeading": "Formatos soportados, dimensiones y límites de velocidad",
+    "formatsSub": "Archivos admitidos, formatos de exportación, peso máximo y capacidad por lote de un vistazo.",
+    "formatsCol1": "Especificación",
+    "formatsCol2": "Estándar compatible",
+    "formatsCol3": "Notas",
+    "formatsRows": [
+      { "spec": "Formatos de imagen de entrada", "std": "JPG, JPEG, PNG, WEBP", "note": "Sube desde galería, arrastra o pega con Ctrl+V / Cmd+V" },
+      { "spec": "Tamaño máximo de archivo", "std": "Hasta 15 MB por foto", "note": "Admite retratos DSLR sin compresión y fotos de catálogo de alta resolución" },
+      { "spec": "Formatos de salida", "std": "PNG transparente 32 bits y JPG sólido", "note": "PNG transparente alfa por defecto; Blanco Puro, Azul Pasaporte y colores en Estudio" },
+      { "spec": "Retención de resolución", "std": "100% dimensiones en píxeles originales (Full-HD y 4K)", "note": "Sin compresión forzada en descargas gratis o VIP" },
+      { "spec": "Tiempo habitual de proceso", "std": "De 3 a 6 segundos por imagen", "note": "Cola prioritaria habilitada en VIP Plus y VIP Pro" }
+    ],
+    "passportHeading": "Preajustes oficiales para foto de pasaporte y visa",
+    "passportSub": "Cambio de fondo en un clic conforme con guías internacionales de encuadre fotográfico.",
+    "passportUseCta": "Usar creador de pasaporte",
+    "passportPresets": [
+      { "country": "Pasaporte y Visa de India", "dims": "35 × 45 mm", "bg": "Blanco Puro (#FFFFFF) / Azul Claro", "note": "Apto para pasaporte indio, tarjeta PAN y convocatorias UPSC/SSC." },
+      { "country": "Pasaporte y Green Card EE. UU.", "dims": "2 × 2 in (51 × 51 mm)", "bg": "Blanco Puro / Blanco Neutro", "note": "Encuadre cuadrado 1:1 con separación limpia de cabeza y hombros." },
+      { "country": "Pasaporte Reino Unido y BRP", "dims": "35 × 45 mm", "bg": "Gris Claro Neutro / Crema", "note": "Contornos definidos en gafas y cuello con fondo uniforme sin sombras." },
+      { "country": "Visa Schengen e ID de la UE", "dims": "35 × 45 mm", "bg": "Celeste Suave / Gris Frío / Blanco Puro", "note": "Bordes limpios calibrados para revisión biométrica consular." }
+    ],
+    "marketplaceHeading": "Preajustes para catálogos de marketplaces E-Commerce",
+    "marketplaceSub": "Fondos de estudio listos para subir adaptados a las principales tiendas online.",
+    "marketplacePresets": [
+      { "platform": "Amazon Seller Central", "spec": "Blanco Puro #FFFFFF • Contorno Nítido", "desc": "Cumple automáticamente las normas de imagen principal en Amazon sin esquinas grises y etiquetas claras.", "slug": "remove-white-background", "cta": "Preparar fotos Amazon" },
+      { "platform": "Tiendas Shopify", "spec": "PNG transparente o Pastel Unificado", "desc": "Exporta PNG transparente homogéneos o aplica colores hex de tu tienda en toda colección.", "slug": "transparent-png-maker", "cta": "Abrir Creador PNG Shopify" },
+      { "platform": "Etsy Artesanal y Vintage", "spec": "Sombra paralela natural + desenfoque DSLR sutil", "desc": "Conserva texturas artesanales auténticas mientras aíslas mesas con suaves sombras de estudio.", "slug": "blur-background", "cta": "Estilizar fotos Etsy" }
+    ],
+    "galleryHeading": "Galería Antes / Después en 100% HD Original",
+    "gallerySub": "Inspecciona el aislamiento real en alta resolución para retratos, productos, vehículos, jarrones y logos.",
+    "galleryBeforeLabel": "Antes",
+    "galleryAfterLabel": "Después",
+    "galleryAltBeforeSuffix": "fondo original",
+    "galleryAltAfterSuffix": "recorte transparente",
+    "galleryPairs": [
+      { "title": "Separación de Retrato y Cabello" },
+      { "title": "Recorte de Frasco de Producto" },
+      { "title": "Fotografía Automotriz de Agencia" },
+      { "title": "Objetos de Vidrio y Jarrones" },
+      { "title": "Logotipo con Canal Alfa Limpio" }
+    ],
+    "guideBadge": "Creador de PNG Transparente",
+    "guideHeading": "Cómo usar Tveezal BG — Guía completa paso a paso",
+    "guideSub": "Sigue tres pasos sencillos para aislar sujetos, personalizar fondos de estudio y exportar en 100% HD original sin curva de aprendizaje.",
+    "guideSteps": [
+      {
+        "title": "Sube, arrastra o pega al instante",
+        "p1": "Elige fotos JPG, PNG o WEBP de hasta 15 MB desde tu teléfono, tableta o computadora, sin registro obligatorio.",
+        "p2": "En escritorio también puedes arrastrar archivos a la página o pulsar Ctrl+V / Cmd+V para pegar capturas desde el portapapeles."
+      },
+      {
+        "title": "Aislamiento automático en 5 segundos",
+        "p1": "Nuestro motor inteligente separa personas, cabello fino, pelaje de mascotas, vehículos, firmas y productos de fondos complejos en segundos.",
+        "p2": "Cada detalle se procesa automáticamente en tiempo real sin lazos manuales ni trazados complejos."
+      },
+      {
+        "title": "Personaliza el fondo y descarga en 100% HD original",
+        "p1": "Mantén un PNG transparente sin pérdida, aplica Blanco Puro (#FFFFFF) para catálogos o cambia a Azul Pasaporte para documentos.",
+        "p2": "Añade desenfoque de fondo DSLR o sombra paralela en un clic y descarga tu edición en resolución completa sin comprimir."
+      }
+    ],
+    "builtForBadge": "Guías por sector y carga masiva",
+    "builtForHeading": "¿Para quién está diseñado Tveezal BG?",
+    "builtForSub": "Descubre cómo vendedores online, estudios de foto de pasaporte, creadores y concesionarios automatizan su producción visual.",
+    "builtForCards": [
+      {
+        "title": "Comercio electrónico y vendedores online",
+        "p1": "Quienes venden en Amazon, Flipkart, Meesho y Shopify necesitan listados en Blanco Puro para cumplir normas y elevar la confianza del comprador.",
+        "p2": "Usa el estudio de fondo blanco y la carga masiva de 10 imágenes para limpiar catálogos completos en minutos preservando etiquetas nítidas."
+      },
+      {
+        "title": "Estudios de fotografía y centros de visas",
+        "p1": "Convierte retratos cotidianos en fotos oficiales Blanco Puro o Azul Pasaporte en segundos con bordes naturales alrededor de cabello, gafas y cuellos.",
+        "p2": "Los centros de impresión atienden más rápido manteniendo el 100% de nitidez original lista para impresiones físicas de alta resolución."
+      },
+      {
+        "title": "Creadores de video y diseñadores",
+        "p1": "Diseña miniaturas llamativas, stickers, historias sociales y gráficos promocionales con recortes PNG transparente y sombra paralela natural.",
+        "p2": "Exporta en resolución completa para combinar fácilmente dentro de tus aplicaciones favoritas de diseño móvil o escritorio."
+      },
+      {
+        "title": "Diseñadores gráficos y agencias",
+        "p1": "Ahorra horas de enmascarado manual al preparar campañas de clientes, maquetas de producto, folletos y anuncios digitales.",
+        "p2": "La retención Full-HD y 4K garantiza que cada recorte luzca impecable tanto en redes sociales como en impresiones de gran formato."
+      },
+      {
+        "title": "Profesionales automotrices e inmobiliarios",
+        "p1": "Aísla autos, motos e inventario de patios saturados para presentar cada vehículo sobre fondos de exhibición uniformes.",
+        "p2": "Los equipos inmobiliarios también pueden separar muebles destacados y detalles arquitectónicos para folletos elegantes."
+      },
+      {
+        "title": "Fotos personales y de perfil",
+        "p1": "Transforma selfies diarios en retratos profesionales para currículum y avatares limpios con fondos neutros en segundos.",
+        "p2": "Aplica un suave desenfoque de fondo DSLR para atenuar habitaciones desordenadas manteniendo tu rostro totalmente enfocado."
+      }
+    ],
+    "faqBadge": "Guía de funciones",
+    "faqHeading": "Preguntas frecuentes sobre funciones y herramientas",
+    "faqSub": "Todo lo que necesitas saber sobre calidad de resolución, herramientas de estudio, modo lote y privacidad.",
+    "faqs": [
+      {
+        "q": "1. ¿Tveezal BG reduce o comprime la resolución de mi imagen?",
+        "a": "¡Nunca! A diferencia de herramientas gratuitas que encogen las fotos, Tveezal BG preserva el 100% de tu resolución y nitidez original de principio a fin."
+      },
+      {
+        "q": "2. ¿Qué tan bien maneja cabello suelto, pelaje y bordes transparentes?",
+        "a": "Nuestro motor de estudio aísla mechones individuales de cabello, pelo de mascotas, lentes, joyería y telas delicadas sin bordes dentados ni halos de color."
+      },
+      {
+        "q": "3. ¿Qué formatos de imagen y tamaños de archivo se admiten?",
+        "a": "Puedes subir imágenes JPG, PNG y WEBP de hasta 15 MB por archivo. Los recortes transparentes se descargan en PNG sin pérdida (o JPG de alta resolución con fondo sólido)."
+      },
+      {
+        "q": "4. ¿Puedo cambiar el color de fondo o crear fotos de pasaporte directo en la web?",
+        "a": "¡Sí! En el Editor de Estudio cambias el fondo transparente a Blanco Puro, Azul Pasaporte, Amarillo Dorado o cualquier color personalizado en un clic."
+      },
+      {
+        "q": "5. ¿Cómo funcionan las herramientas de desenfoque de fondo DSLR y sombra paralela?",
+        "a": "Con un simple ajuste puedes difuminar suavemente tu fondo original para lograr un retrato tipo DSLR o añadir sombra paralela realista tras productos y personas."
+      },
+      {
+        "q": "6. ¿Puedo quitar el fondo a varias imágenes al mismo tiempo?",
+        "a": "¡Sí! Con nuestro modo VIP de carga masiva de 10 imágenes puedes subir hasta 10 fotos de producto o retrato simultáneamente y procesarlas de una vez."
+      },
+      {
+        "q": "7. ¿Se guardan o conservan mis fotos subidas en los servidores?",
+        "a": "Tu privacidad está protegida en todo momento. Todas las fotos subidas y los recortes generados se procesan en tiempo real y se eliminan de inmediato tras exportar."
+      },
+      {
+        "q": "8. ¿Debo instalar algún programa o aplicación para usar Tveezal BG?",
+        "a": "¡No requiere instalación! Tveezal BG funciona directo en cualquier navegador móvil, tableta o computadora, y en Telegram vía @TveezalBgBot."
+      },
+      {
+        "q": "9. ¿Puedo usar Tveezal BG sin crear una cuenta?",
+        "a": "¡Sí! Puedes subir una imagen y descargar tu recorte en 100% HD original al instante sin ningún registro."
+      },
+      {
+        "q": "10. ¿Puedo usar los recortes descargados en tiendas online y proyectos comerciales?",
+        "a": "¡Por supuesto! Conservas el 100% de los derechos sobre tus imágenes editadas y puedes usarlas libremente en Amazon, Flipkart, Shopify, anuncios y clientes."
+      },
+      {
+        "q": "11. ¿Tveezal BG funciona en iPhone, Android y computadoras?",
+        "a": "Sí, nuestro Editor de Estudio responsivo está optimizado para Android, iOS, Windows y Mac con carga táctil, arrastre y pegado Ctrl+V."
+      },
+      {
+        "q": "12. ¿Cuánto tarda la eliminación de fondo?",
+        "a": "La mayoría de las imágenes se procesan entre 3 y 6 segundos a resolución original completa, con prioridad de renderizado para VIP Plus y VIP Pro."
+      }
+    ],
+    "privacyBadge": "Seguridad Cero Retención",
+    "privacyHeading": "Privacidad cero retención y borrado automático de fotos",
+    "privacySub": "Tus retratos personales, documentos e inventario comercial nunca se almacenan ni se conservan.",
+    "privacyPill1": "Transferencias Cifradas",
+    "privacyPill2": "Borrado Automático Instantáneo",
+    "privacyPill3": "Sin Almacenamiento en Bases",
+    "privacyCta": "Leer Política de Privacidad",
+    "apiBadge": "Desarrolladores • REST API",
+    "apiHeading": "REST API de Tveezal BG para desarrolladores",
+    "apiSub": "Automatiza flujos de comercio electrónico de alto volumen desde servicios web modernos o webhooks de Shopify.",
+    "apiEmailPh": "developer@company.com",
+    "apiSuccess": "¡Ya estás en la lista de espera de la API para desarrolladores!",
+    "videoBadge": "Acceso Anticipado",
+    "videoHeading": "Eliminación de Fondo en Video — Próximo Lanzamiento",
+    "videoSub": "Eliminación limpia de pantalla verde cuadro por cuadro para clips de video directo en el navegador.",
+    "videoEmailPh": "creator@studio.com",
+    "videoSuccess": "¡Ya estás en la lista de espera de Video Beta!",
+    "waitlistBtn": "Unirse a la lista",
+    "testimonialsHeading": "Opiniones de Creadores y Estudios (Testimonios de Muestra)",
+    "testimonialsSub": "Tarjetas de muestra que ilustran el uso diario en tiendas online, estudios de retrato y miniaturas.",
+    "backToFeaturesLabel": "Volver a todas las funciones"
+  },
+  "pricing": {
+    "badge": "Precios y Planes VIP de Tveezal BG",
+    "h1": "Elige tu plan profesional",
+    "subtitle": "Desbloquea exportaciones en 100% HD original, carga masiva de 10 fotos, cola prioritaria y sincronización con el bot de Telegram sin límites.",
+    "billingMonthly": "Mensual",
+    "billingQuarterly": "Trimestral (-15%)",
+    "billingYearly": "Anual (-30%)",
+    "periodMonthly": "mensual",
+    "periodQuarterly": "trimestral",
+    "periodYearly": "anual",
+    "currencyInr": "INR (₹)",
+    "currencyUsd": "USD ($)",
+    "mostPopular": "Opción más popular",
+    "basicName": "VIP Basic",
+    "basicQuota": "1,000 imágenes HD / mes (hasta 35/día)",
+    "basicCta": "Elegir VIP Basic",
+    "plusName": "VIP Plus",
+    "plusQuota": "2,500 imágenes HD / mes (hasta 85/día)",
+    "plusCta": "Elegir VIP Plus",
+    "proName": "VIP Pro Studio",
+    "proQuota": "5,000 imágenes HD / mes (hasta 170/día)",
+    "proCta": "Elegir VIP Pro",
+    "sharedFeat1": "Resolución Full-HD 100% original",
+    "sharedFeat2": "Carga masiva de hasta 10 imágenes",
+    "sharedFeat3": "Experiencia de estudio sin anuncios",
+    "sharedFeat4": "Sincronización Sitio Web + Telegram",
+    "faqBadge": "Guía de pagos y planes",
+    "faqHeading": "Preguntas frecuentes sobre precios",
+    "faqSub": "Respuestas claras sobre pago único, cuotas mensuales HD, sincronización multiplataforma y métodos de pago.",
+    "faqs": [
+      { "q": "1. ¿Se me cobrará automáticamente cada mes (débito automático)?", "a": "¡No! Todos los planes de Tveezal BG (Mensual, Trimestral y Anual) son pagos únicos sin cobro automático. Nunca descontamos dinero sin tu consentimiento." },
+      { "q": "2. ¿Puedo cancelar mi plan y pedir reembolso tras la compra?", "a": "Una vez adquirido, el plan permanece activo durante todo el período contratado sin cancelación ni reembolso intermedio. Al no haber débito automático, simplemente no renuevas al vencer." },
+      { "q": "3. ¿Cómo funciona mi cuota mensual de fotos?", "a": "Tu plan activo otorga 1,000 (VIP Basic), 2,500 (VIP Plus) o 5,000 (VIP Pro) recortes en 100% HD original al mes, con un límite diario justo (35 / 85 / 170 diarios) para mantener alta velocidad." },
+      { "q": "4. ¿Los créditos mensuales no usados se acumulan al mes siguiente?", "a": "Las cuotas mensuales aplican durante tu ciclo activo de 30 días y no se acumulan. ¡Sin embargo, los créditos extra obtenidos por referidos nunca caducan!" },
+      { "q": "5. ¿Un mismo plan VIP funciona en la web y en el bot de Telegram a la vez?", "a": "¡Sí! Una suscripción VIP opera en ambas plataformas simultáneamente. Vincula tus cuentas de Google y Telegram para compartir tu cuota entre la web y @TveezalBgBot." },
+      { "q": "6. ¿Qué ocurre si paso de VIP Basic a VIP Plus o VIP Pro a mitad de mes?", "a": "Al mejorar a un nivel superior, tus nuevos límites diarios y mensuales en HD se activan de inmediato para seguir procesando al instante." },
+      { "q": "7. ¿Qué métodos de pago se aceptan en India e internacionalmente?", "a": "En India aceptamos UPI instantáneo y tarjetas de débito/crédito vía Razorpay. Los usuarios internacionales pagan de forma segura con PayPal y tarjetas globales." },
+      { "q": "8. ¿Existen impuestos ocultos o cargos extra sobre el precio mostrado?", "a": "¡Sin sorpresas ocultas! El precio visible en la tarjeta es el monto total transparente al pagar." },
+      { "q": "9. ¿Cuánto ahorro con los planes Trimestral y Anual?", "a": "Elegir pago Trimestral ahorra un 15% inmediato frente al mensual, mientras que el pago Anual ofrece nuestro mayor descuento del 30%." },
+      { "q": "10. ¿Qué incluye la función de procesamiento por lotes de 10 imágenes?", "a": "Disponible en todos los planes VIP (Basic, Plus y Pro), permite subir y quitar el fondo de hasta 10 fotos al mismo tiempo." },
+      { "q": "11. ¿Puedo alternar entre la Web y Telegram si agoto mi límite diario?", "a": "Tus cuotas diaria y mensual se contabilizan juntas en tu cuenta vinculada Web + Telegram, y tus créditos de referidos siempre permanecen disponibles." },
+      { "q": "12. ¿Cómo verifico mi comprobante de pago y estado VIP?", "a": "Justo al completar el pago, tu insignia cambia a VIP al instante y verás tu saldo actualizado tanto en la barra superior como en el menú." }
+    ]
+  },
+  "blog": {
+    "badge": "Revista Tveezal BG",
+    "h1": "Últimos consejos de recorte y diseño en estudio",
+    "subtitle": "Guías prácticas, tutoriales y flujos de trabajo para quitar fondos con acabado profesional.",
+    "post1Tag": "Precisión de estudio",
+    "post1Title": "Cómo los algoritmos de bordes preservan el cabello y pelaje natural",
+    "post1Body": "Las varitas mágicas tradicionales fallan con píxeles semitransparentes y mechones finos. Aprende cómo los motores modernos conservan pestañas, rizos y contornos definidos en segundos.",
+    "post1Cta": "Pruébalo ahora",
+    "post2Tag": "Consejos E-Commerce",
+    "post2Title": "Mejora ventas en Shopify y Amazon usando fondos Blanco Puro",
+    "post2Body": "Los recortes limpios generan confianza en el comprador y cumplen las reglas de los marketplaces. Descubre cómo editar en lote de 10 fotos ahorra horas de retoque.",
+    "post2Cta": "Explorar planes VIP"
+  },
+  "privacy": {
+    "h1": "Política de Privacidad",
+    "updatedLabel": "Última actualización: {date}",
+    "intro": "En Tveezal BG, accesible desde tveezal.bg, tu privacidad es nuestra máxima prioridad. Esta Política de Privacidad explica cómo recopilamos, procesamos y protegemos la información en nuestro estudio web y bot de Telegram (@TveezalBgBot).",
+    "sec1Title": "1. Información que recopilamos y su finalidad",
+    "sec1Body": "Al iniciar sesión con Google o Telegram o usar el quitafondos, podemos guardar datos básicos de perfil como tu nombre, correo electrónico, URL de avatar y saldo de créditos únicamente para gestionar tu sesión y sincronizar tu cuota.",
+    "sec2Title": "2. Procesamiento en tiempo real y cero retención",
+    "sec2Body": "Todas las fotos subidas y los recortes PNG transparente generados se procesan en tiempo real sobre conexiones cifradas. Tus imágenes personales jamás se almacenan permanentemente ni se comparten; los archivos temporales se purgan automáticamente al finalizar.",
+    "sec3Title": "3. Bot de Telegram y sincronización multiplataforma",
+    "sec3Body": "Nuestra integración oficial (@TveezalBgBot y @EMOTCH) se vincula de forma segura con tu perfil web para sincronizar créditos HD, bonos diarios y recompensas cumpliendo las normas de mensajería.",
+    "sec4Title": "4. Seguridad y cookies esenciales de preferencia",
+    "sec4Body": "Aplicamos cifrado HTTPS en cada página y solo empleamos cookies esenciales de preferencia (como recordar el idioma elegido explícitamente) sin rastreo publicitario invasivo entre sitios.",
+    "sec5Title": "5. Consentimiento y cambios en esta política",
+    "sec5Body": "Al utilizar Tveezal BG aceptas esta Política de Privacidad. Cualquier actualización futura se publicará de forma transparente en esta misma página."
+  },
+  "terms": {
+    "h1": "Términos y Condiciones",
+    "updatedLabel": "Última actualización: {date}",
+    "intro": "¡Bienvenido a Tveezal BG! Estos Términos y Condiciones regulan el acceso y uso del sitio web Tveezal BG, el Editor de Estudio y los servicios del bot de Telegram.",
+    "sec1Title": "1. Aceptación de los términos y acuerdo",
+    "sec1Body": "Al acceder a este sitio o utilizar nuestras herramientas de recorte y edición, aceptas quedar sujeto a estos Términos y Condiciones. Si no estás de acuerdo con alguna parte, por favor suspende el uso.",
+    "sec2Title": "2. Créditos, pases VIP y facturación",
+    "sec2Body": "Tveezal BG ofrece 5 recortes HD diarios sin costo para visitantes gratuitos y pases VIP opcionales de pago único para cuotas ampliadas y carga masiva de 10 imágenes. Los pases VIP nunca tienen cobro automático ni reembolso tras consumir créditos.",
+    "sec3Title": "3. Propiedad intelectual y derechos del usuario",
+    "sec3Body": "Conservas el 100% de los derechos de autor, derechos comerciales y propiedad total sobre todas tus fotos originales y los archivos PNG o JPG creados mediante Tveezal BG.",
+    "sec4Title": "4. Conducta prohibida y uso justo",
+    "sec4Body": "Los usuarios aceptan no subir software malicioso ni contenido ilícito, y no intentar eludir los límites de velocidad ni las salvaguardas diarias del sistema.",
+    "sec5Title": "5. Limitación de responsabilidad",
+    "sec5Body": "Tveezal BG se proporciona 'tal cual' sin garantías implícitas. En la máxima medida permitida por la ley, Tveezal BG no responde por daños indirectos derivados de interrupciones del servicio."
+  },
+  "about": {
+    "badge": "Acerca de Tveezal BG",
+    "h1": "Creado para recortes fotográficos rápidos a máxima resolución",
+    "p1": "Tveezal BG está pensado para vendedores online, centros de foto de pasaporte, creadores y usuarios diarios que necesitan recortes limpios en 100% HD original sin pagar elevadas facturas mensuales.",
+    "p2": "Con edición instantánea en navegador, ajustes Blanco Puro (#FFFFFF) y Azul Pasaporte, lotes VIP de 10 fotos y acceso sincronizado por @TveezalBgBot en Telegram, todo flujo visual resulta sencillo, privado y veloz.",
+    "cta": "Empezar a quitar fondos"
+  },
+  "contact": {
+    "badge": "Contacta con Tveezal BG",
+    "h1": "Estamos aquí para ayudarte",
+    "subtitle": "¿Tienes dudas sobre tu plan VIP, necesitas soporte técnico o quieres explorar alianzas comerciales y patrocinios? Escribe a nuestro equipo cuando quieras.",
+    "formTitle": "Envíanos un mensaje directo",
+    "formSub": "Completa el siguiente formulario y nuestro equipo te responderá en menos de 24 horas.",
+    "labelName": "Nombre completo *",
+    "phName": "ej. Aarav Sharma",
+    "labelEmail": "Correo electrónico *",
+    "phEmail": "ej. aarav@example.com",
+    "labelCategory": "Categoría de consulta *",
+    "categories": [
+      "Ayuda general y soporte técnico",
+      "Asistencia con plan VIP, pagos y cuota",
+      "Problema de cuenta o sincronización",
+      "Alianzas comerciales y patrocinios",
+      "Colaboración con creadores y video",
+      "Necesidades de lotes masivos y estudio",
+      "Reportar un error o calidad de recorte",
+      "Solicitud de función y sugerencias"
+    ],
+    "labelCompany": "Empresa / Marca (Opcional)",
+    "phCompany": "ej. Nombre de tu estudio o tienda",
+    "labelSubject": "Asunto *",
+    "phSubject": "Resumen breve de tu consulta",
+    "labelMessage": "Mensaje detallado *",
+    "phMessage": "Describe brevemente cómo podemos ayudarte...",
+    "submitBtn": "Enviar consulta de soporte"
+  },
+  "toolPageCommon": {
+    "faqBadge": "Preguntas de la herramienta",
+    "faqHeading": "Preguntas frecuentes",
+    "exploreMoreTitle": "Explora más herramientas de estudio Tveezal BG",
+    "exploreMoreSub": "Consulta preajustes de pasaporte, guías para tiendas, formatos admitidos y comparativa Gratis vs VIP."
+  },
+  "tools": {
+    "remove-white-background": {
+      "badge": "Herramienta de Recorte Transparente",
+      "h1": "Quitar Fondo Blanco de Cualquier Imagen en HD",
+      "subtitle": "Convierte fotos de estudio blancas, logotipos, iconos y firmas escaneadas en superposiciones PNG transparente nítidas en segundos manteniendo la nitidez original.",
+      "imageAlt": "Logotipo transparente sin fondo blanco generado en Tveezal BG",
+      "highlights": [
+        { "title": "Canales alfa limpios para logos e iconos", "desc": "Elimina recuadros blancos alrededor de emblemas, calcomanías y gráficos sin bordes pixelados." },
+        { "title": "Listo para Canva, Figma y presentaciones", "desc": "Exporta un archivo PNG nítido que encaja limpio sobre fondos oscuros, banners y carteles." },
+        { "title": "100% Resolución Original", "desc": "Sin reducción forzada en descargas gratis: incluso la tipografía fina sigue definida." }
+      ],
+      "longCopyHeading": "Por qué eliminar recuadros blancos mejora tus diseños y catálogos",
+      "longCopy": [
+        "Un recuadro blanco atrapado alrededor de un logotipo de marca, sticker ilustrado, firma escaneada o foto de producto choca de inmediato cuando lo colocas sobre una diapositiva de color, un folleto texturizado, un encabezado web oscuro o una maqueta de empaque. Las selecciones clásicas de varita mágica suelen dejar bordes dentados en líneas diagonales o borran por error reflejos brillantes y telas claras del propio sujeto.",
+        "Tveezal BG analiza transiciones de luminancia, suavizado de contorno y espacios cerrados interiores como los huecos dentro de letras como B, O, P y R, o las asas de bolsas, lentes de sol y tazas cerámicas. En tres a seis segundos dentro de tu navegador, el fondo blanco sólido o papel ligeramente sombreado se transforma en transparencia alfa real de 32 bits conservando cada píxel del primer plano.",
+        "A diferencia de flujos que obligan a crear cuenta o reducen las descargas gratuitas a vistas borrosas, nuestro estudio online conserva el 100% de la resolución original desde la carga hasta la descarga del PNG. Coloca un logotipo transparente limpio sobre encabezados oscuros, miniaturas de video, facturas PDF, tiendas HTML o prendas sin halos blancos.",
+        "Cómo lograr el resultado más limpio cada vez: elige una imagen JPG, PNG o WEBP de hasta 15 MB con buen contraste, súbela aquí o pulsa Ctrl+V en escritorio para pegar una captura al instante. Antes de pulsar Descargar HD, cambia un segundo a Negro Carbón en la pestaña Fondo para verificar que no queden motas alrededor de letras finas y vuelve a Transparente.",
+        "Ya sea preparando muros de logotipos para presentaciones de inversión, limpiando fotos de distribuidores para banners uniformes, creando stickers imprimibles o pasando firmas de papel a documentos digitales, Tveezal BG realiza todo el trabajo en Chrome, Safari o móviles con borrado automático tras procesar."
+      ],
+      "faqs": [
+        { "q": "¿Quitar el fondo blanco borrará detalles blancos dentro de mi producto?", "a": "No. Tveezal BG diferencia los bordes del sujeto frente al lienzo exterior para que tenis blancos, cuellos de camisa, tazas de porcelana y etiquetas queden intactos." },
+        { "q": "¿Qué formato es mejor después de quitar un fondo blanco?", "a": "PNG sin pérdida se selecciona por defecto para conservar transparencia alfa real al colocar el recorte sobre banners de color, documentos o webs." },
+        { "q": "¿Funciona bien con capturas de pantalla, iconos y logotipos con texto?", "a": "Sí. Tipografía de alto contraste, escudos curvos, stickers y huecos internos cerrados se separan limpiamente sin bordes blancos dentados." },
+        { "q": "¿La exportación transparente gratis está limitada a miniaturas pequeñas?", "a": "Nunca. Los visitantes exportan hasta 5 recortes gratis al día a resolución fuente 100% original sin marcas de agua ni registro." }
+      ],
+      "ctaLabel": "Subir imagen para hacer transparente"
+    },
+    "transparent-png-maker": {
+      "badge": "Exportación PNG sin pérdida",
+      "h1": "Creador de PNG Transparente Gratis en 100% HD",
+      "subtitle": "Aísla personas, frascos de vidrio, mascotas y productos sobre un lienzo alfa limpio sin marcas de agua y sin registrarte.",
+      "imageAlt": "Recorte de perfume en PNG transparente sobre fondo cuadriculado",
+      "highlights": [
+        { "title": "Sin necesidad de registro", "desc": "Empieza al momento en Chrome, Safari o móvil con 5 recortes HD gratis cada día." },
+        { "title": "Precisión en vidrio, pelaje y cabello", "desc": "La separación automática conserva cristalería translúcida y mechones finos con limpieza." },
+        { "title": "Full-HD y 4K 100% sin compresión", "desc": "Mantén la resolución completa en cada descarga gratis para carteles y tiendas." }
+      ],
+      "longCopyHeading": "Crea recursos PNG transparente reutilizables sin programas pesados de escritorio",
+      "longCopy": [
+        "Todo creador de contenido, dueño de negocio o equipo de marketing necesita archivos PNG transparente confiables listos para colocar sobre carteles, diapositivas, anuncios digitales y empaques. Los editores de escritorio exigen mensualidades costosas y trazados lentos con pluma, mientras muchas webs limitan las descargas gratuitas a vistas pequeñas.",
+        "Con Tveezal BG, convertir cualquier retrato en interiores, frasco de producto, foto de mascota o dispositivo en un PNG transparente nítido ocurre por completo dentro de tu navegador en tres a seis segundos. Solo pulsa Subir imagen, arrastra un archivo o pega desde el portapapeles con Ctrl+V.",
+        "Nuestro Editor de Estudio trata rizos de cabello, tapas translúcidas de perfume, relojes metálicos, jarrones de cristal y esquinas en sombra con limpieza, guardando un verdadero PNG transparente con el ancho y alto exactos en píxeles de tu cámara. También puedes mantener pulsado Comparar para revisar contornos frente al original antes de guardar.",
+        "¿Necesitas algo más que transparencia simple después? Sin salir del mismo espacio de trabajo, prueba la sombra paralela realista para dar relieve a productos sobre páginas claras, ajusta el desenfoque de fondo DSLR o sincroniza créditos diarios extra en Telegram mediante @TveezalBgBot.",
+        "Desde preparar miniaturas llamativas y maquetas de mercancía hasta diseñar retratos de equipo, volantes festivos o menús de cafetería, cada archivo PNG exportado descarga libre de marcas de agua y listo para uso comercial impreso o digital."
+      ],
+      "faqs": [
+        { "q": "¿El Creador de PNG Transparente mantiene la resolución original exacta?", "a": "Sí. Tanto imágenes Full-HD como 4K conservan el 100% de sus dimensiones originales en píxeles al guardarlas desde Tveezal BG." },
+        { "q": "¿Por qué aparece un tablero de ajedrez gris y blanco detrás de mi recorte?", "a": "La sutil cuadrícula indica espacio alfa transparente real en pantalla y jamás se guarda dentro del archivo PNG descargado." },
+        { "q": "¿Puedo convertir imágenes JPG o WEBP a PNG transparente?", "a": "Sí. Sube fotos JPG, JPEG, WEBP o PNG planos de hasta 15 MB y exporta automáticamente un PNG transparente con canal alfa." },
+        { "q": "¿Los PNG descargados llevan alguna marca de agua de Tveezal BG?", "a": "No. Incluso las descargas gratuitas diarias salen completamente limpias sin marcas de agua ni sellos en las esquinas." }
+      ],
+      "ctaLabel": "Crear PNG transparente gratis"
+    },
+    "passport-photo-maker": {
+      "badge": "India • EE. UU. • Reino Unido • Schengen",
+      "h1": "Creador de Foto de Pasaporte Online Gratis en HD",
+      "subtitle": "Convierte retratos de casa o celular en fotos oficiales de pasaporte, visa y credencial con fondo Blanco Puro o Azul Pasaporte uniforme en segundos.",
+      "imageAlt": "Retrato de estudio listo para foto de pasaporte en Blanco Puro y Azul Pasaporte",
+      "highlights": [
+        { "title": "Preajustes de tamaño oficial", "desc": "Diseñado para trámites de India 35×45 mm, EE. UU. 2×2 in, Reino Unido y Schengen." },
+        { "title": "Bordes limpios en gafas y cuello", "desc": "Conserva tonos de piel naturales, anteojos, visibilidad de orejas y contorno de cabello." },
+        { "title": "Resolución original apta para imprenta", "desc": "Descarga archivos HD sin compresión ideales para portales gubernamentales e impresiones." }
+      ],
+      "longCopyHeading": "Prepara fotos conformes para pasaporte, visa y solicitudes desde casa o estudio",
+      "longCopy": [
+        "La mayoría de los portales de pasaporte, visa, licencia de conducir, tarjeta fiscal y exámenes universitarios rechazan las fotos caseras en segundos si la pared muestra sombras desiguales, textura de papel tapiz o luz cálida amarillenta. Acudir repetidamente a un estudio local para actualizar formularios consume tiempo cada vez que cambian medidas o colores de fondo.",
+        "Tveezal BG simplifica la preparación de documentos al retirar limpiamente dormitorios, muros o cortinas detrás de tu cabeza, hombros, orejas y lentes en cuestión de segundos. Como el motor respeta mechones finos sin recortes bruscos, aplicar Blanco Puro (#FFFFFF) o Azul Pasaporte (#0066CC) luce igual a una pantalla profesional de estudio.",
+        "Comienza siempre con un retrato frontal bien iluminado a la altura de los ojos junto a luz de ventana pareja, súbelo o pégalo aquí y selecciona Azul Pasaporte o Blanco Puro dentro del Editor de Estudio. Revisa cuellos y monturas manteniendo Comparar antes de descargar en 100% HD original.",
+        "Cada consulado exige un tono exacto: los portales de India, actualizaciones biométricas y formularios DS-160 de 2×2 pulgadas requieren Blanco Puro #FFFFFF uniforme, mientras licencias de conducir, credenciales escolares y varias visas solicitan Azul Pasaporte #0066CC o gris neutro.",
+        "Tanto si atiendes un centro de impresión rápida con decenas de clientes al día como si tramitas tus propios documentos en casa desde el teléfono, Tveezal BG borra automáticamente tu retrato tras procesarlo para que tus fotos de identidad jamás permanezcan guardadas en línea."
+      ],
+      "faqs": [
+        { "q": "¿Qué países cubren los preajustes de fondo para pasaporte?", "a": "Alterna con fluidez entre Blanco Puro (#FFFFFF) para India 35×45mm, EE. UU. 2×2in, Reino Unido y Schengen, o Azul Pasaporte (#0066CC) para credenciales." },
+        { "q": "¿Quitar el fondo deformará aretes, gafas o cabello rizado?", "a": "No. Tveezal BG conserva los contornos finos alrededor de monturas de lentes, cabello rizado natural y cuellos de camisa." },
+        { "q": "¿La resolución descargada es suficientemente nítida para imprimir a 300 DPI?", "a": "Sí. Como Tveezal BG conserva el 100% de los píxeles originales de tu cámara sin compresión, los retratos se imprimen con gran definición." },
+        { "q": "¿Se almacenan los retratos personales de visa o identificación en sus servidores?", "a": "No. Cada foto viaja de forma segura y se elimina automáticamente de inmediato tras el procesamiento." }
+      ],
+      "ctaLabel": "Crear foto de pasaporte ahora"
+    },
+    "passport-photo-blue": {
+      "badge": "Azul Pasaporte (#0066CC)",
+      "h1": "Fondo Azul Pasaporte (#0066CC) al Instante",
+      "subtitle": "Transforma selfies cotidianas en fotos limpias para identificación, exámenes y visas con fondo Azul Pasaporte o Blanco Puro calibrado en segundos.",
+      "imageAlt": "Retrato transformado con fondo uniforme Azul Pasaporte de estudio",
+      "highlights": [
+        { "title": "Azul de Estudio #0066CC", "desc": "Aplica el azul oficial en un clic o cambia a Blanco Puro para portales de visa." },
+        { "title": "Bordes faciales naturales", "desc": "Cabello fino, orejas, gafas y cuellos permanecen nítidos y libres de halos." },
+        { "title": "Salida sin compresión", "desc": "Exporta retratos Full-HD listos para imprimir para admisiones, licencias y trámites." }
+      ],
+      "longCopyHeading": "Cómo obtener fotos con fondo Azul Pasaporte uniforme sin pagar tarifas de estudio",
+      "longCopy": [
+        "Juntas examinadoras, oficinas regionales de licencias, impresoras de credenciales laborales y sistemas de acceso exigen habitualmente un fondo azul de estudio liso detrás de retratos de cabeza y hombros. Lograr un azul parejo sin sombras sobre una pared doméstica rara vez sale bien sin pliegues ni reflejos.",
+        "Con Tveezal BG solo necesitas una fotografía nítida de frente tomada cerca de luz natural equilibrada. Sube el retrato una sola vez, deja que el sistema limpie el fondo alrededor de rizos y cuellos y toca el preajuste Azul Pasaporte (#0066CC) integrado en el Editor de Estudio.",
+        "A diferencia de herramientas manuales de bote de pintura que dejan halos alrededor de gafas y mejillas, Tveezal BG funde suavemente los contornos sobre el azul de estudio para superar tanto validaciones automáticas en portales web como inspecciones físicas.",
+        "También puedes cambiar entre Azul Pasaporte, Blanco Puro (#FFFFFF) o cualquier tono personalizado sobre el mismo recorte sin gastar créditos adicionales, y revisar proporciones con Comparar antes de guardar.",
+        "Cada foto de identificación descargada conserva el 100% de los píxeles de tu cámara y se elimina automáticamente justo después de la descarga, resguardando tus documentos personales en cada edición."
+      ],
+      "faqs": [
+        { "q": "¿Esto aplica automáticamente el fondo Azul Pasaporte (#0066CC)?", "a": "Sí. Subir desde esta página preselecciona Azul Pasaporte oficial dentro del Editor de Estudio, y puedes alternar a Blanco Puro o colores cuando quieras." },
+        { "q": "¿Puedo usar gafas o ropa oscura en mi foto?", "a": "La ropa oscura o media brinda buen contraste frente al Azul Pasaporte. Evita reflejos fuertes sobre los cristales de tus lentes al tomar la foto." },
+        { "q": "¿Debo registrarme o pagar para quitar marcas de agua en fotos Azul Pasaporte?", "a": "No. Los visitantes obtienen 5 recortes diarios gratis en 100% HD original sin marcas de agua ni registro." },
+        { "q": "¿Pueden los estudios fotográficos sincronizar créditos vía Telegram para atención presencial?", "a": "¡Sí! Los estudios pueden conectar su cuenta con @TveezalBgBot en Telegram o activar el modo carga masiva VIP para entregas rápidas." }
+      ],
+      "ctaLabel": "Subir foto para Azul Pasaporte"
+    },
+    "bulk-background-remover": {
+      "badge": "Modo Lote VIP",
+      "h1": "Quitafondos por Lotes para Hasta 10 Fotos a la Vez",
+      "subtitle": "Sube y limpia 10 fotos de catálogo, vehículos o retratos en un lote sincronizado conservando el 100% de nitidez Full-HD original en cada archivo.",
+      "imageAlt": "Diez recortes de productos organizados en cuadrícula transparente en Modo Lote VIP",
+      "highlights": [
+        { "title": "10 cargas simultáneas", "desc": "Deja de limpiar productos uno a uno: procesa colecciones completas en una sola cola." },
+        { "title": "Pases VIP desde ₹69/mes", "desc": "Desbloquea de 1,000 a 5,000 recortes HD al mes sin débito automático." },
+        { "title": "Preajustes unificados de estudio", "desc": "Prepara series completas limpiamente para Amazon, Flipkart y Shopify." }
+      ],
+      "longCopyHeading": "Escala tu catálogo de E-Commerce y producción visual con el modo lote de 10 fotos",
+      "longCopy": [
+        "Al lanzar una nueva línea de ropa, calzado de temporada, tienda de electrónica o inventario de autos seminuevos, quitar fondos de cincuenta o doscientas fotos individuales archivo por archivo consume una jornada laboral completa. Cambiar pestañas y descargar una a una retrasa lanzamientos cuando la velocidad impulsa tus ventas.",
+        "El Modo Lote VIP de Tveezal BG elimina la repetición manual permitiéndote seleccionar y procesar hasta 10 fotografías JPG, PNG o WEBP de producto, retrato o vehículo juntas en una sola ejecución. Cada imagen conserva el 100% del detalle de cámara sin degradar letras ni etiquetas.",
+        "En lugar de cobrar tarifas por imagen o renovaciones automáticas sorpresa, nuestros pases VIP de pago único comienzan desde ₹69/mes (VIP Basic para 1,000 fotos), ₹119/mes (VIP Plus para 2,500 fotos) y ₹199/mes (VIP Pro Studio para 5,000 fotos), sincronizados con @TveezalBgBot en Telegram.",
+        "Utiliza la carga masiva para estandarizar calzado, cosméticos, relojes, muebles y autos sobre lienzos Blanco Puro (#FFFFFF) uniformes o tarjetas PNG transparente para Shopify, Meesho, Etsy y catálogos PDF.",
+        "Cada imagen procesada por lotes cuenta con renderizado prioritario, Editor de Estudio sin anuncios, cero cobros automáticos y purga inmediata para mantener confidenciales tus prototipos comerciales."
+      ],
+      "faqs": [
+        { "q": "¿Cuántas imágenes puedo subir en un solo lote VIP?", "a": "Los miembros VIP Basic, VIP Plus y VIP Pro pueden subir y procesar hasta 10 fotos de alta resolución simultáneamente en cada lote." },
+        { "q": "¿El modo por lotes comprime o reduce los PNG exportados?", "a": "Nunca. Cada recorte de tu lote de 10 imágenes conserva el 100% de la resolución y nitidez de contorno originales." },
+        { "q": "¿Los planes por lotes VIP se cobran automáticamente cada mes?", "a": "No. Cada pase VIP en Tveezal BG es un pago único transparente sin débito automático." },
+        { "q": "¿Puede mi equipo compartir la cuota VIP entre navegador de escritorio y Telegram?", "a": "¡Sí! Vincular Google y Telegram comparte fluidamente tu acceso mensual por lotes y saldo de créditos en ambas plataformas." }
+      ],
+      "ctaLabel": "Iniciar lote de 10 fotos (VIP)"
+    },
+    "blur-background": {
+      "badge": "Estudio de Profundidad DSLR",
+      "h1": "Desenfocar Fondo de Foto Online Como Lente DSLR",
+      "subtitle": "Suaviza desorden interior, multitudes y oficinas detrás de tu retrato o producto manteniendo el sujeto nítido y vibrante.",
+      "imageAlt": "Retrato con desenfoque de fondo DSLR suave aplicado en Tveezal BG",
+      "highlights": [
+        { "title": "Control de profundidad ajustable", "desc": "Ajusta suavidad bokeh exacta de 0px a 20px dentro del Editor de Estudio." },
+        { "title": "Cero halos borrosos", "desc": "El sujeto se separa primero para que cabello, hombros y cuellos queden nítidos." },
+        { "title": "Añade sombra paralela sutil", "desc": "Combina desenfoque de fondo suave con sombra paralela realista de estudio." }
+      ],
+      "longCopyHeading": "Consigue un bokeh natural de poca profundidad sin equipo fotográfico costoso",
+      "longCopy": [
+        "Las fotos rápidas con teléfono suelen dejar mesas de cafetería, cables en el escritorio, transeúntes o libreros enfocados justo detrás de tu rostro o producto. Las aplicaciones simples de desenfoque radial emborronan cabello y orejas porque carecen de un mapa preciso entre sujeto y entorno.",
+        "Tveezal BG evita halos aislando primero la capa del sujeto en Full HD y permitiéndote graduar desenfoque de fondo tipo lente DSLR entre 0px y 20px únicamente sobre el entorno posterior. Rizos, gafas, aretes y solapas se mantienen definidos mientras el ruido visual se funde en un bokeh cinematográfico.",
+        "Abre la pestaña Desenfoque y sombra justo tras subir cualquier retrato, foto de currículum, artesanía o toma exterior. Prueba un sutil 4px para naturalidad en interiores o sube a 16px+ para lograr una separación dramática ideal para perfiles de LinkedIn y portadas.",
+        "A diferencia de reemplazos artificiales con iluminación incoherente, difuminar ligeramente tu escenario real conserva reflejos auténticos de piel, calidez y sombras reales elevando la foto a calidad de lente fijo profesional.",
+        "Puedes combinar el desenfoque DSLR con descargas HD completas gratis hasta 5 veces al día sin registro, con borrado automático tras guardar."
+      ],
+      "faqs": [
+        { "q": "¿Puedo regular la intensidad del desenfoque de fondo?", "a": "¡Sí! En la pestaña Desenfoque y sombra del Editor de Estudio desliza suavemente el control DSLR de 0px hasta 20px según el efecto deseado." },
+        { "q": "¿Al desenfocar el fondo se suavizará por error mi rostro o ropa?", "a": "No. Tveezal BG separa primero al sujeto en primer plano para que el desenfoque actúe solo en la capa del fondo manteniendo tu figura nítida." },
+        { "q": "¿Funciona el desenfoque de fondo DSLR también en productos y artesanías de Etsy?", "a": "Sí. Creadores y tiendas artesanales usan 4px–8px suaves para que el taller conserve calidez sin mesas recargadas que distraigan." },
+        { "q": "¿La exportación HD desenfocada sufre compresión o marcas de agua?", "a": "Nunca. Tveezal BG exporta fotos en 100% HD original libres de marcas de agua." }
+      ],
+      "ctaLabel": "Subir foto para desenfocar fondo"
+    },
+    "ecommerce-background-remover": {
+      "badge": "Amazon • Flipkart • Shopify",
+      "h1": "Quitafondos de Productos E-Commerce en Full HD",
+      "subtitle": "Genera fotos de catálogo en Blanco Puro (#FFFFFF) y archivos PNG transparente por capas que cumplen normativas de marketplace y aumentan conversiones.",
+      "imageAlt": "Recorte de frasco de perfume listo sobre lienzo nítido para marketplaces",
+      "highlights": [
+        { "title": "Cumplimiento Blanco Puro #FFFFFF", "desc": "Cumple fácilmente las reglas de foto principal en Amazon, Flipkart, Walmart y Meesho." },
+        { "title": "Sombra paralela natural realista", "desc": "Evita que calzado, bolsos y electrónica luzcan planos sobre blanco." },
+        { "title": "Tipografía de etiquetas nítida", "desc": "Tablas nutricionales, diales metálicos y empaques se mantienen totalmente legibles." }
+      ],
+      "longCopyHeading": "Convierte fotos diarias de inventario en listados de tienda de alta conversión",
+      "longCopy": [
+        "Los compradores digitales revisan resultados con rapidez, haciendo clic en artículos cuyas imágenes principales lucen nítidas sobre lienzos Blanco Puro (#FFFFFF) impecables. Los grandes marketplaces exigen blanco absoluto en la foto principal y rechazan mesas de almacén oscuras o uniones grises de caja de luz.",
+        "Tveezal BG ofrece a comerciantes minoristas, marcas directas, dropshippers y tiendas boutique un estudio web rápido adaptado a requisitos de tienda. Sube fotos móviles de cosméticos, frascos de vidrio, bolsos de cuero, tenis o utensilios y limpia el fondo en segundos.",
+        "Cambia directo a Blanco Puro (#FFFFFF) para fotos principales en Amazon y Flipkart, exporta PNG transparente para banners estacionales en Shopify o activa la sombra paralela realista para dar peso visual a relojes y frascos.",
+        "¿Debes subir líneas completas de SKU por temporada? El Modo Lote VIP desde ₹69/mes permite procesar hasta 10 ángulos de producto de una sola vez a resolución HD original completa sin pagar edición manual.",
+        "Con 5 recortes diarios gratuitos directo en navegador y sincronización de créditos con @TveezalBgBot en Telegram, tu equipo comercial publica catálogos impecables protegiendo la privacidad de lanzamientos."
+      ],
+      "faqs": [
+        { "q": "¿El Blanco Puro (#FFFFFF) cumple las reglas de imagen principal de Amazon y Flipkart?", "a": "¡Sí! Elegir Blanco Puro en Tveezal BG rellena cada píxel exterior con #FFFFFF real sin esquinas grisáceas." },
+        { "q": "¿Pueden separarse con limpieza frascos de vidrio o relojes metálicos brillantes?", "a": "Sí. Botellas reflectantes, relojes, electrónica y acabados cromados conservan geometría exterior limpia y etiquetas nítidas." },
+        { "q": "¿Cómo doy profundidad realista de piso a zapatos o bolsos en fondo blanco?", "a": "Ve a la pestaña Desenfoque y sombra del Editor de Estudio y activa la Sombra paralela realista para añadir contacto natural." },
+        { "q": "¿Cuál es la forma más rápida de editar docenas de SKU de catálogo?", "a": "Activa un pase VIP desde ₹69/mes para desbloquear la carga masiva de 10 imágenes y cola prioritaria." }
+      ],
+      "ctaLabel": "Limpiar foto de producto ahora"
+    },
+    "logo-background-remover": {
+      "badge": "Herramienta de Marca y Logos",
+      "h1": "Quitar Fondo a Logotipos y Stickers Online",
+      "subtitle": "Extrae logotipos comerciales, emblemas dorados, insignias y calcomanías hacia PNG transparente sin pérdida con curvas definidas.",
+      "imageAlt": "Emblema comercial aislado limpiamente sobre capa transparente cuadriculada",
+      "highlights": [
+        { "title": "Huecos internos de letras conservados", "desc": "Preserva limpiamente los espacios cerrados dentro de A, B, D, O, P y R." },
+        { "title": "Cero halos blancos en bordes", "desc": "Coloca logotipos con seguridad sobre pies oscuros, presentaciones y ropa." },
+        { "title": "Guardado PNG sin marcas de agua", "desc": "Exporta marcas transparentes ultra nítidas en segundos sin registrarte." }
+      ],
+      "longCopyHeading": "Recupera logotipos transparentes desde capturas planas y archivos JPG al instante",
+      "longCopy": [
+        "Nada retrasa más el lanzamiento de un sitio web, presentación, volante o tiraje de mercancía que recibir el logotipo de un cliente encerrado en un JPG plano con un rectángulo blanco alrededor. Redibujar emblemas complejos toma horas, y los filtros simples ignoran los huecos dentro de letras y muerden diagonales.",
+        "Tveezal BG detecta los espacios cerrados en tipografía, escudos curvos, letras doradas e insignias multicolor, retirando papel sólido, tarjetas negras o tela en segundos. Cada recurso se guarda como PNG transparente de 32 bits con bordes suavizados.",
+        "Para inspeccionar la transparencia del logotipo antes de descargar, pulsa Negro Carbón en la pestaña Fondo para revisar sobre modo oscuro—o Amarillo Dorado para folletos claros—y regresa a Transparente antes de pulsar Descargar HD.",
+        "Utiliza logotipos transparentes con total libertad en prototipos de Figma, diapositivas de Canva, facturas electrónicas, firmas de correo, marcas de agua o maquetas sobre tazas, sudaderas y cajas.",
+        "Empieza al instante sin cuenta con hasta 5 extracciones de logotipo diarias a nitidez original sabiendo que las marcas confidenciales de tus clientes se borran automáticamente tras guardar."
+      ],
+      "faqs": [
+        { "q": "¿Los espacios internos en letras como O, A y B también quedarán transparentes?", "a": "¡Sí! Los espacios negativos cerrados y separaciones finas entre escudos y lemas se vuelven transparentes automáticamente." },
+        { "q": "¿Puedo quitar cajas oscuras o de color detrás del logo además del blanco?", "a": "Sí. Ya sea que el logotipo esté sobre blanco sólido, terciopelo oscuro o una captura, el arte principal se aísla limpiamente." },
+        { "q": "¿Mantiene Tveezal BG legible el texto pequeño o eslogan bajo mi icono?", "a": "Sí. Conservar el 100% de la resolución en píxeles mantiene definidos subtítulos y trazos tipográficos finos." },
+        { "q": "¿Cómo puedo revisar la calidad del borde del logotipo antes de imprimir?", "a": "Activa un instante Negro Carbón en los fondos del Editor de Estudio para revisar bordes sobre oscuro antes de volver a Transparente y guardar." }
+      ],
+      "ctaLabel": "Hacer logo transparente ahora"
+    },
+    "car-background-remover": {
+      "badge": "Estudio para Concesionarios",
+      "h1": "Quitafondos de Autos y Vehículos para Agencias",
+      "subtitle": "Aísla autos, SUVs, motocicletas e inventario de lotes saturados preservando el brillo de pintura metálica y el detalle sutil de cristales.",
+      "imageAlt": "Camioneta SUV roja aislada sobre lienzo transparente sin desorden del lote",
+      "highlights": [
+        { "title": "Ruedas, radios y guardabarros intactos", "desc": "Separa asfalto irregular, postes y autos vecinos limpiamente." },
+        { "title": "Brillo metálico de pintura fiel", "desc": "Mantiene reflejos brillantes en cofre y parrillas cromadas vívidos y reales." },
+        { "title": "Listo para lotes de 10 vehículos", "desc": "Limpia series completas de ángulos exteriores juntas con el Modo Lote VIP." }
+      ],
+      "longCopyHeading": "Transforma fotos de estacionamiento concurrido en exhibidores virtuales uniformes",
+      "longCopy": [
+        "Portales automotrices, agencias de seminuevos certificados, concesionarios de motos y flotas de alquiler saben que las fotos limpias de estudio venden más rápido que las tomas en patios llenos de cables, conos naranjas, vehículos contiguos y manchas en el pavimento.",
+        "Tveezal BG permite a fotógrafos de agencia capturar vistas alrededor del auto en el patio exterior, subir o arrastrar las tomas y eliminar cercas, postes y distracciones en tres a seis segundos dejando intactos neumáticos, rines de aleación, canastillas y pintura brillante.",
+        "Exporta autos y motos en PNG transparente sin pérdida para montarlos en plantillas de sala de exhibición estandarizadas, añade fondo Blanco Puro o Carbón para portales de clasificados, o aplica desenfoque de fondo DSLR para suavizar estacionamientos manteniendo nítida la carrocería.",
+        "Las agencias de alto volumen pueden activar el Modo Lote VIP desde ₹69/mes para limpiar hasta 10 fotos automotrices por lote a resolución HD original, reduciendo costos en todo el inventario de seminuevos.",
+        "Tanto en tiendas locales de motocicletas como en redes regionales sincronizadas entre web y Telegram vía @TveezalBgBot, cada foto sale rápida sin marcas de agua."
+      ],
+      "faqs": [
+        { "q": "¿Puede separar limpiamente radios de rines cerrados y llantas oscuras?", "a": "Sí. Tveezal BG sigue con precisión pasos de rueda, dibujo de llantas, molduras cromadas y cristales frente al asfalto exterior." },
+        { "q": "¿En qué resolución se descargan las fotos para concesionarios?", "a": "Cada exportación conserva el 100% de las dimensiones originales de cámara (Full-HD y 4K) para que el zoom en portales sea nítido." },
+        { "q": "¿Puedo quitar el fondo a una serie completa de 10 fotos de vehículo a la vez?", "a": "¡Sí! Actualiza a cualquier plan VIP desde ₹69/mes para desbloquear el Modo Lote de 10 imágenes." },
+        { "q": "¿Funciona bien el desenfoque de fondo para autos fotografiados al aire libre?", "a": "Sí. Usa el deslizador de desenfoque en el Editor de Estudio para suavizar lotes concurridos como teleobjetivo sin recortar por completo el vehículo." }
+      ],
+      "ctaLabel": "Limpiar foto de vehículo ahora"
+    },
+    "signature-background-remover": {
+      "badge": "Listo para PDF y Contratos",
+      "h1": "Quitafondos de Firmas Digitales en HD",
+      "subtitle": "Convierte fotos móviles de firmas en tinta sobre papel rayado o blanco en PNG transparente nítidos para PDFs, facturas y contratos.",
+      "imageAlt": "Recorte nítido de firma extraído listo para superponer en contratos PDF",
+      "highlights": [
+        { "title": "Borra papel y cuadrículas sombreadas", "desc": "Elimina tonos cálidos de libreta, pliegues y renglones detrás de la tinta." },
+        { "title": "Tinta de pluma y bolígrafo nítida", "desc": "El grosor natural del trazo y la presión manuscrita permanecen definidos." },
+        { "title": "Privacidad estricta cero guardado", "desc": "Las firmas se borran automáticamente justo tras descargar, sin retención." }
+      ],
+      "longCopyHeading": "Convierte fotos móviles de firmas manuscritas en sellos digitales seguros",
+      "longCopy": [
+        "Firmar cartas oferta digitales, facturas fiscales, contratos de arrendamiento, sellos de arquitectura o propuestas no debería obligarte a imprimir hojas para reescanear en baja calidad, ni a pegar un antiestético rectángulo gris sobre líneas limpias de PDF.",
+        "Con Tveezal BG firma una vez sobre papel liso con tinta azul o negra nítida, toma una foto bien iluminada con tu teléfono y súbela o pégala aquí. En segundos desaparecen tonos amarillentos, sombras y textura de papel dejando trazos limpios de tinta digital sobre PNG transparente alfa.",
+        "Inserta tu firma transparente sin problemas en Google Docs, Adobe Acrobat PDF, contratos de Microsoft Word, certificados de Canva y membretes empresariales dejando visibles las líneas impresas justo debajo del trazo real.",
+        "Tu firma es un dato personal muy sensible; por eso Tveezal BG procesa cada imagen mediante HTTPS cifrado y purga automáticamente originales y recortes tras procesar sin archivo permanente en la nube.",
+        "Disfruta 5 extracciones diarias gratuitas de firma o sello sin registrarte, manteniendo todo trámite digital ágil y limpio."
+      ],
+      "faqs": [
+        { "q": "¿Qué color de tinta funciona mejor antes de fotografiar mi firma?", "a": "Tinta negra oscura o azul intenso de pluma/gel sobre papel blanco liso ofrece el mayor contraste y conservación de trazo." },
+        { "q": "¿Puedo quitar sombras oscuras o tonos beige de una foto tomada con celular?", "a": "Sí. Tveezal BG aísla el contraste de la tinta limpiamente separándolo de sombras de iluminación cálida o exposición irregular." },
+        { "q": "¿Se almacenan o conservan mis firmas personales en los servidores de Tveezal BG?", "a": "¡No! Todas las firmas y recortes subidos se procesan en tiempo real y se eliminan permanentemente tras exportar." },
+        { "q": "¿Qué programas aceptan la firma transparente descargada?", "a": "Nuestro archivo PNG transparente sin pérdida funciona directo en editores PDF, Google Docs, Microsoft Word, Excel, Canva y apps de facturación." }
+      ],
+      "ctaLabel": "Hacer firma transparente"
+    }
+  }
+}

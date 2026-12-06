@@ -1,0 +1,1088 @@
+{
+  "_meta": {
+    "locale": "zh-TW",
+    "reviewed": false
+  },
+  "common": {
+    "brandName": "Tveezal BG",
+    "badgeBg": "BG",
+    "tagline": "支援 Telegram 機器人整合的 100% 原圖 HD 圖片背景移除工具與線上工作室編輯器。",
+    "copyright": "© {year} Tveezal BG. 版權所有。",
+    "madeBy": "Tveezal 出品 • 專為全球創作者與商業團隊打造",
+    "searchLanguagePlaceholder": "搜尋語言...",
+    "noLanguageMatch": "找不到相符的語言",
+    "selectLanguageAria": "選擇語言",
+    "languagesListAria": "語言列表",
+    "closeMenuAria": "關閉選單",
+    "closeSignInAria": "關閉登入視窗",
+    "menuTitle": "選單",
+    "languageHeading": "語言",
+    "rtlTag": "RTL",
+    "uploadImage": "上傳圖片",
+    "uploadYourImage": "上傳您的圖片",
+    "backToHome": "返回首頁",
+    "openTool": "開啟工具",
+    "compareAllFeatures": "比較全部功能",
+    "navPagesTitle": "導覽頁面",
+    "popularToolsTitle": "熱門工具與 Telegram",
+    "legalSupportTitle": "條款與客服支援",
+    "telegramBotLink": "Telegram 機器人 (@TveezalBgBot)",
+    "claimChannelReward": "領取頻道獎勵 (+2)",
+    "navTelegramBot": "Telegram 機器人",
+    "breadcrumbAria": "頁面路徑",
+    "cookieBannerText": "我們使用必要的偏好設定 Cookie 來記住您所選的介面語言，並維持編輯工作區順暢運作。您上傳的照片會在處理完成後自動刪除。",
+    "cookieAccept": "接受偏好設定",
+    "cookieLearnMore": "隱私權政策",
+    "softAppDesc": "免費線上背景移除工具，提供 100% 原圖 HD 透明 PNG 去背圖、電商純白色商品背景、證件藍證件照與單次 10 張批次處理功能。"
+  },
+  "meta": {
+    "home": {
+      "title": "Tveezal BG – 免費原圖 HD 線上背景移除工具",
+      "metaDescription": "使用 Tveezal BG 免費以 100% 原圖 HD 高畫質移除照片背景。免註冊登入即可直接在網頁瀏覽器快速匯出透明 PNG 去背圖、純白電商主圖或各國證件照，同時支援跨裝置點數同步與批次處理。",
+      "breadcrumbLabel": "首頁"
+    },
+    "features": {
+      "title": "背景移除工具核心功能與批次處理 – Tveezal BG",
+      "metaDescription": "完整探索 Tveezal BG 專業工作室全部核心功能：100% 原圖 HD 精細去背圖、單次 10 張同步批次上傳、電商純白色與證件藍預設範本、單眼級背景模糊及開發者 API 等候名單快速登記通道。",
+      "breadcrumbLabel": "功能介紹"
+    },
+    "pricing": {
+      "title": "實惠 VIP 工作室價格方案 – Tveezal BG",
+      "metaDescription": "每月低至 ₹69 起立即解鎖 100% 原圖 HD 批次處理、每月 1,000 至 5,000 張高清去背額度與 Telegram 跨裝置點數同步，全方案絕無自動扣款續訂，按需選購。",
+      "breadcrumbLabel": "方案價格"
+    },
+    "blog": {
+      "title": "工作室修圖誌與實用教學 – Tveezal BG",
+      "metaDescription": "閱讀 Tveezal BG 官方工作室修圖教學與實用指南，輕鬆學會透明 PNG 去背圖製作技巧、Amazon 與 Shopify 純白色賣場規範、各國證件照尺寸對齊與高速 10 張批次修圖效率秘訣。",
+      "breadcrumbLabel": "部落格"
+    },
+    "about": {
+      "title": "關於 Tveezal BG 工作室與願景",
+      "metaDescription": "深入了解 Tveezal BG 工作室的成立理念與使命，看我們如何協助全球電商賣家、專業照相館及視覺創作者透過網頁瀏覽器與 Telegram 機器人免費輸出 100% 原圖 HD 高畫質去背圖作品。",
+      "breadcrumbLabel": "關於我們"
+    },
+    "contact": {
+      "title": "聯絡客服支援與商業合作 – Tveezal BG",
+      "metaDescription": "有關 VIP 會員通行方案、Telegram 點數跨平台同步、產品使用意見回饋或品牌商業合作贊助，歡迎隨時填寫表單致信 Tveezal BG 專屬客服團隊，我們承諾於 24 小時內透過郵件回覆。",
+      "breadcrumbLabel": "聯絡我們"
+    },
+    "privacy": {
+      "title": "隱私權政策與照片自動刪除 – Tveezal BG",
+      "metaDescription": "詳細查閱 Tveezal BG 零留存隱私權保護承諾。所有用戶上傳的照片全程透過 HTTPS 加密連線即時運算處理，匯出完成後即自執行環境自動徹底清除，絕不在伺服器長期留存照片或挪作訓練用途。",
+      "breadcrumbLabel": "隱私權政策"
+    },
+    "terms": {
+      "title": "服務條款與使用規範 – Tveezal BG",
+      "metaDescription": "完整瀏覽 Tveezal BG 官方服務條款與使用規範，全面掌握每日免費 HD 點數額度、零自動扣款的一次性 VIP 通行證機制、用戶作品 100% 完整版權所有權以及平台公平使用守則細節。",
+      "breadcrumbLabel": "服務條款"
+    },
+    "remove-white-background": {
+      "title": "線上移除純白背景變透明 – Tveezal BG",
+      "metaDescription": "幾秒內輕鬆剝除品牌商標、手寫墨水簽名與電商商品圖周圍的純白底色方框。立即在 Tveezal BG 免費下載邊緣極致銳利無白邊殘留的 100% 原圖 HD 透明 PNG 去背圖檔案，完全免登入。",
+      "breadcrumbLabel": "移除白色背景"
+    },
+    "transparent-png-maker": {
+      "title": "Full HD 透明 PNG 製作工具 – Tveezal BG",
+      "metaDescription": "免註冊即可線上將任意 JPG 或 WEBP 圖片轉換為乾淨透亮的透明 PNG。在 Tveezal BG 免費完整保留髮絲細節與原始 Full-HD 高清畫質，適用於海報與電商設計。",
+      "breadcrumbLabel": "透明 PNG 製作"
+    },
+    "passport-photo-maker": {
+      "title": "免費線上證件照背景製作工具 – Tveezal BG",
+      "metaDescription": "在家輕鬆打造符合印度 35x45mm、美國 2x2in、英國與申根簽證官方標準的純白色或證件藍證件照，在 Tveezal BG 線上免費輸出 100% 原圖 HD 沖印級高清照片。",
+      "breadcrumbLabel": "證件照製作"
+    },
+    "passport-photo-blue": {
+      "title": "藍底證件照線上換背景工具 – Tveezal BG",
+      "metaDescription": "數秒內將日常人像自拍背景一鍵切換為均勻平順的專業證件藍 (#0066CC) 或純白色。在 Tveezal BG 免註冊免費下載清晰銳利、可直接用於實體沖印與線上申辦系統的高清證件照去背圖。",
+      "breadcrumbLabel": "藍底證件照"
+    },
+    "bulk-background-remover": {
+      "title": "批次背景移除工具 (單次 10 張) – Tveezal BG",
+      "metaDescription": "單次同步批次最多可同時處理 10 張電商商品、車輛展示或人像照片，全程完整維持 100% 原圖 HD 高清畫質。善用 Tveezal BG VIP 批次模式大幅節省網拍賣場大量商品目錄整理時間。",
+      "breadcrumbLabel": "批次背景移除"
+    },
+    "blur-background": {
+      "title": "單眼級照片背景模糊工具 – Tveezal BG",
+      "metaDescription": "在穩穩維持主體人物髮絲、眼鏡與衣領銳利鮮明的同時，自然柔化背後雜亂室內環境與街頭行人。使用 Tveezal BG 在幾秒內免登入免費為照片加上真實細緻的專業單眼大光圈散景背景模糊效果。",
+      "breadcrumbLabel": "背景模糊"
+    },
+    "ecommerce-background-remover": {
+      "title": "電商商品背景移除工具 – Tveezal BG",
+      "metaDescription": "幾秒內備妥完全符合 Amazon、Flipkart、Shopify 與 Etsy 官方規定的純白色 #FFFFFF 商品主圖。在 Tveezal BG 免費匯出 100% 原圖 HD 去背圖，有效提升賣場轉單率。",
+      "breadcrumbLabel": "電商去背圖"
+    },
+    "logo-background-remover": {
+      "title": "免費線上 Logo 去背製作工具 – Tveezal BG",
+      "metaDescription": "精準提取企業品牌標誌、徽章與貼紙圖示至無損透明 PNG 圖層，文字邊緣俐落不毛邊且字母內部封閉鏤空自動透空。立即在 Tveezal BG 免費下載 100% 原圖 HD 高畫質透明品牌視覺檔。",
+      "breadcrumbLabel": "Logo 去背圖"
+    },
+    "car-background-remover": {
+      "title": "汽車與機車展廳級去背工具 – Tveezal BG",
+      "metaDescription": "將汽車、SUV 與重機從擁擠雜亂的戶外停車場中乾淨分離出來，完整保有車漆金屬光澤、玻璃細節與輪圈輻條紋理。透過 Tveezal BG 直接免費匯出展廳水準的 100% 原圖 HD 車輛去背圖。",
+      "breadcrumbLabel": "車輛去背圖"
+    },
+    "signature-background-remover": {
+      "title": "高清數位簽名背景移除工具 – Tveezal BG",
+      "metaDescription": "將白紙或筆記本上拍攝的手寫墨水簽名瞬間轉成乾淨清晰的透明 PNG，在 Tveezal BG 免費輸出 100% 原圖 HD 電子簽名，直接無縫套用至 PDF 合約、發票收據與各類正式申辦文件表格。",
+      "breadcrumbLabel": "簽名去背圖"
+    }
+  },
+  "auth": {
+    "welcomeSignIn": "歡迎光臨，請登入以繼續",
+    "signInSub": "在網頁端與 Telegram 之間同步您的 100% 原圖 HD 點數。",
+    "continueGoogle": "使用 Google 繼續",
+    "continueTelegram": "使用 Telegram 繼續",
+    "planLabel": "目前方案：",
+    "hdCreditsLabel": "HD 點數：",
+    "creditsLeft": "{count, plural, =0 {剩餘 0 點 HD 點數} other {剩餘 # 點 HD 點數}}",
+    "walletLabel": "推薦錢包：",
+    "channelClaimed": "已領取 Telegram 頻道獎勵 (+2)",
+    "joinChannelBtn": "加入 Telegram 頻道 (+2 點數)",
+    "referralsMenuBtn": "我的推薦與獎勵",
+    "upgradeVipBtn": "升級至 VIP Pro",
+    "logout": "登出"
+  },
+  "toasts": {
+    "loggedInGoogle": "已透過 Google 登入！已贈送 +5 點免費 HD 點數。",
+    "loggedInTelegram": "已透過 Telegram 登入！+5 點免費 HD 點數已與 @TveezalBgBot 同步。",
+    "loggedOut": "已成功登出",
+    "bgRemovedSuccess": "已以 100% 原圖 HD 畫質乾淨移除背景！",
+    "batchProcessed": "{count, plural, other {已以 100% 原圖 HD 批次處理 # 張圖片！}}",
+    "editsReset": "已將編輯重設為預設值",
+    "paymentSuccess": "付款成功！VIP Pro 已立即啟用。",
+    "channelAlreadyClaimed": "您已經領取過 Telegram 頻道獎勵了！",
+    "channelClaimedToast": "已加入 Telegram 頻道！您的帳戶已新增 +2 點 HD 點數。",
+    "downloadedHd": "HD 圖片下載成功！",
+    "subscribed": "訂閱成功！感謝您加入 Tveezal BG。",
+    "apiWaitlistToast": "已加入 API 搶先體驗等候名單！",
+    "videoWaitlistToast": "已加入影片背景移除等候名單！",
+    "contactSentToast": "訊息發送成功！我們將在 24 小時內回覆您。",
+    "inviteCopied": "已將推薦連結複製到剪貼簿！",
+    "supportSent": "客服訊息已送出！我們會在 24 小時內回覆您。"
+  },
+  "home": {
+    "heroBadge": "100% 原圖 HD • 無浮水印 • 網頁 & Telegram",
+    "heroH1": "免費以 100% 原圖 HD 畫質移除圖片背景",
+    "heroSubtitle": "免註冊帳號，直接在瀏覽器中將人像、商品照、車輛或 Logo 轉換為清晰的透明 PNG，或切換棚拍級純白色與證件藍背景。",
+    "dropHint": "將照片拖曳至此處，或使用快捷鍵貼上：",
+    "uploadBtn": "上傳圖片",
+    "telegramReward": "加入 @EMOTCH Telegram 頻道 (+2 點數)",
+    "originalLabel": "原圖",
+    "removedLabel": "背景已移除",
+    "heroImageAlt": "Tveezal BG 人像背景移除前後對比預覽",
+    "sampleHeading": "或點選範例照片立即測試：",
+    "samples": {
+      "portraitTitle": "女性人像",
+      "portraitDesc": "清晰髮絲細節與自然膚色",
+      "productTitle": "電商商品盒",
+      "productDesc": "網購賣場適用俐落邊緣",
+      "carTitle": "現代汽車",
+      "carDesc": "保留車身反光與金屬光澤",
+      "dogTitle": "可愛狗狗",
+      "dogDesc": "細緻毛髮與鬍鬚去背圖"
+    },
+    "trustItems": [
+      { "label": "免註冊", "highlight": false },
+      { "label": "免費 HD 下載", "highlight": false },
+      { "label": "照片自動刪除", "highlight": false },
+      { "label": "已處理 125,400+ 張去背圖（範例統計）", "highlight": true }
+    ],
+    "categoryHeading": "全能去背工作室，專為各式主體打造。",
+    "categorySub": "以完整原始清晰度自動分離人物、電商商品、汽車、靜物擺設與品牌標誌。",
+    "categoryTabs": {
+      "people": "人物",
+      "products": "商品",
+      "cars": "汽車",
+      "objects": "物件",
+      "logos": "標誌"
+    },
+    "categoryAlts": {
+      "peopleBefore": "移除背景前在咖啡廳微笑合影的朋友們",
+      "peopleAfter": "已乾淨分離至透明棋盤格背景的人物合照",
+      "productsBefore": "移除背景前放置在展示台上的霧面黑 NOIR 香水瓶",
+      "productsAfter": "放置在透明棋盤格上的霧面黑 NOIR 香水瓶去背圖",
+      "carsBefore": "移除背景前停在山谷間的紅色越野休旅車",
+      "carsAfter": "乾淨分離至透明棋盤格背景的紅色越野休旅車",
+      "objectsBefore": "移除背景前排放在木桌上的三個花卉花瓶",
+      "objectsAfter": "乾淨提取至透明棋盤格上的三個花瓶靜物去背圖",
+      "logosBefore": "背景提取前在展廳布簾上的金色皇冠標誌",
+      "logosAfter": "已提取至透明棋盤格畫布的金色皇冠品牌 Logo"
+    },
+    "scanInProgress": "1.0 秒雷射掃描中...",
+    "replayScan": "重播 ↻",
+    "row1Title": "一鍵完成乾淨俐落的邊緣分離",
+    "row1Body": "不需手動塗抹選取，幾秒內即可從雜亂的室內或戶外場景中剝離主體。Tveezal BG 能精準描繪細微飛散髮絲、寵物毛髮、眼鏡與金屬邊線，不留色邊。",
+    "row1Alt": "精準髮絲與人像主體去背圖預覽",
+    "row1PillLeft": "背景移除工具",
+    "row1PillRight": "100% HD",
+    "row2Title": "匯出可直接疊加使用的透明 PNG",
+    "row2BodyBeforeLink": "將提取的主體儲存為無損 ",
+    "row2LinkText": "透明 PNG",
+    "row2BodyAfterLink": " 檔案，隨時放進海報、影片縮圖或網店橫幅。只要去背一次商品或人像，就能在各大活動素材反覆利用，邊線始終清晰無鋸齒。",
+    "row2Alt": "下載可重複利用的無損透明 PNG 商品去背圖",
+    "row2DownloadBtn": "下載 HD",
+    "row3Title": "在工作室編輯器內切換背景",
+    "row3Body": "不只做到透明——數秒即可套用 Amazon 與 Flipkart 專用的純白色 (#FFFFFF)、證件用的證件藍 (#0066CC)、自訂十六進位色碼、單眼背景模糊或立體陰影效果。",
+    "row3Alt": "將照片背景切換為純白色電商賣場或證件藍標準證件背景",
+    "row3ChipsPreview": "純白色 #FFFFFF • 證件藍 • 背景模糊...",
+    "row3Apply": "套用",
+    "row4Title": "在瀏覽器與 Telegram 間無縫協作",
+    "row4BodyBeforeLink": "在電腦或手機的 Chrome、Safari 上即可編輯，也可把照片直接傳給 Telegram 上的 ",
+    "row4BodyAfterLink": "。只要串聯 Google 與 Telegram 一次，獎勵點數與 VIP 批次額度便會處處同步。",
+    "row4MobileLabel": "行動版",
+    "row4MobileAlt": "手機瀏覽器背景移除去背圖預覽",
+    "row4SyncPill": "網頁 + Telegram 同步",
+    "row4DesktopAlt": "電腦版工作室編輯器透明去背圖預覽",
+    "stepsHeading": "三步驟輕鬆完成乾淨去背圖",
+    "steps": [
+      {
+        "title": "挑選或貼上照片",
+        "desc": "從裝置選取不超過 15 MB 的 JPG、PNG 或 WEBP 檔案，拖曳進上方框內，或直接按 Ctrl+V 貼上——完全免註冊。"
+      },
+      {
+        "title": "自動精準分離主體",
+        "desc": "Tveezal BG 在幾秒內自動偵測前景主體。隨時長按「比較」按鈕即可對比原始畫面檢查邊緣細節。"
+      },
+      {
+        "title": "微調背景或儲存 HD 原圖",
+        "desc": "點選「下載 HD」獲得清晰的透明 PNG，或在編輯器中套用純白色、證件藍、背景模糊與陰影效果。"
+      }
+    ],
+    "whyHeading": "為何創作者選擇 Tveezal BG",
+    "whySub": "保留完整原始解析度，絕不設下畫質降級陷阱",
+    "whyBody": "許多線上工具會將免費匯出壓縮成模糊小圖，或要求高額每月自動續約才解鎖原尺寸。Tveezal BG 在瀏覽器直接產出 100% 原圖 HD 檔案，支援串聯 @TveezalBgBot Telegram 機器人，並提供每月 ₹69 起、絕無自動扣款的一次性 VIP 通行證。",
+    "useCasesHeading": "為日常與商業應用量身打造",
+    "useCasesSub": "開啟針對您具體修圖需求設計的專屬工作頁面。",
+    "useCases": [
+      {
+        "slug": "ecommerce-background-remover",
+        "tag": "網路商店",
+        "title": "電商商品去背圖",
+        "desc": "迅速做出符合 Amazon、Flipkart、Shopify 與 Meesho 規範的純白色 (#FFFFFF) 清晰商品照。"
+      },
+      {
+        "slug": "passport-photo-blue",
+        "tag": "官方證件",
+        "title": "護照與簽證背景",
+        "desc": "將人像切換為均勻的證件藍或乾淨淺白底，滿足各類身分證件與申辦表格規格。"
+      },
+      {
+        "slug": "logo-background-remover",
+        "tag": "品牌識別",
+        "title": "商標透明化工具",
+        "desc": "將公司 Logo、貼紙與圖像從白底或黑底乾淨抽出至高品質透明 PNG 圖層。"
+      },
+      {
+        "slug": "car-background-remover",
+        "tag": "汽車經銷",
+        "title": "汽機車展廳展示圖",
+        "desc": "把休旅車、重機與庫存車輛從繁忙的戶外車位中分離出来，保有俐落車漆金屬反光。"
+      },
+      {
+        "slug": "signature-background-remover",
+        "tag": "合約與 PDF",
+        "title": "手寫鋼筆數位簽名",
+        "desc": "從白紙上分離真實墨水簽名，讓合約書、PDF 與電子發票呈現自然美觀的簽署字跡。"
+      }
+    ],
+    "altHeading": "正在尋找付費去背工具的替代方案？",
+    "altSub": "若想獲得真實原圖高畫質而免去模糊預覽與強迫月費扣款，現在就換用 Tveezal BG。",
+    "altCta": "立即免費體驗 HD",
+    "altPoints": [
+      {
+        "title": "免費下載不縮水畫質",
+        "desc": "每日免費提供 5 張 100% 原圖 HD 去背圖，再也不用屈就於模糊小圖。"
+      },
+      {
+        "title": "內建換底與鏡頭特效",
+        "desc": "純白色、證件藍、立體陰影效果與單眼背景模糊一站完成。"
+      },
+      {
+        "title": "網頁 + Telegram 機器人同步",
+        "desc": "可在電腦瀏覽器細修，也能直接將圖片傳給 @TveezalBgBot 共用點數。"
+      },
+      {
+        "title": "一次性 VIP 低至 ₹69",
+        "desc": "解鎖 10 張批次上傳處理權限，永久拒絕自動扣款。"
+      }
+    ],
+    "bulkHeading": "單次批次處理高達 10 張照片",
+    "bulkBody": "不必再一張一張上傳商品目錄照。使用 VIP 批次模式即可一次同步處理 10 張商品、人像或庫存照片，全程維持 100% 原始解析度。",
+    "bulkBtn": "批次上傳圖片 (VIP)",
+    "bulkGridAlt": "10 張商品圖片批次去除背景展示網格",
+    "testimonialsHeading": "深受賣家、照相館與創作者信賴",
+    "testimonialsSub": "以下範例社群心得展現團隊如何在日常工作流程中善用 Tveezal BG。",
+    "testimonials": [
+      {
+        "name": "範例創作者 — Aarav Mehta",
+        "role": "範例心得 • 線上商店賣家",
+        "quote": "把倉庫拍的實品照變成 Shopify 純白色賣場圖每批不到十秒鐘，商品包裝上的細小文字一樣清楚銳利。"
+      },
+      {
+        "name": "範例照相館 — Priya Nair",
+        "role": "範例心得 • 人像與簽證相館",
+        "quote": "在瀏覽器內直接把現場拍攝的證件照換上均勻證件藍，捲髮與眼鏡框架細節拿去高解析沖印非常漂亮。"
+      },
+      {
+        "name": "範例設計師 — Kabir Sharma",
+        "role": "範例心得 • 影音創作者",
+        "quote": "匯出的透明 PNG 直接套進海報與影片縮圖軟體非常省心，還能用 @TveezalBgBot 同步空閒點數。"
+      }
+    ],
+    "faqHeading": "常見問題",
+    "faqSub": "關於畫質解析度、每日免費額度、工作室工具與隱私安全的快速解答。",
+    "faqs": [
+      {
+        "q": "1. Tveezal BG 是什麼？如何運作？",
+        "a": "Tveezal BG 是一款即時線上瀏覽器工作室工具，不必手動筆刷塗抹，幾秒內就會自動偵測主體並以 100% 原圖 HD 畫質去除背景。"
+      },
+      {
+        "q": "2. 免註冊帳號也能免費使用 Tveezal BG 嗎？",
+        "a": "可以。無需任何註冊即可直接上手編輯，訪客每日皆可在網站上免費取得 5 張 100% 原圖 HD 去背圖。"
+      },
+      {
+        "q": "3. 在 Tveezal BG 要怎麼去除照片背景？",
+        "a": "點擊「上傳圖片」、把圖片拖曳到上傳框，或按 Ctrl+V 直接貼上。3 到 6 秒內去背圖就會就緒，供您客製背景或按「下載 HD」。"
+      },
+      {
+        "q": "4. 為什麼 Tveezal BG 的免費輸出比其他工具更清晰？",
+        "a": "不同於把免費檔案縮成低清預覽的服務，Tveezal BG 直接輸出完整原始解析度的去背圖，並能順暢連接 Telegram 機器人。"
+      },
+      {
+        "q": "5. 我也能在 Telegram 上使用 Tveezal BG 嗎？",
+        "a": "可以。直接在 Telegram 中傳送照片給 @TveezalBgBot 並綁定帳號，就能在網頁與手機聊天室間共用 VIP 額度與點數。"
+      },
+      {
+        "q": "6. 不付費的情況下該如何賺取額外免費 HD 點數？",
+        "a": "以 Google 或 Telegram 登入後分享專屬推薦連結，每當一位好友加入即可為您帶來永久不失效的 +2 點 HD 獎勵點數。"
+      },
+      {
+        "q": "7. 哪些類型的照片最適合使用 Tveezal BG？",
+        "a": "人像寫真、自然捲髮、電商商品、車輛、毛孩、品牌商標、手寫簽名以及社群宣傳圖片皆能準確分離。"
+      },
+      {
+        "q": "8. 我能製作白底商品圖或藍底證件照嗎？",
+        "a": "當然可以。開啟工作室編輯器的「背景」分頁，點擊一下就能套用純白色 (#FFFFFF)、證件藍、自訂色彩、背景模糊或陰影。"
+      },
+      {
+        "q": "9. 我上傳的私人照片能保持安全與隱密嗎？",
+        "a": "是的。所有照片全程透過加密連線傳輸，並會在背景處理完畢後立即自動刪除。"
+      },
+      {
+        "q": "10. 需要另外下載安裝電腦軟體或手機 App 嗎？",
+        "a": "免安裝任何程式。Tveezal BG 直接在 Chrome、Safari、Edge 與各款手機瀏覽器中運行。"
+      },
+      {
+        "q": "11. 如果需要一次幫大量照片去背怎麼辦？",
+        "a": "每月 ₹69 起的 VIP 方案可開啟「10 張批次模式」，讓您單次同時處理多達 10 張照片。"
+      },
+      {
+        "q": "12. 有疑問或寶貴意見時該如何聯絡客服？",
+        "a": "您可以透過選單或頁尾的「聯絡我們」頁面留言，或直接透過 @TveezalBgBot 取得即時協助。"
+      }
+    ],
+    "exploreHeading": "探索更多工作室編輯器功能",
+    "exploreLinks": [
+      { "label": "移除白色背景", "href": "/zh-TW/remove-white-background" },
+      { "label": "透明 PNG 製作器", "href": "/zh-TW/transparent-png-maker" },
+      { "label": "藍底證件照工具", "href": "/zh-TW/passport-photo-blue" },
+      { "label": "照片背景模糊", "href": "/zh-TW/blur-background" },
+      { "label": "10 張批次模式", "href": "/zh-TW/bulk-background-remover" },
+      { "label": "工作室部落格", "href": "/zh-TW/blog" }
+    ]
+  },
+  "editor": {
+    "processingAlt": "處理中",
+    "processingHeading": "正在移除背景...",
+    "processingSub": "正以 100% 原圖 HD 工作室精度進行處理",
+    "uploadNewBtn": "+ 上傳新圖",
+    "showingOriginal": "目前顯示原圖",
+    "holdToCompare": "按住比較原圖",
+    "resetBtn": "重設",
+    "remainingCredits": "剩餘 HD 點數：",
+    "downloadHdBtn": "下載 HD",
+    "cutoutPreviewAlt": "去背圖預覽",
+    "badgeOriginal": "原始圖片",
+    "badgeCutout": "100% 原圖 HD 去背圖",
+    "tabBackground": "背景",
+    "tabBlurShadow": "模糊與陰影",
+    "chooseBgHeading": "選擇背景",
+    "swatchTransparent": "透明",
+    "swatchPureWhite": "純白色",
+    "swatchPassportBlue": "證件藍",
+    "swatchGoldenYellow": "金黃色",
+    "swatchVibrantRed": "亮紅色",
+    "swatchEmeraldGreen": "祖母綠",
+    "swatchCharcoalBlack": "炭黑色",
+    "swatchCustom": "自訂",
+    "dslrBlurLabel": "單眼級背景模糊",
+    "pxUnit": "{value}px",
+    "dropShadowLabel": "真實陰影效果",
+    "downloadFullHdBtn": "下載 100% 原圖 HD",
+    "adBadge": "廣告",
+    "adText": "升級 VIP Pro 即可暢享無限 HD 下載、無廣告介面與 10 張批次處理！",
+    "goVipBtn": "立即升級 VIP",
+    "compactFaqHeading": "常見問題",
+    "compactFaq1Q": "1. Tveezal BG 是什麼？如何運作？",
+    "compactFaq1A": "Tveezal BG 是一款即時線上瀏覽器工作室工具，能自動偵測照片中的主角，並在數秒內以 100% 原圖 HD 移除背景。",
+    "compactFaq2Q": "2. 我能製作白底商品圖或藍底證件照嗎？",
+    "compactFaq2A": "沒問題！點擊上方工作室編輯器中的「背景」分頁，即可一鍵套用純白色 (#FFFFFF)、證件藍或任意自訂色彩。"
+  },
+  "subscribe": {
+    "heading": "取得免費點數與工作室更新",
+    "sub": "立即訂閱，搶先收到功能升級通知、影像去背秘訣與 VIP 專屬折扣碼。",
+    "emailPlaceholder": "請輸入您的電子郵件",
+    "submitting": "訂閱中...",
+    "submit": "訂閱",
+    "success": "訂閱完成！感謝您加入 Tveezal BG。"
+  },
+  "modals": {
+    "vipTitle": "VIP 專屬功能",
+    "vipDesc": "10 張批次處理、無限量 HD 下載與無廣告工作室專為 VIP Pro 會員保留。",
+    "vipBtn": "瀏覽 VIP 價格頁面",
+    "refTitle": "推薦與獎勵",
+    "refSub": "加入我們的 Telegram 頻道 @EMOTCH 即可領取 +2 點數！",
+    "refChannelStatus": "Telegram 頻道狀態：",
+    "refJoined": "已加入 (+2 點數已匯入)",
+    "refNotJoined": "尚未加入",
+    "refClaimBtn": "加入 Telegram 頻道 (@EMOTCH) 並領取 +2 點數",
+    "refInviteLabel": "您的專屬邀請連結：",
+    "copyBtn": "複製",
+    "payTitle": "完成 VIP 結帳",
+    "payPlanPrefix": "方案：",
+    "paySimHeading": "付款閘道模擬：",
+    "paySimInr": "透過 UPI / 印度金融卡安全付款 (Razorpay)",
+    "paySimUsd": "透過國際信用卡 / PayPal 安全付款",
+    "paySimBtn": "模擬付款成功",
+    "supportTitle": "聯絡客服支援",
+    "supportSub": "我們全年無休 24/7 為您服務。歡迎透過 Telegram 或直接留下訊息。",
+    "supportChannelTitle": "Telegram 頻道",
+    "supportEmailTitle": "電子郵件支援",
+    "supportNamePh": "您的姓名",
+    "supportEmailPh": "您的電子郵件",
+    "supportSubjectPh": "主旨（例如：點數問題 / 錯誤回報）",
+    "supportMsgPh": "請問需要我們為您提供什麼協助？",
+    "supportSendBtn": "發送支援訊息"
+  },
+  "features": {
+    "badge": "進階工作室實力",
+    "h1": "背景移除工具功能：HD 去背圖、批次編輯與證件照",
+    "oldSubtitle": "為達影棚級極致細節而生",
+    "description": "了解 Tveezal BG 如何憑藉獨家高精度引擎，交付像素級精準的 100% 原圖 HD 背景移除效果。",
+    "toolsDirectoryHeading": "專用背景移除工具與預設範本",
+    "toolsDirectorySub": "依照不同業務需求，直接開啟已配置好輸出規格與操作指引的工具頁面。",
+    "openPageLabel": "開啟工具頁面",
+    "block1Alt": "髮絲與毛髮去背細節展示",
+    "block1Badge": "100% 原圖 HD 去背圖",
+    "block1Title": "髮絲、寵物毛與複雜輪廓的極致分離精度",
+    "block1P1": "高解析工作室去背引擎能以極高準度辨識單根飛舞髮絲、眼鏡鏡框、半透明布料及細緻服飾邊緣。",
+    "block1P2": "揮別鋸齒毛邊、色彩光暈及耗時的手動微調。每顆像素都在瞬間完成精準判別與分離，呈現棚拍級純淨邊界。",
+    "block1Bullets": [
+      "次像素級髮絲與寵物毛髮輪廓分離",
+      "半透明玻璃器皿、頭紗與輕柔布料妥善保留",
+      "零需手動羽化、筆刷修補或繁瑣遮罩",
+      "自動抑制色彩暈邊與白邊殘留"
+    ],
+    "block1CtaPrimary": "開啟透明 PNG 製作器",
+    "block1CtaSecondary": "移除白色背景",
+    "block2Alt": "電商商品主圖與證件照背景展示",
+    "block2Badge": "電商賣場 & 證件照就緒",
+    "block2Title": "專為電商目錄與證件照打造的即時背景方案",
+    "block2P1": "Amazon、Flipkart、Shopify 與 Etsy 的商家高度重視清晰商品去背圖，藉此贏得買家信賴、符合平台規範並推升轉換率。",
+    "block2P2": "點擊一下就能將透明底圖改為純白色、證件藍、品牌色彩，或者加上逼真的單眼背景模糊與陰影效果。",
+    "block2Bullets": [
+      "瞬間完成電商型錄所需的純白色商品照",
+      "官方護照、簽證與證件照底色（純白色與證件藍）",
+      "專業單眼相機浅景深背景模糊模擬",
+      "強化商品立體層次感的真實陰影效果"
+    ],
+    "block2CtaPrimary": "開啟證件照製作器",
+    "block2CtaSecondary": "體驗照片背景模糊",
+    "block3Alt": "團體人像 100% 原圖 HD 去背圖展示",
+    "block3Badge": "100% 原圖 HD 去背圖",
+    "block3Title": "貨真價實 100% 原圖 HD 畫質與 10 張 VIP 批次模式",
+    "block3P1": "與眾多會在匯出時把檔案縮小或重度壓縮的免費站點不同，Tveezal BG 100% 維持原始圖片完整解析度（支援 Full-HD 與 4K）。",
+    "block3P2": "VIP 會員可單次同時上傳 10 張照片展開高速批次處理，並能跨網站與 Telegram 的 @TveezalBgBot 順暢同步點數。",
+    "block3Bullets": [
+      "Full-HD 與 4K 原尺寸解析度完整保留（零降畫質）",
+      "單批高達 10 張圖片同時上傳及處理",
+      "跨平台 Telegram 機器人同步與每日獎勵點數",
+      "無廣告干擾編輯介面搭配優先算圖佇列"
+    ],
+    "block3Cta": "開啟批次背景移除工具",
+    "comparisonHeading": "免費方案 vs. VIP 通行證 — 功能完整比較表",
+    "comparisonSub": "對比日常免費瀏覽器使用權與無自動扣款的大容量一次性 VIP 通行證。",
+    "comparisonCol1": "工作室項目",
+    "comparisonCol2": "免費網頁工作室",
+    "comparisonCol3": "VIP 通行證 (₹69/月起)",
+    "comparisonRows": [
+      { "cap": "每日 / 每月配額", "free": "每日 5 張免費 HD 去背圖 + 推薦獎勵點數", "vip": "每月 300 至 5,000+ 點數（一次性買斷）" },
+      { "cap": "輸出影像解析度", "free": "100% 原圖 HD（不鎖定小圖預覽）", "vip": "100% 原圖 Full-HD 與 4K 優先通道" },
+      { "cap": "同步批次上傳數量", "free": "單次限處理 1 張照片", "vip": "每批次高達 10 張照片同步處理" },
+      { "cap": "下載檔浮水印", "free": "全程零浮水印", "vip": "零浮水印 + 無廣告清爽環境" },
+      { "cap": "背景、模糊與陰影特效", "free": "全面內建（純白色、證件藍、模糊、陰影效果）", "vip": "全面內建 + Telegram @TveezalBgBot 同步" },
+      { "cap": "收費模式", "free": "永久免費（不需綁定信用卡）", "vip": "絕不自動扣款 — 僅隨需求手動購買續期" }
+    ],
+    "formatsHeading": "支援格式、檔案大小與處理速率上限",
+    "formatsSub": "快速掌握輸入檔案標準、匯出類型、體積容量及批次規範。",
+    "formatsCol1": "規格項目",
+    "formatsCol2": "支援標準",
+    "formatsCol3": "備註說明",
+    "formatsRows": [
+      { "spec": "輸入圖片格式", "std": "JPG, JPEG, PNG, WEBP", "note": "支援從相簿選取、拖曳投放或透過 Ctrl+V / Cmd+V 直接貼上" },
+      { "spec": "單張大小上限", "std": "每張照片最高 15 MB", "note": "輕鬆應對無壓縮單眼人像與超高精細產品特寫" },
+      { "spec": "匯出檔案格式", "std": "32位元透明 PNG 與純色 JPG", "note": "預設採用無損透明 PNG；套用純白色、證件藍或自訂背景色時可存成高品質圖檔" },
+      { "spec": "解析度保留比例", "std": "100% 原圖像素寬高 (Full-HD & 4K)", "note": "免費版或 VIP 匯出皆不會執行強制壓縮" },
+      { "spec": "一般處理耗時", "std": "每張 3 至 6 秒", "note": "VIP Plus 與 VIP Pro 會員全面啟用優先算圖通道" }
+    ],
+    "passportHeading": "各國官方護照與簽證證件照尺寸預設",
+    "passportSub": "符合各國證件照片核驗規範，點擊即可切換合適背景底色。",
+    "passportUseCta": "前往證件照工具",
+    "passportPresets": [
+      { "country": "印度護照與簽證", "dims": "35 × 45 mm", "bg": "純白色 (#FFFFFF) / 淺藍", "note": "完全適用印度護照、PAN 卡以及 UPSC/SSC 考試報名上傳。" },
+      { "country": "美國護照與綠卡", "dims": "2 × 2 in (51 × 51 mm)", "bg": "標準淺白 / 純白色", "note": "1:1 正方形影棚構圖規範，頭部與雙肩邊界清楚。" },
+      { "country": "英國護照與 BRP", "dims": "35 × 45 mm", "bg": "中性淺灰 / 米白", "note": "眼鏡與衣領輪廓俐落清晰，呈現均勻無陰影背景。" },
+      { "country": "申根簽證與歐盟證件", "dims": "35 × 45 mm", "bg": "淺天藍 / 冷灰 / 純白色", "note": "符合大使館生物識別證件規格調校之棚拍級乾淨去背邊緣。" }
+    ],
+    "marketplaceHeading": "電商賣場目錄專屬背景預設",
+    "marketplaceSub": "貼合各大網購平台的官方圖片規則，修好立刻上架。",
+    "marketplacePresets": [
+      { "platform": "Amazon Seller Central", "spec": "純白色 #FFFFFF • 銳利商品輪廓", "desc": "消除四週灰暗邊角並保持商品印刷字樣分明，輕鬆符合 Amazon 主圖審核。", "slug": "remove-white-background", "cta": "製作 Amazon 主圖" },
+      { "platform": "Shopify 線上商店", "spec": "透明 PNG 或一致粉嫩十六進位背景", "desc": "匯出規格一致的透明 PNG 檔，或全系列商品統一套用品牌專屬調性背景。", "slug": "transparent-png-maker", "cta": "開啟 Shopify PNG 製作" },
+      { "platform": "Etsy 手作與復古精品", "spec": "自然陰影效果 + 細膩單眼模糊", "desc": "柔化雜亂木桌工作台的同時完整凸顯手作品真實質地與自然光影立體感。", "slug": "blur-background", "cta": "修飾 Etsy 照片" }
+    ],
+    "galleryHeading": "100% 原圖 HD 處理前 / 後對比畫廊",
+    "gallerySub": "親自檢閱人像、零售品、車輛、靜物花瓶與品牌標誌的原圖級前景分離品質。",
+    "galleryBeforeLabel": "處理前",
+    "galleryAfterLabel": "處理後",
+    "galleryAltBeforeSuffix": "原始背景",
+    "galleryAltAfterSuffix": "透明去背圖",
+    "galleryPairs": [
+      { "title": "人像與細緻髮絲分離" },
+      { "title": "香水商品瓶身去背" },
+      { "title": "展場實車去背圖" },
+      { "title": "花卉與玻璃花瓶擺件" },
+      { "title": "品牌商標透明圖層抽出" }
+    ],
+    "guideBadge": "透明 PNG 製作指南",
+    "guideHeading": "Tveezal BG 操作方式 — 完整步驟指南",
+    "guideSub": "毫無學習門檻，跟著三個簡單步驟便能乾淨去背、調換背景並儲存 100% 原圖 HD。",
+    "guideSteps": [
+      {
+        "title": "點擊上傳、拖放或剪貼簿即時貼上",
+        "p1": "自手機、平板或電腦挑選不超過 15 MB 的 JPG、PNG 或 WEBP 圖片——不必註冊或登入任何帳號。",
+        "p2": "於電腦操作時更可直接拖曳照片至頁面，或按 Ctrl+V / Cmd+V 立即貼上剪貼簿螢幕截圖。"
+      },
+      {
+        "title": "約 5 秒內自動完成主體分離",
+        "p1": "智慧工作室引擎在短短數秒間即可自動將人物、細髮、寵物毛、車輛、手寫簽名與商品自複雜背景剝離。",
+        "p2": "所有細節全數即時自動演算完成，免除手動筆刷、套索工具或鋼筆描點的辛勞。"
+      },
+      {
+        "title": "微調工作室背景並下載 100% 原圖 HD",
+        "p1": "可維持無損透明 PNG，或套用 Amazon 與 Flipkart 專用的純白色 (#FFFFFF) 與官方證件用的證件藍。",
+        "p2": "點一下添加自然單眼背景模糊或柔和陰影效果，隨後以無壓縮的 100% 原圖高畫質下載。"
+      }
+    ],
+    "builtForBadge": "批次商品去背與產業實戰指南",
+    "builtForHeading": "誰最適合使用 Tveezal BG？",
+    "builtForSub": "了解線上店主、證件相館、創作者、設計團隊與車商如何善用 Tveezal BG 加速視覺產製流程。",
+    "builtForCards": [
+      {
+        "title": "電商賣家與網路品牌",
+        "p1": "Amazon、Flipkart、Meesho 與 Shopify 店主依賴純白色商品清單照來達成平台上架規範並增強顧客購買信任。",
+        "p2": "搭配白色去背工作室與 10 張批次商品去背工具，數分鐘就能整理完整批型錄且清晰保有包裝標示。"
+      },
+      {
+        "title": "照相館與護照簽證服務中心",
+        "p1": "在精準保持髮絲、眼鏡與襯衫領口的條件下，幾秒就把常規肖像轉成規範的純白色或證件藍官方證件照。",
+        "p2": "讓現場相館與自助輸出站提升接待效率，同時維持 100% 原圖銳利度以對應高水準實體沖印。"
+      },
+      {
+        "title": "影音創作者與社群設計師",
+        "p1": "透過乾淨透明 PNG 去背圖搭配真實立體陰影，迅速打造抓眼球的影音縮圖、貼紙、限動與活動海報。",
+        "p2": "按全原圖畫質輸出，匯入任意行動端或電腦端設計軟體皆能滑順疊加無粗邊。"
+      },
+      {
+        "title": "平面設計師與廣告代理團隊",
+        "p1": "於製作客戶提案素材、產品模型示意圖、行銷傳單與數位廣告時，省下數小時反覆遮罩描邊作業。",
+        "p2": "Full-HD 與 4K 原尺寸保留能力確保同一資產兼顧社群貼文與大型實體印刷規格。"
+      },
+      {
+        "title": "汽車買賣與房地產行銷顧問",
+        "p1": "將汽車、重機與經銷庫存由繁亂露天車位分離出來，改以統一乾淨的展間舞台凸顯車況魅力。",
+        "p2": "房地產團隊亦可輕鬆抽離家具與物件特色來編排質感出眾的銷售簡介手冊。"
+      },
+      {
+        "title": "履歷形象照與個人頭像修飾",
+        "p1": "幾秒內將日常自拍照整理成專業幹練的履歷證照、領英形象照與清爽明亮的個人大頭貼。",
+        "p2": "輕柔開啟單眼背景模糊功能，恰如其分地虛化雜亂的居家背景，同時保持人像主體清晰動人。"
+      }
+    ],
+    "faqBadge": "功能與工具指南",
+    "faqHeading": "功能與工具常見問答",
+    "faqSub": "全面解答解析度保留、工作室工具、批次處理與資料隱私防護規範。",
+    "faqs": [
+      {
+        "q": "1. Tveezal BG 會減損或壓縮我的圖片畫質嗎？",
+        "a": "絕對不會！有別於常縮水圖片畫質的其他工具，Tveezal BG 從上傳到下載全程 100% 維持您的原始 Full-HD 解析度與清晰度。"
+      },
+      {
+        "q": "2. 它對毛躁髮絲、寵物毛與半透明邊界的處理表現如何？",
+        "a": "工作室引擎能精準分離每一縷細髮、動物絨毛、眼鏡框、飾品及薄透衣料，不遺留齒狀邊緣或染色外框。"
+      },
+      {
+        "q": "3. 支援哪些圖檔類型與體積上限？",
+        "a": "支援上傳單張高達 15 MB 的 JPG、PNG 與 WEBP 圖片。透明去背圖一律以無損 PNG 下載（切換實心底色時亦支援高畫質 JPG）。"
+      },
+      {
+        "q": "4. 可以直接在網站修改背景色彩或打造證件照嗎？",
+        "a": "可以！點擊工作室編輯器內的「背景」分頁，一次點按即可選取純白色、證件藍、金黃色、棚拍漸層或任意自訂十六進位顏色。"
+      },
+      {
+        "q": "5. 單眼級背景模糊和陰影效果該如何運作？",
+        "a": "透過簡單開關或滑桿調整，即可自然模糊原有環境營造單眼人像氛圍，或在商品與人物後方加上生動的接觸立體陰影。"
+      },
+      {
+        "q": "6. 可以一次對好幾張圖片移除背景嗎？",
+        "a": "可以！憑藉 VIP 10 張批次模式，您可同時上傳最多 10 張商品或人像相片在單一回合作業中同步去背。"
+      },
+      {
+        "q": "7. 上傳過的照片會留在伺服器裡被保存嗎？",
+        "a": "您的隱私在每道步驟中都享有嚴密保障。上傳的照片與去背結果僅透過安全渠道即時運算，並於處理完成後立即自動永久刪除。"
+      },
+      {
+        "q": "8. 需要額外安裝軟體或行動應用程式來執行 Tveezal BG 嗎？",
+        "a": "免安裝任何程式！Tveezal BG 直接在手機、平板、電腦瀏覽器運作——也可在 Telegram 經由 @TveezalBgBot 隨時取用。"
+      },
+      {
+        "q": "9. 我能不註冊帳號就使用 Tveezal BG 嗎？",
+        "a": "沒問題！不需註冊即可隨時上傳照片並下載 100% 原圖 HD 去背圖。"
+      },
+      {
+        "q": "10. 匯出的去背成果可以投入商業電商與客戶接案嗎？",
+        "a": "當然！您擁有經編輯成品之 100% 著作權與使用權，可安心部署於 Amazon、Flipkart、Meesho、Shopify 商店、行銷廣告及委託案件。"
+      },
+      {
+        "q": "11. Tveezal BG 能在 iPhone、Android 與桌面型電腦暢通運行嗎？",
+        "a": "可以，響應式工作室編輯器已針對 Android、iOS、Windows 與 Mac 全面調校，支援點選上傳、拖曳投放以及 Ctrl+V 貼上。"
+      },
+      {
+        "q": "12. 去背運算通常會耗費多少時間？",
+        "a": "大多數高畫質相片於完整解析度下只需 3 至 6 秒即可完成；VIP Plus 與 VIP Pro 會員更能使用高速優先算圖佇列。"
+      }
+    ],
+    "privacyBadge": "零留存安全防護",
+    "privacyHeading": "零留存隱私策略與照片自動刪除機制",
+    "privacySub": "您的個人人像、證件文件與尚未發表的產品圖檔絕不會留存於伺服器中。",
+    "privacyPill1": "全程加密傳輸",
+    "privacyPill2": "處理完即時刪除",
+    "privacyPill3": "絕無資料集留存",
+    "privacyCta": "閱讀隱私權政策",
+    "apiBadge": "開發者專區 • REST API",
+    "apiHeading": "開發者專屬 Tveezal BG REST API",
+    "apiSub": "從現代化網頁服務或 Shopify Webhook 自動串接高吞吐電商影像去背管線。",
+    "apiEmailPh": "developer@company.com",
+    "apiSuccess": "您已加入 API 開發者搶先等候名單！",
+    "videoBadge": "搶先測試登記",
+    "videoHeading": "影片背景移除功能 — 即將推出",
+    "videoSub": "無須實體綠幕，直接在瀏覽器為動態影片片段提供逐幀乾淨的去背服務。",
+    "videoEmailPh": "creator@studio.com",
+    "videoSuccess": "您已加入影片 Beta 版等候名單！",
+    "waitlistBtn": "加入等候名單",
+    "testimonialsHeading": "創作者與相館夥伴回饋（範例見證）",
+    "testimonialsSub": "範例展示卡片呈現零售商店、證件照工作室與影音縮圖團隊的日常實用場景。",
+    "backToFeaturesLabel": "返回全部功能清單"
+  },
+  "pricing": {
+    "badge": "Tveezal BG VIP 價格與會員方案",
+    "h1": "選擇符合需求的專業方案",
+    "subtitle": "無限制開通 100% 原圖 HD 匯出、10 張批次處理、優先算圖通道及 Telegram 機器人即時同步。",
+    "billingMonthly": "月繳方案",
+    "billingQuarterly": "季繳方案 (-15%)",
+    "billingYearly": "年繳方案 (-30%)",
+    "periodMonthly": "每月",
+    "periodQuarterly": "每季",
+    "periodYearly": "每年",
+    "currencyInr": "INR (₹)",
+    "currencyUsd": "USD ($)",
+    "mostPopular": "最受歡迎之選",
+    "basicName": "VIP Basic",
+    "basicQuota": "每月 1,000 張 HD 圖片（每日上限 35 張）",
+    "basicCta": "選擇 VIP Basic",
+    "plusName": "VIP Plus",
+    "plusQuota": "每月 2,500 張 HD 圖片（每日上限 85 張）",
+    "plusCta": "選擇 VIP Plus",
+    "proName": "VIP Pro Studio",
+    "proQuota": "每月 5,000 張 HD 圖片（每日上限 170 張）",
+    "proCta": "選擇 VIP Pro",
+    "sharedFeat1": "100% 原始 Full-HD 高解析度",
+    "sharedFeat2": "單次 10 張大容量批次上傳",
+    "sharedFeat3": "零廣告純淨工作室體驗",
+    "sharedFeat4": "網站 + Telegram 跨端同步",
+    "faqBadge": "帳務與方案指引",
+    "faqHeading": "價格與會員常見問題",
+    "faqSub": "清楚了解單次性付費、每月 HD 額度、跨平台同步與多元支援付款管道。",
+    "faqs": [
+      { "q": "1. 購買後每個月會自動續費扣款嗎？", "a": "絕不會！Tveezal BG 所有方案（月繳、季繳與年繳）皆屬一次性付款、絕無自動扣款。我們絕不擅自扣款，僅當您主動打算續約時再購買即可。" },
+      { "q": "2. 付款購置方案後能於期間內取消並退款嗎？", "a": "方案購置成功後恕無法在期間內取消或退費，並會一路保持有效至當期週期結束。因為毫無自動扣款機制，到期後無須續買便不會再產生消費。" },
+      { "q": "3. 我的每月圖片處理額度如何計算？", "a": "使用中方案每月會赋予您 1,000（VIP Basic）、2,500（VIP Plus）或 5,000（VIP Pro）張 100% 原圖 HD 去背圖額度，配合合理每日上限（每日 35 / 85 / 170 張）以維護流暢速度。" },
+      { "q": "4. 當月剩餘未用完的額度可結轉至下個月嗎？", "a": "月方案額度限於當期 30 天有效期限內使用且不遞延累積；但透過推薦計畫贏得的獎勵點數則永久有效永不失效！" },
+      { "q": "5. 一份 VIP 方案能否同時在網頁與 Telegram 機器人使用？", "a": "可以！單一 VIP 會員權限即可在雙邊同步啟動。只要串聯 Google 與 Telegram 帳號，即可於 Tveezal BG 網站與 @TveezalBgBot 共用 HD 額度及 10 張批次權限。" },
+      { "q": "6. 在月度中途將 VIP Basic 升級成 VIP Plus 或 VIP Pro 會怎樣？", "a": "當您升級到進階級距時，嶄新的每日與每月 HD 處理額度會立刻全面開啟，讓您馬上能製作更多照片。" },
+      { "q": "7. 印度本地與國際用戶分別可使用哪些支付方式？", "a": "在印度，我們透過 Razorpay 支援即時 UPI 及各家銀行信用卡與簽帳金融卡；國際用戶則能安心使用 PayPal 及各大國際發卡組織信用卡。" },
+      { "q": "8. 除了牌價顯示數字以外，結帳還會加收隱藏稅額或手續費嗎？", "a": "沒有任何隱藏費用！價格卡片所標示之數值即是透明實付金額。" },
+      { "q": "9. 選用季繳和年繳能節省多少比例費用？", "a": "選用季繳即較月繳直接省下 15% 費用，選用年繳方案更能獲得最高 30% 優惠折扣。" },
+      { "q": "10. 「10 張批次處理」功能具體包含哪些便利？", "a": "此功能為全系列 VIP 方案（Basic、Plus 與 Pro）獨享，無須苦等單張上下傳，每次能夠一次送上 10 張圖片集中去背。" },
+      { "q": "11. 每日上限達標時可以在網站與 Telegram 間轉換額度繼續嗎？", "a": "每日與每月額度均由串聯好的網站 + Telegram 帳戶共同計算，而儲備的推薦獎勵點數隨時可派上用場。" },
+      { "q": "12. 結帳完成後要如何核對收據與 VIP 資格狀態？", "a": "完成付款瞬间，您的帳號頭像徽章便會直升級成 VIP，同時在頂部導覽列與三點選單內顯示更新後的額度資訊。" }
+    ]
+  },
+  "blog": {
+    "badge": "Tveezal BG 工作室日誌",
+    "h1": "最新棚拍去背技術與設計教學",
+    "subtitle": "實用指引、操作教學與高效能工作流程，幫助您精準去除圖片背景。",
+    "post1Tag": "棚拍級精度",
+    "post1Title": "精細邊緣演算如何完整維持髮絲與毛絨去背的自然質感",
+    "post1Body": "傳統魔術棒選取在遇到半透明像素及纖細髮絲時往往破綻百出。探索現代主體隔離技術如何在幾秒間妥善保全細絨毛、睫毛與流暢外緣。",
+    "post1Cta": "立即試用看看",
+    "post2Tag": "電商銷售心法",
+    "post2Title": "運用純白色背景大幅拉升 Shopify 與 Amazon 商品轉單率",
+    "post2Body": "簡潔清爽的去背商品照不光提高顧客信任感，更可輕鬆通過嚴格的電商上架標準。發掘單批處理 10 張照片能為店主省下多少手動修整時數。",
+    "post2Cta": "探索 VIP 方案"
+  },
+  "privacy": {
+    "h1": "隱私權政策",
+    "updatedLabel": "最後更新日期：{date}",
+    "intro": "由 tveezal.bg 運作的 Tveezal BG 將保護您的隱私權視為第一要務。本隱私權政策詳細闡明我們在網頁工作室及 Telegram 機器人 (@TveezalBgBot) 蒐集、處理並保護個人資訊的做法。",
+    "sec1Title": "1. 我們蒐集的資訊與用途",
+    "sec1Body": "當您透過 Google 或 Telegram 登入或者啟用去背工作區時，我們僅為維繫登入狀態與同步剩餘配額之緣故，儲存基本顯示名稱、電子郵件、頭像網址及點數餘額。",
+    "sec2Title": "2. 即時影像處理與零留存規範",
+    "sec2Body": "所有經由上傳的照片與匯出之透明 PNG 去背圖均在加密連線上即時完成處理。您的私人相片絕不會遭到長期儲存、對外分享或留檔，暫存處理檔於匯出完畢後立即自動刪除。",
+    "sec3Title": "3. Telegram 機器人與跨裝置同步",
+    "sec3Body": "我們的官方 Telegram 整合（@TveezalBgBot 與 @EMOTCH）遵循嚴苛即時通訊標準並與網站資料安全互聯，以順暢同步您的 HD 點數、每日贈額及推薦獎勵。",
+    "sec4Title": "4. 安全加密與必要功能 Cookie",
+    "sec4Body": "本網站全面於每個頁面強制採用 HTTPS 加密連線，並僅利用必要的偏好設定 Cookie（例如紀錄您主動選取的顯示語言），絕不存在任何侵擾性的跨網站廣告追蹤。",
+    "sec5Title": "5. 同意協議與政策修訂",
+    "sec5Body": "使用 Tveezal BG 即代表您了解並同意本隱私權政策。今後若有任何更新修訂亦將如實公布於本頁面上。"
+  },
+  "terms": {
+    "h1": "服務條款",
+    "updatedLabel": "最後更新日期：{date}",
+    "intro": "歡迎來到 Tveezal BG！本服務條款規範您造訪及使用 Tveezal BG 網站、工作室編輯器以及 Telegram 機器人相關服務時的應循事項。",
+    "sec1Title": "1. 條款之接受與同意",
+    "sec1Body": "透過造訪本網站或利用我們的背景移除及編修功能，即代表您同意受本服務條款約束。倘若您不同意當中任何條文，敬請停止繼續使用。",
+    "sec2Title": "2. 點數、VIP 通行證與帳務條文",
+    "sec2Body": "Tveezal BG 每天為免付費訪客提供 5 次免費 HD 去背額度，並提供一次性購買的 VIP 通行證以擴大月配額及啟用 10 張批次處理。VIP 通行證絕不執行自動扣款，且點數一旦開始耗用恕無法辦理退費。",
+    "sec3Title": "3. 使用者智慧財產權與版權所有權",
+    "sec3Body": "您對經由 Tveezal BG 加工的所有原始相片及匯出之 PNG、JPG 去背圖成品保有 100% 著作權、商業運用權以及完整擁有權。",
+    "sec4Title": "4. 禁止不當行為與合理使用原則",
+    "sec4Body": "使用者同意不上傳危害軟體或非法影音素材，且不以惡意技術嘗試繞過系統速率保護與每日點數安全限制。",
+    "sec5Title": "5. 責任限制聲明",
+    "sec5Body": "Tveezal BG 依「現況」形式提供服務而不附帶默示保證。於法規准許的最大範圍內，Tveezal BG 不對因暫時性服務中斷衍生之間接或衍生性損失負擔賠償責任。"
+  },
+  "about": {
+    "badge": "關於 Tveezal BG",
+    "h1": "為極速且完整高解析度的照片去背而建",
+    "p1": "Tveezal BG 獻給網拍老闆、證件照中心、內容創作者與每位日常用戶，讓您無需負擔昂貴的軟體月費帳單就能收穫 100% 原圖 HD 高清去背成品。",
+    "p2": "整合即時瀏覽器編修、純白色 (#FFFFFF) 與證件藍預設、10 張 VIP 批次處理及透過 @TveezalBgBot 同步的 Telegram 機器人服務，令各式設計工作流程維持簡便、隱密且高效。",
+    "cta": "開始移除背景"
+  },
+  "contact": {
+    "badge": "聯絡 Tveezal BG",
+    "h1": "我們隨時在線為您效勞",
+    "subtitle": "關於 VIP 方案有任何疑慮、需要技術支援排錯，抑或期盼洽談商業合作與品牌贊助嗎？歡迎隨時寫信與我們聯絡。",
+    "formTitle": "寄送直接訊息給我們",
+    "formSub": "請填妥下方資訊表單，支援團隊將於 24 小時內儘速答覆您。",
+    "labelName": "您的全名 *",
+    "phName": "例如：林志明",
+    "labelEmail": "電子郵件地址 *",
+    "phEmail": "例如：ming@example.com",
+    "labelCategory": "諮詢類別 *",
+    "categories": [
+      "一般操作幫助與技術支援",
+      "VIP 方案、帳單及額度協助",
+      "帳戶及登入狀態同步問題",
+      "商業夥伴關係與品牌贊助",
+      "創作者合作與影音協作",
+      "大量批次處理與客製工作室需求",
+      "回報程式異常或圖檔品質疑問",
+      "功能開發建議與綜合回饋"
+    ],
+    "labelCompany": "公司 / 品牌名稱（選填）",
+    "phCompany": "例如：工作室名稱",
+    "labelSubject": "主旨 *",
+    "phSubject": "簡要描述您的諮詢事宜",
+    "labelMessage": "詳細內容 *",
+    "phMessage": "請說明我們可以如何协助您...",
+    "submitBtn": "提交支援諮詢"
+  },
+  "toolPageCommon": {
+    "faqBadge": "工具問答",
+    "faqHeading": "常見問題",
+    "exploreMoreTitle": "探索更多 Tveezal BG 工作室工具",
+    "exploreMoreSub": "查閱各國證件尺寸預設、賣場規範、支援格式上限及免費與 VIP 方案比較表。"
+  },
+  "tools": {
+    "remove-white-background": {
+      "badge": "透明去背圖工具",
+      "h1": "線上以 HD 畫質移除任意圖片白色背景",
+      "subtitle": "數秒把白底棚拍圖、企業標誌、圖示與掃描簽名變成乾淨的透明 PNG 疊加素材——維持 100% 原始銳度。",
+      "imageAlt": "已在 Tveezal BG 去除白色背景的透明品牌商標",
+      "highlights": [
+        { "title": "乾淨的 Logo 與圖示透空通道", "desc": "徹底抹除徽章、貼紙及圖樣周圍白方塊而不留粗邊。" },
+        { "title": "無縫應用於 Canva、Figma 與簡報", "desc": "匯出清澈的 PNG 檔，直接蓋在深色頁面、主視覺或海報上。" },
+        { "title": "100% 原始高解析度", "desc": "免費版絕不強制壓縮——細小字樣線條同樣清晰銳利。" }
+      ],
+      "longCopyHeading": "為什麼移除純白色底框對現代設計與賣場陳列如此關鍵",
+      "longCopy": [
+        "當一個品牌徽章、貼圖插畫、掃描墨水簽名或棚拍商品圖外層卡著一片死板白底時，只要套用到有色投影片、花紋傳單、深色網站標題或客製包裝模擬圖上，看起來就會格格不入。傳統魔術棒往往把斜線邊緣切得鋸齒紛呈，甚至誤傷主體內部的金屬亮面或淺白商標文字。",
+        "Tveezal BG 會精細解析明暗交界、邊緣抗鋸齒，並徹底處理諸如英文字母 B、O、P、R 內圈空洞或提袋、墨鏡、馬克杯把手間的狹窄孔洞。只需在瀏覽器等待 3 到 6 秒，單色白底或微暗紙面便會徹底轉換為真實 32 位元 Alpha 透明通道，前景圖案每顆像素均完整留存。",
+        "有別於逼迫先註冊帳號或把免費匯出縮水成模糊小圖的服務，我們的線上工作室由上傳至 PNG 下載始終維持 100% 原圖解析度。您大可自信地將透明品牌標誌放置在炭黑主視覺、影音縮圖、電子發票或周邊商品打樣圖上，再也不受邊框泛白光暈所苦。",
+        "每次都拿到無懈可擊透明成品的秘訣很簡單：挑選不超過 15 MB 的高對比 JPG、PNG 或 WEBP 圖檔上傳（或於電腦直接按 Ctrl+V 貼上螢幕截圖），靜候數秒自動分離。在按「下載 HD」之前，建議先到工作室編輯器「背景」分頁暫時選取「炭黑色」核對文字旁有無零星小白點，確認完畢後切回「透明」棋盤格保存。",
+        "不論是要排版募資簡報上的合作品牌牆、統一經銷商白底貨品照至商店橫幅、準備印刷貼紙或將手機拍下的紙本簽呈化作數位印章，Tveezal BG 都能直接在 Chrome、Safari 或行動瀏覽器上獨立搞定，且完畢後會自動刪除資料保護機密。"
+      ],
+      "faqs": [
+        { "q": "移除白色背景時會誤刪我商品本身的白色細節嗎？", "a": "不會。Tveezal BG 會區分主體輪廓與外圍背景畫布，因此白色運動鞋、襯衫領片、瓷碗與白色商品標籤皆會完整無損。" },
+        { "q": "移除白色背景之後選擇哪一種存檔格式最合適？", "a": "系統預設採用無損 PNG 格式，當您把去背圖疊到色彩豐富的橫幅、文件或網站背景時能維持百分之百真實透明。" },
+        { "q": "對於螢幕截圖、圖示以及文字型商標也能順暢去除白底嗎？", "a": "可以。高對比字體、圓弧盾牌標章、貼圖及字元內部封閉孔洞都能順滑分離，沒有階梯狀白邊。" },
+        { "q": "免費匯出透明 PNG 是否受限於小小的縮圖尺寸？", "a": "絕不設限。訪客免註冊即可每日免費匯出多達 5 張 100% 原始來源解析度且零浮水印的透明檔案。" }
+      ],
+      "ctaLabel": "上傳圖片製作透明背景"
+    },
+    "transparent-png-maker": {
+      "badge": "無損 PNG 匯出",
+      "h1": "100% 原圖 HD 免費透明 PNG 製作工具",
+      "subtitle": "免浮水印、免註冊，輕鬆把人像、玻璃香水瓶、毛孩與商品分離至無雜質的透明畫布。",
+      "imageAlt": "在透明棋盤格上完成去背的香水瓶透明 PNG 預覽圖",
+      "highlights": [
+        { "title": "完全免註冊操作", "desc": "在 Chrome、Safari 或手機瀏覽器立即開工，每日享 5 次免費 HD 去背額度。" },
+        { "title": "玻璃、動物毛與髮絲高精度", "desc": "自動邊界技術將半透明玻璃罐質感與紛飛細髮俐落守護到底。" },
+        { "title": "100% 無壓縮 Full-HD & 4K", "desc": "免費匯出也保有一模一樣的原始尺寸，海報、縮圖及電商賣場一併勝任。" }
+      ],
+      "longCopyHeading": "無須複雜桌面級修圖軟體，快速建置可重覆利用之透明 PNG 素材",
+      "longCopy": [
+        "社群小編、電商店主及行銷企劃每天都需要品質可靠的透明 PNG 素材，隨時擺上海報、簡報投影片、數位廣告或包裝設計圖。笨重的桌面圖像軟體不光授權昂貴、手動鋼筆套索費時費神，許多普通線上網站更強迫會員註冊並限縮下載成低解析圖檔。",
+        "透過 Tveezal BG，您只需在瀏覽器花上 3 到 6 秒，便可將凌亂室內的半身人像、瓶罐保養品、寵物照或 3C 物件變成清澈透亮的 PNG 去背檔。點選「上傳圖片」、拖放照片或按下 Ctrl+V 貼上剛截好的圖即可立刻開始。",
+        "工作室編輯器對蓬鬆捲髮、半透明香水瓶蓋、金屬腕錶、玻璃花瓶及深沉角落都能穩健處理，並照著原廠相機像素比例儲存真透明 PNG。保存前亦可按住「比較」鍵對比原片核對細節。",
+        "若往後不光需要透明背景，您也能於同一畫面中測試立體陰影效果讓商品自然落地、調校單眼背景模糊，或連接 Telegram @TveezalBgBot 隨時取得每日免費點數維持設計量能。",
+        "無論是高吸睛度影音縮圖、周邊馬克杯實景預覽、員工團隊頭像、節慶海報还是咖啡廳菜單板，所有無浮水印高畫質 PNG 一律開放印刷及網頁商業使用。"
+      ],
+      "faqs": [
+        { "q": "透明 PNG 製作器會維持我原始相機照片的解析度嗎？", "a": "是的。不論 Full-HD 或 4K 高解析度圖片，自 Tveezal BG 儲存時均完整保持 100% 原圖像素尺寸。" },
+        { "q": "為何在網頁畫面上會見到灰白交錯的棋盤格背景？", "a": "那層淡灰白格紋僅用於顯示透明圖層範圍，絕對不會被寫入或儲存在您下載的真實 PNG 圖檔內。" },
+        { "q": "我可以將 JPG 或 WEBP 檔案轉換成透明 PNG 嗎？", "a": "可以。請放心上傳達 15 MB 的 JPG、JPEG、WEBP 或平面 PNG，系統會自動產生具備 Alpha 通道的透明 PNG。" },
+        { "q": "免費下載的 PNG 會出現任何 Tveezal BG 標記浮水印嗎？", "a": "不會。即使是使用每日免費點數下載的圖檔，也絕無任何商標印記或角落浮水印。" }
+      ],
+      "ctaLabel": "免費製作透明 PNG"
+    },
+    "passport-photo-maker": {
+      "badge": "印度 • 美國 • 英國 • 申根",
+      "h1": "HD 免費線上護照與證件照背景製作器",
+      "subtitle": "數秒將日常手機人像照改造成均勻純白色或證件藍的合格護照、簽證、PAN 卡與各類考試證件照。",
+      "imageAlt": "符合純白色與證件藍證件照背景構圖規格的棚拍人像",
+      "highlights": [
+        { "title": "多國官方證件尺寸規範", "desc": "專為印度 35×45 mm、美國 2×2 in、英國 35×45 mm 與申根簽證申辦打造。" },
+        { "title": "細緻保持鏡框與襯衫領片", "desc": "精細護全真實膚色、眼鏡架、雙耳露出線與自然髮際。" },
+        { "title": "印表沖洗等級原始高清晰", "desc": "下載無壓縮的 Full-HD 檔案，適合上傳官方線上系統或交給相館實體輸出。" }
+      ],
+      "longCopyHeading": "於家中或相館輕鬆打造通過嚴格審查的護照、簽證與報名相片",
+      "longCopy": [
+        "多數護照、簽證、駕駛執照、PAN 卡以及大考報名入口網站一旦偵測到頭後牆壁存在不規則陰影、壁紙花紋、偏黃暖燈光或色溫偏移，就會於數秒內逕行駁回。為了各國不同規格一再前往巷口傳統照相館既浪費時間也增加花費。",
+        "Tveezal BG 能迅速協助簡化身分相片前置作業：短短幾秒便可潔淨抹去頭、肩、耳際與眼鏡四周的家居臥室牆面、磚塊壁或窗簾。由於髮絲分離線條精微不呆板，切換至純白色 (#FFFFFF) 或棚拍證件藍 (#0066CC) 後便與實地影棚拍設無異。",
+        "挑一張於明亮窗邊均勻採光下平視拍攝的清晰正面照，上傳或貼上本工具並於工作室編輯器指定「證件藍」或「純白色」。先運用「按住比較」核對衣領跟眼鏡框邊緣再下載 100% 原圖 HD。",
+        "各地申辦單位要求底色不盡相同：印度護照網站、Aadhaar 資料更新以及美國 2×2 吋 DS-160 簽證一般指名亮白或純白色 #FFFFFF，而部分駕照、學生證、員工識別卡及區域簽證則規定標準證件藍 #0066CC 或中性淺灰。",
+        "不管是每日應付大批上門客戶的快速列印站，還是獨自在家以手機搶先完成出國件照更新，Tveezal BG 在完成去背後都會強制執行即時自動銷毀，絕不留下私密個人證件照片於線上。"
+      ],
+      "faqs": [
+        { "q": "證件背景預設究竟涵蓋哪些國家地區要求？", "a": "您可以在適用印度 35×45mm、美國 2×2in、英國及申根簽證的純白色 (#FFFFFF)，與適用各類證照的官方證件藍 (#0066CC) 之間自由一鍵互換。" },
+        { "q": "去背過程中會將耳環、眼鏡框或自然捲髮切缺嗎？", "a": "不會。Tveezal BG 細緻保有眼鏡架構輪廓、天然髮絲紋理和整齊襯衫領片。" },
+        { "q": "下載下來的人像圖清不清楚，足以供給 300 DPI 相館實體沖印嗎？", "a": "綽綽有餘。因 Tveezal BG 未對圖檔執行壓縮而完整留下 100% 原相機畫素，實體輸出極度清晰銳利。" },
+        { "q": "個人身分與簽證照會存檔保留於你們伺服器上嗎？", "a": "不會。每張影像全程走加密協議安全運行，並於輸出達成後立刻自動永久移除。" }
+      ],
+      "ctaLabel": "立即製作合格證件照"
+    },
+    "passport-photo-blue": {
+      "badge": "證件藍 (#0066CC)",
+      "h1": "瞬間轉換標準證件藍 (#0066CC) 證件照背景",
+      "subtitle": "只需幾秒，將普通自拍變成具備均勻標準證件藍或純白色背景的正式身分證、考試與簽證專用人像相片。",
+      "imageAlt": "背景已換為整齊證件藍工作室底色的證件人像照",
+      "highlights": [
+        { "title": "標準證件藍 #0066CC", "desc": "點一下直接帶入官定證件藍，亦能即刻反切為純白色對應不同表單。" },
+        { "title": "臉龐外圍俐落自然", "desc": "細毛、耳緣、眼鏡框與領口全無惱人藍光光暈或硬切感。" },
+        { "title": "無損原畫質檔案輸出", "desc": "匯出適用於升學考試、證照核發與實體識別證印製的 HD 相片。" }
+      ],
+      "longCopyHeading": "免去高昂照相館收費，輕鬆擁有均勻平整的標準藍底證件照片",
+      "longCopy": [
+        "考選機關、交通監理機關以及公司企業門禁發卡機構常規要求大頭照必須襯以均勻純淨的影棚藍色背景。若只在家中尋常牆面或貼上藍布拍攝，極易因縐褶與陰影導致反光不均而被退件。",
+        "只要有張在和煦日間自然光下面對鏡頭的正臉清晰照片，藉助 Tveezal BG 上傳讓系統迅速將雜亂室內背景擦除，接著點下內建於工作室編輯器的「證件藍 (#0066CC)」按鈕即可完工。",
+        "不同於粗糙小畫家油漆桶填色總在臉頰和眼鏡周圍冒出毛邊或白孔，Tveezal BG 對人臉融合處理自然平順，足以直接順利通過各線上AI查驗與相片洗印審核。",
+        "同時在同一份去背稿件上不需多花額外點數，您都能隨意互切比較證件藍、純白色 (#FFFFFF) 及自訂色彩，並按「比較」檢視真實人體頭肩比例。",
+        "每位用戶存下的成品照都 100% 保有原拍攝器材解析度，並在點下儲存後即自動執行徹底清理機制保障證件隱私。"
+      ],
+      "faqs": [
+        { "q": "透過此專頁上傳照片時，系統會預設直接套上證件藍 (#0066CC) 背景嗎？", "a": "是的。自本頁面操作上傳將於編輯器自動選擇官定證件藍，並支援後續自由切回純白或自訂底色。" },
+        { "q": "拍攝頭像時可以戴著眼鏡或穿著深色衣服嗎？", "a": "深色系或中間色系上衣與證件藍相當協調醒目。唯須留意拍攝角度避免鏡片留下一片強烈反光。" },
+        { "q": "下載藍底證件照需要註冊會員或繳付去除浮水印的金額嗎？", "a": "完全不必。一般訪客無需註冊每日照樣能享有 5 次 100% 原圖 HD 去背下載，全程毫無浮水印。" },
+        { "q": "地方實體數位輸出店可以經由 Telegram 串聯點數應對現場大流量需求嗎？", "a": "當然可以！各類快印門市能綁定 @TveezalBgBot 帳號或是啟用 VIP 批次模式高效率執行批次件照。" }
+      ],
+      "ctaLabel": "上傳照片套用證件藍"
+    },
+    "bulk-background-remover": {
+      "badge": "VIP 批次模式",
+      "h1": "單次同時為多達 10 張照片移除背景的批次工具",
+      "subtitle": "在一個同步作業批次裡一舉上傳並處理 10 張商品型錄、車行車照或肖像照片——全數保留 100% 原圖 Full-HD 清晰度。",
+      "imageAlt": "VIP 批次模式透明網格中同步完成去背的 10 件商品展示",
+      "highlights": [
+        { "title": "10 張同步批次上傳", "desc": "再也不用針對商品單品重覆等候——單一佇列輕鬆搞定整套系列。" },
+        { "title": "VIP 通行證每月 ₹69 起", "desc": "開通每月 1,000 至 5,000 張 HD 額度，全程拒絕自動續訂扣款。" },
+        { "title": "規格統一之網店賣場預設", "desc": "輕鬆對齊 Amazon、Flipkart 與 Shopify 大宗貨品視覺標準。" }
+      ],
+      "longCopyHeading": "運用 10 張批次模式大幅拓增電商賣場與商品目錄產能",
+      "longCopy": [
+        "每當準備上架換季服飾系列、球鞋新品、3C 家電專區或是數十款認證中古車源頁面時，假若五十甚至兩百張實拍檔案全都必須逐一單張傳送處理，幾乎會占去整個寶貴的工作天，也耽誤了搶攻季節商機的速度。",
+        "Tveezal BG VIP 批次模式將這類重複勞動化繁為簡：只要在同一次作業挑選多達 10 張高畫質 JPG、PNG 或 WEBP 商品、人物或汽機車照片排入處理队列，每張照片都能維持原本攝影清晰度與商品包裝文字毫無減損。",
+        "比起索取高昂單張計費的企业方案或強迫綁定月費續約，我們推出的單次買斷式 VIP 通行證每月只須 ₹69 起（VIP Basic 含 1,000 張、VIP Plus 含 2,500 張、VIP Pro Studio 含 5,000 張），且可與 Telegram 的 @TveezalBgBot 整合同步配額。",
+        "批次回饋適用於鞋履、彩妝瓶、精品腕錶、居家家具、行李箱及展場汽車，迅速轉換成一致的純白色 (#FFFFFF) 網購規格圖或用於 Shopify、Meesho、Etsy 和產品 PDF 型錄之透明 PNG 圖檔。",
+        "所有進入批次佇列的檔案都會配置 VIP 優先算圖速度，工作區絕無廣告干擾、到期絕不自動扣款，且工作完成當下便會自動釋放暫存確保尚未公布的商業原型絕對安全。"
+      ],
+      "faqs": [
+        { "q": "單回 VIP 批次處理最高能夠一次送上幾張圖片？", "a": "無論是 VIP Basic、VIP Plus 還是 VIP Pro 會員，每一批次都支援最高 10 張高解析相片同時上傳與去背處理。" },
+        { "q": "使用批次模式的話會導致產出的 PNG 被壓縮畫質或縮小尺寸嗎？", "a": "絕對不會。10 張批次內的任一去背成果均會完整保有 100% 原始尺寸及邊緣鋒利度。" },
+        { "q": "VIP 批次專案會在下個月自動從我的帳戶續訂扣錢嗎？", "a": "不會。Tveezal BG 上的所有 VIP 通行證一概屬於公開明白的單次購買，絕不啟用任何自動扣款。" },
+        { "q": "我們的團隊能在電腦瀏覽器和 Telegram 兩端共享同一套 VIP 額度嗎？", "a": "沒問題！綁定 Google 跟 Telegram 帳號後，每月批次處理權限和總點數餘額都會即時互通共用。" }
+      ],
+      "ctaLabel": "啟動 10 張批次處理 (VIP)"
+    },
+    "blur-background": {
+      "badge": "單眼級景深工作室",
+      "h1": "像專業單眼鏡頭般在線上柔化照片背景模糊",
+      "subtitle": "穩穩維持人像或產品主體的鮮明細節，同時温和虛化背景裡雜亂的房間、人群與辦公桌面，流露自然大光圈景深質感。",
+      "imageAlt": "已套用 Tveezal BG 平滑單眼鏡頭背景模糊効果的人像攝影作品",
+      "highlights": [
+        { "title": "精細滑動調校模糊力道", "desc": "於工作室編輯器內順暢自 0px 微調至 20px 散景強度。" },
+        { "title": "零邊緣混濁糊影光暈", "desc": "因優先隔離主體再行模糊背景，髮絲、肩線跟衣領皆維持銳利清晰。" },
+        { "title": "可搭配溫潤立體陰影", "desc": "將淺景深背景模糊配合真實自然接觸陰影，輕易造就影棚級視覺張力。" }
+      ],
+      "longCopyHeading": "不必背負沉重大光圈定焦鏡頭，同樣能獲得動人真實淺景深散景",
+      "longCopy": [
+        "手機隨手拍人像或產品時，往往不慎把後方滿桌的餐點杂物、凌亂電線、路邊行人或書架一同對焦入鏡。坊間簡易圓形模糊工具沒有正確的層次遮罩資訊，常把人物髮尾與耳朵外緣一塊糊掉而破綻百出。",
+        "Tveezal BG 預先將前景主角以全 HD 清晰分離出來，隨後僅針對背後真實空間層施加 0px 至 20px 可調整的單眼景深模糊。因此天然捲髮、鏡框、耳飾及西裝翻領依舊線條俐落，唯有分散視線的背景化成溫柔電影感散景。",
+        "上傳任意頭像照、簡歷寫真、手工創作品或街頭隨拍後，立刻打開「模糊與陰影」分頁試試看：柔和的 4px 輕度模糊最適合留住現場溫暖寫實感，往 16px 以上調大則非常適合打造領英頭像與影音片頭那種極具聚焦張力的專屬人像。",
+        "相比生硬置入光源方向完全不對盤的虛擬假背景，適度柔化本人身處的原始場景更能保住真實肌膚光影和色調氛圍，立即將日常抓拍提升到無反大光圈定焦鏡格調。",
+        "免註冊即可每日免費享 5 次無浮水印 100% 原圖 HD 背景模糊輸出，匯出後源文件自動刪除以護全隱私。"
+      ],
+      "faqs": [
+        { "q": "我可以自由微調背景模糊的強弱深度嗎？", "a": "沒問題！打開工作室編輯器「模糊與陰影」分頁，拖曳「單眼級背景模糊」滑桿就能於 0px 至 20px 間隨意調校。" },
+        { "q": "把背景變模糊的時候，系統會不會不慎讓我的臉部或衣著跟著模糊？", "a": "不會。Tveezal BG 優先把您的前景主體乾淨拆分開來，確保模糊成效只作用在底景層，人物商品依然一清二楚。" },
+        { "q": "單眼級背景模糊也適合套用於電商產品或 Etsy 手作照嗎？", "a": "非常合適。眾多手作與選物店主喜歡運用 4px–8px 輕柔模糊，將亂七八糟的桌子轉化成溫暖不搶戲的工藝環境。" },
+        { "q": "加過背景模糊後的 HD 圖檔會有畫質壓縮或壓上浮水印嗎？", "a": "完全不會。Tveezal BG 堅持交付無浮水印的 100% 原圖 HD 相片。" }
+      ],
+      "ctaLabel": "上傳照片立即模糊背景"
+    },
+    "ecommerce-background-remover": {
+      "badge": "Amazon • Flipkart • Shopify",
+      "h1": "Full HD 電商商品圖專業背景移除工具",
+      "subtitle": "數秒產製完全達標賣場檢核規範、能實質提升點擊購買慾的純白色 (#FFFFFF) 型錄照與透明 PNG 素材。",
+      "imageAlt": "已妥善去背放置於純淨畫布以利各電商平台上架之香水商品瓶",
+      "highlights": [
+        { "title": "嚴格遵循純白色 #FFFFFF 規範", "desc": "毫無困難滿足 Amazon、Flipkart、Walmart 及 Meesho 首圖全白底要求。" },
+        { "title": "穩固自然落地陰影", "desc": "賦予球鞋、精品包與小家電具象立體重量感，不再顯得像平面貼紙。" },
+        { "title": "字體標籤銳利清晰", "desc": "瓶身上細小營養成分、腕錶刻度及包裝燙金印字一概清晰不含糊。" }
+      ],
+      "longCopyHeading": "將日常庫存随拍轉化成高轉單力的商店賣場看板商品照",
+      "longCopy": [
+        "網路買家瀏覽清單速度很快，通常優先點選畫面純淨、在無干擾的純白色 (#FFFFFF) 畫布上秀出完整商品光彩的賣場。主要大型電商通道對商品首圖皆設下極為嚴苛的純白背景規則，昏暗倉庫桌面或偏黃桌面陰影常引起貨品審核退回。",
+        "Tveezal BG 為零售店主、D2C 品牌及跨境賣場帶來專針對貨品規範訂造的快速網頁工作室。於店裡或辦公室拿手機對保養品、玻璃瓶、真皮手提包、球鞋與生活百貨拍照上傳，幾秒之間冗贅桌面立刻退散無形。",
+        "瞬間變更為純正 #FFFFFF 達標 Amazon 跟 Flipkart 規範、存成透明 PNG 以利排版 Shopify 節日行銷橫幅，或開啟「真實陰影效果」幫陶瓶跟手錶建立貼近桌面的立體實感。",
+        "若急需一口氣上架多款當季 SKU 品項，每月僅需 ₹69 起的 VIP 批次模式容許單回同傳多達 10 個商品角度照，全部依原機高清解析度一同輸出，省大把外包接案修圖費。",
+        "善用瀏覽器每天免費 5 次試做額度與 @TveezalBgBot 跨端整合，電商經營隊伍能在嚴防未發行設計外流的同时快速刷新貨架形象。"
+      ],
+      "faqs": [
+        { "q": "這裡設定的純白色 (#FFFFFF) 真能順利通過 Amazon 和 Flipkart 的首圖規範嗎？", "a": "沒問題！一旦在 Tveezal BG 選定純白色，系統將用正統無偏色的 #FFFFFF 均勻填滿全部外緣，不留絲毫灰暗邊角。" },
+        { "q": "具反光質感的玻璃瓶或亮面金屬腕錶同樣能乾淨抽出嗎？", "a": "可以。反光玻璃罐、腕錶錶身、數碼電器與電鍍鉻細節仍可保有利落外部線條與清楚標籤字樣。" },
+        { "q": "怎麼樣幫白底上的球鞋或包包加上自然真實的接地立體陰影？", "a": "只要切換至工作室編輯器裡的「模糊與陰影」分頁，並把「真實陰影效果」打開便能自然呈現地墊深度。" },
+        { "q": "面臨數十個品項 SKU 待修改，有哪個方式處理最迅速？", "a": "開通每月 ₹69 起的 VIP 通行證，即刻解锁「10 張批次處理」及 VIP 優先快速佇列服務。" }
+      ],
+      "ctaLabel": "立即整理商品照背景"
+    },
+    "logo-background-remover": {
+      "badge": "品牌與商標工具",
+      "h1": "線上高效移除品牌商標與貼紙背景",
+      "subtitle": "將公司標章、燙金徽號、印花貼圖俐落抽取為邊緣猶如向量繪圖般平順的無損透明 PNG 檔案。",
+      "imageAlt": "在透明棋盤格畫布上完成精細隔離的金王冠品牌標誌",
+      "highlights": [
+        { "title": "字母內部封閉區塊妥善透空", "desc": "自動掏空如 A、B、D、O、P、R 字母核心孔位與紋徽間隙。" },
+        { "title": "零白邊殘影暈染", "desc": "放心蓋印於深暗網頁頁尾、簡報底圖與客製服飾實景圖中。" },
+        { "title": "零浮水印高畫質 PNG 存檔", "desc": "無須建立帳號，幾秒之內收穫邊界分明之品牌數位透明資產。" }
+      ],
+      "longCopyHeading": "快速將扁平螢幕截圖或白底 JPEG 商標還原成可重覆套用的透明檔",
+      "longCopy": [
+        "在架設官網、彙整商業企劃書、製作贊助傳單或印製周邊贈品時，最惱人的狀況莫過於客戶只傳來一張卡死在白色方框底下的平面 JPEG 商標檔。勞煩設計師從頭以鋼筆描摹不僅徒耗龐大工時，簡易色彩選取工具又常常抓漏文字內部孔隙甚至把斜邊咬得犬牙交錯。",
+        "Tveezal BG 專門識別英數字體內部閉環結構、彎弧盾邊、燙金立體字體跟多色圖騰邊線，可在短短數秒間潔淨除去白紙面、黑卡或布紋背景，順利轉換為滑順抗鋸齒的 32 位元透明 PNG。",
+        "儲存下載前如果希望雙重查驗透空有多乾淨，建議點一下編輯器「背景」項下「炭黑色」體驗深色背景真實效果，或套「金黃色」測試亮眼海報效果，最後切回「透明」便安心按「下載 HD」。",
+        "匯出完成之無損透明品牌商標即刻能在 Figma 介面原型、Canva 投影片、商務電郵簽名欄、電子收據以至馬克杯、帽 T 與外盒樣機完美融入。",
+        "無需登入即可每日享有 5 次免費完整解析度商標抽取額度，且顧客重要機密企業徽號一旦匯出完畢便馬上清空資料不留痕跡。"
+      ],
+      "faqs": [
+        { "q": "字母 O、A、B 裡面原本包住的白色內圈洞口也能一併透明化嗎？", "a": "完全可以！字元內部封閉區及徽號跟口號文字之間微小間隙將全面自動剝離透空。" },
+        { "q": "不光白底，就連黑底或有色方塊底上的標誌一樣去得了背嗎？", "a": "是的。不管原稿標誌襯於白底紙張、深黑絨面還是普通螢幕截圖，系統只留下純正標誌前圖。" },
+        { "q": "小於圖標底下的小號副標題文字依然會保持清晰不分叉嗎？", "a": "沒問題。100% 維持原有像素密度正能保障次要排版細字照樣清晰好認。" },
+        { "q": "交印之前我該如何檢查圖標邊界究竟乾不乾淨？", "a": "於工作室編輯器背景選項短暫改切「炭黑色」核對深背景上的邊線表現，確定完美再切回「透明」存檔。" }
+      ],
+      "ctaLabel": "立即把商標轉為透明背景"
+    },
+    "car-background-remover": {
+      "badge": "車商展間專屬",
+      "h1": "展廳專屬汽車與機車背景移除工具",
+      "subtitle": "自繁忙停放車位隔離汽車、休旅車、重機及展示庫存車款，真實保留烤漆金屬亮澤與透明車窗玻璃視覺感受。",
+      "imageAlt": "移除外圍停車位元件並整齊隔離至透明畫布之紅色越野 SUV 車",
+      "highlights": [
+        { "title": "輪胎、鋁圈輻條與輪拱完整保全", "desc": "乾淨拂去後側瀝青地、電線桿及相鄰泊車影響視線之車両。" },
+        { "title": "重現亮眼金屬烤漆光影", "desc": "將引擎蓋自然映照反光以及電鍍進氣水箱護罩表現得淋漓盡致。" },
+        { "title": "支援 10 張環車批次處理", "desc": "交由 VIP 批次模式一次同步搞定整車前、後、側面多角度相片組。" }
+      ],
+      "longCopyHeading": "把雜亂停車場即拍瞬間變為一致高檔的虛擬展間車源主圖",
+      "longCopy": [
+        "二手車商買賣網站、認證中古車展廳、機車行以及租車公司早已驗證：較諸充滿高壓電線、三角錐、鄰居貨車以及油漬水泥地的室外現拍圖，擁有統一簡潔背景的棚拍車照總是獲得更高瀏覽率並推動買氣加速成交。",
+        "靠著 Tveezal BG，營業攝影人員只要直接在戶外整備車位拍妥 360 度環車畫面再拖入網頁，短短 3 到 6 秒系統便徹底清除鐵網圍牆、看板跟無關雜景，忠實守住胎面壓痕、鋁圈細爪、車頂行李架和漆面光感。",
+        "既可以存成無損透明 PNG 直接放進經銷集團標準展廳樣板、加上純白或炭黑分類網站規範色底，還能透過內建「單眼級背景模糊」將原戶外場地瞬間軟化為長焦人像攝影等級，令愛車線條躍然而出。",
+        "每天有大量待售外觀和內裝車照得上架的大型車行，搭配每月 ₹69 起的 VIP 批次模式可一次把 10 張高解析汽車照集體搞定，大大減少繁複美編成本。",
+        "不管是地方車行或區域經銷網絡，在網頁和 Telegram @TveezalBgBot 均能隨時產出零浮水印且隨拿隨用的優異車輛販售圖片。"
+      ],
+      "faqs": [
+        { "q": "細密複雜的多爪鋁合金輪框孔洞和暗黑色輪胎能順利分乾淨嗎？", "a": "可以。Tveezal BG 會貼緊輪弧、輪紋、電鍍飾條與玻璃邊界線條準確地與外圍柏油地切割分明。" },
+        { "q": "下載保存下來的汽車相片清晰度有多高？", "a": "所有輸出皆保留 100% 相機拍攝原始像素規模（涵蓋 Full-HD 及 4K），供買家點擊放大檢視板金車況仍不見模糊。" },
+        { "q": "我有辦法一次為整台車的 10 張外觀照整組背景一起去背嗎？", "a": "絕對可以！升級為每月 ₹69 起的任一 VIP 方案立即享受到 10 張批次處理模式帶來的效率。" },
+        { "q": "假如不想直接換全白，只盼望將混亂的露天場地模糊化行嗎？", "a": "完全沒問題。運用工具內建的背景模糊滑桿，不動聲色就能把背後廣告看牌或樓房融進自然淺景深散景裡。" }
+      ],
+      "ctaLabel": "立即清理車輛照片"
+    },
+    "signature-background-remover": {
+      "badge": "PDF 與合約專用",
+      "h1": "HD 數位手寫簽名背景移除工具",
+      "subtitle": "把以手機翻拍自橫線筆記本或白紙上的手寫墨水簽名相片，轉化為能毫無痕跡放進 PDF 文件、收據及正式合約的清晰透明 PNG 簽章。",
+      "imageAlt": "抽出完畢可直覺蓋印於 PDF 合約文本的清晰手寫墨筆簽名檔",
+      "highlights": [
+        { "title": "乾淨消除紙色、陰影與橫線", "desc": "徹底從簽名後端拂掉偏黃簿本色調、紙張折痕以及拍攝陰暗格線。" },
+        { "title": "俐落留存鋼筆與中性筆韻", "desc": "真實流露下筆力道輕重変化跟筆尖收尾韻味毫無折損。" },
+        { "title": "絕對安全保密的零儲存策略", "desc": "私密個人簽名在存檔下載結束即秒自動清除——絕無資料留存。" }
+      ],
+      "longCopyHeading": "安穩將手機拍下來的紙本親筆簽名化作為清晰電子疊加簽名圖層",
+      "longCopy": [
+        "面對必須簽署電子聘任書、加值發票、租賃契約、建築圖審章或是自由接案報價單時，誰都不該再為了簽一個名大費周章列印再拿低解析度掃描器反掃回電腦——更不該將充滿暗灰背景方框的拍照圖樣直接貼覆在潔白的 PDF 條文橫線上。",
+        "只需透過 Tveezal BG，您大可在無格白紙寫上一回深藍或黑字簽名並就著亮處用手機拍妥上傳。幾秒功夫，微黃米色紙色、手持攝影斜影以及筆記材質盡數消失無蹤，只留下一道真實清澄之墨水字跡保存在純正 32 位元透明 PNG 上。",
+        "將該透明電子簽名放置到 Google 文件、Adobe Acrobat PDF、Microsoft Word 合約、Canva 獎狀證書或公文信頭底紙上，原有簽字橫線跟紅色機關官章能自然穿透筆劃空隙映出來，簡直跟本人親筆即席簽落沒有兩樣。",
+        "因個人簽名具備極高度敏感性，Tveezal BG 全程堅持採用安全加密 HTTPS 連線處理，同時保證一旦結果匯出完畢隨即自記憶體中徹底清除原圖與去背簽名圖，絕對不蒐集樣本亦不雲端長期存放。",
+        "免登入即可每天享有 5 次免費高清簽名或圖章去背額度，協助數位化文件簽批展現乾淨俐落的專業氣象。"
+      ],
+      "faqs": [
+        { "q": "在動手拍照前用什麼顏色種類的筆書寫會獲得最俐落提取結果？", "a": "強烈建議於平整無格白紙選用濃墨黑色或鮮豔寶藍色鋼筆、鋼珠筆簽署，對比反差最鮮明、デジタル轉出的筆劃也最乾淨。" },
+        { "q": "用手機隨拍白紙時常冒出偏黃紙色和手指遮光暗影，能否連帶一起清乾淨？", "a": "可以。Tveezal BG 能夠自動判別發黃照度陰影與曝光不齊的紙面色差，只保存純淨簽名筆墨。" },
+        { "q": "我私人的重要筆跡簽名檔案会被收存在 Tveezal BG 網站主機內嗎？", "a": "絕不會！所有上传之筆跡照跟去背簽章都在即時狀態運作，生成完畢當場執行永久徹底清除。" },
+        { "q": "匯出完成後的透明簽名檔案能直接套在哪些常見文書軟體使用？", "a": "這款無損透明 PNG 檔案通吃市面上標準 PDF 編修器、Google 文件、Microsoft Word、Excel、Canva 與線上電子開發票工具。" }
+      ],
+      "ctaLabel": "立即萃取透明電子簽名"
+    }
+  }
+}

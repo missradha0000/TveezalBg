@@ -1,0 +1,1088 @@
+{
+  "_meta": {
+    "locale": "vi",
+    "reviewed": false
+  },
+  "common": {
+    "brandName": "Tveezal BG",
+    "badgeBg": "BG",
+    "tagline": "Công Cụ Xóa Phông Nền ảnh 100% HD Gốc và trình chỉnh sửa studio tích hợp bot Telegram.",
+    "copyright": "© {year} Tveezal BG. Bảo lưu mọi quyền.",
+    "madeBy": "Sản phẩm của Tveezal • Xây dựng cho Nhà sáng tạo & Doanh nghiệp Toàn cầu",
+    "searchLanguagePlaceholder": "Tìm kiếm ngôn ngữ...",
+    "noLanguageMatch": "Không tìm thấy ngôn ngữ phù hợp",
+    "selectLanguageAria": "Chọn ngôn ngữ",
+    "languagesListAria": "Danh sách ngôn ngữ",
+    "closeMenuAria": "Đóng menu",
+    "closeSignInAria": "Đóng đăng nhập",
+    "menuTitle": "Bảng điều khiển",
+    "languageHeading": "Ngôn ngữ",
+    "rtlTag": "RTL",
+    "uploadImage": "Tải ảnh lên",
+    "uploadYourImage": "Tải ảnh của bạn lên",
+    "backToHome": "Quay lại Trang chủ",
+    "openTool": "Mở công cụ",
+    "compareAllFeatures": "So sánh tất cả tính năng",
+    "navPagesTitle": "Trang điều hướng",
+    "popularToolsTitle": "Công cụ phổ biến & Telegram",
+    "legalSupportTitle": "Pháp lý & Hỗ trợ",
+    "telegramBotLink": "Bot Telegram (@TveezalBgBot)",
+    "claimChannelReward": "Nhận thưởng Kênh (+2)",
+    "navTelegramBot": "Bot Telegram",
+    "breadcrumbAria": "Đường dẫn trang",
+    "cookieBannerText": "Chúng tôi sử dụng cookie tùy chọn thiết yếu để ghi nhớ ngôn ngữ bạn đã chọn và giúp không gian chỉnh sửa hoạt động mượt mà. Ảnh tải lên được xóa tự động sau khi xử lý.",
+    "cookieAccept": "Chấp nhận Tùy chọn",
+    "cookieLearnMore": "Chính sách Bảo mật",
+    "softAppDesc": "Công cụ xóa phông nền trực tuyến miễn phí xuất ảnh tách nền PNG trong suốt 100% HD Gốc, nền Trắng Tinh Khiết cho sản phẩm thương mại điện tử, ảnh hộ chiếu xanh và xử lý hàng loạt 10 ảnh."
+  },
+  "meta": {
+    "home": {
+      "title": "Tveezal BG – Xóa Phông Nền HD Gốc Miễn Phí Online",
+      "metaDescription": "Xóa phông nền ảnh miễn phí chuẩn 100% HD Gốc với Tveezal BG. Không cần đăng ký — xuất PNG trong suốt, ảnh trắng thương mại điện tử hoặc ảnh hộ chiếu cực nhanh.",
+      "breadcrumbLabel": "Trang chủ"
+    },
+    "features": {
+      "title": "Tính Năng Xóa Nền, Xử Lý Lô & Ảnh Thẻ – Tveezal BG",
+      "metaDescription": "Khám phá Tveezal BG: ảnh tách nền 100% HD Gốc, tải lên hàng loạt 10 ảnh, nền Trắng Tinh Khiết và Xanh Hộ Chiếu, làm mờ phông nền DSLR và đăng ký API sớm.",
+      "breadcrumbLabel": "Tính năng"
+    },
+    "pricing": {
+      "title": "Bảng Giá Gói Studio VIP Tiết Kiệm – Tveezal BG",
+      "metaDescription": "Mở khóa xử lý lô 100% HD Gốc, 1.000 đến 5.000 lượt tách nền mỗi tháng và đồng bộ Telegram chỉ từ ₹69/tháng mà không tự động gia hạn trừ tiền trên Tveezal BG.",
+      "breadcrumbLabel": "Bảng giá"
+    },
+    "blog": {
+      "title": "Nhật Ký Chỉnh Ảnh & Hướng Dẫn – Tveezal BG",
+      "metaDescription": "Đọc hướng dẫn từ Tveezal BG về cách tạo PNG trong suốt, chuẩn nền trắng cho sàn thương mại điện tử, căn khung ảnh hộ chiếu và mẹo chỉnh sửa hàng loạt siêu tốc.",
+      "breadcrumbLabel": "Bài viết"
+    },
+    "about": {
+      "title": "Giới Thiệu Studio Tveezal BG & Sứ Mệnh",
+      "metaDescription": "Tìm hiểu cách Tveezal BG giúp cửa hàng trực tuyến, studio và nhà sáng tạo xuất ảnh tách nền 100% HD Gốc ngay trên trình duyệt web và qua bot Telegram.",
+      "breadcrumbLabel": "Giới thiệu"
+    },
+    "contact": {
+      "title": "Liên Hệ Hỗ Trợ & Hợp Tác – Tveezal BG",
+      "metaDescription": "Nhắn tin cho đội ngũ hỗ trợ Tveezal BG về gói VIP, đồng bộ lượt sử dụng Telegram, góp ý sản phẩm hoặc tài trợ thương hiệu — cam kết phản hồi email trong 24 giờ.",
+      "breadcrumbLabel": "Liên hệ"
+    },
+    "privacy": {
+      "title": "Chính Sách Bảo Mật & Tự Động Xóa – Tveezal BG",
+      "metaDescription": "Xem cam kết không lưu trữ của Tveezal BG. Mọi ảnh tải lên đều xử lý qua kết nối mã hóa theo thời gian thực và được xóa tự động ngay lập tức sau khi tải về.",
+      "breadcrumbLabel": "Chính sách Bảo mật"
+    },
+    "terms": {
+      "title": "Điều Khoản Sử Dụng Studio – Tveezal BG",
+      "metaDescription": "Xem Điều khoản Tveezal BG về lượt HD miễn phí mỗi ngày, gói VIP mua một lần không tự gia hạn, toàn quyền sở hữu bản quyền ảnh của người dùng và sử dụng hợp lý.",
+      "breadcrumbLabel": "Điều khoản Dịch vụ"
+    },
+    "remove-white-background": {
+      "title": "Xóa Nền Trắng Trực Tuyến Chuẩn HD – Tveezal BG",
+      "metaDescription": "Tách sạch nền trắng quanh logo, chữ ký viết tay và ảnh sản phẩm trong vài giây. Tải miễn phí ảnh tách nền PNG trong suốt 100% HD Gốc sắc nét trên Tveezal BG.",
+      "breadcrumbLabel": "Xóa Nền Trắng"
+    },
+    "transparent-png-maker": {
+      "title": "Công Cụ Tạo PNG Trong Suốt Full HD – Tveezal BG",
+      "metaDescription": "Chuyển mọi ảnh JPG hoặc WEBP thành file PNG trong suốt sắc nét mà không cần đăng ký. Giữ nguyên chi tiết tóc mảnh và độ phân giải Full HD trên Tveezal BG.",
+      "breadcrumbLabel": "Tạo PNG Trong Suốt"
+    },
+    "passport-photo-maker": {
+      "title": "Tạo Nền Ảnh Hộ Chiếu Online Miễn Phí – Tveezal BG",
+      "metaDescription": "Tạo ảnh hộ chiếu Ấn Độ 35x45mm, Mỹ 2x2in, Anh và Schengen với nền Trắng Tinh Khiết hoặc Xanh Hộ Chiếu chuẩn 100% HD Gốc hoàn toàn miễn phí trên Tveezal BG.",
+      "breadcrumbLabel": "Tạo Ảnh Hộ Chiếu"
+    },
+    "passport-photo-blue": {
+      "title": "Đổi Nền Xanh Ảnh Hộ Chiếu Online – Tveezal BG",
+      "metaDescription": "Chuyển nền ảnh chân dung sang Xanh Hộ Chiếu (#0066CC) chuẩn studio hoặc trắng ngà chỉ trong vài giây. Tải miễn phí ảnh thẻ sắc nét sẵn sàng in ấn trên Tveezal BG.",
+      "breadcrumbLabel": "Ảnh Hộ Chiếu Nền Xanh"
+    },
+    "bulk-background-remover": {
+      "title": "Xóa Phông Nền Hàng Loạt (10 Ảnh) – Tveezal BG",
+      "metaDescription": "Xử lý cùng lúc tới 10 ảnh sản phẩm, xe cộ hoặc chân dung trong một lô giữ nguyên 100% HD Gốc. Tiết kiệm hàng giờ dựng danh mục với chế độ VIP trên Tveezal BG.",
+      "breadcrumbLabel": "Xóa Nền Hàng Loạt"
+    },
+    "blur-background": {
+      "title": "Làm Mờ Phông Nền Ảnh Như Máy DSLR – Tveezal BG",
+      "metaDescription": "Làm mềm hậu cảnh phòng bừa bộn và phố đông người trong khi vẫn giữ chủ thể sắc nét tuyệt đối. Thêm hiệu ứng xóa phông ống kính DSLR miễn phí với Tveezal BG.",
+      "breadcrumbLabel": "Làm Mờ Phông Nền"
+    },
+    "ecommerce-background-remover": {
+      "title": "Xóa Phông Ảnh Sản Phẩm Sàn TMĐT – Tveezal BG",
+      "metaDescription": "Chuẩn bị ảnh sản phẩm nền Trắng Tinh Khiết #FFFFFF đạt chuẩn Amazon, Flipkart, Shopify và Etsy trong vài giây. Xuất ảnh tách nền 100% HD Gốc miễn phí nhanh chóng.",
+      "breadcrumbLabel": "Tách Nền Sản Phẩm"
+    },
+    "logo-background-remover": {
+      "title": "Xóa Phông Nền Logo Online Miễn Phí – Tveezal BG",
+      "metaDescription": "Tách biểu tượng thương hiệu, huy hiệu và nhãn dán thành lớp PNG trong suốt không suy hao với nét chữ sắc sảo. Tải file logo HD miễn phí ngay tại Tveezal BG.",
+      "breadcrumbLabel": "Tách Nền Logo"
+    },
+    "car-background-remover": {
+      "title": "Xóa Phông Ảnh Xe Hơi & Mô Tô Showroom – Tveezal BG",
+      "metaDescription": "Tách ô tô, SUV và xe máy khỏi bãi đỗ đông đúc mà vẫn giữ nguyên độ bóng kim loại và chi tiết mâm xe. Xuất ảnh tách nền HD đẳng cấp showroom với Tveezal BG.",
+      "breadcrumbLabel": "Tách Nền Xe Hơi"
+    },
+    "signature-background-remover": {
+      "title": "Xóa Nền Chữ Ký Số Viết Tay HD – Tveezal BG",
+      "metaDescription": "Chuyển ảnh chụp chữ ký mực trên giấy thành file PNG trong suốt sắc nét cho hợp đồng PDF, hóa đơn và biểu mẫu hành chính chuẩn 100% HD Gốc miễn phí ngay.",
+      "breadcrumbLabel": "Tách Nền Chữ Ký"
+    }
+  },
+  "auth": {
+    "welcomeSignIn": "Chào mừng bạn, hãy đăng nhập để tiếp tục",
+    "signInSub": "Đồng bộ lượt sử dụng 100% HD Gốc giữa Web & Telegram.",
+    "continueGoogle": "Tiếp tục với Google",
+    "continueTelegram": "Tiếp tục với Telegram",
+    "planLabel": "Gói hiện tại:",
+    "hdCreditsLabel": "Lượt HD:",
+    "creditsLeft": "{count, plural, =0 {Còn 0 lượt HD} other {Còn # lượt HD}}",
+    "walletLabel": "Ví Giới Thiệu:",
+    "channelClaimed": "Đã nhận thưởng Kênh Telegram (+2)",
+    "joinChannelBtn": "Tham gia Kênh Telegram (+2 Lượt)",
+    "referralsMenuBtn": "Giới thiệu & Phần thưởng",
+    "upgradeVipBtn": "Nâng cấp lên VIP Pro",
+    "logout": "Đăng xuất"
+  },
+  "toasts": {
+    "loggedInGoogle": "Đã đăng nhập qua Google! Đã cộng +5 Lượt HD Miễn phí.",
+    "loggedInTelegram": "Đã đăng nhập qua Telegram! +5 Lượt HD Miễn phí đã đồng bộ với @TveezalBgBot.",
+    "loggedOut": "Đăng xuất thành công",
+    "bgRemovedSuccess": "Đã xóa phông nền sạch sẽ ở chất lượng 100% HD Gốc!",
+    "batchProcessed": "{count, plural, other {Đã xử lý hàng loạt # ảnh ở chất lượng 100% HD Gốc!}}",
+    "editsReset": "Đã khôi phục chỉnh sửa về mặc định",
+    "paymentSuccess": "Thanh toán thành công! Đã kích hoạt VIP Pro ngay lập tức.",
+    "channelAlreadyClaimed": "Bạn đã nhận phần thưởng tham gia kênh Telegram rồi!",
+    "channelClaimedToast": "Đã tham gia kênh Telegram! +2 Lượt HD đã được cộng vào tài khoản của bạn.",
+    "downloadedHd": "Tải xuống ảnh HD thành công!",
+    "subscribed": "Đăng ký thành công! Cảm ơn bạn đã đồng hành cùng Tveezal BG.",
+    "apiWaitlistToast": "Đã thêm bạn vào danh sách chờ trải nghiệm sớm API!",
+    "videoWaitlistToast": "Đã thêm bạn vào danh sách chờ Xóa Nền Video!",
+    "contactSentToast": "Đã gửi tin nhắn thành công! Chúng tôi sẽ phản hồi trong vòng 24 giờ.",
+    "inviteCopied": "Đã sao chép liên kết mời vào khay nhớ tạm!",
+    "supportSent": "Đã gửi yêu cầu hỗ trợ thành công! Chúng tôi sẽ trả lời trong vòng 24 giờ."
+  },
+  "home": {
+    "heroBadge": "100% HD Gốc • Không Logo Chìm • Web & Telegram",
+    "heroH1": "Xóa Phông Nền Ảnh Miễn Phí Chuẩn 100% HD Gốc",
+    "heroSubtitle": "Biến mọi bức ảnh chân dung, sản phẩm, xe cộ hay logo thành file PNG trong suốt sắc nét hoặc nền trắng và xanh chuẩn studio ngay trên trình duyệt — không cần tài khoản.",
+    "dropHint": "Kéo ảnh vào đây hoặc dán nhanh bằng",
+    "uploadBtn": "Tải ảnh lên",
+    "telegramReward": "Tham gia Kênh Telegram @EMOTCH (+2 Lượt)",
+    "originalLabel": "Ảnh gốc",
+    "removedLabel": "Đã Xóa Nền",
+    "heroImageAlt": "So sánh chân dung trước và sau khi xóa phông nền trên Tveezal BG",
+    "sampleHeading": "Hoặc thử ngay bằng một bức ảnh mẫu:",
+    "samples": {
+      "portraitTitle": "Chân dung Nữ",
+      "portraitDesc": "Chi tiết tóc & tông da sắc nét",
+      "productTitle": "Hộp Sản phẩm TMĐT",
+      "productDesc": "Viền sạch cho sàn bán lẻ",
+      "carTitle": "Ô tô Hiện đại",
+      "carDesc": "Giữ nguyên ánh kim & phản chiếu",
+      "dogTitle": "Chú Cún Đáng Yêu",
+      "dogDesc": "Tách lông tơ & râu cực mịn"
+    },
+    "trustItems": [
+      { "label": "Không cần đăng ký", "highlight": false },
+      { "label": "Tải HD miễn phí", "highlight": false },
+      { "label": "Tự động xóa ảnh", "highlight": false },
+      { "label": "125.400+ ảnh tách nền đã xử lý (thống kê mẫu)", "highlight": true }
+    ],
+    "categoryHeading": "Một Studio Tách Nền. Phục Vụ Mọi Chủ Thể.",
+    "categorySub": "Tự động tách người, sản phẩm sàn thương mại, xe cộ, đồ vật và biểu tượng thương hiệu với nguyên vẹn độ nét ban đầu.",
+    "categoryTabs": {
+      "people": "Con người",
+      "products": "Sản phẩm",
+      "cars": "Xe cộ",
+      "objects": "Đồ vật",
+      "logos": "Biểu trưng"
+    },
+    "categoryAlts": {
+      "peopleBefore": "Nhóm bạn đang mỉm cười trong quán cà phê trước khi xóa nền",
+      "peopleAfter": "Nhóm bạn được tách sạch sẽ sang nền ca-rô trong suốt",
+      "productsBefore": "Chai nước hoa NOIR đen nhám trên bệ chụp trước khi tách nền",
+      "productsAfter": "Chai nước hoa NOIR đen nhám được tách lên nền ca-rô trong suốt",
+      "carsBefore": "Xe SUV địa hình màu đỏ giữa thung lũng núi trước khi xóa nền",
+      "carsAfter": "Xe SUV địa hình màu đỏ được tách sạch sang nền ca-rô trong suốt",
+      "objectsBefore": "Ba bình hoa đặt trên bàn gỗ trước khi xóa phông nền",
+      "objectsAfter": "Ba bình hoa được tách riêng gọn gàng trên nền ca-rô trong suốt",
+      "logosBefore": "Biểu tượng vương miện vàng trên rèm phòng trưng bày trước khi tách nền",
+      "logosAfter": "Logo thương hiệu vương miện vàng được tách sang nền ca-rô trong suốt"
+    },
+    "scanInProgress": "Quét Laser 1.0s...",
+    "replayScan": "Phát lại ↻",
+    "row1Title": "Tách viền gọn gàng chỉ trong một cú nhấp",
+    "row1Body": "Loại bỏ bối cảnh phòng lộn xộn hoặc ngoại cảnh phức tạp khỏi chủ thể trong vài giây mà không cần tô thủ công. Tveezal BG bám sát từng sợi tóc bay, lông thú cưng, gọng kính và mép kim loại mà không để lại quầng ám màu.",
+    "row1Alt": "Xem trước ảnh tách nền tóc và chân dung độ chính xác cao",
+    "row1PillLeft": "Công Cụ Xóa Phông Nền",
+    "row1PillRight": "100% HD",
+    "row2Title": "Lưu file PNG trong suốt sẵn sàng ghép lớp",
+    "row2BodyBeforeLink": "Xuất ảnh tách nền của bạn dưới dạng ",
+    "row2LinkText": "PNG trong suốt",
+    "row2BodyAfterLink": " không suy hao, sẵn sàng đặt lên mọi poster, ảnh bìa hoặc banner cửa hàng trực tuyến. Tách nền một lần và tái sử dụng cho mọi chiến dịch mà không bao giờ bị nhòe viền.",
+    "row2Alt": "Tải xuống ảnh tách nền sản phẩm PNG trong suốt tái sử dụng dễ dàng",
+    "row2DownloadBtn": "Tải HD",
+    "row3Title": "Đổi phông nền ngay trong Studio Editor",
+    "row3Body": "Không dừng lại ở nền trong suốt — trong tích tắc, hãy phủ nền Trắng Tinh Khiết (#FFFFFF) cho gian hàng Amazon và Flipkart, Xanh Hộ Chiếu (#0066CC) cho ảnh thẻ, mã màu tùy ý, làm mờ phông nền DSLR hoặc bóng đổ chân thực.",
+    "row3Alt": "Đổi nền ảnh sang Trắng Tinh Khiết bán hàng hoặc Xanh Hộ Chiếu",
+    "row3ChipsPreview": "Trắng Tinh Khiết #FFFFFF • Xanh Hộ Chiếu • Làm Mờ...",
+    "row3Apply": "Áp dụng",
+    "row4Title": "Làm việc liền mạch trên trình duyệt và Telegram",
+    "row4BodyBeforeLink": "Chỉnh sửa trực tiếp trong Chrome hoặc Safari trên máy tính hay điện thoại, hoặc gửi ảnh thẳng tới ",
+    "row4BodyAfterLink": " trên Telegram. Liên kết Google và Telegram một lần để số lượt thưởng và hạn mức VIP luôn đồng nhất ở mọi nơi.",
+    "row4MobileLabel": "Di động",
+    "row4MobileAlt": "Xem trước công cụ xóa nền trên trình duyệt di động",
+    "row4SyncPill": "Đồng bộ Web + Telegram",
+    "row4DesktopAlt": "Xem trước ảnh tách nền trong suốt trên máy tính",
+    "stepsHeading": "Ba bước nhanh chóng để có bức ảnh tách nền sạch sẽ",
+    "steps": [
+      {
+        "title": "Chọn hoặc dán ảnh",
+        "desc": "Chọn file JPG, PNG hoặc WEBP tối đa 15 MB từ thiết bị, kéo thả vào khung phía trên hoặc nhấn Ctrl+V — hoàn toàn không cần đăng ký."
+      },
+      {
+        "title": "Tự động cô lập chủ thể",
+        "desc": "Tveezal BG phát hiện chủ thể tiền cảnh chỉ trong vài giây. Nhấn giữ nút So sánh bất cứ lúc nào để kiểm tra độ sắc nét quanh viền so với ảnh gốc."
+      },
+      {
+        "title": "Tùy biến nền hoặc lưu HD",
+        "desc": "Bấm Tải HD để lưu PNG trong suốt sắc nét, hoặc chọn nền Trắng Tinh Khiết, Xanh Hộ Chiếu, làm mờ phông nền và bóng đổ trong trình chỉnh sửa."
+      }
+    ],
+    "whyHeading": "Vì sao nhà sáng tạo chọn Tveezal BG",
+    "whySub": "Ảnh tách nền nguyên độ phân giải mà không gài bẫy thu phí",
+    "whyBody": "Nhiều công cụ trực tuyến tự động thu nhỏ ảnh miễn phí thành bản xem trước mờ nhòe hoặc ép gia hạn gói tháng đắt đỏ chỉ để tải đủ điểm ảnh gốc. Tveezal BG xuất thẳng file 100% HD Gốc trong trình duyệt, kết hợp mượt mà cùng @TveezalBgBot trên Telegram và cung cấp gói VIP trả một lần từ ₹69/tháng không bao giờ tự trừ tiền.",
+    "useCasesHeading": "Thiết kế cho nhu cầu hằng ngày & thương mại",
+    "useCasesSub": "Mở quy trình chuyên biệt phù hợp chính xác với tác vụ ảnh của bạn.",
+    "useCases": [
+      {
+        "slug": "ecommerce-background-remover",
+        "tag": "Gian hàng số",
+        "title": "Ảnh Tách Nền Sản Phẩm TMĐT",
+        "desc": "Tạo ảnh nền Trắng Tinh Khiết (#FFFFFF) sắc nét đáp ứng tiêu chuẩn khắt khe của Amazon, Flipkart, Shopify và Meesho."
+      },
+      {
+        "slug": "passport-photo-blue",
+        "tag": "Giấy tờ chính thức",
+        "title": "Phông Nền Hộ Chiếu & Visa",
+        "desc": "Đổi nền ảnh chân dung sang Xanh Hộ Chiếu đồng đều hoặc trắng ngà chuẩn mực cho thẻ căn cước và hồ sơ."
+      },
+      {
+        "slug": "logo-background-remover",
+        "tag": "Thương hiệu",
+        "title": "Công Cụ Làm Trong Suốt Logo",
+        "desc": "Tách gọn biểu trưng, nhãn dán và đồ họa khỏi nền trắng hoặc tối sang lớp PNG trong suốt hoàn hảo."
+      },
+      {
+        "slug": "car-background-remover",
+        "tag": "Showroom ô tô",
+        "title": "Tách Nền Ô Tô & Xe Máy",
+        "desc": "Tách xe SUV, mô tô và xe trưng bày khỏi bãi đậu đông đúc trong khi vẫn giữ ánh sơn kim loại sắc nét."
+      },
+      {
+        "slug": "signature-background-remover",
+        "tag": "Hợp đồng & PDF",
+        "title": "Chữ Ký Mực Viết Tay Số Hóa",
+        "desc": "Tách nét mực chữ ký từ giấy trắng để hợp đồng, file PDF và hóa đơn điện tử trông tự nhiên, gọn gàng."
+      }
+    ],
+    "altHeading": "Đang tìm công cụ thay thế cho dịch vụ tách nền trả phí?",
+    "altSub": "Hãy chuyển sang Tveezal BG khi bạn cần độ nét nguyên bản mà không bị khóa kích thước hay tự động trừ tiền định kỳ.",
+    "altCta": "Thử HD Miễn Phí Ngay",
+    "altPoints": [
+      {
+        "title": "Không giảm kích thước bản miễn phí",
+        "desc": "Nhận 5 ảnh tách nền mỗi ngày ở trọn vẹn 100% HD Gốc thay vì ảnh xem trước tí hon."
+      },
+      {
+        "title": "Tích hợp sẵn Công cụ Nền & Ống kính",
+        "desc": "Áp dụng Trắng Tinh Khiết, Xanh Hộ Chiếu, bóng đổ chân thực và làm mờ phông nền DSLR cùng một chỗ."
+      },
+      {
+        "title": "Đồng bộ Web + Bot Telegram",
+        "desc": "Chỉnh trên mọi trình duyệt máy tính hoặc gửi ảnh thẳng cho @TveezalBgBot bằng cùng một số dư."
+      },
+      {
+        "title": "VIP Trả Một Lần Chỉ Từ ₹69",
+        "desc": "Mở khóa chế độ xử lý lô 10 ảnh mà không bao giờ bị ép tự động gia hạn trừ tiền."
+      }
+    ],
+    "bulkHeading": "Xử lý tới 10 ảnh trong một lô duy nhất",
+    "bulkBody": "Bỏ qua thao tác tải từng ảnh danh mục một cách thủ công. Xử lý tối đa 10 ảnh sản phẩm, chân dung hoặc kho hàng cùng lúc trong một lô VIP mà vẫn bảo toàn 100% độ phân giải gốc.",
+    "bulkBtn": "Tải ảnh hàng loạt (VIP)",
+    "bulkGridAlt": "Lưới minh họa xử lý xóa phông nền hàng loạt 10 ảnh sản phẩm",
+    "testimonialsHeading": "Được tin dùng bởi người bán hàng, studio và nhà sáng tạo",
+    "testimonialsSub": "Các câu chuyện cộng đồng mẫu minh họa cách nhiều đội ngũ sử dụng Tveezal BG trong công việc hằng ngày.",
+    "testimonials": [
+      {
+        "name": "Nhà sáng tạo mẫu — Aarav Mehta",
+        "role": "Đánh giá minh họa • Người bán hàng Online",
+        "quote": "Biến ảnh chụp tại kho thành ảnh sản phẩm Trắng Tinh Khiết cho Shopify chỉ mất chưa tới mười giây mỗi lô mà chữ trên nhãn vẫn sắc nét."
+      },
+      {
+        "name": "Studio mẫu — Priya Nair",
+        "role": "Đánh giá minh họa • Lab Ảnh Thẻ & Visa",
+        "quote": "Chuyển ảnh thẻ khách đến chụp sang nền Xanh Hộ Chiếu đồng nhất ngay trong trình duyệt giữ nguyên tóc xoăn và gọng kính để in siêu nét."
+      },
+      {
+        "name": "Nhà thiết kế mẫu — Kabir Sharma",
+        "role": "Đánh giá minh họa • Nhà sáng tạo Video",
+        "quote": "File PNG trong suốt thả vào poster và thumbnail cực mượt — cộng thêm tính năng đồng bộ lượt qua Telegram @TveezalBgBot tiết kiệm rất nhiều thời gian."
+      }
+    ],
+    "faqHeading": "Câu hỏi thường gặp",
+    "faqSub": "Giải đáp nhanh về độ phân giải ảnh, hạn mức miễn phí hằng ngày, bộ công cụ studio và bảo mật dữ liệu.",
+    "faqs": [
+      {
+        "q": "1. Tveezal BG là gì và hoạt động như thế nào?",
+        "a": "Tveezal BG là studio tức thời trên trình duyệt, tự động nhận diện chủ thể tiền cảnh trong ảnh và xóa sạch phông nền ở chuẩn 100% HD Gốc chỉ trong vài giây mà không cần tô tay."
+      },
+      {
+        "q": "2. Tveezal BG có miễn phí sử dụng mà không cần đăng ký không?",
+        "a": "Có. Bạn có thể bắt đầu chỉnh ảnh ngay mà không cần tài khoản. Khách truy cập được tặng 5 ảnh tách nền 100% HD Gốc miễn phí mỗi ngày trực tiếp trên trang web."
+      },
+      {
+        "q": "3. Làm thế nào để xóa nền ảnh trên Tveezal BG?",
+        "a": "Nhấn Tải ảnh lên, kéo tệp vào khung thả hoặc dán bằng Ctrl+V. Trong 3 đến 6 giây, ảnh tách nền của bạn đã sẵn sàng tùy biến hoặc lưu qua nút Tải HD."
+      },
+      {
+        "q": "4. Vì sao kết quả miễn phí của Tveezal BG sắc nét hơn các trang thay thế bị giới hạn?",
+        "a": "Thay vì bóp nhỏ bản tải miễn phí thành ảnh xem trước độ phân giải thấp, Tveezal BG xuất nguyên độ phân giải gốc và đồng bộ mượt mà với bot Telegram của chúng tôi."
+      },
+      {
+        "q": "5. Tôi có thể sử dụng Tveezal BG trên Telegram không?",
+        "a": "Có. Gửi ảnh trực tiếp đến @TveezalBgBot trong Telegram và liên kết hồ sơ để chia sẻ hạn mức VIP cũng như lượt sử dụng giữa trình duyệt web và tin nhắn di động."
+      },
+      {
+        "q": "6. Làm sao để kiếm thêm lượt HD miễn phí mà không phải trả tiền?",
+        "a": "Đăng nhập bằng Google hoặc Telegram, chia sẻ liên kết giới thiệu cá nhân và nhận +2 lượt thưởng HD vĩnh viễn mỗi khi có bạn bè tham gia."
+      },
+      {
+        "q": "7. Những loại ảnh nào hoạt động tốt nhất trên Tveezal BG?",
+        "a": "Ảnh chân dung, tóc xoăn, sản phẩm thương mại điện tử, xe cộ, thú cưng, logo thương hiệu, chữ ký và đồ họa mạng xã hội đều được tách chính xác."
+      },
+      {
+        "q": "8. Tôi có thể tạo ảnh sản phẩm nền trắng hoặc ảnh hộ chiếu nền xanh không?",
+        "a": "Có. Mở thẻ Nền bên trong Studio Editor để áp dụng Trắng Tinh Khiết (#FFFFFF), Xanh Hộ Chiếu, màu tùy chỉnh, hiệu ứng làm mờ hay bóng đổ chỉ với một cú nhấp."
+      },
+      {
+        "q": "9. Ảnh cá nhân của tôi có được bảo mật và an toàn không?",
+        "a": "Có. Hình ảnh được truyền qua kết nối mã hóa an toàn và bị xóa tự động ngay lập tức sau khi quá trình xử lý hoàn tất."
+      },
+      {
+        "q": "10. Tôi có cần tải phần mềm hay ứng dụng di động nào không?",
+        "a": "Không cần cài đặt gì cả. Tveezal BG chạy trực tiếp trong Chrome, Safari, Edge và trình duyệt di động."
+      },
+      {
+        "q": "11. Nếu tôi cần xóa nền cho nhiều ảnh cùng một lúc thì sao?",
+        "a": "Các gói VIP từ ₹69/tháng sẽ mở khóa Chế độ Lô 10 Ảnh, cho phép bạn xử lý tối đa 10 bức ảnh cùng nhau trong một lần chạy."
+      },
+      {
+        "q": "12. Tôi có thể liên hệ hỗ trợ như thế nào nếu có thắc mắc hoặc góp ý?",
+        "a": "Sử dụng trang Liên hệ trong menu hoặc chân trang để nhắn trực tiếp cho đội ngũ của chúng tôi, hoặc liên hệ nhanh qua @TveezalBgBot."
+      }
+    ],
+    "exploreHeading": "Khám phá thêm tính năng Studio Editor",
+    "exploreLinks": [
+      { "label": "Xóa Nền Trắng", "href": "/vi/xoa-nen-trang" },
+      { "label": "Tạo PNG Trong Suốt", "href": "/vi/tao-png-trong-suot" },
+      { "label": "Ảnh Hộ Chiếu Nền Xanh", "href": "/vi/anh-ho-chieu-nen-xanh" },
+      { "label": "Làm Mờ Phông Nền Ảnh", "href": "/vi/lam-mo-phong-nen" },
+      { "label": "Xóa Nền Lô 10 Ảnh", "href": "/vi/xoa-nen-hang-loat" },
+      { "label": "Nhật Ký Studio", "href": "/vi/blog" }
+    ]
+  },
+  "editor": {
+    "processingAlt": "Đang xử lý",
+    "processingHeading": "Đang xóa phông nền...",
+    "processingSub": "Đang xử lý với độ chính xác Studio 100% HD Gốc",
+    "uploadNewBtn": "+ Tải ảnh mới",
+    "showingOriginal": "Đang hiện Ảnh gốc",
+    "holdToCompare": "Giữ để So sánh",
+    "resetBtn": "Đặt lại",
+    "remainingCredits": "Lượt HD còn lại:",
+    "downloadHdBtn": "Tải HD",
+    "cutoutPreviewAlt": "Xem trước ảnh tách nền",
+    "badgeOriginal": "Ảnh Gốc",
+    "badgeCutout": "Ảnh Tách Nền 100% HD Gốc",
+    "tabBackground": "Phông nền",
+    "tabBlurShadow": "Làm mờ & Bóng",
+    "chooseBgHeading": "Chọn Phông nền",
+    "swatchTransparent": "Trong suốt",
+    "swatchPureWhite": "Trắng Tinh Khiết",
+    "swatchPassportBlue": "Xanh Hộ Chiếu",
+    "swatchGoldenYellow": "Vàng Ánh Kim",
+    "swatchVibrantRed": "Đỏ Rực Rỡ",
+    "swatchEmeraldGreen": "Xanh Ngọc Lục Bảo",
+    "swatchCharcoalBlack": "Đen Than Chì",
+    "swatchCustom": "Tùy chọn",
+    "dslrBlurLabel": "Làm Mờ Phông Nền DSLR",
+    "pxUnit": "{value}px",
+    "dropShadowLabel": "Bóng Đổ Chân Thực",
+    "downloadFullHdBtn": "Tải Xuống 100% HD Gốc",
+    "adBadge": "Quảng cáo",
+    "adText": "Nâng cấp VIP Pro để Tải HD Không Giới Hạn, Không Quảng Cáo và Xử Lý Hàng Loạt!",
+    "goVipBtn": "Lên VIP Ngay",
+    "compactFaqHeading": "Câu hỏi thường gặp",
+    "compactFaq1Q": "1. Tveezal BG là gì và hoạt động như thế nào?",
+    "compactFaq1A": "Tveezal BG là công cụ studio chạy ngay trên trình duyệt, tự động phát hiện chủ thể chính trong ảnh và xóa phông nền ở chuẩn 100% HD Gốc chỉ trong vài giây.",
+    "compactFaq2Q": "2. Tôi có thể tạo ảnh sản phẩm nền trắng hoặc ảnh hộ chiếu nền xanh không?",
+    "compactFaq2A": "Có! Chỉ cần bấm vào thẻ Phông nền ngay trong Studio Editor phía trên để áp dụng Trắng Tinh Khiết (#FFFFFF), Xanh Hộ Chiếu hoặc bất kỳ màu tùy chỉnh nào."
+  },
+  "subscribe": {
+    "heading": "Nhận Lượt Miễn Phí & Tin Tức Studio",
+    "sub": "Đăng ký nhận cập nhật tính năng mới, mẹo chỉnh phông nền và mã giảm giá VIP độc quyền.",
+    "emailPlaceholder": "Nhập địa chỉ email của bạn",
+    "submitting": "Đang đăng ký...",
+    "submit": "Đăng ký",
+    "success": "Đăng ký thành công! Cảm ơn bạn đã tham gia Tveezal BG."
+  },
+  "modals": {
+    "vipTitle": "Tính năng Độc quyền VIP",
+    "vipDesc": "Xử lý Hàng loạt 10 Ảnh, Tải HD Không Giới Hạn và Studio Không Quảng Cáo được dành riêng cho thành viên VIP Pro.",
+    "vipBtn": "Xem Trang Bảng Giá VIP",
+    "refTitle": "Giới thiệu & Phần thưởng",
+    "refSub": "Tham gia kênh Telegram @EMOTCH của chúng tôi để nhận +2 lượt!",
+    "refChannelStatus": "Trạng thái Kênh Telegram:",
+    "refJoined": "Đã tham gia (Đã cộng +2 Lượt)",
+    "refNotJoined": "Chưa tham gia",
+    "refClaimBtn": "Tham gia Kênh Telegram (@EMOTCH) & Nhận +2 Lượt",
+    "refInviteLabel": "Liên kết Mời Độc quyền của Bạn:",
+    "copyBtn": "Sao chép",
+    "payTitle": "Hoàn tất Thanh toán VIP",
+    "payPlanPrefix": "Gói đã chọn:",
+    "paySimHeading": "Mô phỏng Cổng Thanh toán:",
+    "paySimInr": "Thanh toán an toàn qua UPI / Thẻ Ấn Độ (Razorpay)",
+    "paySimUsd": "Thanh toán an toàn qua Thẻ Quốc tế / PayPal",
+    "paySimBtn": "Mô phỏng Thanh toán Thành công",
+    "supportTitle": "Liên hệ Hỗ trợ",
+    "supportSub": "Chúng tôi luôn sẵn sàng hỗ trợ 24/7. Nhắn qua Telegram hoặc gửi thư cho chúng tôi.",
+    "supportChannelTitle": "Kênh Telegram",
+    "supportEmailTitle": "Email Hỗ trợ",
+    "supportNamePh": "Tên của bạn",
+    "supportEmailPh": "Email của bạn",
+    "supportSubjectPh": "Tiêu đề (VD: Hỏi về lượt sử dụng / Báo lỗi)",
+    "supportMsgPh": "Chúng tôi có thể hỗ trợ gì cho bạn?",
+    "supportSendBtn": "Gửi Tin nhắn Hỗ trợ"
+  },
+  "features": {
+    "badge": "Năng lực Studio Nâng cao",
+    "h1": "Tính Năng Công Cụ Xóa Phông Nền: Tách Ảnh HD, Xử Lý Lô & Ảnh Hộ Chiếu",
+    "oldSubtitle": "Thiết kế cho Độ Hoàn Hảo Cấp Studio",
+    "description": "Khám phá cách Tveezal BG mang lại khả năng xóa phông nền chuẩn từng điểm ảnh ở chất lượng 100% HD Gốc nhờ lõi xử lý studio chuyên biệt.",
+    "toolsDirectoryHeading": "Công Cụ Xóa Phông Nền & Thiết Lập Sẵn Chuyên Biệt",
+    "toolsDirectorySub": "Mở từng quy trình làm việc riêng với đầu ra studio cấu hình sẵn và hướng dẫn HD chi tiết.",
+    "openPageLabel": "Mở trang công cụ",
+    "block1Alt": "Minh họa tách nền tóc và lông thú mịn màng",
+    "block1Badge": "Ảnh Tách Nền 100% HD Gốc",
+    "block1Title": "Chính xác Từng Milimet với Tóc, Lông Thú & Viền Phức Tạp",
+    "block1P1": "Bộ máy tách nền độ phân giải cao của chúng tôi phát hiện từng sợi tóc tơ, gọng kính, vải bán trong suốt và mép trang phục tinh tế với độ chuẩn xác cực cao.",
+    "block1P2": "Tạm biệt đường cắt răng cưa, viền ám màu và công đoạn dặm lại thủ công. Từng điểm ảnh được phân tích và tách biệt tức thì đạt chuẩn studio thực thụ.",
+    "block1Bullets": [
+      "Tách biên tóc & lông thú mịn ở cấp độ dưới điểm ảnh",
+      "Xử lý tự nhiên chất liệu kính, voan và vải xuyên sáng",
+      "Không cần làm mờ viền, tô cọ hay vẽ vùng chọn thủ công",
+      "Tự động triệt tiêu viền sáng và quầng màu thừa"
+    ],
+    "block1CtaPrimary": "Mở Công Cụ Tạo PNG Trong Suốt",
+    "block1CtaSecondary": "Xóa Nền Trắng",
+    "block2Alt": "Minh họa ảnh sản phẩm thương mại điện tử",
+    "block2Badge": "Chuẩn TMĐT & Ảnh Hộ Chiếu",
+    "block2Title": "Phông Nền Studio Tức Thì cho Sàn Bán Hàng & Ảnh Thẻ",
+    "block2P1": "Người bán trên Amazon, Flipkart, Shopify và Etsy cần những bức ảnh tách nền sản phẩm trong trẻo để tạo niềm tin cho khách hàng, đạt quy định sàn và tăng tỷ lệ chốt đơn.",
+    "block2P2": "Chuyển nhanh nền trong suốt sang Trắng Tinh Khiết, Xanh Hộ Chiếu, màu nhận diện thương hiệu tùy chỉnh, hoặc thêm làm mờ phông nền DSLR và bóng đổ trong một cú bấm.",
+    "block2Bullets": [
+      "Tạo ảnh danh mục thương mại điện tử nền Trắng Tinh Khiết tức thì",
+      "Nền ảnh hộ chiếu, visa & thẻ căn cước chuẩn mực (Trắng Tinh Khiết & Xanh Hộ Chiếu)",
+      "Mô phỏng làm mờ phông nền ống kính DSLR chuyên nghiệp",
+      "Bóng đổ chân thực tạo chiều sâu 3D cho sản phẩm"
+    ],
+    "block2CtaPrimary": "Mở Công Cụ Ảnh Hộ Chiếu",
+    "block2CtaSecondary": "Làm Mờ Phông Nền Ảnh",
+    "block3Alt": "Minh họa tách nền ảnh chụp nhóm nhiều người",
+    "block3Badge": "Ảnh Tách Nền 100% HD Gốc",
+    "block3Title": "Chất Lượng 100% HD Gốc Thực Thụ & Chế Độ Lô VIP 10 Ảnh",
+    "block3P1": "Khác với các công cụ miễn phí thông thường tự thu nhỏ, làm mờ hay nén nặng tệp xuất ra, Tveezal BG giữ trọn 100% độ phân giải ảnh gốc ban đầu (hỗ trợ cả Full-HD lẫn 4K).",
+    "block3P2": "Thành viên VIP có thể tải lên cùng lúc tới 10 ảnh để xử lý lô tốc độ cao và đồng bộ lượt sử dụng mượt mà giữa trang web với @TveezalBgBot trên Telegram.",
+    "block3Bullets": [
+      "Bảo toàn trọn vẹn độ phân giải gốc Full-HD & 4K (Không giảm pixel)",
+      "Tải lên và xử lý đồng thời tới 10 ảnh cùng một lô",
+      "Đồng bộ bot Telegram đa nền tảng & thưởng lượt hằng ngày",
+      "Trình chỉnh sửa không quảng cáo kèm hàng đợi xử lý ưu tiên"
+    ],
+    "block3Cta": "Mở Công Cụ Xóa Nền Hàng Loạt",
+    "comparisonHeading": "Gói Miễn Phí vs. Thẻ VIP — So Sánh Tính Năng",
+    "comparisonSub": "So sánh quyền truy cập trình duyệt hằng ngày với thẻ VIP trả một lần dung lượng cao (không tự động trừ tiền).",
+    "comparisonCol1": "Tính năng Studio",
+    "comparisonCol2": "Studio Trình Duyệt Miễn Phí",
+    "comparisonCol3": "Gói VIP (từ ₹69/tháng)",
+    "comparisonRows": [
+      { "cap": "Hạn mức Ngày / Tháng", "free": "5 ảnh tách nền HD miễn phí mỗi ngày + thưởng giới thiệu", "vip": "300 đến 5.000+ lượt/tháng (mua một lần)" },
+      { "cap": "Độ phân giải Đầu ra", "free": "100% HD Gốc (không khóa bản thu nhỏ)", "vip": "Ưu tiên 100% Full-HD & 4K Gốc" },
+      { "cap": "Tải lên Hàng loạt Đồng thời", "free": "Từng ảnh một", "vip": "Tối đa 10 ảnh mỗi lô" },
+      { "cap": "Logo chìm khi Tải về", "free": "Hoàn toàn không logo chìm", "vip": "Không logo chìm + Giao diện Sạch Không Quảng Cáo" },
+      { "cap": "Phông nền, Làm mờ & Bóng đổ", "free": "Có sẵn (Trắng Tinh Khiết, Xanh Hộ Chiếu, Làm mờ, Bóng đổ)", "vip": "Có sẵn + Đồng bộ Telegram @TveezalBgBot" },
+      { "cap": "Hình thức Thanh toán", "free": "Miễn phí mãi mãi (không cần thẻ)", "vip": "Không tự động trừ tiền — chỉ gia hạn khi bạn chọn" }
+    ],
+    "formatsHeading": "Định Dạng Hỗ Trợ, Kích Thước & Giới Hạn Tốc Độ",
+    "formatsSub": "Tổng quan chuẩn tệp đầu vào, định dạng xuất, dung lượng tối đa và sức chứa mỗi lô.",
+    "formatsCol1": "Thông số",
+    "formatsCol2": "Chuẩn Hỗ Trợ",
+    "formatsCol3": "Ghi chú",
+    "formatsRows": [
+      { "spec": "Định dạng Ảnh Đầu vào", "std": "JPG, JPEG, PNG, WEBP", "note": "Tải từ thư viện ảnh, kéo thả hoặc dán bằng Ctrl+V / Cmd+V" },
+      { "spec": "Dung lượng Tệp Tối đa", "std": "Lên tới 15 MB mỗi ảnh", "note": "Xử lý tốt ảnh chân dung DSLR không nén & khung hình sản phẩm độ nét cao" },
+      { "spec": "Định dạng Xuất File", "std": "PNG Trong suốt 32-bit & JPG Nền Đặc", "note": "Mặc định xuất PNG alpha không suy hao; hỗ trợ nền Trắng Tinh Khiết, Xanh Hộ Chiếu & màu tùy chọn trong Studio" },
+      { "spec": "Tỷ lệ Giữ Độ Phân Giải", "std": "100% Kích thước Điểm ảnh Gốc (Full-HD & 4K)", "note": "Không nén ép chất lượng trên cả bản miễn phí và VIP" },
+      { "spec": "Thời gian Xử lý Trung bình", "std": "3 đến 6 giây mỗi ảnh", "note": "Kích hoạt hàng đợi xử lý ưu tiên trên VIP Plus & VIP Pro" }
+    ],
+    "passportHeading": "Mẫu Kích Thước Ảnh Hộ Chiếu & Visa Chính Thức",
+    "passportSub": "Chuyển đổi phông nền chỉ với một chạm đáp ứng quy chuẩn khung hình ảnh thẻ quốc tế.",
+    "passportUseCta": "Dùng Công Cụ Ảnh Hộ Chiếu",
+    "passportPresets": [
+      { "country": "Hộ chiếu & Visa Ấn Độ", "dims": "35 × 45 mm", "bg": "Trắng Tinh Khiết (#FFFFFF) / Xanh nhạt", "note": "Đạt chuẩn nộp hộ chiếu Ấn Độ, thẻ PAN & hồ sơ thi UPSC/SSC." },
+      { "country": "Hộ chiếu & Thẻ xanh Mỹ", "dims": "2 × 2 in (51 × 51 mm)", "bg": "Trắng ngà chuẩn / Trắng", "note": "Khung vuông 1:1 cân đối tách rõ phần đầu và hai vai." },
+      { "country": "Hộ chiếu Anh & BRP", "dims": "35 × 45 mm", "bg": "Xám nhạt Trung tính / Kem", "note": "Gọng kính và cổ áo sắc nét với nền phẳng không bóng đổ." },
+      { "country": "Visa Schengen & Thẻ EU", "dims": "35 × 45 mm", "bg": "Xanh trời nhạt / Xám lạnh / Trắng Tinh Khiết", "note": "Đường biên sạch đạt tiêu chuẩn kiểm duyệt sinh trắc học đại sứ quán." }
+    ],
+    "marketplaceHeading": "Thiết Lập Danh Mục Sàn Thương Mại Điện Tử",
+    "marketplaceSub": "Phông nền studio sẵn sàng tải lên khớp chuẩn các nền tảng bán lẻ hàng đầu.",
+    "marketplacePresets": [
+      { "platform": "Amazon Seller Central", "spec": "Trắng Tinh Khiết #FFFFFF • Viền Sản Phẩm Sắc Nét", "desc": "Tự động đáp ứng quy định ảnh chính của Amazon không lem góc xám với nhãn bao bì rõ nét.", "slug": "remove-white-background", "cta": "Chuẩn bị Ảnh Amazon" },
+      { "platform": "Cửa hàng Shopify", "spec": "PNG Trong Suốt hoặc Mã Màu Pastel Đồng Bộ", "desc": "Xuất PNG trong suốt đồng nhất hoặc áp dụng cùng mã màu nền cho toàn bộ bộ sưu tập sản phẩm.", "slug": "transparent-png-maker", "cta": "Mở Tạo PNG Shopify" },
+      { "platform": "Etsy Thủ Công & Cổ Điển", "spec": "Bóng Đổ Tự Nhiên + Làm Mờ Phông Nền Dịu Nhẹ", "desc": "Giữ trọn chất liệu thủ công chân thực trong khi làm mờ gọn bàn làm việc bừa bộn phía sau.", "slug": "blur-background", "cta": "Chỉnh Ảnh Etsy" }
+    ],
+    "galleryHeading": "Thư Viện Trước / Sau 100% HD Gốc",
+    "gallerySub": "Kiểm chứng chất lượng tách tiền cảnh độ nét thật qua các mẫu chân dung, hàng bán lẻ, xe hơi, bình hoa và logo.",
+    "galleryBeforeLabel": "Trước",
+    "galleryAfterLabel": "Sau",
+    "galleryAltBeforeSuffix": "phông nền gốc",
+    "galleryAltAfterSuffix": "ảnh tách nền trong suốt",
+    "galleryPairs": [
+      { "title": "Tách Chân dung & Sợi tóc" },
+      { "title": "Tách Nền Chai Nước Hoa" },
+      { "title": "Ảnh Xe Showroom Ô Tô" },
+      { "title": "Bình Hoa & Đồ Vật Thủy Tinh" },
+      { "title": "Tách Nền Alpha Logo Thương Hiệu" }
+    ],
+    "guideBadge": "Tạo PNG Trong Suốt",
+    "guideHeading": "Cách Sử Dụng Tveezal BG — Hướng Dẫn Từng Bước Chi Tiết",
+    "guideSub": "Làm theo ba bước đơn giản để tách sạch chủ thể, tùy biến phông nền studio và tải về tệp 100% HD Gốc cực dễ dàng.",
+    "guideSteps": [
+      {
+        "title": "Tải lên, Kéo thả hoặc Dán tức thì",
+        "p1": "Chọn ảnh JPG, PNG hoặc WEBP tối đa 15 MB trực tiếp từ điện thoại, máy tính bảng hay máy tính — không cần đăng ký hay đăng nhập.",
+        "p2": "Trên máy tính, bạn còn có thể kéo thả thẳng tệp vào trang hoặc nhấn Ctrl+V / Cmd+V để dán ngay ảnh chụp màn hình từ khay nhớ tạm."
+      },
+      {
+        "title": "Tự động Cô lập Chủ thể trong 5 Giây",
+        "p1": "Công cụ studio thông minh của chúng tôi tự động tách người, sợi tóc mảnh, lông thú cưng, xe cộ, chữ ký viết tay và hàng bán lẻ khỏi nền rối chỉ trong vài giây.",
+        "p2": "Mọi chi tiết được xử lý tự động theo thời gian thực mà không cần tô cọ, khoanh vùng lasso hay vẽ pen-tool vất vả."
+      },
+      {
+        "title": "Tùy chỉnh Phông nền Studio & Tải về 100% HD Gốc",
+        "p1": "Giữ file PNG trong suốt không suy hao, áp dụng Trắng Tinh Khiết (#FFFFFF) cho gian hàng Amazon và Flipkart hoặc chuyển sang Xanh Hộ Chiếu cho ảnh thẻ chính thức.",
+        "p2": "Thêm làm mờ phông nền DSLR tự nhiên hay bóng đổ nhẹ nhàng bằng một cú nhấp, rồi tải thành phẩm không nén ở 100% độ phân giải gốc."
+      }
+    ],
+    "builtForBadge": "Xóa Nền Sản Phẩm Hàng Loạt & Hướng Dẫn Ngành",
+    "builtForHeading": "Tveezal BG Dành Cho Những Ai?",
+    "builtForSub": "Xem cách người bán hàng online, tiệm ảnh hộ chiếu, nhà sáng tạo, agency và đại lý xe sử dụng Tveezal BG để tự động hóa quy trình sản xuất ảnh sạch.",
+    "builtForCards": [
+      {
+        "title": "Người bán Thương mại Điện tử & Cửa hàng Trực tuyến",
+        "p1": "Các gian hàng trên Amazon, Flipkart, Meesho và Shopify cần ảnh sản phẩm nền Trắng Tinh Khiết để đạt chuẩn duyệt bài và tăng niềm tin mua sắm.",
+        "p2": "Sử dụng studio xóa nền trắng và chế độ xóa nền hàng loạt 10 ảnh để hoàn thiện toàn bộ danh mục cửa hàng trong vài phút mà vẫn giữ nét từng dòng chữ bao bì."
+      },
+      {
+        "title": "Tiệm Ảnh & Trung tâm Hồ sơ Hộ chiếu/Visa",
+        "p1": "Biến ảnh chân dung thường ngày thành ảnh thẻ và visa nền Trắng Tinh Khiết hoặc Xanh Hộ Chiếu hợp lệ trong vài giây với đường viền mượt quanh tóc, kính và cổ áo.",
+        "p2": "Các studio và quầy in ấn phục vụ khách đến lấy ngay nhanh hơn đồng thời giữ nguyên độ nét 100% sẵn sàng cho bản in chất lượng cao."
+      },
+      {
+        "title": "Nhà Sáng Tạo Video & Thiết Kế",
+        "p1": "Tạo ảnh thu nhỏ video bắt mắt, sticker, story mạng xã hội và banner quảng cáo nổi bật bằng ảnh tách nền PNG trong suốt kết hợp bóng đổ tự nhiên.",
+        "p2": "Xuất thẳng ở độ phân giải gốc đầy đủ để xếp lớp mượt mà trong mọi ứng dụng thiết kế điện thoại hoặc máy tính mà không rạn viền."
+      },
+      {
+        "title": "Nhà Thiết Kế Đồ Họa & Agency Quảng Cáo",
+        "p1": "Loại bỏ hàng giờ tách nền thủ công nhàm chán khi chuẩn bị chiến dịch khách hàng, mockup sản phẩm, tờ rơi tiếp thị và quảng cáo kỹ thuật số.",
+        "p2": "Khả năng giữ Full-HD và 4K đảm bảo mọi ảnh tách nền đều sắc nét từ bài đăng mạng xã hội tới ấn phẩm in khổ lớn."
+      },
+      {
+        "title": "Đại Lý Ô Tô & Chuyên Viên Bất Động Sản",
+        "p1": "Tách ô tô, xe máy và kho xe đại lý khỏi bãi đậu ngoài trời đông đúc để trưng bày từng chiếc xe trên phông nền showroom đồng nhất sạch đẹp.",
+        "p2": "Nhân viên tiếp thị bất động sản cũng dễ dàng cô lập nội thất, điểm nhấn căn hộ cho các bộ tài liệu giới thiệu dự án tinh tế."
+      },
+      {
+        "title": "Ảnh Cá Nhân & Hồ Sơ Chuyên Nghiệp",
+        "p1": "Biến ảnh selfie thường ngày thành ảnh đại diện nghề nghiệp chỉn chu, ảnh CV xin việc và avatar gọn gàng trên nền studio trung tính chỉ trong tích tắc.",
+        "p2": "Áp dụng làm mờ phông nền DSLR dịu nhẹ để xóa nhòa căn phòng bừa bộn một cách tự nhiên mà vẫn giữ chân dung sắc nét, chân thực."
+      }
+    ],
+    "faqBadge": "Hướng dẫn Tính năng & Studio",
+    "faqHeading": "Câu Hỏi Thường Gặp về Tính Năng & Công Cụ",
+    "faqSub": "Tất cả thông tin bạn cần biết về chất lượng độ phân giải, bộ công cụ chỉnh sửa studio, chế độ lô và quyền riêng tư.",
+    "faqs": [
+      {
+        "q": "1. Tveezal BG có làm giảm hay nén độ phân giải ảnh của tôi không?",
+        "a": "Không bao giờ! Khác với nhiều công cụ miễn phí khác thu nhỏ ảnh của bạn, Tveezal BG bảo toàn 100% độ phân giải Full-HD gốc và độ sắc nét từ lúc tải lên đến khi tải xuống."
+      },
+      {
+        "q": "2. Công cụ xử lý tóc rối, lông thú và vùng bán trong suốt tốt đến mức nào?",
+        "a": "Hệ thống tách nền của chúng tôi bóc tách từng sợi tóc, lông thú cưng, mắt kính, trang sức và mép vải mỏng gọn gàng mà không để lại răng cưa hay viền ám màu."
+      },
+      {
+        "q": "3. Những định dạng ảnh và dung lượng tệp nào được hỗ trợ?",
+        "a": "Bạn có thể tải ảnh JPG, PNG và WEBP dung lượng lên tới 15 MB mỗi tệp. Ảnh tách nền trong suốt được tải về dưới dạng PNG không suy hao (hoặc JPG độ nét cao khi chọn nền màu đặc)."
+      },
+      {
+        "q": "4. Tôi có thể đổi màu phông nền hoặc làm ảnh hộ chiếu ngay trên web không?",
+        "a": "Có! Trong Studio Editor, bạn có thể đổi nền trong suốt sang Trắng Tinh Khiết (cho Amazon/Flipkart), Xanh Hộ Chiếu, Vàng Ánh Kim, hoặc bất kỳ mã màu tùy chỉnh nào chỉ với 1 chạm."
+      },
+      {
+        "q": "5. Công cụ Làm Mờ Phông Nền DSLR và Bóng Đổ hoạt động ra sao?",
+        "a": "Chỉ với một công tắc hoặc thanh trượt, bạn có thể làm mờ nhẹ hậu cảnh gốc tạo hiệu ứng chân dung DSLR chuyên nghiệp, hoặc thêm bóng đổ chân thực phía sau sản phẩm và người."
+      },
+      {
+        "q": "6. Tôi có thể xóa nền nhiều ảnh cùng một lúc không?",
+        "a": "Có! Với Chế độ Lô 10 Ảnh VIP, bạn có thể tải lên tới 10 ảnh sản phẩm hoặc chân dung cùng lúc và xử lý trọn vẹn chỉ trong một lượt."
+      },
+      {
+        "q": "7. Ảnh tôi tải lên có bị lưu trữ hay giữ lại trên máy chủ không?",
+        "a": "Quyền riêng tư của bạn được bảo vệ ở mọi bước. Mọi ảnh tải lên và kết quả tách nền đều xử lý an toàn theo thời gian thực và được xóa vĩnh viễn ngay sau khi xong."
+      },
+      {
+        "q": "8. Tôi có cần cài phần mềm hay ứng dụng nào để dùng Tveezal BG không?",
+        "a": "Không cần cài đặt gì! Tveezal BG chạy thẳng trên mọi trình duyệt điện thoại, máy tính bảng hoặc máy tính bàn — và ngay trong Telegram qua @TveezalBgBot."
+      },
+      {
+        "q": "9. Tôi có thể sử dụng Tveezal BG mà không cần tạo tài khoản không?",
+        "a": "Có! Bạn có thể tải ảnh lên và tải xuống bản tách nền 100% HD Gốc ngay lập tức mà hoàn toàn không cần đăng ký."
+      },
+      {
+        "q": "10. Tôi có được dùng ảnh đã tải cho mục đích thương mại và dự án khách hàng không?",
+        "a": "Hoàn toàn được! Bạn nắm giữ 100% quyền sở hữu ảnh đã chỉnh sửa và tự do sử dụng cho gian hàng Amazon, Flipkart, Meesho, Shopify, thumbnail, quảng cáo và sản phẩm bàn giao khách hàng."
+      },
+      {
+        "q": "11. Tveezal BG có chạy tốt trên iPhone, Android và máy tính không?",
+        "a": "Có, Studio Editor tương thích mượt mà được tối ưu cho Android, iOS, Windows và Mac — hỗ trợ chạm để tải, kéo thả và dán nhanh từ khay nhớ tạm bằng Ctrl+V."
+      },
+      {
+        "q": "12. Quá trình xóa phông nền mất bao lâu?",
+        "a": "Hầu hết ảnh được xử lý chỉ trong 3 đến 6 giây ở trọn vẹn độ phân giải gốc, với tốc độ hàng đợi ưu tiên dành riêng cho thành viên VIP Plus và VIP Pro."
+      }
+    ],
+    "privacyBadge": "Bảo mật Không Lưu trữ",
+    "privacyHeading": "Quyền Riêng Tư Không Lưu Trữ & Tự Động Xóa Ảnh",
+    "privacySub": "Ảnh chân dung cá nhân, giấy tờ tùy thân và sản phẩm chưa ra mắt của bạn không bao giờ bị lưu giữ.",
+    "privacyPill1": "Truyền tải Mã hóa",
+    "privacyPill2": "Tự Động Xóa Ngay",
+    "privacyPill3": "Không Lưu Tập Dữ liệu",
+    "privacyCta": "Đọc Chính Sách Bảo Mật",
+    "apiBadge": "Nhà phát triển • REST API",
+    "apiHeading": "Tveezal BG REST API cho Lập Trình Viên",
+    "apiSub": "Tự động hóa quy trình xử lý ảnh thương mại điện tử khối lượng lớn trực tiếp từ dịch vụ web hiện đại hoặc webhook Shopify.",
+    "apiEmailPh": "developer@company.com",
+    "apiSuccess": "Bạn đã được thêm vào danh sách chờ API cho nhà phát triển!",
+    "videoBadge": "Đăng ký Trải nghiệm Sớm",
+    "videoHeading": "Xóa Phông Nền Video — Phiên Bản Sắp Ra Mắt",
+    "videoSub": "Tách phông nền sạch sẽ chuẩn từng khung hình cho video clip ngay trong trình duyệt mà không cần phông xanh.",
+    "videoEmailPh": "creator@studio.com",
+    "videoSuccess": "Bạn đã có tên trong danh sách chờ Video Beta!",
+    "waitlistBtn": "Tham gia danh sách chờ",
+    "testimonialsHeading": "Phản hồi từ Nhà sáng tạo & Studio (Đánh giá mẫu)",
+    "testimonialsSub": "Các thẻ minh họa cho thấy cách ứng dụng thực tế hằng ngày tại cửa hàng bán lẻ, phòng ảnh thẻ và kênh video.",
+    "backToFeaturesLabel": "Quay lại Tất cả Tính năng"
+  },
+  "pricing": {
+    "badge": "Bảng Giá & Gói VIP Tveezal BG",
+    "h1": "Chọn Gói Chuyên Nghiệp Phù Hợp Với Bạn",
+    "subtitle": "Mở khóa xuất ảnh 100% HD Gốc, xử lý hàng loạt 10 ảnh, hàng đợi studio ưu tiên và đồng bộ bot Telegram không giới hạn.",
+    "billingMonthly": "Theo tháng",
+    "billingQuarterly": "Theo quý (-15%)",
+    "billingYearly": "Theo năm (-30%)",
+    "periodMonthly": "hằng tháng",
+    "periodQuarterly": "hằng quý",
+    "periodYearly": "hằng năm",
+    "currencyInr": "INR (₹)",
+    "currencyUsd": "USD ($)",
+    "mostPopular": "Lựa chọn Phổ biến Nhất",
+    "basicName": "VIP Basic",
+    "basicQuota": "1.000 Ảnh HD / Tháng (tối đa 35 ảnh/ngày)",
+    "basicCta": "Chọn VIP Basic",
+    "plusName": "VIP Plus",
+    "plusQuota": "2.500 Ảnh HD / Tháng (tối đa 85 ảnh/ngày)",
+    "plusCta": "Chọn VIP Plus",
+    "proName": "VIP Pro Studio",
+    "proQuota": "5.000 Ảnh HD / Tháng (tối đa 170 ảnh/ngày)",
+    "proCta": "Chọn VIP Pro",
+    "sharedFeat1": "Độ phân giải 100% Full-HD Gốc",
+    "sharedFeat2": "Tải lên Hàng loạt 10 Ảnh mỗi lô",
+    "sharedFeat3": "Trải nghiệm Studio Không Quảng Cáo",
+    "sharedFeat4": "Đồng bộ Website + Telegram",
+    "faqBadge": "Hướng dẫn Thanh toán & Gói",
+    "faqHeading": "Câu Hỏi Thường Gặp về Bảng Giá",
+    "faqSub": "Giải đáp minh bạch về thanh toán một lần, hạn mức HD hằng tháng, đồng bộ đa nền tảng và phương thức thanh toán.",
+    "faqs": [
+      { "q": "1. Tôi có bị tự động trừ tiền hằng tháng (Auto-Debit) không?", "a": "Không! Toàn bộ gói Tveezal BG (Tháng, Quý và Năm) đều là thanh toán một lần không tự động gia hạn. Chúng tôi không bao giờ tự ý trừ tiền — bạn chỉ trả tiếp khi chủ động gia hạn." },
+      { "q": "2. Tôi có thể hủy gói và yêu cầu hoàn tiền sau khi đã mua không?", "a": "Sau khi mua, gói dịch vụ sẽ duy trì hiệu lực trọn chu kỳ thanh toán và không áp dụng hủy ngang hoặc hoàn tiền giữa kỳ. Vì không tự động trừ tiền, bạn chỉ cần không mua tiếp khi hết hạn." },
+      { "q": "3. Hạn mức ảnh hằng tháng của tôi hoạt động như thế nào?", "a": "Gói đang kích hoạt cung cấp 1.000 (VIP Basic), 2.500 (VIP Plus) hoặc 5.000 (VIP Pro) ảnh tách nền 100% HD Gốc mỗi tháng, kèm giới hạn sử dụng hợp lý hằng ngày (35 / 85 / 170 ảnh/ngày) để đảm bảo tốc độ nhanh cho mọi người." },
+      { "q": "4. Lượt sử dụng tháng chưa dùng hết có được cộng dồn sang tháng sau không?", "a": "Hạn mức gói tháng có giá trị trong chu kỳ 30 ngày kích hoạt và không cộng dồn. Tuy nhiên, mọi lượt thưởng thêm kiếm được qua Chương trình Giới thiệu sẽ không bao giờ hết hạn!" },
+      { "q": "5. Một gói VIP có dùng chung được cho cả Website và Bot Telegram không?", "a": "Có! Một đăng ký VIP hoạt động đồng thời trên cả hai nền tảng. Chỉ cần liên kết tài khoản Google và Telegram để chia sẻ hạn mức HD cùng quyền xử lý lô 10 ảnh giữa Website Tveezal BG và @TveezalBgBot." },
+      { "q": "6. Điều gì xảy ra nếu tôi nâng cấp từ VIP Basic lên VIP Plus hoặc VIP Pro giữa tháng?", "a": "Khi nâng cấp lên hạng cao hơn, giới hạn HD hằng ngày và hằng tháng mới sẽ mở khóa ngay lập tức để bạn xử lý thêm nhiều ảnh ngay." },
+      { "q": "7. Những phương thức thanh toán nào được chấp nhận tại Ấn Độ và quốc tế?", "a": "Tại Ấn Độ, chúng tôi chấp nhận UPI tức thì và mọi thẻ Ghi nợ/Tín dụng qua Razorpay. Người dùng quốc tế thanh toán an toàn qua PayPal và các loại thẻ quốc tế thông dụng." },
+      { "q": "8. Có thuế ẩn hay phụ phí phát sinh nào ngoài mức giá hiển thị không?", "a": "Không có chi phí ẩn! Mức giá hiển thị trên thẻ gói là tổng số tiền minh bạch cần thanh toán khi chốt đơn." },
+      { "q": "9. Tôi tiết kiệm được bao nhiêu khi chọn gói Quý và gói Năm?", "a": "Chọn thanh toán Theo quý giúp bạn tiết kiệm ngay 15% so với trả từng tháng, còn gói Theo năm mang lại mức giảm lớn nhất tới 30%." },
+      { "q": "10. Tính năng Xử lý Hàng loạt 10 Ảnh bao gồm những gì?", "a": "Có mặt độc quyền trên mọi gói VIP (Basic, Plus và Pro), Chế độ Lô cho phép bạn tải lên và xóa phông nền cùng lúc tối đa 10 bức ảnh thay vì làm lẻ từng tấm." },
+      { "q": "11. Tôi có thể chuyển qua lại giữa Website & Telegram nếu hết hạn mức ngày không?", "a": "Hạn mức ngày và tháng được theo dõi đồng bộ trên tài khoản Website + Telegram đã liên kết, và lượt thưởng giới thiệu luôn sẵn sàng làm nguồn dự phòng bất cứ lúc nào." },
+      { "q": "12. Làm sao để kiểm tra hóa đơn thanh toán và trạng thái VIP của tôi?", "a": "Ngay khi thanh toán hoàn tất, huy hiệu hồ sơ của bạn chuyển sang VIP tức thì và hiển thị số dư lượt cập nhật trên cả thanh điều hướng lẫn menu 3 chấm." }
+    ]
+  },
+  "blog": {
+    "badge": "Nhật Ký Tveezal BG",
+    "h1": "Góc Nhìn Chỉnh Ảnh Studio & Thiết Kế Mới Nhất",
+    "subtitle": "Mẹo thực tế, hướng dẫn chi tiết và quy trình tinh gọn giúp xóa phông nền sắc nét chuẩn studio.",
+    "post1Tag": "Độ chính xác Studio",
+    "post1Title": "Cách Thuật Toán Tách Biên Giữ Nguyên Vẻ Tự Nhiên cho Tóc & Lông Thú",
+    "post1Body": "Các công cụ đũa phép truyền thống thường chật vật trước điểm ảnh bán trong suốt và sợi tóc mảnh. Khám phá cách bộ tách nền hiện đại giữ trọn tóc con, lông mi và đường viền mượt mà trong vài giây.",
+    "post1Cta": "Trải nghiệm ngay",
+    "post2Tag": "Mẹo Bán Hàng TMĐT",
+    "post2Title": "Tăng Tỷ Lệ Chốt Đơn Shopify & Amazon Nhờ Phông Nền Trắng Tinh Khiết",
+    "post2Body": "Ảnh tách nền sản phẩm sạch sẽ gia tăng niềm tin người mua và đáp ứng trọn vẹn quy chuẩn khắt khe từ sàn thương mại điện tử. Xem cách xử lý lô 10 ảnh giúp chủ shop tiết kiệm hàng giờ chỉnh tay.",
+    "post2Cta": "Khám phá Gói VIP"
+  },
+  "privacy": {
+    "h1": "Chính sách Bảo mật",
+    "updatedLabel": "Cập nhật lần cuối: {date}",
+    "intro": "Tại Tveezal BG (tên miền tveezal.bg), quyền riêng tư của bạn là ưu tiên hàng đầu. Chính sách Bảo mật này giải thích cách thông tin được thu thập, xử lý và bảo vệ trên studio web cùng bot Telegram (@TveezalBgBot) của chúng tôi.",
+    "sec1Title": "1. Thông tin Chúng tôi Thu thập & Lý do",
+    "sec1Body": "Khi bạn đăng nhập qua Google hoặc Telegram hay sử dụng không gian xóa phông nền, chúng tôi chỉ lưu các thông tin hồ sơ cơ bản gồm tên hiển thị, email, liên kết ảnh đại diện và số dư lượt hiện tại nhằm quản lý phiên làm việc và đồng bộ hạn mức của bạn.",
+    "sec2Title": "2. Xử lý Ảnh Thời gian Thực & Cam kết Không Lưu trữ",
+    "sec2Body": "Tất cả ảnh tải lên và ảnh tách nền PNG trong suốt tạo ra đều được xử lý an toàn theo thời gian thực qua kết nối mã hóa. Ảnh cá nhân của bạn không bao giờ bị lưu giữ lâu dài, chia sẻ hoặc giữ lại — tệp xử lý tạm sẽ tự động xóa sạch sau khi bạn tải về.",
+    "sec3Title": "3. Bot Telegram & Đồng bộ Đa Nền tảng",
+    "sec3Body": "Tích hợp Telegram chính thức của chúng tôi (@TveezalBgBot và @EMOTCH) kết nối an toàn với hồ sơ web nhằm đồng bộ lượt HD, thưởng hằng ngày và điểm thưởng giới thiệu trong khi tuân thủ nghiêm ngặt tiêu chuẩn bảo mật nền tảng nhắn tin.",
+    "sec4Title": "4. Bảo mật & Cookie Tùy chọn Thiết yếu",
+    "sec4Body": "Chúng tôi áp dụng mã hóa HTTPS trên mọi trang và chỉ sử dụng cookie tùy chọn thiết yếu (như ghi nhớ ngôn ngữ giao diện bạn chủ động chọn), hoàn toàn không theo dõi quảng cáo xâm lấn chéo trang.",
+    "sec5Title": "5. Chấp thuận & Cập nhật Chính sách",
+    "sec5Body": "Bằng việc sử dụng Tveezal BG, bạn đồng ý với Chính sách Bảo mật này. Mọi thay đổi trong tương lai sẽ được công bố minh bạch ngay trên trang này."
+  },
+  "terms": {
+    "h1": "Điều khoản & Điều kiện",
+    "updatedLabel": "Cập nhật lần cuối: {date}",
+    "intro": "Chào mừng bạn đến với Tveezal BG! Các Điều khoản và Điều kiện này quy định quyền truy cập và việc sử dụng trang web Tveezal BG, Studio Editor và dịch vụ bot Telegram.",
+    "sec1Title": "1. Chấp nhận Điều khoản & Thỏa thuận",
+    "sec1Body": "Khi truy cập trang web này hoặc sử dụng công cụ xóa phông nền và chỉnh ảnh studio, bạn đồng ý tuân thủ các Điều khoản và Điều kiện tại đây. Nếu không đồng ý với bất kỳ phần nào, vui lòng ngừng sử dụng dịch vụ.",
+    "sec2Title": "2. Lượt sử dụng, Thẻ VIP & Thanh toán",
+    "sec2Body": "Tveezal BG cung cấp 5 ảnh tách nền HD miễn phí mỗi ngày cho khách truy cập và các thẻ VIP mua một lần tùy chọn cho nhu cầu hạn mức tháng lớn hơn cùng tải lên lô 10 ảnh. Thẻ VIP không tự động trừ tiền và không hoàn tiền khi lượt đã được sử dụng.",
+    "sec3Title": "3. Quyền Sở hữu Trí tuệ của Người dùng",
+    "sec3Body": "Bạn giữ 100% bản quyền, quyền thương mại và toàn quyền sở hữu đối với mọi bức ảnh gốc cũng như ảnh tách nền PNG hoặc JPG đã xuất qua Tveezal BG.",
+    "sec4Title": "4. Hành vi Bị cấm & Sử dụng Hợp lý",
+    "sec4Body": "Người dùng cam kết không tải lên phần mềm độc hại, nội dung vi phạm pháp luật hoặc cố tình né tránh giới hạn tần suất hệ thống và quy tắc hạn mức miễn phí hằng ngày.",
+    "sec5Title": "5. Giới hạn Trách nhiệm",
+    "sec5Body": "Tveezal BG được cung cấp theo nguyên trạng ('as is') không kèm bảo đảm ngầm định. Trong phạm vi tối đa pháp luật cho phép, Tveezal BG không chịu trách nhiệm đối với các tổn thất gián tiếp phát sinh từ gián đoạn dịch vụ."
+  },
+  "about": {
+    "badge": "Về Tveezal BG",
+    "h1": "Xây Dựng Để Tách Nền Ảnh Nhanh & Đủ Độ Nét Gốc",
+    "p1": "Tveezal BG ra đời dành cho chủ shop trực tuyến, tiệm ảnh thẻ, nhà sáng tạo nội dung và mọi người dùng muốn có ảnh tách nền gọn gàng ở chuẩn 100% HD Gốc mà không phải trả hóa đơn phần mềm đắt đỏ hằng tháng.",
+    "p2": "Nhờ khả năng chỉnh sửa tức thì trên trình duyệt, bộ mẫu Trắng Tinh Khiết (#FFFFFF) và Xanh Hộ Chiếu, xử lý hàng loạt VIP 10 ảnh cùng kết nối Bot Telegram @TveezalBgBot đồng bộ, mọi quy trình ảnh đều trở nên đơn giản, riêng tư và nhanh chóng.",
+    "cta": "Bắt đầu Xóa Phông Nền"
+  },
+  "contact": {
+    "badge": "Liên hệ Tveezal BG",
+    "h1": "Chúng Tôi Luôn Sẵn Sàng Hỗ Trợ Bạn",
+    "subtitle": "Bạn có thắc mắc về gói VIP, cần trợ giúp kỹ thuật hay muốn trao đổi về hợp tác kinh doanh & tài trợ thương hiệu? Hãy liên hệ với đội ngũ của chúng tôi bất cứ lúc nào.",
+    "formTitle": "Gửi Tin Nhắn Trực Tiếp",
+    "formSub": "Điền vào biểu mẫu dưới đây và đội ngũ hỗ trợ của chúng tôi sẽ phản hồi trong vòng 24 giờ.",
+    "labelName": "Họ và Tên của bạn *",
+    "phName": "VD: Nguyễn Minh Anh",
+    "labelEmail": "Địa chỉ Email *",
+    "phEmail": "VD: minhanh@example.com",
+    "labelCategory": "Danh mục Yêu cầu *",
+    "categories": [
+      "Trợ giúp Chung & Hỗ trợ Kỹ thuật",
+      "Hỗ trợ Gói VIP, Thanh toán & Hạn mức",
+      "Sự cố Tài khoản & Đồng bộ Đăng nhập",
+      "Hợp tác Doanh nghiệp & Tài trợ Thương hiệu",
+      "Hợp tác Nhà sáng tạo & Video",
+      "Nhu cầu Xóa Hàng loạt & Studio Tùy chỉnh",
+      "Báo lỗi Phần mềm hoặc Chất lượng Ảnh",
+      "Đề xuất Tính năng & Góp ý Chung"
+    ],
+    "labelCompany": "Công ty / Thương hiệu (Không bắt buộc)",
+    "phCompany": "VD: Tên Studio hoặc Cửa hàng",
+    "labelSubject": "Tiêu đề *",
+    "phSubject": "Tóm tắt ngắn gọn nội dung cần hỗ trợ",
+    "labelMessage": "Nội dung Chi tiết *",
+    "phMessage": "Vui lòng mô tả cách chúng tôi có thể hỗ trợ bạn...",
+    "submitBtn": "Gửi Yêu Cầu Hỗ Trợ"
+  },
+  "toolPageCommon": {
+    "faqBadge": "Hỏi đáp Công cụ",
+    "faqHeading": "Câu Hỏi Thường Gặp",
+    "exploreMoreTitle": "Khám Phá Thêm Các Công Cụ Studio Tveezal BG",
+    "exploreMoreSub": "Xem nhanh thông số ảnh hộ chiếu, yêu cầu sàn thương mại điện tử, giới hạn định dạng và so sánh Miễn phí vs VIP."
+  },
+  "tools": {
+    "remove-white-background": {
+      "badge": "Công cụ Tách nền Trong suốt",
+      "h1": "Xóa Nền Trắng Khỏi Mọi Hình Ảnh Chuẩn HD",
+      "subtitle": "Biến ảnh nền trắng tinh, logo, biểu tượng và chữ ký scan thành lớp phủ PNG trong suốt sạch sẽ chỉ trong vài giây — giữ trọn độ nét nguyên bản.",
+      "imageAlt": "Biểu trưng thương hiệu trong suốt đã xóa nền trắng trên Tveezal BG",
+      "highlights": [
+        { "title": "Kênh Alpha Sạch Cho Logo & Biểu Tượng", "desc": "Gỡ bỏ hoàn toàn khung trắng quanh huy hiệu, nhãn dán và đồ họa mà không bị răng cưa." },
+        { "title": "Sẵn Sàng Cho Canva, Figma & Trang Chiếu", "desc": "Xuất tệp PNG sắc nét đặt mượt mà lên nền tối, ảnh bìa banner và áp phích." },
+        { "title": "100% Độ Phân Giải Gốc", "desc": "Không giảm kích thước trên bản miễn phí — ngay cả chữ nhỏ tinh xảo vẫn sắc lẹm." }
+      ],
+      "longCopyHeading": "Vì Sao Loại Bỏ Khung Nền Trắng Lại Quan Trọng Cho Thiết Kế & Gian Hàng Hiện Đại",
+      "longCopy": [
+        "Một ô vuông trắng cứng nhắc kẹt quanh biểu tượng thương hiệu, hình minh họa sticker, chữ ký bút mực hay ảnh chụp sản phẩm sẽ lập tức trở nên lạc lõng khi bạn đặt tài sản đó lên slide màu, tờ rơi hoa văn, tiêu đề website nền tối hoặc mockup bao bì. Những công cụ đũa phép thế hệ cũ thường để lại răng cưa nham nhở dọc đường chéo hoặc lỡ tay xóa mất điểm nhấn kim loại sáng và chữ nhãn màu nhạt ngay bên trong vật thể.",
+        "Tveezal BG phân tích ranh giới chuyển sáng, xử lý khử răng cưa và nhận diện cả các khoảng trống khép kín bên trong chữ cái như B, O, P, R hay phần quai túi xách, gọng kính râm và tay cầm ly sứ. Chỉ trong ba đến sáu giây ngay trên trình duyệt, nền trắng đặc hoặc nền giấy hơi ám bóng được chuyển thành kênh trong suốt alpha 32-bit thực thụ mà vẫn giữ nguyên vẹn từng điểm ảnh đồ họa.",
+        "Không giống những quy trình ép nhà thiết kế đăng ký tài khoản hoặc thu nhỏ file xuất miễn phí thành ảnh xem trước mờ nhòe, studio trực tuyến của chúng tôi duy trì 100% độ phân giải gốc từ lúc tải lên đến khi tải PNG. Đặt logo trong suốt lên nền đen than chì, ảnh bìa video, hóa đơn PDF hay mockup áo thun mà không bao giờ gặp quầng trắng lởm chởm quanh nét cong.",
+        "Mẹo để lần nào cũng có kết quả trong suốt hoàn hảo: chọn tệp JPG, PNG hoặc WEBP độ tương phản tốt tối đa 15 MB, tải lên tại đây hoặc nhấn Ctrl+V trên máy tính để dán thẳng ảnh chụp màn hình và chờ vài giây tách tự động. Trước khi bấm Tải HD, hãy thử bấm sang ô Đen Than Chì trong thẻ Phông nền của Studio Editor để kiểm tra chấm thừa quanh chữ nhỏ, rồi chuyển lại ô Trong suốt trước khi lưu.",
+        "Dù bạn đang dựng trang đối tác cho hồ sơ gọi vốn, chuẩn hóa ảnh danh mục nhà phân phối lên banner cửa hàng, chuẩn bị sticker in decal hay biến ảnh chụp tờ ký duyệt thành chữ ký số sạch đẹp, Tveezal BG hoàn tất toàn bộ trên Chrome, Safari hay trình duyệt di động cùng cơ chế tự động xóa tệp sau xử lý để bảo vệ quyền riêng tư."
+      ],
+      "faqs": [
+        { "q": "Xóa nền trắng có vô tình làm mất các chi tiết màu trắng sáng bên trong sản phẩm không?", "a": "Không. Tveezal BG phân biệt rõ cạnh của chủ thể tiền cảnh với nền xung quanh nên giày sneaker trắng, cổ áo sơ mi, bát sứ trắng và nhãn sản phẩm đều nguyên vẹn." },
+        { "q": "Sau khi xóa nền trắng thì nên lưu ở định dạng tệp nào tốt nhất?", "a": "PNG không suy hao được chọn làm mặc định để bảo toàn hoàn hảo độ trong suốt alpha khi bạn ghép ảnh lên banner màu, tài liệu hoặc website." },
+        { "q": "Công cụ có xử lý sạch ảnh chụp màn hình, icon và logo dạng chữ không?", "a": "Có. Chữ viết tương phản cao, huy hiệu bo cong, nhãn dán và các khe kín bên trong chữ đều được tách mượt mà không để lại viền trắng bậc thang." },
+        { "q": "Lượt xuất ảnh trong suốt miễn phí có bị giới hạn kích thước nhỏ không?", "a": "Không bao giờ. Khách dùng miễn phí xuất tới 5 ảnh mỗi ngày ở trọn 100% độ phân giải nguồn gốc, không logo chìm và không cần đăng ký." }
+      ],
+      "ctaLabel": "Tải Ảnh Lên Để Làm Trong Suốt"
+    },
+    "transparent-png-maker": {
+      "badge": "Xuất PNG Không Suy Hao",
+      "h1": "Công Cụ Tạo PNG Trong Suốt Miễn Phí 100% HD Gốc",
+      "subtitle": "Cô lập người, chai thủy tinh, thú cưng và sản phẩm lên nền trong suốt sạch sẽ hoàn toàn không logo chìm và không cần đăng ký.",
+      "imageAlt": "Ảnh tách nền PNG trong suốt chai nước hoa trên nền ca-rô",
+      "highlights": [
+        { "title": "Không Cần Đăng Ký Tài Khoản", "desc": "Bắt đầu ngay trên Chrome, Safari hoặc trình duyệt điện thoại với 5 lượt HD miễn phí mỗi ngày." },
+        { "title": "Chuẩn Xác Từng Sợi Tóc, Lông & Thủy Tinh", "desc": "Kỹ thuật tách biên tự động giữ trọn độ trong của đồ thủy tinh và từng lọn tóc mảnh." },
+        { "title": "100% Full-HD & 4K Không Nén", "desc": "Giữ đủ độ phân giải gốc cho mọi lượt tải miễn phí dùng cho poster, thumbnail và gian hàng." }
+      ],
+      "longCopyHeading": "Tạo Tài Nguyên PNG Trong Suốt Tái Sử Dụng Mà Không Cần Phần Mềm Nặng",
+      "longCopy": [
+        "Mọi nhà sáng tạo nội dung số, chủ doanh nghiệp nhỏ và đội ngũ marketing đều cần kho ảnh PNG trong suốt đáng tin cậy sẵn sàng ghép vào poster, bài thuyết trình, quảng cáo số và thiết kế bao bì. Các phần mềm đồ họa máy tính cồng kềnh đòi hỏi cước thuê bao đắt đỏ và thao tác pen-tool chậm chạp, trong khi công cụ web thông thường hay bắt đăng nhập hoặc hạ chất lượng ảnh miễn phí.",
+        "Với Tveezal BG, biến mọi bức chân dung trong phòng bừa bộn, chai mỹ phẩm, ảnh cún cưng hay phụ kiện công nghệ thành tệp PNG trong suốt sắc nét diễn ra hoàn toàn trong trình duyệt chỉ mất 3 đến 6 giây. Chỉ việc nhấp Tải Ảnh Lên, kéo thả tệp hoặc nhấn Ctrl+V dán ảnh từ khay nhớ tạm.",
+        "Studio Editor của chúng tôi xử lý mượt mà lọn tóc xoăn, nắp chai nước hoa xuyên sáng, đồng hồ kim loại, bình hoa thủy tinh và các góc khuất tối, xuất tệp PNG trong suốt giữ đúng kích thước pixel gốc của máy ảnh. Bạn cũng có thể giữ nút So sánh để đối chiếu viền chủ thể với ảnh gốc trước khi lưu.",
+        "Cần nhiều hơn một nền trong suốt đơn thuần? Ngay trong cùng không gian chỉnh sửa đó, hãy thử hiệu ứng Bóng Đổ Chân Thực giúp sản phẩm nổi khối trên trang web sáng màu, điều chỉnh làm mờ phông nền DSLR hoặc kết nối thêm lượt dùng hằng ngày qua Telegram @TveezalBgBot để luồng thiết kế không bao giờ bị gián đoạn.",
+        "Từ việc dựng ảnh thu nhỏ video bắt mắt và mockup sản phẩm quà tặng tới làm ảnh hồ sơ nhân sự, tờ rơi lễ hội và thực đơn quán cà phê, mọi tệp PNG tải về đều sạch bóng logo chìm và sẵn sàng cho cả ấn phẩm in lẫn hiển thị web."
+      ],
+      "faqs": [
+        { "q": "Công cụ Tạo PNG Trong Suốt có giữ đúng độ phân giải ảnh ban đầu của tôi không?", "a": "Có. Cả ảnh Full-HD lẫn 4K đều giữ trọn vẹn 100% kích thước điểm ảnh gốc khi lưu từ Tveezal BG." },
+        { "q": "Vì sao ảnh tách nền hiện ô bàn cờ ca-rô phía sau trên màn hình?", "a": "Lưới ô ca-rô xám-trắng nhạt là quy ước hiển thị vùng không gian alpha trong suốt thực thụ và hoàn toàn không lưu vào bên trong tệp PNG tải về của bạn." },
+        { "q": "Tôi có thể chuyển ảnh JPG hoặc WEBP sang PNG trong suốt được không?", "a": "Có. Tải lên tệp JPG, JPEG, WEBP hoặc PNG nền đặc tối đa 15 MB để nhận về file PNG có kênh alpha trong suốt tự động." },
+        { "q": "Các tệp PNG tải về có dính logo chìm Tveezal BG nào không?", "a": "Không. Ngay cả lượt tải miễn phí mỗi ngày cũng hoàn toàn không có logo chìm hay dấu đóng góc." }
+      ],
+      "ctaLabel": "Tạo PNG Trong Suốt Miễn Phí"
+    },
+    "passport-photo-maker": {
+      "badge": "Ấn Độ • Mỹ • Anh • Schengen",
+      "h1": "Tạo Nền Ảnh Hộ Chiếu Trực Tuyến Chuẩn HD Miễn Phí",
+      "subtitle": "Chuyển ảnh chân dung chụp tại nhà hay bằng điện thoại thành ảnh hộ chiếu, visa, thẻ PAN và thẻ căn cước với nền Trắng Tinh Khiết hoặc Xanh Hộ Chiếu chỉ trong vài giây.",
+      "imageAlt": "Ảnh chân dung chuẩn chỉnh sẵn sàng cho khung nền Trắng Tinh Khiết và Xanh Hộ Chiếu",
+      "highlights": [
+        { "title": "Mẫu Kích Thước Chính Thức", "desc": "Thiết kế cho chuẩn hộ chiếu Ấn Độ 35×45 mm, Mỹ 2×2 in, Anh 35×45 mm và visa Schengen." },
+        { "title": "Giữ Nét Kính & Cổ Áo Tự Nhiên", "desc": "Bảo toàn tông da trung thực, gọng kính mắt, phần tai lộ rõ và đường chân tóc." },
+        { "title": "Độ Phân Giải Gốc Sắc Nét Để In", "desc": "Tải tệp HD không nén lý tưởng cho cổng dịch vụ công trực tuyến và in tiệm ảnh." }
+      ],
+      "longCopyHeading": "Chuẩn Bị Ảnh Hộ Chiếu, Visa Và Hồ Sơ Đạt Chuẩn Ngay Tại Nhà Hoặc Studio",
+      "longCopy": [
+        "Hầu hết cổng nộp hộ chiếu, thị thực, bằng lái xe, thẻ PAN và hồ sơ thi đại học đều từ chối ảnh tự chụp tại nhà chỉ trong vài giây nếu bức tường phía sau lộ bóng đổ loang lổ, hoa văn giấy dán tường, ánh đèn vàng hoặc lệch màu. Chạy ra tiệm ảnh nhiều lần mỗi khi cần kích thước hay màu nền theo quốc gia khác nhau vừa tốn thời gian vừa bất tiện.",
+        "Tveezal BG đơn giản hóa khâu chuẩn bị ảnh thẻ chính thức bằng cách bóc tách sạch sẽ tường phòng ngủ, tường gạch hoặc rèm cửa phía sau đầu, vai, tai và kính mắt chỉ trong vài giây. Nhờ bộ máy tách cạnh xử lý gọn sợi tóc mảnh mà không cắt cụt, việc đổi sang nền Trắng Tinh Khiết (#FFFFFF) hoặc Xanh Hộ Chiếu (#0066CC) trông chuẩn mực như chụp trong phòng studio.",
+        "Hãy bắt đầu với một bức chân dung chụp chính diện ngang tầm mắt dưới ánh sáng cửa sổ đều, tải lên hoặc dán vào đây rồi chọn Xanh Hộ Chiếu hoặc Trắng Tinh Khiết ngay trong Studio Editor. Kiểm tra kỹ đường tách quanh cổ áo sơ mi và gọng kính bằng nút Giữ để So sánh trước khi nhấn Tải Xuống 100% HD Gốc.",
+        "Mỗi đại sứ quán quy định sắc độ nền riêng: hồ sơ hộ chiếu Ấn Độ, cập nhật Aadhaar và mẫu DS-160 2×2 in của Mỹ yêu cầu nền trắng sáng hoặc Trắng Tinh Khiết #FFFFFF, trong khi nhiều bằng lái xe, thẻ sinh viên và visa khu vực chỉ định sắc Xanh Hộ Chiếu #0066CC hoặc xám mát trung tính.",
+        "Dù bạn đang vận hành điểm chụp ảnh dịch vụ công phục vụ hàng chục khách mỗi chiều hay tự cập nhật giấy tờ xuất cảnh ngay trên điện thoại tại nhà, Tveezal BG luôn tự động xóa ảnh chân dung cá nhân ngay sau khi xử lý để dữ liệu nhạy cảm không bao giờ tồn lưu trên mạng."
+      ],
+      "faqs": [
+        { "q": "Các mẫu phông nền ảnh hộ chiếu đáp ứng tiêu chuẩn quốc gia nào?", "a": "Dễ dàng chuyển giữa Trắng Tinh Khiết (#FFFFFF) cho chuẩn Ấn Độ 35×45mm, Mỹ 2×2in, Anh và Schengen, hoặc Xanh Hộ Chiếu (#0066CC) cho giấy tờ và bằng lái." },
+        { "q": "Việc xóa nền có làm méo khuyên tai, mắt kính hay tóc xoăn không?", "a": "Không. Tveezal BG giữ nguyên đường nét tinh tế quanh gọng kính, kết cấu tóc tự nhiên và cổ áo sơ mi." },
+        { "q": "Độ phân giải tải về có đủ rõ để in ảnh 300 DPI ngoài tiệm không?", "a": "Có. Vì Tveezal BG giữ lại 100% điểm ảnh gốc từ máy ảnh mà không nén giảm, ảnh thẻ in ra giấy rất sắc nét." },
+        { "q": "Ảnh chứng minh và visa cá nhân có bị lưu lại trên máy chủ không?", "a": "Không. Mọi ảnh được truyền bảo mật và tự động xóa vĩnh viễn ngay sau khi quá trình xử lý kết thúc." }
+      ],
+      "ctaLabel": "Tạo Ảnh Hộ Chiếu Ngay"
+    },
+    "passport-photo-blue": {
+      "badge": "Xanh Hộ Chiếu (#0066CC)",
+      "h1": "Đổi Nền Ảnh Hộ Chiếu Sang Xanh Hộ Chiếu (#0066CC) Tức Thì",
+      "subtitle": "Biến ảnh selfie hằng ngày thành ảnh thẻ, ảnh dự thi và visa với phông nền studio Xanh Hộ Chiếu hoặc Trắng Tinh Khiết đồng đều trong nháy mắt.",
+      "imageAlt": "Ảnh chân dung được chuyển sang phông nền studio Xanh Hộ Chiếu đồng đều",
+      "highlights": [
+        { "title": "Màu Xanh Studio #0066CC", "desc": "Phủ sắc xanh ảnh thẻ chính thức bằng một chạm hoặc đổi sang Trắng Tinh Khiết cho hồ sơ visa." },
+        { "title": "Đường Viền Khuôn Mặt Tự Nhiên", "desc": "Tóc con, tai, gọng kính và cổ áo giữ nguyên độ nét mà không bị ám viền xanh." },
+        { "title": "Xuất Ảnh Không Nén", "desc": "Lưu chân dung Full-HD sắc nét cho hồ sơ nhập học, bằng lái xe và giấy tờ." }
+      ],
+      "longCopyHeading": "Cách Sở Hữu Ảnh Thẻ Nền Xanh Studio Đồng Đều Không Cần Ra Tiệm",
+      "longCopy": [
+        "Các hội đồng thi, sở cấp bằng lái xe, phòng nhân sự in thẻ nhân viên thường xuyên yêu cầu ảnh chân dung bán thân phải đứng trên nền xanh dương studio mịn màng. Tự căng vải xanh hay đứng trước tường sơn xanh tại nhà rất khó tránh khỏi nếp nhăn hoặc bóng đổ loang lổ.",
+        "Với Tveezal BG, bạn chỉ cần một bức ảnh chụp thẳng rõ nét gần nguồn sáng ban ngày cân bằng. Tải chân dung lên một lần, để hệ thống xóa sạch bối cảnh nhà cửa quanh lọn tóc và cổ áo, rồi chạm nút màu Xanh Hộ Chiếu (#0066CC) tích hợp sẵn trong Studio Editor.",
+        "Không giống các thao tác đổ màu thủ công thô sơ để lại viền nham nhở quanh gọng kính và hai bên má, Tveezal BG chuyển tiếp cạnh mượt mà trên nền xanh chuẩn giúp ảnh vượt qua dễ dàng cả hệ thống kiểm duyệt tự động lẫn bước kiểm tra thẻ in vật lý.",
+        "Bạn cũng có thể luân phiên thử Xanh Hộ Chiếu, Trắng Tinh Khiết (#FFFFFF) hoặc bất kỳ màu tùy biến nào trên cùng một ảnh tách nền mà không tốn thêm lượt — đồng thời giữ nút So sánh để kiểm tra tỷ lệ tự nhiên trước khi tải.",
+        "Mỗi bức ảnh thẻ tải xuống giữ nguyên 100% độ phân giải camera điện thoại hoặc máy ảnh và trải qua quy trình tự động xóa nghiêm ngặt ngay sau khi lưu, bảo vệ toàn diện giấy tờ cá nhân."
+      ],
+      "faqs": [
+        { "q": "Trang này có tự động áp dụng nền Xanh Hộ Chiếu (#0066CC) không?", "a": "Có. Tải ảnh từ trang này sẽ tự động chọn sẵn Xanh Hộ Chiếu chuẩn trong Studio Editor, và bạn vẫn có thể chuyển Trắng Tinh Khiết hay màu khác bất cứ lúc nào." },
+        { "q": "Tôi có thể đeo kính hoặc mặc áo tối màu khi chụp ảnh tải lên không?", "a": "Trang phục tối màu hoặc trung tính tạo độ tương phản rất rõ trên nền Xanh Hộ Chiếu. Lưu ý hạn chế ánh chói phản chiếu mạnh trên tròng kính khi chụp." },
+        { "q": "Tôi có cần đăng ký hay trả phí bỏ logo chìm cho ảnh nền xanh không?", "a": "Không. Khách truy cập được tặng 5 lượt tách nền 100% HD Gốc mỗi ngày hoàn toàn không logo chìm và không cần đăng ký." },
+        { "q": "Tiệm ảnh có thể đồng bộ lượt xử lý lô qua Telegram cho khách hàng trực tiếp không?", "a": "Có! Quầy chụp ảnh có thể liên kết tài khoản với @TveezalBgBot trên Telegram hoặc nâng cấp Chế độ Lô VIP để phục vụ nhanh lưu lượng lớn." }
+      ],
+      "ctaLabel": "Tải Ảnh Làm Nền Xanh Hộ Chiếu"
+    },
+    "bulk-background-remover": {
+      "badge": "Chế độ Lô VIP",
+      "h1": "Xóa Phông Nền Hàng Loạt Tới 10 Ảnh Cùng Lúc",
+      "subtitle": "Tải lên và làm sạch cùng lúc 10 ảnh danh mục sản phẩm, xe cộ hoặc chân dung trong một lô đồng bộ — giữ nguyên vẹn độ nét 100% Full-HD Gốc cho mọi tệp.",
+      "imageAlt": "10 ảnh tách nền sản phẩm sắp xếp trên lưới trong suốt trong Chế độ Lô VIP",
+      "highlights": [
+        { "title": "10 Ảnh Tải Lên Đồng Thời", "desc": "Ngừng tách từng mã hàng lẻ tẻ — xử lý cả bộ sưu tập trong một hàng đợi duy nhất." },
+        { "title": "Gói VIP Chỉ Từ ₹69/tháng", "desc": "Mở khóa 1.000 đến 5.000 lượt tách nền HD hằng tháng không bao giờ tự trừ tiền." },
+        { "title": "Thiết Lập Studio Thống Nhất", "desc": "Chuẩn hóa đồng bộ bộ ảnh sàn TMĐT cho Amazon, Flipkart và Shopify." }
+      ],
+      "longCopyHeading": "Mở Rộng Quy Mô Gian Hàng TMĐT & Sản Xuất Danh Mục Với Chế Độ Lô 10 Ảnh",
+      "longCopy": [
+        "Khi tung ra bộ sưu tập thời trang mới, dòng giày dép theo mùa, gian hàng đồ điện tử hay danh sách xe đã qua sử dụng, việc xóa nền cho năm mươi đến hai trăm bức ảnh theo kiểu tải từng tệp một tiêu tốn nguyên một ngày làm việc. Chuyển cửa sổ liên tục và chờ đợi từng lượt tải khiến tiến độ lên kệ chậm lại ngay thời điểm doanh thu phụ thuộc vào tốc độ.",
+        "Chế độ Lô VIP của Tveezal BG xóa bỏ thao tác lặp lại bằng cách cho phép bạn chọn và xếp hàng tối đa 10 ảnh JPG, PNG hoặc WEBP độ nét cao cùng lúc trong một lượt chạy. Mọi ảnh trong lô đều bảo toàn 100% chi tiết camera gốc mà không làm nhòe chữ nhỏ trên bao bì.",
+        "Thay vì tính phí doanh nghiệp đắt đỏ trên từng ảnh hay tự động gia hạn hằng tháng, các thẻ VIP trả một lần của chúng tôi có giá từ ₹69/tháng (VIP Basic cho 1.000 ảnh), ₹119/tháng (VIP Plus cho 2.500 ảnh) và ₹199/tháng (VIP Pro Studio cho 5.000 ảnh), đồng bộ liền mạch giữa máy tính và Telegram @TveezalBgBot.",
+        "Hãy tận dụng xử lý hàng loạt để đồng bộ ảnh giày dép, mỹ phẩm, đồng hồ, nội thất, hành lý và xe trưng bày trên cùng khung Trắng Tinh Khiết (#FFFFFF) hoặc thẻ sản phẩm PNG trong suốt cho Shopify, Meesho, Etsy và catalogue PDF.",
+        "Mọi ảnh xử lý trong phiên lô đều được ưu tiên tốc độ dựng hình, không dính quảng cáo trong Studio Editor, không tự gia hạn ngoài ý muốn và tự động dọn bộ nhớ đệm theo thời gian thực để mẫu sản phẩm mới luôn được bảo mật tuyệt đối."
+      ],
+      "faqs": [
+        { "q": "Tôi có thể tải lên bao nhiêu ảnh trong một lô VIP?", "a": "Thành viên VIP Basic, VIP Plus và VIP Pro có thể tải lên và xử lý đồng thời tối đa 10 ảnh độ phân giải cao trong mỗi lô." },
+        { "q": "Chế độ hàng loạt có nén hay hạ kích thước ảnh PNG xuất ra không?", "a": "Không bao giờ. Từng ảnh tách nền trong lô 10 ảnh đều giữ 100% độ phân giải gốc và độ sắc nét đường biên." },
+        { "q": "Các gói xử lý lô VIP có tự động trừ tiền mỗi tháng không?", "a": "Không. Mọi gói VIP trên Tveezal BG đều là thanh toán một lần minh bạch, không bao giờ tự động gia hạn trừ tiền." },
+        { "q": "Nhóm của tôi có thể dùng chung hạn mức VIP giữa trình duyệt máy tính và Telegram không?", "a": "Có! Liên kết tài khoản Google và Telegram sẽ chia sẻ quyền xử lý lô hằng tháng và quỹ lượt sử dụng mượt mà trên cả hai nền tảng." }
+      ],
+      "ctaLabel": "Bắt Đầu Xử Lý Lô 10 Ảnh (VIP)"
+    },
+    "blur-background": {
+      "badge": "Studio Xóa Phông DSLR",
+      "h1": "Làm Mờ Phông Nền Ảnh Online Như Ống Kính DSLR Chuyên Nghiệp",
+      "subtitle": "Làm dịu khung cảnh phòng ốc lộn xộn, đám đông và bàn làm việc phía sau ảnh chân dung hay sản phẩm trong khi giữ chủ thể sắc nét sống động.",
+      "imageAlt": "Ảnh chân dung được áp dụng hiệu ứng làm mờ phông nền DSLR mượt mà trong Tveezal BG",
+      "highlights": [
+        { "title": "Thanh Trượt Độ Sâu Tùy Chỉnh", "desc": "Tinh chỉnh độ mịn bokeh từ 0px đến 20px ngay trong Studio Editor." },
+        { "title": "Không Lem Viền Đục Quanh Tóc", "desc": "Chủ thể được tách trước nên tóc, vai và cổ áo luôn sắc nét tuyệt đối." },
+        { "title": "Kết Hợp Thêm Bóng Đổ Nhẹ", "desc": "Phối hợp làm mờ phông nền cùng bóng đổ tự nhiên mang lại nét hoàn thiện chuẩn studio." }
+      ],
+      "longCopyHeading": "Đạt Hiệu Ứng Xóa Phông Độ Sâu Trường Ảnh Tự Nhiên Không Cần Máy Ảnh Nặng",
+      "longCopy": [
+        "Ảnh chụp nhanh từ điện thoại thường khiến mặt bàn quán cà phê ngổn ngang, dây cáp rối, người qua đường hay giá sách chật chội hiện lên rõ mồn một ngay sau gương mặt hoặc sản phẩm của bạn. Các app làm mờ tỏa tròn thông thường lại bôi nhòe cả lọn tóc và vành tai vì không tách được lớp chủ thể khỏi hậu cảnh.",
+        "Tveezal BG ngăn chặn lỗi nhòe viền bằng cách cô lập lớp chủ thể tiền cảnh ở độ nét Full HD trước, rồi mới cho phép bạn kéo độ mờ ống kính DSLR từ 0px đến 20px riêng lên phần hậu cảnh thật phía sau. Nhờ vậy, lọn tóc xoăn, gọng kính, khuyên tai và ve áo giữ độ nét căng trong khi cảnh vật gây xao nhãng tan dần thành bokeh điện ảnh.",
+        "Mở thẻ Làm mờ & Bóng ngay sau khi tải lên bất kỳ ảnh chân dung, ảnh CV, sản phẩm thủ công hay ảnh dạo phố nào. Thoải mái thử mức mờ nhẹ 4px cho cảm giác không gian chân thực, hoặc tăng lên từ 16px trở lên để tách biệt nổi bật cho ảnh đại diện LinkedIn và ảnh giới thiệu video.",
+        "Khác với việc ghép thay nền nhân tạo dễ lộ sự chênh lệch hướng sáng, việc làm mờ nhẹ chính không gian thật của bạn giữ trọn phản chiếu da trung thực, độ ấm màu tự nhiên và bóng sáng hài hòa như chụp bằng ống kính khẩu lớn.",
+        "Bạn có thể kết hợp làm mờ phông nền DSLR cùng lượt tải HD nguyên nét miễn phí tới 5 lần mỗi ngày không cần đăng ký, và ảnh riêng tư luôn tự động xóa ngay sau khi lưu."
+      ],
+      "faqs": [
+        { "q": "Tôi có thể kiểm soát mức độ mạnh nhẹ của hiệu ứng làm mờ phông nền không?", "a": "Có! Trong thẻ Làm mờ & Bóng của Studio Editor, kéo thanh trượt Làm Mờ Phông Nền DSLR mượt mà từ 0px đến 20px để chọn độ nông sâu tùy thích." },
+        { "q": "Khi làm mờ hậu cảnh thì khuôn mặt hoặc trang phục có bị mờ theo không?", "a": "Không. Tveezal BG tách riêng chủ thể tiền cảnh trước nên hiệu ứng làm mờ chỉ áp dụng lên lớp nền trong khi chủ thể vẫn sắc nét." },
+        { "q": "Tính năng làm mờ DSLR có dùng tốt cho sản phẩm và đồ thủ công Etsy không?", "a": "Có. Các cửa hàng thủ công và đồ vintage thường dùng mức mờ nhẹ 4px–8px để giữ nét ấm áp của xưởng làm việc mà che bớt đồ đạc bừa bộn." },
+        { "q": "Ảnh HD sau khi làm mờ nền có bị nén hay đóng logo chìm không?", "a": "Không bao giờ. Tveezal BG xuất ảnh 100% HD Gốc hoàn toàn không logo chìm." }
+      ],
+      "ctaLabel": "Tải Ảnh Để Làm Mờ Phông Nền"
+    },
+    "ecommerce-background-remover": {
+      "badge": "Amazon • Flipkart • Shopify",
+      "h1": "Công Cụ Xóa Phông Nền Ảnh Sản Phẩm TMĐT Full HD",
+      "subtitle": "Tạo ảnh danh mục Trắng Tinh Khiết (#FFFFFF) sắc nét và tài nguyên PNG trong suốt ghép lớp giúp đáp ứng quy định khắt khe của sàn TMĐT và tăng tỷ lệ mua hàng.",
+      "imageAlt": "Ảnh tách nền chai nước hoa chuẩn chỉnh trên nền sạch cho sàn thương mại điện tử",
+      "highlights": [
+        { "title": "Chuẩn Mực Trắng Tinh Khiết #FFFFFF", "desc": "Đáp ứng nhẹ nhàng quy tắc ảnh đại diện của Amazon, Flipkart, Walmart và Meesho." },
+        { "title": "Bóng Đổ Tiếp Đất Tự Nhiên", "desc": "Giúp giày thể thao, túi xách và đồ điện tử trông nổi khối thay vì phẳng lì." },
+        { "title": "Chữ Nhãn Bao Bì Siêu Nét", "desc": "Bảng thành phần nhỏ, mặt số đồng hồ và chữ ép kim giữ nguyên độ rõ ràng." }
+      ],
+      "longCopyHeading": "Biến Ảnh Kho Hàng Hằng Ngày Thành Gian Hàng Chốt Đơn Hiệu Quả Cao",
+      "longCopy": [
+        "Người mua hàng trực tuyến lướt kết quả tìm kiếm cực nhanh và thường nhấn vào những sản phẩm có ảnh đại diện phô bày chi tiết sống động trên nền Trắng Tinh Khiết (#FFFFFF) thoáng sạch. Các sàn lớn áp đặt bộ lọc kiểm duyệt nền trắng rất gắt gao đối với ảnh chính, từ chối ảnh mặt bàn tối hay phòng kho ám vàng ngay trước khi sản phẩm kịp hiển thị.",
+        "Tveezal BG trang bị cho nhà bán lẻ, thương hiệu D2C và cửa hàng boutique một không gian trình duyệt tốc độ cao thiết kế theo đúng tiêu chuẩn sàn TMĐT. Chỉ cần tải lên ảnh chụp bằng điện thoại của mỹ phẩm, chai dưỡng da thủy tinh, túi da, giày hoặc đồ gia dụng để thấy mặt bàn lộn xộn biến mất trong vài giây.",
+        "Chuyển thẳng sang Trắng Tinh Khiết (#FFFFFF) cho ảnh chính Amazon và Flipkart, xuất PNG trong suốt đặt vào banner khuyến mãi Shopify theo mùa, hoặc bật Bóng Đổ Chân Thực để chai gốm và đồng hồ giữ độ bám bề mặt 3D tự nhiên.",
+        "Cần cập nhật hàng loạt mã SKU theo mùa? Chế độ Lô VIP từ ₹69/tháng cho phép người bán xử lý tối đa 10 góc chụp sản phẩm trong một lần chạy ở nguyên độ phân giải HD gốc, cắt giảm mạnh chi phí chụp sửa thuê ngoài.",
+        "Với 5 ảnh tách nền miễn phí mỗi ngày ngay trên trình duyệt cùng đồng bộ đa thiết bị trong @TveezalBgBot trên Telegram, đội ngũ TMĐT xuất bản gian hàng sạch đẹp mỗi ngày mà vẫn bảo mật tuyệt đối mẫu hàng chưa ra mắt."
+      ],
+      "faqs": [
+        { "q": "Màu Trắng Tinh Khiết (#FFFFFF) có đạt quy chuẩn ảnh chính của Amazon và Flipkart không?", "a": "Có! Chọn Trắng Tinh Khiết trên Tveezal BG sẽ phủ đều từng điểm ảnh nền ngoài bằng mã chuẩn #FFFFFF mà không để lại góc xám mờ." },
+        { "q": "Chai thủy tinh bóng hoặc đồng hồ kim loại phản chiếu có tách sạch được không?", "a": "Có. Chai lọ phản chiếu, đồng hồ, thiết bị điện tử và chi tiết mạ crôm vẫn giữ vững đường viền ngoài cùng chữ in sắc nét." },
+        { "q": "Làm sao để giày hoặc túi xách trên nền trắng có chiều sâu tiếp xúc mặt sàn?", "a": "Chuyển sang thẻ Làm mờ & Bóng trong Studio Editor và bật mục Bóng Đổ Chân Thực để thêm độ tương phản tự nhiên." },
+        { "q": "Cách nhanh nhất để chỉnh sửa hàng chục mã hàng SKU là gì?", "a": "Kích hoạt một gói VIP từ ₹69/tháng để mở khóa Xử lý Hàng loạt 10 Ảnh và hàng đợi ưu tiên studio." }
+      ],
+      "ctaLabel": "Làm Sạch Ảnh Sản Phẩm Ngay"
+    },
+    "logo-background-remover": {
+      "badge": "Công cụ Thương hiệu & Logo",
+      "h1": "Xóa Phông Nền Logo & Nhãn Dán Online Miễn Phí",
+      "subtitle": "Tách logo doanh nghiệp, huy hiệu ánh vàng, phù hiệu và sticker lên nền PNG trong suốt không suy hao với đường cong sắc mượt tựa vector.",
+      "imageAlt": "Biểu tượng thương hiệu được tách gọn gàng sang lớp ca-rô trong suốt",
+      "highlights": [
+        { "title": "Tách Sạch Khoảng Kín Trong Chữ", "desc": "Giữ thông thoáng chính xác phần ruột bên trong các chữ cái A, B, D, O, P và R." },
+        { "title": "Không Còn Quầng Viền Trắng Xấu", "desc": "Tự tin đặt logo lên chân trang nền tối, slide gọi vốn và mockup áo đồng phục." },
+        { "title": "Lưu PNG Không Logo Chìm", "desc": "Xuất dấu ấn thương hiệu trong suốt sắc bén chỉ trong vài giây không cần đăng nhập." }
+      ],
+      "longCopyHeading": "Khôi Phục Biểu Trưng Thương Hiệu Trong Suốt Từ Ảnh Chụp Màn Hình & File JPEG",
+      "longCopy": [
+        "Không gì làm chậm tiến độ ra mắt website, bài thuyết trình hay ấn phẩm in quà tặng bằng việc nhận từ khách hàng một file logo lưu dưới dạng ảnh JPG phẳng bị kẹt trong khung chữ nhật trắng. Vẽ lại biểu trưng phức tạp bằng tay tiêu tốn hàng giờ của designer, còn công cụ lọc ngưỡng màu đơn giản lại hay bỏ sót phần lõi kín trong chữ hoặc làm mẻ đường chéo.",
+        "Tveezal BG phát hiện thông minh các lỗ khép kín bên trong kiểu chữ, đường cong khiên huy hiệu, typography ánh kim và họa tiết nhiều màu, tách sạch khỏi nền giấy trắng, bìa đen hay vải dệt trong vài giây thành file PNG trong suốt 32-bit mượt mà.",
+        "Để kiểm tra độ sạch hoàn hảo trước khi tải, hãy bấm thử ô Đen Than Chì trong thẻ Phông nền của Studio Editor nhằm xem trước trên giao diện tối — hoặc chọn Vàng Ánh Kim để thử nền áp phích rực rỡ — rồi chuyển về Trong suốt trước khi bấm Tải HD.",
+        "Sử dụng logo thương hiệu trong suốt ngay bên trong bản mẫu Figma, trang chiếu Canva, hóa đơn điện tử, chữ ký email hay mockup trên cốc sứ, áo hoodie và hộp đóng gói.",
+        "Bắt đầu ngay không cần đăng ký với 5 lượt tách logo miễn phí mỗi ngày ở trọn độ nét gốc, yên tâm rằng tài sản thương hiệu bảo mật của khách hàng được xóa tự động ngay sau khi lưu."
+      ],
+      "faqs": [
+        { "q": "Những khoảng kín bên trong các chữ như O, A và B có biến thành trong suốt luôn không?", "a": "Có! Các vùng trống khép kín và khe hở tinh tế giữa hình khiên với khẩu hiệu đều tự động tách thành nền trong suốt thực thụ." },
+        { "q": "Ngoài nền trắng, tôi có xóa được nền đen hoặc khung màu phía sau logo không?", "a": "Có. Dù logo gốc nằm trên nền trắng đặc, vải nhung tối hay ảnh chụp màn hình, đồ họa chính vẫn tách ra gọn ghẽ." },
+        { "q": "Tveezal BG có giữ rõ phần chữ khẩu hiệu nhỏ bên dưới biểu tượng không?", "a": "Có. Nhờ duy trì 100% độ phân giải điểm ảnh gốc, các dòng chữ phụ nhỏ vẫn giữ nguyên đường nét sắc sảo." },
+        { "q": "Tôi nên kiểm tra lại chất lượng viền logo trước khi đem đi in bằng cách nào?", "a": "Chuyển nhanh qua ô màu Đen Than Chì trong bảng chọn phông nền để rà soát đường cắt trên nền tối trước khi bật lại Trong suốt và lưu." }
+      ],
+      "ctaLabel": "Làm Trong Suốt Logo Ngay"
+    },
+    "car-background-remover": {
+      "badge": "Studio Đại lý Xe",
+      "h1": "Công Cụ Xóa Phông Nền Ô Tô & Xe Máy Cho Showroom",
+      "subtitle": "Cô lập xe hơi, SUV, mô tô và xe tồn kho đại lý khỏi bãi đỗ đông đúc mà vẫn giữ nguyên nước sơn kim loại bóng bẩy cùng chi tiết kính xe chân thực.",
+      "imageAlt": "Xe SUV địa hình đỏ được tách gọn lên nền trong suốt không vướng bối cảnh bãi xe",
+      "highlights": [
+        { "title": "Giữ Nguyên Bánh Xe, Nan Hoa & Hốc Bánh", "desc": "Tách sạch mặt đường nhựa lộn xộn, cột điện và các xe đậu sát bên cạnh." },
+        { "title": "Bảo Toàn Nước Sơn Kim Loại Bóng Bẩy", "desc": "Giữ lại độ phản chiếu tự nhiên trên nắp capo và lưới tản nhiệt mạ crôm." },
+        { "title": "Hỗ Trợ Xử Lý Lô 10 Ảnh Xe", "desc": "Làm sạch trọn bộ ảnh chụp vòng quanh xe cùng lúc với Chế độ Lô VIP." }
+      ],
+      "longCopyHeading": "Biến Ảnh Bãi Đỗ Đông Đúc Thành Hình Ảnh Showroom Ảo Đồng Bộ Chuẩn Mực",
+      "longCopy": [
+        "Các sàn mua bán ô tô, đại lý xe lướt chính hãng, cửa hàng mô tô và hãng cho thuê xe hiểu rõ rằng ảnh studio sạch đẹp giúp bán xe nhanh hơn và tạo dựng uy tín cao hơn hẳn những tấm hình chụp vội vướng đường dây điện, cọc tiêu cam, xe tải đỗ kế bên và nền bê tông loang lổ.",
+        "Tveezal BG cho phép thợ ảnh đại lý chụp nhanh bộ ảnh vòng quanh xe ngay ngoài bãi, tải lên hoặc kéo thả vào trang này để xóa sạch hàng rào, biển hiệu và bối cảnh rối mắt trong 3 đến 6 giây — giữ trọn gai lốp, nan mâm đúc hợp kim, giá nóc và màu sơn bóng bẩy.",
+        "Xuất xe hơi và xe máy đã tách thành file PNG trong suốt để ghép lên khung nền showroom chuẩn của đại lý, phủ nền Trắng Tinh Khiết hoặc Đen Than Chì cho trang rao vặt, hoặc kéo thanh làm mờ phông nền DSLR để làm dịu bãi xe thực tế mà thân xe vẫn sắc nét tuyệt đối.",
+        "Các đại lý đăng tải nhiều góc ngoại thất và nội thất mỗi ngày có thể kích hoạt Chế độ Lô VIP từ ₹69/tháng để làm sạch tới 10 ảnh xe mỗi lượt ở đủ độ phân giải HD gốc, giảm đáng kể chi phí thuê chỉnh ảnh.",
+        "Dù vận hành cửa hàng xe máy địa phương hay quản lý kho xe liên vùng qua web và Telegram @TveezalBgBot, mọi hình ảnh đều xuất nhanh không logo chìm và không cần vẽ vùng chọn thủ công."
+      ],
+      "faqs": [
+        { "q": "Công cụ có tách sạch khe nan mâm hợp kim dày và phần lốp đen không?", "a": "Có. Tveezal BG bám sát hốc bánh, vân lốp, viền crôm và kính xe chính xác trên nền đường nhựa ngoài trời." },
+        { "q": "Ảnh xe đại lý tải về có độ phân giải nào?", "a": "Mọi ảnh xuất ra giữ 100% kích thước gốc của máy ảnh (hỗ trợ Full-HD và 4K) nên khách mua phóng to soi chi tiết trên trang rao vặt vẫn rõ nét." },
+        { "q": "Tôi có thể xóa phông cho trọn bộ 10 ảnh chụp quanh xe cùng lúc không?", "a": "Có! Nâng cấp bất kỳ gói VIP nào từ ₹69/tháng để mở khóa Chế độ Lô 10 Ảnh." },
+        { "q": "Tính năng làm mờ nền có hiệu quả cho ảnh xe chụp ngoài trời không?", "a": "Có. Dùng thanh trượt Làm Mờ của Studio Editor để làm mềm hậu cảnh bãi xe như ống kính tele chuyên nghiệp mà không phải cắt rời xe hoàn toàn." }
+      ],
+      "ctaLabel": "Làm Sạch Ảnh Xe Ngay"
+    },
+    "signature-background-remover": {
+      "badge": "Chuẩn PDF & Hợp đồng",
+      "h1": "Công Cụ Xóa Phông Nền Chữ Ký Số Viết Tay HD",
+      "subtitle": "Chuyển ảnh điện thoại chụp chữ ký mực trên giấy có dòng kẻ hoặc giấy trắng thành file PNG trong suốt sắc nét cho PDF, hóa đơn và hợp đồng.",
+      "imageAlt": "Mẫu chữ ký tách nền sắc nét sẵn sàng chèn lên hợp đồng PDF",
+      "highlights": [
+        { "title": "Xóa Sạch Nền Giấy, Bóng Đổ & Dòng Kẻ", "desc": "Loại bỏ triệt để sắc giấy vở ngả vàng, nếp gấp và đường kẻ ngang phía sau nét mực." },
+        { "title": "Giữ Nét Mực Bút Máy & Bút Bi Sắc Sảo", "desc": "Độ thanh đậm tự nhiên và đường cong lực nhấn bút viết tay vẫn rõ ràng." },
+        { "title": "Bảo Mật Nghiêm Ngặt Không Lưu Trữ", "desc": "Chữ ký được tự động xóa sạch ngay sau khi tải về — hoàn toàn không lưu lại." }
+      ],
+      "longCopyHeading": "Biến Ảnh Chụp Chữ Ký Viết Tay Thành Lớp Ký Số An Toàn Trên Văn Bản",
+      "longCopy": [
+        "Việc ký thư mời nhận việc, hóa đơn thuế, hợp đồng thuê nhà, bản vẽ kiến trúc hay báo giá tự do không nên buộc bạn phải in tài liệu ra rồi quét lại ở độ phân giải thấp — và càng không nên dán một khung ảnh xám xịt che mất dòng kẻ trắng trên PDF.",
+        "Với Tveezal BG, chỉ cần ký một lần lên giấy sạch bằng bút mực xanh đậm hoặc đen rõ nét, chụp một bức ảnh đủ sáng bằng điện thoại rồi tải hoặc dán thẳng vào công cụ. Trong vài giây, ánh vàng màu giấy, bóng che của máy ảnh và vân giấy biến mất hoàn toàn, chỉ để lại nét mực thật trên nền PNG trong suốt 32-bit.",
+        "Thả chữ ký trong suốt của bạn vào Google Docs, tệp PDF Adobe Acrobat, hợp đồng Microsoft Word, chứng nhận Canva và tiêu đề thư công ty để dòng kẻ in cùng con dấu bên dưới hiển thị xuyên qua một cách tự nhiên nhất.",
+        "Chữ ký của bạn là dữ liệu cá nhân cực kỳ nhạy cảm — đó là lý do Tveezal BG xử lý hình ảnh nghiêm ngặt qua kết nối HTTPS mã hóa và tự động xóa vĩnh viễn cả ảnh tải lên lẫn file PNG trong suốt ngay sau khi xuất mà không lưu vào tập dữ liệu hay kho đám mây.",
+        "Tận hưởng 5 lượt tách chữ ký hoặc con dấu miễn phí mỗi ngày mà không cần đăng ký, giúp mọi hồ sơ giấy tờ số luôn gọn ghẽ và nhanh chóng."
+      ],
+      "faqs": [
+        { "q": "Màu mực nào cho kết quả tách đẹp nhất trước khi chụp ảnh chữ ký?", "a": "Mực bút máy hoặc bút gel màu đen đậm hay xanh dương tươi trên giấy trắng không dòng kẻ mang lại độ tương phản và độ nét tốt nhất." },
+        { "q": "Tôi có thể xóa vùng ám tối đổ bóng khi chụp giấy bằng điện thoại không?", "a": "Có. Tveezal BG tách riêng độ tương phản nét mực khỏi bóng tối ngả màu và ánh sáng không đều trên giấy." },
+        { "q": "Chữ ký cá nhân có bị lưu lại trên máy chủ Tveezal BG không?", "a": "Không! Toàn bộ chữ ký tải lên và ảnh tách nền đều xử lý theo thời gian thực và bị xóa vĩnh viễn ngay sau khi xuất file." },
+        { "q": "Những phần mềm nào sử dụng được file chữ ký trong suốt tải về?", "a": "Tệp PNG trong suốt không suy hao của chúng tôi dùng trực tiếp trong trình sửa PDF, Google Docs, Microsoft Word, Excel, Canva và phần mềm hóa đơn." }
+      ],
+      "ctaLabel": "Tách Nền Chữ Ký Ngay"
+    }
+  }
+}

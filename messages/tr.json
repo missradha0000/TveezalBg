@@ -1,0 +1,1088 @@
+{
+  "_meta": {
+    "locale": "tr",
+    "reviewed": false
+  },
+  "common": {
+    "brandName": "Tveezal BG",
+    "badgeBg": "BG",
+    "tagline": "%100 Orijinal HD Arka Plan Kaldırıcı ve Telegram bot entegrasyonlu çevrimiçi stüdyo düzenleyici.",
+    "copyright": "© {year} Tveezal BG. Tüm hakları saklıdır.",
+    "madeBy": "Bir Tveezal Ürünüdür • Dünya Çapındaki İçerik Üreticileri ve İşletmeler İçin Geliştirildi",
+    "searchLanguagePlaceholder": "Dil ara...",
+    "noLanguageMatch": "Eşleşen dil bulunamadı",
+    "selectLanguageAria": "Dil seçin",
+    "languagesListAria": "Diller",
+    "closeMenuAria": "Menüyü kapat",
+    "closeSignInAria": "Girişi kapat",
+    "menuTitle": "Menü",
+    "languageHeading": "Dil",
+    "rtlTag": "RTL",
+    "uploadImage": "Görsel yükle",
+    "uploadYourImage": "Görselinizi yükleyin",
+    "backToHome": "Ana Sayfaya Dön",
+    "openTool": "Aracı aç",
+    "compareAllFeatures": "Tüm özellikleri karşılaştır",
+    "navPagesTitle": "Gezinti Sayfaları",
+    "popularToolsTitle": "Popüler Araçlar & Telegram",
+    "legalSupportTitle": "Yasal & Destek",
+    "telegramBotLink": "Telegram Botu (@TveezalBgBot)",
+    "claimChannelReward": "Kanal Ödülünü Al (+2)",
+    "navTelegramBot": "Telegram Botu",
+    "breadcrumbAria": "İçerik haritası",
+    "cookieBannerText": "Seçtiğiniz dili hatırlamak ve düzenleme alanını hızlı tutmak için zorunlu bir tercih çerezi kullanıyoruz. Yüklenen fotoğraflar işlemden hemen sonra otomatik olarak silinir.",
+    "cookieAccept": "Tercihleri Kabul Et",
+    "cookieLearnMore": "Gizlilik Politikası",
+    "softAppDesc": "%100 Orijinal HD Şeffaf PNG dekupe çıktıları, Saf Beyaz e-ticaret ürün arka planları, Pasaport Mavisi vesikalık fotoğraflar ve 10 görsellik grup işleme sunan ücretsiz çevrimiçi arka plan kaldırıcı."
+  },
+  "meta": {
+    "home": {
+      "title": "Tveezal BG – Ücretsiz HD Arka Plan Kaldırma",
+      "metaDescription": "Tveezal BG ile fotoğraf arka planlarını %100 Orijinal HD olarak ücretsiz kaldırın. Kayıt olmadan Şeffaf PNG, beyaz ürün görseli ve vesikalık fotoğraf indirin.",
+      "breadcrumbLabel": "Ana Sayfa"
+    },
+    "features": {
+      "title": "Arka Plan Kaldırma Özellikleri & Toplu İşlem – Tveezal BG",
+      "metaDescription": "Tveezal BG özelliklerini keşfedin: %100 Orijinal HD dekupe, 10 fotoğraflı toplu yükleme modu, Saf Beyaz ve Pasaport Mavisi hazır ayarları, DSLR bulanıklık ve API.",
+      "breadcrumbLabel": "Özellikler"
+    },
+    "pricing": {
+      "title": "Uygun VIP Stüdyo Fiyatları & Planlar – Tveezal BG",
+      "metaDescription": "%100 Orijinal HD grup işleme, aylık 1.000 ile 5.000 arası dekupe hakkı ve Telegram eşitlemesini otomatik çekim olmadan ayda ₹69'dan başlayan fiyatlarla açın.",
+      "breadcrumbLabel": "Fiyatlandırma"
+    },
+    "blog": {
+      "title": "Stüdyo Düzenleme Günlüğü & Rehberler – Tveezal BG",
+      "metaDescription": "Şeffaf PNG oluşturma, pazar yeri Saf Beyaz kuralları, vesikalık fotoğraf kadrajı ve hızlı toplu yükleme ipuçları hakkında Tveezal BG rehberlerini okuyun.",
+      "breadcrumbLabel": "Günlük"
+    },
+    "about": {
+      "title": "Tveezal BG Stüdyo Hakkında & Misyonumuz",
+      "metaDescription": "Tveezal BG'nin çevrimiçi mağazalara, stüdyolara ve içerik üreticilerine tarayıcıda ve Telegram'da nasıl %100 Orijinal HD dekupe sunduğunu öğrenin.",
+      "breadcrumbLabel": "Hakkımızda"
+    },
+    "contact": {
+      "title": "Destek & İş Ortaklıkları – Tveezal BG",
+      "metaDescription": "VIP paketler, Telegram kredi eşitleme, geri bildirim veya marka sponsorlukları için Tveezal BG destek ekibine yazın — 24 saat içinde e-posta yanıtı garanti edilir.",
+      "breadcrumbLabel": "İletişim"
+    },
+    "privacy": {
+      "title": "Gizlilik Politikası & Otomatik Silme – Tveezal BG",
+      "metaDescription": "Tveezal BG sıfır saklama gizlilik ilkelerini inceleyin. Yüklenen fotoğraflar şifreli bağlantılarla işlenir ve sunucuda tutulmadan anında otomatik silinir.",
+      "breadcrumbLabel": "Gizlilik Politikası"
+    },
+    "terms": {
+      "title": "Kullanım Koşulları – Tveezal BG Stüdyo",
+      "metaDescription": "Günlük ücretsiz HD krediler, otomatik yenilenmeyen tek seferlik VIP paketleri, tam kullanıcı görsel telif sahipliği ve adil kullanım kurallarını inceleyin.",
+      "breadcrumbLabel": "Kullanım Koşulları"
+    },
+    "remove-white-background": {
+      "title": "Çevrimiçi Beyaz Arka Plan Kaldırma – Tveezal BG",
+      "metaDescription": "Logolardan, imzalardan ve ürünlerden düz beyaz arka planları saniyeler içinde temizleyin. %100 Orijinal HD net Şeffaf PNG çıktılarını ücretsiz indirin.",
+      "breadcrumbLabel": "Beyaz Arka Plan Kaldırma"
+    },
+    "transparent-png-maker": {
+      "title": "Full HD Şeffaf PNG Oluşturucu – Tveezal BG",
+      "metaDescription": "Herhangi bir JPG veya WEBP görseli kayıt olmadan tertemiz Şeffaf PNG'ye dönüştürün. İnce saç tellerini ve orijinal Full-HD netliğini ücretsiz koruyun.",
+      "breadcrumbLabel": "Şeffaf PNG Yapıcı"
+    },
+    "passport-photo-maker": {
+      "title": "Ücretsiz Çevrimiçi Vesikalık Fotoğraf Aracı – Tveezal BG",
+      "metaDescription": "Saf Beyaz veya Pasaport Mavisi arka planlarla Hindistan 35x45mm, ABD 2x2in, İngiltere ve Schengen uyumlu vesikalık fotoğrafları %100 Orijinal HD ücretsiz yapın.",
+      "breadcrumbLabel": "Vesikalık Fotoğraf Yapıcı"
+    },
+    "passport-photo-blue": {
+      "title": "Vesikalık Mavi Arka Plan Aracı – Tveezal BG",
+      "metaDescription": "Portre arka planlarını saniyeler içinde stüdyo Pasaport Mavisi (#0066CC) veya nötr beyaza çevirin. Baskıya hazır keskin kimlik çıktılarını ücretsiz indirin.",
+      "breadcrumbLabel": "Mavi Arka Plan Vesikalık"
+    },
+    "bulk-background-remover": {
+      "title": "Toplu Arka Plan Kaldırma (10 Fotoğraf) – Tveezal BG",
+      "metaDescription": "Tek grupta 10 adede kadar ürün, araç veya portre fotoğrafını %100 Orijinal HD çözünürlükte işleyin. Tveezal BG VIP Grup Modu ile katalog sürenizi kısaltın.",
+      "breadcrumbLabel": "Toplu Arka Plan Kaldırma"
+    },
+    "blur-background": {
+      "title": "DSLR Gibi Fotoğraf Arka Planı Bulanıklaştırma – Tveezal BG",
+      "metaDescription": "Portrenizi kristal netliğinde tutarken dağınık odaları ve kalabalık sokakları yumuşatın. Tveezal BG ile saniyeler içinde ücretsiz DSLR lens bulanıklığı ekleyin.",
+      "breadcrumbLabel": "Arka Plan Bulanıklaştırma"
+    },
+    "ecommerce-background-remover": {
+      "title": "E-Ticaret Ürün Arka Plan Kaldırıcı – Tveezal BG",
+      "metaDescription": "Amazon, Flipkart, Shopify ve Etsy için saniyeler içinde Saf Beyaz #FFFFFF ürün görselleri hazırlayın. %100 Orijinal HD dekupe çıktılarını ücretsiz dışa aktarın.",
+      "breadcrumbLabel": "E-Ticaret Dekupe"
+    },
+    "logo-background-remover": {
+      "title": "Ücretsiz Çevrimiçi Logo Arka Plan Kaldırma – Tveezal BG",
+      "metaDescription": "Marka amblemlerini, rozetleri ve çıkartmaları keskin yazı kenarlarıyla kayıpsız Şeffaf PNG katmanlarına ayırın. Ücretsiz HD logoları hemen indirin.",
+      "breadcrumbLabel": "Logo Dekupe"
+    },
+    "car-background-remover": {
+      "title": "Araç & Otomobil Arka Plan Kaldırıcı – Tveezal BG",
+      "metaDescription": "Otomobilleri, SUV'ları ve motosikletleri kalabalık otoparklardan metalik parlaklık ve jant detayını koruyarak ayırın. Galeri kalitesinde HD çıktılar alın.",
+      "breadcrumbLabel": "Araç Dekupe"
+    },
+    "signature-background-remover": {
+      "title": "Dijital İmza Arka Plan Kaldırıcı HD – Tveezal BG",
+      "metaDescription": "Kağıt üzerindeki tükenmez kalem imzalarını PDF sözleşmeler, faturalar ve resmi formlar için %100 Orijinal HD net Şeffaf PNG'ye ücretsiz dönüştürün.",
+      "breadcrumbLabel": "İmza Dekupe"
+    }
+  },
+  "auth": {
+    "welcomeSignIn": "Hoş geldiniz, devam etmek için giriş yapın",
+    "signInSub": "%100 Orijinal HD kredilerinizi Web ve Telegram arasında eşitleyin.",
+    "continueGoogle": "Google ile Devam Et",
+    "continueTelegram": "Telegram ile Devam Et",
+    "planLabel": "Paket:",
+    "hdCreditsLabel": "HD Kredi:",
+    "creditsLeft": "{count, plural, =0 {0 HD kredi kaldı} one {1 HD kredi kaldı} other {# HD kredi kaldı}}",
+    "walletLabel": "Davet Cüzdanı:",
+    "channelClaimed": "Telegram Kanalı Alındı (+2)",
+    "joinChannelBtn": "Telegram Kanalına Katıl (+2 Kredi)",
+    "referralsMenuBtn": "Davetlerim & Ödüller",
+    "upgradeVipBtn": "VIP Pro'ya Yükselt",
+    "logout": "Çıkış Yap"
+  },
+  "toasts": {
+    "loggedInGoogle": "Google ile giriş yapıldı! +5 Ücretsiz HD Kredi eklendi.",
+    "loggedInTelegram": "Telegram ile giriş yapıldı! +5 Ücretsiz HD Kredi @TveezalBgBot ile eşitlendi.",
+    "loggedOut": "Başarıyla çıkış yapıldı",
+    "bgRemovedSuccess": "Arka plan %100 Orijinal HD olarak tertemiz kaldırıldı!",
+    "batchProcessed": "{count, plural, one {1 görsel %100 Orijinal HD olarak grupta işlendi!} other {# görsel %100 Orijinal HD olarak grupta işlendi!}}",
+    "editsReset": "Düzenlemeler varsayılana sıfırlandı",
+    "paymentSuccess": "Ödeme başarılı! VIP Pro anında etkinleştirildi.",
+    "channelAlreadyClaimed": "Telegram kanalı ödülünüzü zaten aldınız!",
+    "channelClaimedToast": "Telegram kanalına katıldınız! Hesabınıza +2 HD Kredi eklendi.",
+    "downloadedHd": "HD Görsel başarıyla indirildi!",
+    "subscribed": "Abone olundu! Tveezal BG'ye katıldığınız için teşekkürler.",
+    "apiWaitlistToast": "API erken erişim bekleme listesine eklendiniz!",
+    "videoWaitlistToast": "Video Arka Plan Kaldırma bekleme listesine eklendiniz!",
+    "contactSentToast": "Mesaj başarıyla gönderildi! 24 saat içinde size dönüş yapacağız.",
+    "inviteCopied": "Davet bağlantısı panoya kopyalandı!",
+    "supportSent": "Destek mesajı gönderildi! 24 saat içinde yanıt vereceğiz."
+  },
+  "home": {
+    "heroBadge": "%100 Orijinal HD • Filigransız • Web & Telegram",
+    "heroH1": "Fotoğraf Arka Planlarını %100 Orijinal HD Ücretsiz Kaldırın",
+    "heroSubtitle": "Herhangi bir portreyi, ürün çekimini, aracı veya logoyu hesap açmadan doğrudan tarayıcınızda net Şeffaf PNG ya da stüdyo beyaz ve mavi arka plana dönüştürün.",
+    "dropHint": "Buraya bir fotoğraf sürükleyin veya şu tuşlarla yapıştırın",
+    "uploadBtn": "Görsel yükle",
+    "telegramReward": "@EMOTCH Telegram Kanalına Katıl (+2 Kredi)",
+    "originalLabel": "Orijinal",
+    "removedLabel": "Arka Plan Kaldırıldı",
+    "heroImageAlt": "Tveezal BG üzerinde portre arka plan kaldırma öncesi ve sonrası karşılaştırması",
+    "sampleHeading": "Veya örnek bir fotoğrafla hemen test edin:",
+    "samples": {
+      "portraitTitle": "Kadın Portresi",
+      "portraitDesc": "Keskin saç detayı ve doğal ten",
+      "productTitle": "E-Ticaret Kutusu",
+      "productDesc": "Mağazalar için temiz kenarlar",
+      "carTitle": "Modern Otomobil",
+      "carDesc": "Yansımalar ve metalik parlaklık",
+      "dogTitle": "Sevimli Köpek",
+      "dogDesc": "İnce tüy ve bıyık dekupe kesimi"
+    },
+    "trustItems": [
+      { "label": "Kayıt gerekmez", "highlight": false },
+      { "label": "Ücretsiz HD indirme", "highlight": false },
+      { "label": "Fotoğraflar otomatik silinir", "highlight": false },
+      { "label": "125.400+ işlenmiş dekupe (örnek)", "highlight": true }
+    ],
+    "categoryHeading": "Tek Dekupe Stüdyosu. Her Konuya Uygun.",
+    "categorySub": "İnsanları, pazar yeri ürünlerini, araçları, nesneleri ve marka işaretlerini orijinal netliğini koruyarak otomatik ayırın.",
+    "categoryTabs": {
+      "people": "İnsanlar",
+      "products": "Ürünler",
+      "cars": "Araçlar",
+      "objects": "Nesneler",
+      "logos": "Logolar"
+    },
+    "categoryAlts": {
+      "peopleBefore": "Arka plan kaldırma öncesi kafede gülümseyen arkadaş grubu",
+      "peopleAfter": "Şeffaf dama tahtası üzerine temizce ayrılmış gülümseyen arkadaş grubu",
+      "productsBefore": "Arka plan kaldırma öncesi stüdyo standında mat siyah NOIR parfüm şişesi",
+      "productsAfter": "Şeffaf dama tahtası üzerine kesilmiş mat siyah NOIR parfüm şişesi",
+      "carsBefore": "Arka plan kaldırma öncesi dağ vadisinde kırmızı arazi SUV aracı",
+      "carsAfter": "Şeffaf dama tahtası üzerine ayrılmış kırmızı arazi SUV aracı",
+      "objectsBefore": "Arka plan kaldırma öncesi ahşap masada üç çiçek vazosu",
+      "objectsAfter": "Şeffaf dama tahtası üzerinde temizce ayrılmış üç çiçek vazosu",
+      "logosBefore": "Arka plan çıkarma öncesi koyu perde üzerinde altın taç amblemi",
+      "logosAfter": "Şeffaf dama tahtası tuvaline çıkarılmış altın taç marka logosu"
+    },
+    "scanInProgress": "1,0 sn Lazer Tarama...",
+    "replayScan": "Tekrarla ↻",
+    "row1Title": "Tek tıkla kusursuz kenar ayrımı",
+    "row1Body": "Elle fırçalama yapmadan kalabalık odaları veya dış mekanları öznenizin arkasından saniyeler içinde temizleyin. Tveezal BG ince saç tellerini, evcil hayvan tüylerini, gözlükleri ve metal kenarları renk haleleri olmadan ayırır.",
+    "row1Alt": "Hassas saç ve portre dekupe önizlemesi",
+    "row1PillLeft": "Arka Plan Kaldırıcı",
+    "row1PillRight": "%100 HD",
+    "row2Title": "Katmanlamaya hazır Şeffaf PNG dosyaları kaydedin",
+    "row2BodyBeforeLink": "Ayırdığınız görseli herhangi bir afiş, küçük resim veya mağaza banner'ına yerleştirmeye hazır kayıpsız ",
+    "row2LinkText": "Şeffaf PNG",
+    "row2BodyAfterLink": " olarak dışa aktarın. Ürünü veya portreyi bir kez kesin ve bulanık kenarlar olmadan tüm kampanyalarda yeniden kullanın.",
+    "row2Alt": "Yeniden kullanılabilir kayıpsız Şeffaf PNG ürün dekupe indirme",
+    "row2DownloadBtn": "HD İndir",
+    "row3Title": "Stüdyo Düzenleyicide arka planları anında değiştirin",
+    "row3Body": "Saniyeler içinde şeffaflığın ötesine geçin: Amazon ve Flipkart katalogları için Saf Beyaz (#FFFFFF), kimlikler için resmi Pasaport Mavisi (#0066CC), özel renk kodları, DSLR arka plan bulanıklaştırma veya gerçekçi alt gölge ekleyin.",
+    "row3Alt": "Fotoğraf arka planını Saf Beyaz e-ticaret veya Pasaport Mavisi kimlik olarak değiştirme",
+    "row3ChipsPreview": "Saf Beyaz #FFFFFF • Pasaport Mavisi • DSLR Bulanıklık...",
+    "row3Apply": "Uygula",
+    "row4Title": "Tarayıcı ve Telegram arasında kesintisiz çalışın",
+    "row4BodyBeforeLink": "Bilgisayar veya telefondaki Chrome ya da Safari içinden düzenleyin veya fotoğrafları doğrudan Telegram'daki ",
+    "row4BodyAfterLink": " hesabına gönderin. Bonus kredilerinizin ve VIP grup kotanızın her yerde eşit kalması için Google ve Telegram'ı bir kez bağlayın.",
+    "row4MobileLabel": "Mobil",
+    "row4MobileAlt": "Mobil tarayıcıda arka plan kaldırıcı önizlemesi",
+    "row4SyncPill": "Web + Telegram Eşitleme",
+    "row4DesktopAlt": "Masaüstü Stüdyo Düzenleyicide Şeffaf PNG önizlemesi",
+    "stepsHeading": "Temiz bir dekupe için üç hızlı adım",
+    "steps": [
+      {
+        "title": "Fotoğraf seçin veya yapıştırın",
+        "desc": "Cihazınızdan 15 MB'a kadar bir JPG, PNG veya WEBP seçin, yukarıdaki alana sürükleyin ya da kayıt olmadan Ctrl+V ile yapıştırın."
+      },
+      {
+        "title": "Otomatik özne ayrıştırma",
+        "desc": "Tveezal BG ön plandaki öznelerinizi saniyeler içinde algılar. Keskin kenar detaylarını incelemek için dilediğiniz an Karşılaştır'a basılı tutun."
+      },
+      {
+        "title": "Arka planı ayarlayın veya HD kaydedin",
+        "desc": "Net Şeffaf PNG için HD İndir'e tıklayın ya da düzenleyicide Saf Beyaz, Pasaport Mavisi, arka plan bulanıklaştırma ve alt gölge seçin."
+      }
+    ],
+    "whyHeading": "İçerik üreticiler neden Tveezal BG'yi seçiyor?",
+    "whySub": "Alışılagelmiş ödeme duvarı kısıtlamaları olmadan tam çözünürlük",
+    "whyBody": "Pek çok çevrimiçi araç ücretsiz görselleri küçük önizlemelere küçültür veya tam pikseller için yüksek aylık abonelikler ister. Tveezal BG doğrudan tarayıcınızda %100 Orijinal HD çıktı üretir, @TveezalBgBot ile eşleşir ve otomatik çekim olmadan ₹69/aydan başlayan tek seferlik VIP paketler sunar.",
+    "useCasesHeading": "Günlük ve ticari kullanımlar için geliştirildi",
+    "useCasesSub": "Fotoğraf görevinize özel hazırlanmış çalışma akışını açın.",
+    "useCases": [
+      {
+        "slug": "ecommerce-background-remover",
+        "tag": "Mağazalar",
+        "title": "E-Ticaret Ürün Dekupeleri",
+        "desc": "Amazon, Flipkart, Shopify ve Meesho kurallarına uyan keskin Saf Beyaz (#FFFFFF) görseller oluşturun."
+      },
+      {
+        "slug": "passport-photo-blue",
+        "tag": "Resmi Kimlikler",
+        "title": "Vesikalık & Vize Arka Planları",
+        "desc": "Kimlik kartları ve başvurular için portreleri tekdüze Pasaport Mavisi veya nötr beyaza taşıyın."
+      },
+      {
+        "slug": "logo-background-remover",
+        "tag": "Markalaşma",
+        "title": "Şeffaf Logo Oluşturucu",
+        "desc": "Amblemleri, çıkartmaları ve grafikleri beyaz ya da koyu arka planlardan temiz Şeffaf PNG katmanlarına çıkarın."
+      },
+      {
+        "slug": "car-background-remover",
+        "tag": "Oto Galeriler",
+        "title": "Araç & Galeri Vitrinleri",
+        "desc": "SUV'ları, motosikletleri ve galeri araçlarını kalabalık açık alanlardan metalik parlaklığı koruyarak ayırın."
+      },
+      {
+        "slug": "signature-background-remover",
+        "tag": "Belgeler",
+        "title": "El Yazısı Mürekkep İmzalar",
+        "desc": "PDF sözleşmelerin ve dijital faturaların düzenli görünmesi için beyaz kağıttaki imzaları temizce ayırın."
+      }
+    ],
+    "altHeading": "Ücretli dekupe araçlarına alternatif mi arıyorsunuz?",
+    "altSub": "Kilitli önizlemeler veya tekrarlayan otomatik ödemeler olmadan tam çözünürlük netliği için Tveezal BG'ye geçin.",
+    "altCta": "Ücretsiz HD Deneyin",
+    "altPoints": [
+      {
+        "title": "Ücretsiz Çıktılarda Küçültme Yok",
+        "desc": "Küçük önizlemeler yerine her gün doğrudan %100 Orijinal HD netliğinde 5 dekupe hakkı alın."
+      },
+      {
+        "title": "Dahili Arka Plan & Lens Araçları",
+        "desc": "Saf Beyaz, Pasaport Mavisi, gerçekçi alt gölge ve DSLR arka plan bulanıklaştırma özelliklerini bir arada uygulayın."
+      },
+      {
+        "title": "Web + Telegram Bot Eşitlemesi",
+        "desc": "Ortak kredilerle ister masaüstü tarayıcıda düzenleyin ister fotoğrafları @TveezalBgBot hesabına gönderin."
+      },
+      {
+        "title": "₹69'dan Başlayan Tek Seferlik VIP",
+        "desc": "Zorunlu otomatik ödeme olmadan tek grupta 10 görsellik toplu yükleme özelliğini açın."
+      }
+    ],
+    "bulkHeading": "Tek grupta 10 fotoğrafa kadar işleyin",
+    "bulkBody": "Katalog görsellerini tek tek yüklemeyi bırakın. Tek bir VIP grubunda 10 adede kadar ürün, portre veya envanter fotoğrafını %100 orijinal çözünürlüğü koruyarak birlikte temizleyin.",
+    "bulkBtn": "Görselleri Yükle (VIP)",
+    "bulkGridAlt": "10 ürünlük toplu arka plan kaldırma vitrin ızgarası",
+    "testimonialsHeading": "Satıcıların, stüdyoların ve içerik üreticilerinin tercihi",
+    "testimonialsSub": "Ekiplerin günlük yaratıcı işlerde Tveezal BG'yi nasıl kullandığını gösteren örnek değerlendirmeler.",
+    "testimonials": [
+      {
+        "name": "Örnek Üretici — Aarav Mehta",
+        "role": "Örnek Yorum • Çevrimiçi Mağaza Satıcısı",
+        "quote": "Depo çekimlerini Saf Beyaz Shopify ilanlarına dönüştürmek küçük etiket yazılarını bozmadan grup başına on saniyeden kısa sürüyor."
+      },
+      {
+        "name": "Örnek Stüdyo — Priya Nair",
+        "role": "Örnek Yorum • Portre & Vize Laboratuvarı",
+        "quote": "Gelen kimlik çekimlerini tarayıcı içinde tekdüze Pasaport Mavisi üzerine almak bukleleri ve gözlükleri baskı için net tutuyor."
+      },
+      {
+        "name": "Örnek Tasarımcı — Kabir Sharma",
+        "role": "Örnek Yorum • Video İçerik Üreticisi",
+        "quote": "Şeffaf PNG çıktıları afiş ve kapaklara kusursuz oturuyor; ayrıca @TveezalBgBot ile yedek kredileri eşitlemek büyük zaman kazandırıyor."
+      }
+    ],
+    "faqHeading": "Sıkça Sorulan Sorular",
+    "faqSub": "Çözünürlük kalitesi, günlük ücretsiz haklar, stüdyo araçları ve veri gizliliği hakkında hızlı yanıtlar.",
+    "faqs": [
+      {
+        "q": "1. Tveezal BG nedir ve nasıl çalışır?",
+        "a": "Tveezal BG, fotoğrafınızdaki ön plan öznesini otomatik algılayıp elle seçme gerekmeden saniyeler içinde arka planı %100 Orijinal HD silen çevrimiçi stüdyodur."
+      },
+      {
+        "q": "2. Tveezal BG kayıt olmadan ücretsiz kullanılabilir mi?",
+        "a": "Evet. Hesap açmadan hemen düzenlemeye başlayabilirsiniz. Ziyaretçiler web sitesinde her gün 5 ücretsiz %100 Orijinal HD dekupe hakkı alır."
+      },
+      {
+        "q": "3. Tveezal BG'de bir görselin arka planını nasıl kaldırırım?",
+        "a": "Görsel yükle düğmesine tıklayın, dosyayı sürükleyin ya da Ctrl+V ile yapıştırın. 3 ila 6 saniye içinde kesiminiz HD İndir için hazırdır."
+      },
+      {
+        "q": "4. Tveezal BG neden kısıtlı alternatiflerden daha net ücretsiz sonuçlar verir?",
+        "a": "Ücretsiz indirmeleri düşük çözünürlüklü önizlemelere küçültmek yerine Tveezal BG tam orijinal çözünürlük verir ve Telegram botuyla eşitlenir."
+      },
+      {
+        "q": "5. Tveezal BG'yi Telegram üzerinde de kullanabilir miyim?",
+        "a": "Evet. Telegram'da fotoğrafları doğrudan @TveezalBgBot hesabına gönderin ve kredilerle VIP grup haklarını paylaşmak için profilinizi bağlayın."
+      },
+      {
+        "q": "6. Ödeme yapmadan ek ücretsiz HD kredisi nasıl kazanırım?",
+        "a": "Google veya Telegram ile giriş yapın, kişisel davet bağlantınızı paylaşın ve katılan her arkadaşınız için +2 kalıcı bonus kredi kazanın."
+      },
+      {
+        "q": "7. Hangi tür fotoğraflar Tveezal BG ile en iyi sonucu verir?",
+        "a": "Portreler, kıvırcık saçlar, e-ticaret ürünleri, araçlar, evcil hayvanlar, marka logoları, imzalar ve net grafikler yüksek hassasiyetle ayrılır."
+      },
+      {
+        "q": "8. Beyaz arka planlı ürün fotoğrafı veya mavi vesikalık yapabilir miyim?",
+        "a": "Evet. Stüdyo Düzenleyici içindeki Arka Plan sekmesinden tek tıkla Saf Beyaz (#FFFFFF), Pasaport Mavisi, özel renk, bulanıklık veya gölge uygulayın."
+      },
+      {
+        "q": "9. Kişisel fotoğraflarım gizli ve güvende tutuluyor mu?",
+        "a": "Evet. Fotoğraflar şifreli bağlantılar üzerinden işlenir ve işlemden hemen sonra otomatik olarak kalıcı şekilde silinir."
+      },
+      {
+        "q": "10. Bilgisayara program veya telefona uygulama indirmem gerekir mi?",
+        "a": "Kurulum gerekmez. Tveezal BG doğrudan Chrome, Safari, Edge ve mobil tarayıcılarda çalışır."
+      },
+      {
+        "q": "11. Aynı anda çok sayıda fotoğrafın arka planını kaldırmam gerekirse ne olur?",
+        "a": "Aylık ₹69'dan başlayan VIP planlar 10 Görsellik Grup Modunu açarak tek seferde 10 fotoğrafa kadar işlem yapmanızı sağlar."
+      },
+      {
+        "q": "12. Sorularım veya geri bildirimlerim için destek ekibine nasıl ulaşırım?",
+        "a": "Menü ya da alt bilgideki İletişim sayfasından ekibimize mesaj gönderebilir veya hızlı yardım için @TveezalBgBot üzerinden ulaşabilirsiniz."
+      }
+    ],
+    "exploreHeading": "Diğer Stüdyo Düzenleyici özelliklerini keşfedin",
+    "exploreLinks": [
+      { "label": "Beyaz Arka Plan Kaldır", "href": "/tr/beyaz-arka-plan-kaldirma" },
+      { "label": "Şeffaf PNG Yapıcı", "href": "/tr/seffaf-png-yapici" },
+      { "label": "Mavi Arka Plan Vesikalık", "href": "/tr/mavi-arkaplan-vesikalik" },
+      { "label": "Arka Plan Bulanıklaştırma", "href": "/tr/arka-plan-bulaniklastirma" },
+      { "label": "10 Fotoğraflı Toplu Mod", "href": "/tr/toplu-arka-plan-kaldirma" },
+      { "label": "Stüdyo Günlüğü", "href": "/tr/blog" }
+    ]
+  },
+  "editor": {
+    "processingAlt": "İşleniyor",
+    "processingHeading": "Arka plan kaldırılıyor...",
+    "processingSub": "%100 Orijinal HD Stüdyo Hassasiyeti ile işleniyor",
+    "uploadNewBtn": "+ Yeni Yükle",
+    "showingOriginal": "Orijinal Gösteriliyor",
+    "holdToCompare": "Karşılaştırmak İçin Basılı Tutun",
+    "resetBtn": "Sıfırla",
+    "remainingCredits": "Kalan HD Kredisi:",
+    "downloadHdBtn": "HD İndir",
+    "cutoutPreviewAlt": "Dekupe Önizlemesi",
+    "badgeOriginal": "Orijinal Görsel",
+    "badgeCutout": "%100 Orijinal HD Dekupe",
+    "tabBackground": "Arka Plan",
+    "tabBlurShadow": "Bulanıklık & Gölge",
+    "chooseBgHeading": "Arka Plan Seçin",
+    "swatchTransparent": "Şeffaf",
+    "swatchPureWhite": "Saf Beyaz",
+    "swatchPassportBlue": "Pasaport Mavisi",
+    "swatchGoldenYellow": "Altın Sarısı",
+    "swatchVibrantRed": "Canlı Kırmızı",
+    "swatchEmeraldGreen": "Zümrüt Yeşili",
+    "swatchCharcoalBlack": "Kömür Siyahı",
+    "swatchCustom": "Özel Renk",
+    "dslrBlurLabel": "DSLR Arka Plan Bulanıklığı",
+    "pxUnit": "{value}px",
+    "dropShadowLabel": "Gerçekçi Alt Gölge",
+    "downloadFullHdBtn": "%100 Orijinal HD İndir",
+    "adBadge": "Reklam",
+    "adText": "Sınırsız HD indirme, reklamsız çalışma ve toplu işleme için VIP Pro'ya geçin!",
+    "goVipBtn": "Şimdi VIP Ol",
+    "compactFaqHeading": "Sıkça Sorulan Sorular",
+    "compactFaq1Q": "1. Tveezal BG nedir ve nasıl çalışır?",
+    "compactFaq1A": "Tveezal BG, fotoğrafınızdaki ana özneyi otomatik olarak algılayan ve saniyeler içinde arka planı %100 Orijinal HD kaldıran anında tarayıcı aracıdır.",
+    "compactFaq2Q": "2. Beyaz arka planlı ürün fotoğrafı veya mavi vesikalık yapabilir miyim?",
+    "compactFaq2A": "Evet! Yukarıdaki Stüdyo Düzenleyicide Arka Plan sekmesine tıklayarak Saf Beyaz (#FFFFFF), Pasaport Mavisi veya özel bir renk uygulayabilirsiniz."
+  },
+  "subscribe": {
+    "heading": "Ücretsiz Krediler & Stüdyo Güncellemeleri Alın",
+    "sub": "Ürün yenilikleri, arka plan düzenleme ipuçları ve özel VIP indirim kodları için abone olun.",
+    "emailPlaceholder": "E-posta adresinizi girin",
+    "submitting": "Abone olunuyor...",
+    "submit": "Abone Ol",
+    "success": "Abone olundu! Tveezal BG'ye katıldığınız için teşekkürler."
+  },
+  "modals": {
+    "vipTitle": "VIP Özel Özelliği",
+    "vipDesc": "10 Görsellik Toplu İşleme, Sınırsız HD İndirme ve Reklamsız Stüdyo deneyimi VIP Pro üyelere özeldir.",
+    "vipBtn": "VIP Fiyatlarını Görüntüle",
+    "refTitle": "Davetler & Ödüller",
+    "refSub": "+2 kredi kazanmak için @EMOTCH Telegram kanalımıza katılın!",
+    "refChannelStatus": "Telegram Kanalı Durumu:",
+    "refJoined": "Katıldı (+2 Kredi Eklendi)",
+    "refNotJoined": "Henüz Katılmadı",
+    "refClaimBtn": "Telegram Kanalına (@EMOTCH) Katıl & +2 Kredi Al",
+    "refInviteLabel": "Özel Davet Bağlantınız:",
+    "copyBtn": "Kopyala",
+    "payTitle": "VIP Ödemesini Tamamla",
+    "payPlanPrefix": "Seçilen Paket:",
+    "paySimHeading": "Ödeme Ağ Geçidi Simülasyonu:",
+    "paySimInr": "UPI / Hindistan Kartları ile güvenli öde (Razorpay)",
+    "paySimUsd": "Uluslararası Kart / PayPal ile güvenli öde",
+    "paySimBtn": "Başarılı Ödemeyi Simüle Et",
+    "supportTitle": "Desteğe Ulaşın",
+    "supportSub": "7/24 yanınızdayız. Telegram üzerinden ulaşın veya buradan mesaj gönderin.",
+    "supportChannelTitle": "Telegram Kanalı",
+    "supportEmailTitle": "E-posta Desteği",
+    "supportNamePh": "Adınız",
+    "supportEmailPh": "E-posta Adresiniz",
+    "supportSubjectPh": "Konu (ör. Kredi Sorusu / Hata)",
+    "supportMsgPh": "Size nasıl yardımcı olabiliriz?",
+    "supportSendBtn": "Destek Mesajı Gönder"
+  },
+  "features": {
+    "badge": "Gelişmiş Stüdyo Yetenekleri",
+    "h1": "Özellikler: HD Dekupeler, Toplu İşlem & Vesikalık Fotoğraf",
+    "oldSubtitle": "Stüdyo Mükemmelliği İçin Tasarlandı",
+    "description": "Özel hassasiyet motorumuzla desteklenen Tveezal BG'nin piksel düzeyinde %100 Orijinal HD arka plan kaldırmayı nasıl sunduğunu keşfedin.",
+    "toolsDirectoryHeading": "Özel Arka Plan Kaldırma Araçları & Hazır Ayarlar",
+    "toolsDirectorySub": "Önceden yapılandırılmış stüdyo çıktıları ve HD rehberler içeren özel araç sayfalarını açın.",
+    "openPageLabel": "Araç sayfasını aç",
+    "block1Alt": "Saç ve Tüy Dekupe Vitrini",
+    "block1Badge": "%100 Orijinal HD Dekupe",
+    "block1Title": "Saç, Tüy ve Karmaşık Kenarlarda Cerrahi Hassasiyet",
+    "block1P1": "Yüksek çözünürlüklü dekupe motorumuz tek tek saç tellerini, gözlük çerçevelerini, yarı şeffaf kumaşları ve ince kıyafet sınırlarını milimetrik doğrulukla algılar.",
+    "block1P2": "Tırtıklı kenarlara, renk taşmalarına ve zahmetli elle rötuşa veda edin. Her piksel anında gerçek stüdyo kalitesinde ayrılır.",
+    "block1Bullets": [
+      "Saç ve hayvan tüylerinde piksel altı kenar ayrımı",
+      "Yarı saydam cam, tül ve ince kumaşların temiz işlenmesi",
+      "Elle fırçalama, yumuşatma veya maske çizimi gerektirmez",
+      "Kenarlardaki renk halesini ve taşmaları otomatik bastırma"
+    ],
+    "block1CtaPrimary": "Şeffaf PNG Yapıcıyı Aç",
+    "block1CtaSecondary": "Beyaz Arka Plan Kaldır",
+    "block2Alt": "E-Ticaret Ürün Vitrini",
+    "block2Badge": "E-Ticaret & Kimlik Hazır",
+    "block2Title": "E-Ticaret ve Vesikalık Fotoğraflar İçin Anında Stüdyo Fonları",
+    "block2P1": "Amazon, Flipkart, Shopify ve Etsy satıcıları alıcı güvenini artırmak, katı kurallara uymak ve dönüşümü yükseltmek için kristal netliğinde ürün dekupelerine güvenir.",
+    "block2P2": "Tek tıkla şeffaf arka planı Saf Beyaz, Pasaport Mavisi veya marka renklerinize çevirin ya da gerçekçi DSLR arka plan bulanıklaştırma ve alt gölge ekleyin.",
+    "block2Bullets": [
+      "E-ticaret katalogları için anında Saf Beyaz ürün dekupeleri",
+      "Resmi pasaport, vize ve kimlik fonları (Saf Beyaz & Pasaport Mavisi)",
+      "Profesyonel DSLR arka plan bulanıklaştırma simülasyonu",
+      "3B ürün derinliği için gerçekçi alt gölge efekti"
+    ],
+    "block2CtaPrimary": "Vesikalık Yapıcıyı Aç",
+    "block2CtaSecondary": "Arka Plan Bulanıklaştır",
+    "block3Alt": "Grup Dekupe Vitrini",
+    "block3Badge": "%100 Orijinal HD Dekupe",
+    "block3Title": "Gerçek %100 Orijinal HD Kalite & 10 Fotoğraflı VIP Grup Modu",
+    "block3P1": "Çıktılarınızı küçülten veya yoğun biçimde sıkıştıran sıradan ücretsiz araçların aksine, Tveezal BG orijinal çözünürlüğün %100'ünü (Full-HD ve 4K) korur.",
+    "block3P2": "VIP üyeler hızlı grup işleme için aynı anda 10 fotoğrafa kadar toplu yükleme yapabilir ve kredilerini @TveezalBgBot ile eşitleyebilir.",
+    "block3Bullets": [
+      "Küçültme olmadan Full-HD & 4K orijinal çözünürlük koruması",
+      "10 görseli aynı anda toplu yükleme ve işleme",
+      "Platformlar arası Telegram bot eşitlemesi ve günlük bonus krediler",
+      "Öncelikli işleme sırasına sahip reklamsız stüdyo düzenleyici"
+    ],
+    "block3Cta": "Toplu Arka Plan Kaldırıcıyı Aç",
+    "comparisonHeading": "Ücretsiz Plan ve VIP Paketler — Özellik Karşılaştırması",
+    "comparisonSub": "Günlük tarayıcı erişimini yüksek hacimli tek seferlik VIP paketlerle (sıfır otomatik çekim) karşılaştırın.",
+    "comparisonCol1": "Stüdyo Özelliği",
+    "comparisonCol2": "Ücretsiz Tarayıcı Stüdyosu",
+    "comparisonCol3": "VIP Paketi (₹69/aydan itibaren)",
+    "comparisonRows": [
+      { "cap": "Günlük / Aylık Kota", "free": "Her gün 5 Ücretsiz HD dekupe + davet bonusu", "vip": "Aylık 300 ile 5.000+ arası kredi (tek seferlik paket)" },
+      { "cap": "Çıktı Çözünürlüğü", "free": "%100 Orijinal HD (küçük boyut kilidi yok)", "vip": "%100 Orijinal Full-HD & 4K Öncelikli" },
+      { "cap": "Eşzamanlı Toplu Yükleme", "free": "Aynı anda 1 fotoğraf", "vip": "Grup başına 10 fotoğrafa kadar" },
+      { "cap": "İndirmelerde Filigran", "free": "Sıfır filigran", "vip": "Sıfır filigran + Reklamsız Çalışma Alanı" },
+      { "cap": "Fon, Bulanıklık & Gölge", "free": "Dahil (Saf Beyaz, Pasaport Mavisi, Bulanıklık, Alt Gölge)", "vip": "Dahil + Telegram @TveezalBgBot Eşitlemesi" },
+      { "cap": "Ödeme Modeli", "free": "Sonsuza dek ücretsiz (kart gerekmez)", "vip": "Sıfır otomatik çekim — yalnızca isteğe bağlı yenileme" }
+    ],
+    "formatsHeading": "Desteklenen Biçimler, Boyutlar ve Hız Sınırları",
+    "formatsSub": "Kabul edilen dosya türleri, dışa aktarım biçimleri, en yüksek dosya ağırlığı ve grup kapasitesine genel bakış.",
+    "formatsCol1": "Teknik Özellik",
+    "formatsCol2": "Desteklenen Standart",
+    "formatsCol3": "Notlar",
+    "formatsRows": [
+      { "spec": "Giriş Görsel Biçimleri", "std": "JPG, JPEG, PNG, WEBP", "note": "Galeriden yükleyin, sürükleyip bırakın ya da Ctrl+V / Cmd+V ile yapıştırın" },
+      { "spec": "Maksimum Dosya Boyutu", "std": "Fotoğraf başına en fazla 15 MB", "note": "Sıkıştırılmamış DSLR portreleri ve yüksek çözünürlüklü ürün çekimlerini destekler" },
+      { "spec": "Çıkış Biçimleri", "std": "32-bit Şeffaf PNG & Düz JPG", "note": "Varsayılan kayıpsız alfa PNG; Stüdyoda Saf Beyaz, Pasaport Mavisi ve özel renkler" },
+      { "spec": "Çözünürlük Koruması", "std": "%100 Orijinal Piksel Boyutları (Full-HD & 4K)", "note": "Ücretsiz veya VIP indirmelerde zorunlu sıkıştırma uygulanmaz" },
+      { "spec": "Ortalama İşlem Süresi", "std": "Görsel başına 3 ila 6 saniye", "note": "VIP Plus ve VIP Pro paketlerinde öncelikli işleme kuyruğu aktiftir" }
+    ],
+    "passportHeading": "Resmi Vesikalık & Vize Ölçü Hazır Ayarları",
+    "passportSub": "Uluslararası kimlik fotoğrafı kurallarına uygun tek tıkla arka plan değişimi.",
+    "passportUseCta": "Vesikalık Aracını Kullan",
+    "passportPresets": [
+      { "country": "Hindistan Pasaport & Vize", "dims": "35 × 45 mm", "bg": "Saf Beyaz (#FFFFFF) / Açık Mavi", "note": "Hindistan pasaportu, PAN kart ve UPSC/SSC sınav başvurularına uygundur." },
+      { "country": "ABD Pasaport & Green Card", "dims": "2 × 2 inç (51 × 51 mm)", "bg": "Saf Beyaz / Kırık Beyaz", "note": "Baş ve omuz ayrımı net olan kare 1:1 stüdyo kadrajı." },
+      { "country": "Birleşik Krallık Pasaport & BRP", "dims": "35 × 45 mm", "bg": "Nötr Açık Gri / Krem", "note": "Gölgesiz arka planda keskin gözlük ve yaka kenarları." },
+      { "country": "Schengen Vizesi & AB Kimlik", "dims": "35 × 45 mm", "bg": "Açık Gökyüzü / Soğuk Gri / Saf Beyaz", "note": "Konsolosluk biyometrik inceleme standartlarına göre temizlenmiş kenarlar." }
+    ],
+    "marketplaceHeading": "E-Ticaret Pazar Yeri Katalog Hazır Ayarları",
+    "marketplaceSub": "Başlıca çevrimiçi satış platformlarına göre ayarlanmış yüklemeye hazır stüdyo fonları.",
+    "marketplacePresets": [
+      { "platform": "Amazon Seller Central", "spec": "Saf Beyaz #FFFFFF • Keskin Ürün Çevresi", "desc": "Gri köşeler olmadan ve net ürün etiketleriyle Amazon ana görsel kurallarını otomatik karşılayın.", "slug": "remove-white-background", "cta": "Amazon Görseli Hazırla" },
+      { "platform": "Shopify Mağazaları", "spec": "Şeffaf PNG veya Uyumlu Pastel Hex", "desc": "Tüm koleksiyonlarda tek tip Şeffaf PNG dışa aktarın veya mağazanıza özel hex arka plan ekleyin.", "slug": "transparent-png-maker", "cta": "Shopify PNG Aracını Aç" },
+      { "platform": "Etsy El Yapımı & Vintage", "spec": "Doğal alt gölge + hafif DSLR bulanıklık", "desc": "Kalabalık atölye masalarını yumuşak gölgelerle temizlerken el emeği dokuları koruyun.", "slug": "blur-background", "cta": "Etsy Fotoğraflarını Düzenle" }
+    ],
+    "galleryHeading": "%100 Orijinal HD Öncesi / Sonrası Galerisi",
+    "gallerySub": "Portreler, perakende ürünler, araçlar, vazolar ve logolarda gerçek tam çözünürlüklü ön plan ayrımını inceleyin.",
+    "galleryBeforeLabel": "Önce",
+    "galleryAfterLabel": "Sonra",
+    "galleryAltBeforeSuffix": "orijinal arka plan",
+    "galleryAltAfterSuffix": "şeffaf dekupe",
+    "galleryPairs": [
+      { "title": "Portre & Saç Ayrımı" },
+      { "title": "Ürün Şişesi Dekupesi" },
+      { "title": "Galeri Araç Çekimi" },
+      { "title": "Çiçek & Cam Vazo Nesneleri" },
+      { "title": "Alfa Kanallı Marka Logosu" }
+    ],
+    "guideBadge": "Şeffaf PNG Yapıcı",
+    "guideHeading": "Tveezal BG Nasıl Kullanılır? — Adım Adım Rehber",
+    "guideSub": "Öğrenme eğrisi olmadan özneleri temizce ayırmak, fonları özelleştirmek ve %100 Orijinal HD dosyalar indirmek için üç kolay adımı izleyin.",
+    "guideSteps": [
+      {
+        "title": "Yükleyin, Sürükleyin veya Anında Yapıştırın",
+        "p1": "Telefon, tablet veya bilgisayardan 15 MB'a kadar JPG, PNG ya da WEBP fotoğrafları kayıt olmadan seçin.",
+        "p2": "Masaüstünde dosyaları sayfaya sürükleyebilir ya da panodaki ekran görüntülerini Ctrl+V / Cmd+V ile yapıştırabilirsiniz."
+      },
+      {
+        "title": "5 Saniyede Otomatik Özne Ayrıştırma",
+        "p1": "Akıllı stüdyo motorumuz insanları, ince saç tellerini, tüyleri, araçları, imzaları ve ürünleri karmaşık fonlardan saniyeler içinde ayırır.",
+        "p2": "Her ayrıntı elle fırçalama veya kement aracı gerekmeden gerçek zamanlı ve otomatik işlenir."
+      },
+      {
+        "title": "Arka Planı Özelleştirin & %100 Orijinal HD İndirin",
+        "p1": "Kayıpsız bir Şeffaf PNG olarak tutun, kataloglar için Saf Beyaz (#FFFFFF) uygulayın veya resmi kimlikler için Pasaport Mavisi seçin.",
+        "p2": "Tek tıkla doğal DSLR arka plan bulanıklaştırma veya yumuşak alt gölge ekleyin ve sıkıştırmasız indirin."
+      }
+    ],
+    "builtForBadge": "Sektör Rehberleri & Toplu Ürün Aracı",
+    "builtForHeading": "Tveezal BG Kimler İçin Geliştirildi?",
+    "builtForSub": "Çevrimiçi satıcıların, vesikalık stüdyolarının, içerik üreticilerinin, ajansların ve oto galerilerin görsel üretimini nasıl hızlandırdığını görün.",
+    "builtForCards": [
+      {
+        "title": "E-Ticaret & Çevrimiçi Satıcılar",
+        "p1": "Amazon, Flipkart, Meesho ve Shopify satıcıları platform kurallarına uymak ve alıcı güvenini artırmak için Saf Beyaz ürün görsellerine güvenir.",
+        "p2": "Ambalaj yazılarını bozmadan tüm mağaza kataloğunu dakikalar içinde temizlemek için 10 görsellik grup aracını kullanın."
+      },
+      {
+        "title": "Fotoğraf Stüdyoları & Vize Merkezleri",
+        "p1": "Gündelik portreleri saniyeler içinde saç, gözlük ve yaka kenarları doğal kalacak şekilde uyumlu Saf Beyaz veya Pasaport Mavisi kimlik fotoğrafına çevirin.",
+        "p2": "Stüdyolar fiziksel baskı için %100 orijinal keskinliği koruyarak müşterilere çok daha hızlı hizmet verebilir."
+      },
+      {
+        "title": "Video Üreticileri & Tasarımcılar",
+        "p1": "Temiz Şeffaf PNG dekupeleri ve doğal alt gölgelerle dikkat çekici video kapakları, çıkartmalar, hikayeler ve tanıtım afişleri tasarlayın.",
+        "p2": "Mobil veya masaüstü tasarım uygulamalarınızda tırtıklı kenarlar olmadan katmanlamak için tam çözünürlükte dışa aktarın."
+      },
+      {
+        "title": "Grafik Tasarımcılar & Ajanslar",
+        "p1": "Müşteri kampanyaları, ürün maketleri, el ilanları ve dijital reklamlar hazırlarken saatler süren elle maskelemeyi ortadan kaldırın.",
+        "p2": "Full-HD ve 4K çözünürlük koruması hem sosyal medya akışlarında hem de büyük baskılarda netlik sağlar."
+      },
+      {
+        "title": "Otomotiv & Emlak Profesyonelleri",
+        "p1": "Her aracı temiz ve tutarlı galeri fonlarında sergilemek için otomobilleri, motosikletleri ve filo stoklarını kalabalık açık alanlardan ayırın.",
+        "p2": "Emlak pazarlamacıları da şık tanıtım broşürleri için mülk detaylarını ve iç mekan eşyalarını temizce ayırabilir."
+      },
+      {
+        "title": "Kişisel & Profil Fotoğrafları",
+        "p1": "Günlük özçekimleri saniyeler içinde nötr stüdyo arka planlarıyla profesyonel özgeçmiş fotoğraflarına ve temiz avatarlara dönüştürün.",
+        "p2": "Yüzünüzü keskin tutarken dikkat dağıtıcı oda eşyalarını doğal biçimde yumuşatmak için hafif DSLR arka plan bulanıklaştırma uygulayın."
+      }
+    ],
+    "faqBadge": "Özellikler & Stüdyo Rehberi",
+    "faqHeading": "Özellikler ve Araçlar Hakkında Sık Sorulanlar",
+    "faqSub": "Çözünürlük kalitesi, stüdyo düzenleme araçları, grup modu ve gizlilik hakkında bilmeniz gereken her şey.",
+    "faqs": [
+      {
+        "q": "1. Tveezal BG görsel çözünürlüğümü düşürür veya sıkıştırır mı?",
+        "a": "Asla! Fotoğraflarınızı küçülten diğer ücretsiz araçların aksine Tveezal BG, yüklemeden indirmeye kadar orijinal Full-HD çözünürlüğü %100 korur."
+      },
+      {
+        "q": "2. Dağınık saçlar, tüyler ve şeffaf kenarlar nasıl işleniyor?",
+        "a": "Stüdyo motorumuz tek tek saç tellerini, evcil hayvan tüylerini, gözlük çerçevelerini, takıları ve ince kumaşları renk halesi olmadan ayırır."
+      },
+      {
+        "q": "3. Hangi görsel biçimleri ve dosya boyutları destekleniyor?",
+        "a": "Dosya başına 15 MB'a kadar JPG, PNG ve WEBP görseller yükleyebilirsiniz. Şeffaf kesimler kayıpsız PNG (veya düz arka planlı HD JPG) olarak iner."
+      },
+      {
+        "q": "4. Doğrudan web sitesinde arka plan rengini değiştirebilir veya vesikalık yapabilir miyim?",
+        "a": "Evet! Stüdyo Düzenleyici içinde tek tıkla Saf Beyaz, Pasaport Mavisi, Altın Sarısı veya istediğiniz herhangi bir özel rengi seçebilirsiniz."
+      },
+      {
+        "q": "5. DSLR Arka Plan Bulanıklığı ve Alt Gölge araçları nasıl çalışır?",
+        "a": "Tek bir ayarla profesyonel DSLR portre görünümü için orijinal arka planı yumuşatabilir veya ürünlerin arkasına gerçekçi alt gölge ekleyebilirsiniz."
+      },
+      {
+        "q": "6. Aynı anda birden fazla görselin arka planını kaldırabilir miyim?",
+        "a": "Evet! VIP 10 Görsellik Grup Modumuz ile aynı anda 10 adede kadar ürün veya portre fotoğrafı yükleyip tek seferde işleyebilirsiniz."
+      },
+      {
+        "q": "7. Yüklediğim fotoğraflar sunucularda saklanıyor mu?",
+        "a": "Gizliliğiniz her adımda korunur. Tüm fotoğraflar ve çıktılar gerçek zamanlı güvenli işlenir ve işlemden hemen sonra kalıcı olarak silinir."
+      },
+      {
+        "q": "8. Tveezal BG'yi kullanmak için herhangi bir yazılım veya uygulama kurmam gerekir mi?",
+        "a": "Kurulum gerekmez! Tveezal BG mobil, tablet veya masaüstü tarayıcılarda ve Telegram üzerinde @TveezalBgBot ile doğrudan çalışır."
+      },
+      {
+        "q": "9. Hesap oluşturmadan Tveezal BG'yi kullanabilir miyim?",
+        "a": "Evet! Kayıt gerekmeden hemen bir görsel yükleyip %100 Orijinal HD dekupe çıktınızı indirebilirsiniz."
+      },
+      {
+        "q": "10. İndirilen dekupeleri ticari e-ticaret ve müşteri projelerinde kullanabilir miyim?",
+        "a": "Kesinlikle! Düzenlediğiniz görsellerin %100 mülkiyetini elinizde tutarsınız; Amazon, Flipkart, Shopify, reklamlar ve müşteri işleri için serbestçe kullanabilirsiniz."
+      },
+      {
+        "q": "11. Tveezal BG iPhone, Android ve masaüstü bilgisayarlarda çalışır mı?",
+        "a": "Evet, duyarlı Stüdyo Düzenleyicimiz Android, iOS, Windows ve Mac için dokunma, sürükle-bırak ve anında Ctrl+V yapıştırma ile optimize edilmiştir."
+      },
+      {
+        "q": "12. Arka plan kaldırma işlemi ne kadar sürer?",
+        "a": "Çoğu görsel tam orijinal çözünürlükte 3 ila 6 saniye içinde işlenir; VIP Plus ve VIP Pro üyeler için öncelikli işleme hızı mevcuttur."
+      }
+    ],
+    "privacyBadge": "Sıfır Saklama Güvenliği",
+    "privacyHeading": "Sıfır Saklama Gizliliği & Otomatik Fotoğraf Silme",
+    "privacySub": "Kişisel portreleriniz, kimlik belgeleriniz ve müşteri stoklarınız asla saklanmaz veya tutulmaz.",
+    "privacyPill1": "Şifreli Aktarım",
+    "privacyPill2": "Anında Otomatik Silme",
+    "privacyPill3": "Veri Seti Kaydı Yok",
+    "privacyCta": "Gizlilik Politikasını Oku",
+    "apiBadge": "Geliştiriciler • REST API",
+    "apiHeading": "Geliştiriciler İçin Tveezal BG REST API",
+    "apiSub": "Yüksek hacimli e-ticaret iş akışlarını doğrudan modern web servislerinden veya Shopify webhook'larından otomatikleştirin.",
+    "apiEmailPh": "developer@company.com",
+    "apiSuccess": "API geliştirici bekleme listesine kaydoldunuz!",
+    "videoBadge": "Erken Önizleme Erişimi",
+    "videoHeading": "Video Arka Plan Kaldırma — Çok Yakında",
+    "videoSub": "Doğrudan tarayıcınızda video klipler için kare doğruluğunda temiz yeşil perde arka plan kaldırma.",
+    "videoEmailPh": "creator@studio.com",
+    "videoSuccess": "Video Beta bekleme listesine kaydoldunuz!",
+    "waitlistBtn": "Bekleme listesine katıl",
+    "testimonialsHeading": "İçerik Üretici & Stüdyo Yorumları (Örnek Referanslar)",
+    "testimonialsSub": "Mağazalar, fotoğraf stüdyoları ve video kapaklarındaki günlük kullanımı gösteren örnek kartlar.",
+    "backToFeaturesLabel": "Tüm Özelliklere Dön"
+  },
+  "pricing": {
+    "badge": "Tveezal BG VIP Fiyatları & Planlar",
+    "h1": "Profesyonel Planınızı Seçin",
+    "subtitle": "%100 Orijinal HD çıktıları, 10 görsellik grup işlemeyi, öncelikli stüdyo kuyruğunu ve Telegram bot eşitlemesini sınırsız olarak açın.",
+    "billingMonthly": "Aylık",
+    "billingQuarterly": "3 Aylık (-%15)",
+    "billingYearly": "Yıllık (-%30)",
+    "periodMonthly": "aylık",
+    "periodQuarterly": "3 aylık",
+    "periodYearly": "yıllık",
+    "currencyInr": "INR (₹)",
+    "currencyUsd": "USD ($)",
+    "mostPopular": "En Popüler Seçim",
+    "basicName": "VIP Temel",
+    "basicQuota": "Aylık 1.000 HD Görsel (günlük 35'e kadar)",
+    "basicCta": "VIP Temel'i Seç",
+    "plusName": "VIP Plus",
+    "plusQuota": "Aylık 2.500 HD Görsel (günlük 85'e kadar)",
+    "plusCta": "VIP Plus'ı Seç",
+    "proName": "VIP Pro Stüdyo",
+    "proQuota": "Aylık 5.000 HD Görsel (günlük 170'e kadar)",
+    "proCta": "VIP Pro'yu Seç",
+    "sharedFeat1": "%100 Orijinal Full-HD Çözünürlük",
+    "sharedFeat2": "10 Görsellik Toplu Yükleme",
+    "sharedFeat3": "Reklamsız Stüdyo Deneyimi",
+    "sharedFeat4": "Web Sitesi + Telegram Eşitlemesi",
+    "faqBadge": "Faturalama & Plan Rehberi",
+    "faqHeading": "Fiyatlandırma Hakkında Sık Sorulan Sorular",
+    "faqSub": "Tek seferlik ödemeler, aylık HD kotaları, platform eşitlemesi ve kabul edilen ödeme yöntemleri hakkında net yanıtlar.",
+    "faqs": [
+      { "q": "1. Her ay kartımdan otomatik olarak ücret çekilecek mi?", "a": "Hayır! Tüm Tveezal BG planları (Aylık, 3 Aylık ve Yıllık) sıfır otomatik çekimli tek seferlik ödemelerdir. Yalnızca siz yenilemeyi seçerseniz ödersiniz." },
+      { "q": "2. Satın aldıktan sonra planımı iptal edip iade alabilir miyim?", "a": "Satın alma tamamlandıktan sonra dönem ortasında iptal veya iade yapılamaz; süreniz dolana kadar aktif kalır. Otomatik yenileme olmadığı için yeni plan almamanız yeterlidir." },
+      { "q": "3. Aylık fotoğraf kotam nasıl işliyor?", "a": "Aktif planınız yüksek hız sunmak için adil günlük kullanım sınırıyla (35 / 85 / 170) birlikte ayda 1.000 (VIP Temel), 2.500 (VIP Plus) veya 5.000 (VIP Pro) HD dekupe sunar." },
+      { "q": "4. Kullanılmayan aylık krediler bir sonraki aya devreder mi?", "a": "Aylık plan kotaları aktif 30 günlük döngü için geçerlidir ve devretmez. Ancak Davet Programımız üzerinden kazandığınız ekstra bonus kredilerin süresi asla dolmaz!" },
+      { "q": "5. Tek bir VIP planı hem Web Sitesinde hem Telegram Botunda birlikte çalışır mı?", "a": "Evet! Tek bir VIP aboneliği iki platformda aynı anda çalışır. Kota ve 10 görsellik grup erişimini paylaşmak için Google ve Telegram hesaplarınızı bağlayın." },
+      { "q": "6. Ay ortasında VIP Temel'den VIP Plus veya VIP Pro'ya geçersem ne olur?", "a": "Üst pakete geçtiğinizde yeni günlük ve aylık HD kotalarınız anında açılır ve hemen daha fazla görsel işleyebilirsiniz." },
+      { "q": "7. Hindistan'da ve uluslararası alanda hangi ödeme yöntemleri kabul ediliyor?", "a": "Hindistan'da Razorpay üzerinden anında UPI ve tüm Banka/Kredi kartlarını kabul ediyoruz. Uluslararası kullanıcılar PayPal ve tüm büyük kartlarla ödeyebilir." },
+      { "q": "8. Gösterilen fiyatta gizli vergi veya ek ücret var mı?", "a": "Gizli sürpriz yok! Fiyat kartında yazan tutar ödeme ekranındaki şeffaf toplam ücrettir." },
+      { "q": "9. 3 Aylık ve Yıllık planlarla ne kadar tasarruf ederim?", "a": "3 Aylık ödeme aylık fiyatlara göre anında %15 tasarruf sağlarken, Yıllık ödeme en büyük %30 indirimimizi sunar." },
+      { "q": "10. 10 Görsellik Grup İşleme özelliğinde neler yer alıyor?", "a": "Tüm VIP planlarında (Temel, Plus ve Pro) özel olarak sunulan Grup Modu, tek tek yüklemek yerine aynı anda 10 fotoğrafa kadar yükleyip temizlemenizi sağlar." },
+      { "q": "11. Günlük limitim dolduğunda Web Sitesi ve Telegram arasında geçiş yapabilir miyim?", "a": "Günlük ve aylık kotalarınız bağlı Web + Telegram hesabınız üzerinden düzenli takip edilir ve bonus davet kredileri ihtiyaç anında her zaman hazırdır." },
+      { "q": "12. Ödeme makbuzumu ve VIP durumumu nasıl doğrularım?", "a": "Ödeme tamamlandığı anda profil rozetiniz VIP olarak güncellenir ve güncel kredi bakiyeniz hem üst çubukta hem 3 noktalı menüde görünür." }
+    ]
+  },
+  "blog": {
+    "badge": "Tveezal BG Günlüğü",
+    "h1": "En Yeni Stüdyo Dekupe & Tasarım İpuçları",
+    "subtitle": "Stüdyo kalitesinde kusursuz arka plan kaldırma için ipuçları, rehberler ve pratik iş akışları.",
+    "post1Tag": "Stüdyo Hassasiyeti",
+    "post1Title": "Kenar Hassasiyeti Algoritmaları Saç ve Tüy Dekupelerini Nasıl Doğal Tutar?",
+    "post1Body": "Geleneksel sihirli değnek araçları yarı şeffaf piksellerde ve ince saç tellerinde zorlanır. Modern stüdyo motorlarının kirpikleri ve keskin konturları saniyeler içinde nasıl koruduğunu öğrenin.",
+    "post1Cta": "Hemen deneyin",
+    "post2Tag": "E-Ticaret İpuçları",
+    "post2Title": "Saf Beyaz Arka Planlarla Shopify & Amazon Satışlarını Artırma",
+    "post2Body": "Temiz ürün dekupeleri müşteri güvenini yükseltir ve pazar yeri kurallarını karşılar. Aynı anda 10 görseli toplu işlemenin mağaza sahiplerine saatler nasıl kazandırdığını keşfedin.",
+    "post2Cta": "VIP Planları İncele"
+  },
+  "privacy": {
+    "h1": "Gizlilik Politikası",
+    "updatedLabel": "Son güncelleme: {date}",
+    "intro": "tveezal.bg üzerinden erişilen Tveezal BG'de gizliliğiniz en yüksek önceliğimizdir. Bu Politika web stüdyomuzda ve Telegram botumuzda (@TveezalBgBot) bilgilerin nasıl toplandığını, işlendiğini ve korunduğunu açıklar.",
+    "sec1Title": "1. Hangi Bilgileri Neden Topluyoruz?",
+    "sec1Body": "Google ya da Telegram ile giriş yaptığınızda veya çalışma alanını kullandığınızda yalnızca oturumunuzu yönetmek ve kotanızı eşitlemek amacıyla görünen ad, e-posta, profil resmi ve kredi bakiyesi gibi temel bilgileri saklayabiliriz.",
+    "sec2Title": "2. Gerçek Zamanlı İşleme & Sıfır Saklama",
+    "sec2Body": "Yüklenen tüm fotoğraflar ve oluşturulan Şeffaf PNG çıktıları şifreli bağlantılar üzerinden gerçek zamanlı işlenir. Kişisel fotoğraflarınız kalıcı olarak saklanmaz veya paylaşılmaz — geçici dosyalar dışa aktarımdan sonra otomatik silinir.",
+    "sec3Title": "3. Telegram Botu & Platformlar Arası Eşitleme",
+    "sec3Body": "Resmi entegrasyonumuz (@TveezalBgBot ve @EMOTCH), sıkı mesajlaşma platformu standartlarına uyarak HD kredilerini, günlük bonusları ve davet ödüllerini web profilinizle güvenle eşitler.",
+    "sec4Title": "4. Güvenlik & Zorunlu Tercih Çerezleri",
+    "sec4Body": "Her sayfada HTTPS şifrelemesi uygularız ve istilacı reklam takibi olmadan yalnızca zorunlu tercih çerezleri (örneğin seçtiğiniz arayüz dilini hatırlamak için) kullanırız.",
+    "sec5Title": "5. Onay & Politika Güncellemeleri",
+    "sec5Body": "Tveezal BG'yi kullanarak bu Gizlilik Politikasını kabul etmiş olursunuz. Gelecekteki güncellemeler şeffaf bir şekilde doğrudan bu sayfada yayımlanacaktır."
+  },
+  "terms": {
+    "h1": "Kullanım Koşulları",
+    "updatedLabel": "Son güncelleme: {date}",
+    "intro": "Tveezal BG'ye hoş geldiniz! Bu Kullanım Koşulları, Tveezal BG web sitesine, Stüdyo Düzenleyiciye ve Telegram bot hizmetlerine erişiminizi ve kullanımınızı düzenler.",
+    "sec1Title": "1. Koşulların Kabulü",
+    "sec1Body": "Bu web sitesine erişerek veya arka plan kaldırma ve stüdyo düzenleme araçlarımızı kullanarak bu Koşullara uymayı kabul edersiniz. Herhangi bir bölümü kabul etmiyorsanız lütfen kullanımı durdurun.",
+    "sec2Title": "2. Krediler, VIP Paketler & Faturalama",
+    "sec2Body": "Tveezal BG ücretsiz ziyaretçiler için günlük 5 ücretsiz HD dekupe hakkı ile daha yüksek aylık kotalar ve 10 görsellik toplu yükleme sunan isteğe bağlı tek seferlik VIP paketler sağlar. VIP paketlerde otomatik çekim yoktur.",
+    "sec3Title": "3. Kullanıcı Fikri Mülkiyeti & Sahipliği",
+    "sec3Body": "Tveezal BG aracılığıyla oluşturduğunuz tüm orijinal fotoğraflar ve dışa aktarılan PNG ya da JPG çıktılar üzerindeki %100 telif, ticari hak ve tam mülkiyet size aittir.",
+    "sec4Title": "4. Yasaklı Davranışlar & Adil Kullanım",
+    "sec4Body": "Kullanıcılar zararlı yazılım veya yasa dışı medya yüklememeyi ve sistem hız sınırları ile günlük kredi korumalarını aşmaya çalışmamayı kabul eder.",
+    "sec5Title": "5. Sorumluluk Sınırlaması",
+    "sec5Body": "Tveezal BG zımni garantiler olmaksızın 'olduğu gibi' sunulmaktadır. Yasaların izin verdiği en geniş ölçüde Tveezal BG hizmet kesintilerinden doğan dolaylı zararlardan sorumlu değildir."
+  },
+  "about": {
+    "badge": "Tveezal BG Hakkında",
+    "h1": "Hızlı ve Tam Çözünürlüklü Dekupeler İçin Tasarlandı",
+    "p1": "Tveezal BG; yüksek aylık yazılım faturaları ödemeden %100 Orijinal HD temiz dekupeler isteyen çevrimiçi mağaza sahipleri, kimlik fotoğraf merkezleri ve içerik üreticileri için geliştirilmiştir.",
+    "p2": "Anında tarayıcı düzenlemesi, Saf Beyaz (#FFFFFF) ve Pasaport Mavisi hazır ayarları, 10 görsellik VIP grup işleme ve @TveezalBgBot üzerinden eşitlenen Telegram erişimiyle her iş akışı hızlı ve gizli kalır.",
+    "cta": "Arka Plan Kaldırmaya Başla"
+  },
+  "contact": {
+    "badge": "Tveezal BG ile İletişime Geçin",
+    "h1": "Size Yardım Etmek İçin Buradayız",
+    "subtitle": "VIP paketinizle ilgili bir sorunuz mu var, teknik desteğe mi ihtiyacınız var ya da iş ortaklıklarını mı görüşmek istiyorsunuz? Ekibimize istediğiniz zaman ulaşın.",
+    "formTitle": "Bize Doğrudan Mesaj Gönderin",
+    "formSub": "Aşağıdaki formu doldurun; destek ekibimiz 24 saat içinde size geri dönüş yapsın.",
+    "labelName": "Adınız Soyadınız *",
+    "phName": "ör. Ahmet Yılmaz",
+    "labelEmail": "E-posta Adresiniz *",
+    "phEmail": "ör. ahmet@example.com",
+    "labelCategory": "Talep Kategorisi *",
+    "categories": [
+      "Genel Yardım & Teknik Destek",
+      "VIP Paket, Ödeme & Kota Desteği",
+      "Hesap & Giriş Eşitleme Sorunu",
+      "İş Ortaklıkları & Marka Sponsorlukları",
+      "İçerik Üreticisi & Video İşbirliği",
+      "Toplu Kaldırma & Özel Stüdyo İhtiyaçları",
+      "Hata veya Görsel Kalite Sorunu Bildir",
+      "Özellik İsteği & Genel Geri Bildirim"
+    ],
+    "labelCompany": "Şirket / Marka (İsteğe Bağlı)",
+    "phCompany": "ör. Stüdyo Markanızın Adı",
+    "labelSubject": "Konu *",
+    "phSubject": "Talebinizin kısa özeti",
+    "labelMessage": "Detaylı Mesaj *",
+    "phMessage": "Size nasıl yardımcı olabileceğimizi açıklayın...",
+    "submitBtn": "Destek Talebini Gönder"
+  },
+  "toolPageCommon": {
+    "faqBadge": "Araç SSS",
+    "faqHeading": "Sıkça Sorulan Sorular",
+    "exploreMoreTitle": "Diğer Tveezal BG Stüdyo Araçlarını Keşfedin",
+    "exploreMoreSub": "Vesikalık ölçülerini, pazar yeri standartlarını, format sınırlarını ve Ücretsiz vs VIP karşılaştırmasını inceleyin."
+  },
+  "tools": {
+    "remove-white-background": {
+      "badge": "Şeffaf Dekupe Aracı",
+      "h1": "Herhangi Bir Görselden Beyaz Arka Planı HD Kaldırın",
+      "subtitle": "Düz beyaz stüdyo çekimlerini, logoları, simgeleri ve taranmış imzaları orijinal keskinliğini koruyarak saniyeler içinde temiz Şeffaf PNG katmanlarına çevirin.",
+      "imageAlt": "Tveezal BG üzerinde beyaz arka planı kaldırılmış şeffaf marka logosu",
+      "highlights": [
+        { "title": "Logolar için Temiz Alfa Kanalları", "desc": "Amblemler, çıkartmalar ve grafikler etrafındaki kireç beyazı kutuları tırtıksız temizleyin." },
+        { "title": "Canva, Figma & Sunumlara Hazır", "desc": "Koyu temaların, ana banner'ların ve afişlerin üzerine tam oturan net PNG dosyaları alın." },
+        { "title": "%100 Orijinal Çözünürlük", "desc": "Ücretsiz indirmelerde zorunlu küçültme yok — ince yazılar bile jilet gibi keskin kalır." }
+      ],
+      "longCopyHeading": "Modern Tasarım ve Mağazalar İçin Beyaz Kutuları Kaldırmak Neden Önemlidir?",
+      "longCopy": [
+        "Marka amblemi, çıkartma illüstrasyonu, taranmış imza veya ürün fotoğrafı etrafındaki düz beyaz kutu; renkli slaytlara, koyu web başlıklarına veya ambalaj maketlerine yerleştirildiğinde göze batar. Eski sihirli değnek araçları ise eğri kenarlarda tırtık bırakır ya da ürünün kendi açık tonlarını siler.",
+        "Tveezal BG parlaklık geçişlerini, kenar yumuşatmayı ve B, O, P, R harflerinin iç boşlukları ile çanta sapları ve kupa kulplarındaki kapalı alanları analiz eder. Tarayıcınızda üç ila altı saniye içinde düz beyaz kağıt gerçek 32-bit şeffaf alfa kanalına dönüştürülür.",
+        "Hesap açmaya zorlayan veya ücretsiz indirmeleri bulanıklaştıran araçların aksine çevrimiçi stüdyomuz yüklemeden Şeffaf PNG indirmesine dek %100 orijinal çözünürlüğü korur. Temiz marka logolarını koyu banner'lara ve faturalara beyaz hale olmadan yerleştirin.",
+        "Her seferinde en temiz sonucu almak için 15 MB'a kadar yüksek kontrastlı JPG, PNG veya WEBP seçip buraya yükleyin ya da Ctrl+V ile yapıştırın. HD İndir'e basmadan önce Stüdyo Düzenleyicide Kömür Siyahı rengine geçerek ince çıkıntıları kontrol edin ve ardından Şeffaf seçeneğine dönün.",
+        "İster yatırımcı sunumu için iş ortağı logo duvarı hazırlayın ister tedarikçi kataloğunu temizleyin ya da kağıttaki imzaları dijitalleştirin, Tveezal BG tüm işi Chrome veya Safari'de tamamlar ve dosyaları otomatik olarak siler."
+      ],
+      "faqs": [
+        { "q": "Beyaz arka planı kaldırmak ürünümdeki parlak beyaz detayları siler mi?", "a": "Hayır. Tveezal BG ön plan kenarlarını çevredeki tuvalden ayırır; beyaz spor ayakkabılar, gömlek yakaları ve etiketler tamamen korunur." },
+        { "q": "Beyaz arka planı kaldırdıktan sonra en iyi dosya biçimi hangisidir?", "a": "Renkli banner'lara, belgelere veya sitelere eklerken gerçek alfa şeffaflığının korunması için kayıpsız Şeffaf PNG varsayılan olarak seçilir." },
+        { "q": "Ekran görüntüleri, simgeler ve yazılı logolarda temiz çalışır mı?", "a": "Evet. Yüksek kontrastlı tipografi, kavisli amblemler, çıkartmalar ve harf iç boşlukları beyaz merdiven izleri olmadan pürüzsüzce ayrılır." },
+        { "q": "Ücretsiz şeffaf dışa aktarım küçük boyutlarla mı sınırlıdır?", "a": "Asla. Ziyaretçiler kayıt olmadan ve filigransız şekilde günde 5 ücretsiz dekupeyi %100 orijinal kaynak çözünürlüğünde indirebilir." }
+      ],
+      "ctaLabel": "Şeffaf Yapmak İçin Görsel Yükle"
+    },
+    "transparent-png-maker": {
+      "badge": "Kayıpsız PNG Dışa Aktarma",
+      "h1": "Ücretsiz %100 Orijinal HD Şeffaf PNG Yapıcı",
+      "subtitle": "İnsanları, cam şişeleri, evcil hayvanları ve ürünleri sıfır filigran ve sıfır kayıtla temiz bir alfa tuvaline ayırın.",
+      "imageAlt": "Dama tahtası zemin üzerinde Şeffaf PNG parfüm şişesi dekupesi",
+      "highlights": [
+        { "title": "Üyelik Gerektirmez", "desc": "Chrome, Safari veya mobil tarayıcıda günde 5 ücretsiz HD dekupe ile hemen başlayın." },
+        { "title": "Cam, Tüy & Saç Hassasiyeti", "desc": "Otomatik kenar ayrımı yarı şeffaf cam eşyaları ve ince saç tellerini net korur." },
+        { "title": "Sıkıştırmasız Full-HD & 4K", "desc": "Afişler, video kapakları ve mağazalar için her ücretsiz çıktıda tam çözünürlük." }
+      ],
+      "longCopyHeading": "Karmaşık Masaüstü Programları Olmadan Yeniden Kullanılabilir Şeffaf PNG Üretin",
+      "longCopy": [
+        "Her içerik üreticisi, küçük işletme ve pazarlama ekibi afişlerde, sunumlarda ve reklamlarda kullanılacak güvenilir Şeffaf PNG öğelerine ihtiyaç duyar. Ağır masaüstü yazılımlar yüksek aylık ücretler ve yavaş kalem aracıyla çizim ister.",
+        "Tveezal BG ile kalabalık bir portreyi, parfüm şişesini, sevimli dostunuzu veya teknolojik cihazı net bir Şeffaf PNG'ye dönüştürmek tamamen tarayıcınızda üç ila altı saniyede gerçekleşir. Görsel yükle düğmesine basın ya da Ctrl+V ile yapıştırın.",
+        "Stüdyo Düzenleyicimiz kıvırcık saçları, şeffaf şişe kapaklarını, metal saatleri ve gölgeli köşeleri temizce işler, Şeffaf PNG dosyasını orijinal kamera boyutlarında kaydeder. Kaydetmeden önce Karşılaştır düğmesini basılı tutarak kenarları inceleyebilirsiniz.",
+        "Daha fazla dokunuş mu lazım? Aynı çalışma alanında gerçekçi alt gölge deneyebilir, DSLR arka plan bulanıklaştırma ayarlayabilir veya @TveezalBgBot üzerinden ek günlük kredileri eşitleyebilirsiniz.",
+        "Parlak video kapaklarından ürün maketlerine, ekip portrelerinden kafe menülerine kadar indirilen her PNG dosyası filigransızdır ve ticari kullanıma hazırdır."
+      ],
+      "faqs": [
+        { "q": "Şeffaf PNG Yapıcı fotoğrafımın tam orijinal çözünürlüğünü korur mu?", "a": "Evet. Tveezal BG'den kaydederken hem Full-HD hem 4K görseller %100 orijinal piksel boyutlarında kalır." },
+        { "q": "Dekupe işlemimde ekranda neden gri-beyaz dama tahtası görünüyor?", "a": "İnce dama tahtası önizlemede gerçek şeffaf alfa alanını gösterir ve indirilen PNG dosyanızın içine asla kaydedilmez." },
+        { "q": "JPG veya WEBP görselleri şeffaf PNG'ye çevirebilir miyim?", "a": "Evet. 15 MB'a kadar JPG, JPEG, WEBP veya düz PNG yükleyip otomatik olarak gerçek alfa kanallı Şeffaf PNG alın." },
+        { "q": "İndirilen PNG dosyalarında Tveezal BG filigranı olur mu?", "a": "Hayır. Ücretsiz günlük indirmelerde bile hiçbir marka logosu veya köşe damgası bulunmaz." }
+      ],
+      "ctaLabel": "Ücretsiz Şeffaf PNG Oluştur"
+    },
+    "passport-photo-maker": {
+      "badge": "Hindistan • ABD • UK • Schengen",
+      "h1": "HD Kalitede Ücretsiz Çevrimiçi Vesikalık Yapıcı",
+      "subtitle": "Ev veya telefon portrelerini saniyeler içinde düzenli Saf Beyaz ya da Pasaport Mavisi fonlu resmi pasaport, vize ve kimlik fotoğraflarına çevirin.",
+      "imageAlt": "Saf Beyaz ve Pasaport Mavisi fonla vesikalık kadraja hazır stüdyo portresi",
+      "highlights": [
+        { "title": "Resmi Ölçü Hazır Ayarları", "desc": "Hindistan 35×45 mm, ABD 2×2 in, İngiltere 35×45 mm ve Schengen vizesi için uygundur." },
+        { "title": "Temiz Gözlük & Yaka Kenarları", "desc": "Doğal ten tonunu, gözlük çerçevelerini, kulak görünümünü ve saç çizgisini korur." },
+        { "title": "Baskıya Uygun Orijinal Netlik", "desc": "Resmi devlet portalları ve stüdyo baskıları için sıkıştırmasız HD dosyalar indirin." }
+      ],
+      "longCopyHeading": "Evde veya Stüdyoda Standartlara Uygun Pasaport ve Vize Fotoğrafı Hazırlama",
+      "longCopy": [
+        "Pasaport, vize, ehliyet ve sınav başvuru portalları arkanızdaki duvarda dengesiz gölge, duvar kağıdı deseni veya sarı ampul tonu varsa ev fotoğraflarını saniyeler içinde reddeder.",
+        "Tveezal BG, başınızın, omuzlarınızın ve gözlüklerinizin arkasındaki oda duvarlarını ya da perdeleri temizce silerek kimlik fotoğrafı hazırlığını kolaylaştırır. Saç tellerinin net ayrılması sayesinde Saf Beyaz (#FFFFFF) veya Pasaport Mavisi (#0066CC) stüdyo perdesi gibi görünür.",
+        "Dengeli pencere ışığında göz hizasında çekilmiş cepheden bir portre ile başlayın, buraya yükleyin ve Stüdyo Düzenleyicide Pasaport Mavisi veya Saf Beyaz seçin. İndirmeden önce Karşılaştır ile yakaları kontrol edin.",
+        "Farklı kurumlar belirli fonlar ister: Hindistan pasaportu ve ABD 2×2 in DS-160 formları Saf Beyaz #FFFFFF isterken birçok ehliyet, öğrenci kartı ve bölgesel vize Pasaport Mavisi #0066CC gerektirir.",
+        "İster günde onlarca müşteri ağırlayan bir fotoğraf noktası işletin ister evden telefonla başvurunuzu güncelleyin, Tveezal BG kişisel portrenizi işlemden hemen sonra otomatik silerek gizliliğinizi korur."
+      ],
+      "faqs": [
+        { "q": "Vesikalık arka plan ayarları hangi ülkeleri kapsar?", "a": "Hindistan 35×45mm, ABD 2×2in, İngiltere ve Schengen için Saf Beyaz (#FFFFFF) veya kimlik kartları için Pasaport Mavisi (#0066CC) arasında geçiş yapın." },
+        { "q": "Arka plan kaldırma işlemi küpeleri, gözlüğü veya kıvırcık saçları bozar mı?", "a": "Hayır. Tveezal BG gözlük çerçeveleri, doğal bukleler ve gömlek yakaları etrafındaki ince hatları korur." },
+        { "q": "İndirilen çözünürlük 300 DPI stüdyo baskısı için yeterince net mi?", "a": "Evet. Tveezal BG orijinal kamera piksellerinin %100'ünü sıkıştırmadan koruduğu için portreler çok net basılır." },
+        { "q": "Kişisel kimlik ve vize portreleri sunucularınızda saklanır mı?", "a": "Hayır. Her fotoğraf şifreli aktarılır ve işlemden hemen sonra otomatik olarak temizlenir." }
+      ],
+      "ctaLabel": "Şimdi Vesikalık Oluştur"
+    },
+    "passport-photo-blue": {
+      "badge": "Pasaport Mavisi (#0066CC)",
+      "h1": "Anında Pasaport Mavisi (#0066CC) Fotoğraf Arka Planı",
+      "subtitle": "Günlük özçekimleri saniyeler içinde kalibre edilmiş Pasaport Mavisi veya Saf Beyaz stüdyo fonlu resmi kimlik ve sınav fotoğraflarına çevirin.",
+      "imageAlt": "Tekdüze Pasaport Mavisi stüdyo arka planına dönüştürülmüş portre",
+      "highlights": [
+        { "title": "Stüdyo Mavisi #0066CC", "desc": "Tek tıkla resmi kimlik mavisini uygulayın ya da vizeler için Saf Beyaz'a geçin." },
+        { "title": "Doğal Yüz Kenarları", "desc": "İnce saçlar, kulaklar, gözlükler ve yakalar beyaz halesiz kristal netliğinde kalır." },
+        { "title": "Sıkıştırmasız Çıktı", "desc": "Üniversite kayıtları, ehliyetler ve resmi formlar için Full-HD portreler alın." }
+      ],
+      "longCopyHeading": "Stüdyo Ücreti Ödemeden Tekdüze Mavi Kimlik Fotoğrafları Almanın Yolu",
+      "longCopy": [
+        "Sınav kurulları, sürücü kursları ve kurum kimlik sistemleri sıklıkla baş ve omuzların arkasında pürüzsüz stüdyo mavisi bir fon şartı koşar. Ev ortamında mavi fon gererek kırışıksız ve gölgesiz çekim yapmak neredeyse imkansızdır.",
+        "Tveezal BG ile dengeli gün ışığında çekilmiş net bir cephe fotoğrafı yeterlidir. Portreyi bir kez yükleyin, ev ortamı silinsin ve Stüdyo Düzenleyicideki Pasaport Mavisi (#0066CC) kutusuna dokunun.",
+        "Yanakların ve gözlük camlarının etrafında tırtıklı hale bırakan kaba boya kovası düzenlemelerinin aksine, Tveezal BG kenarları mavi fonla doğal kaynaştırır; hem sistem taramalarından hem baskıdan sorunsuz geçer.",
+        "Aynı dekupe üzerinde ek kredi harcamadan Pasaport Mavisi, Saf Beyaz (#FFFFFF) veya özel tonlar arasında dilediğiniz kadar geçiş yapabilirsiniz.",
+        "İndirilen her kimlik fotoğrafı telefonunuzun %100 piksel kalitesini korur ve indirme sonrası sıkı otomatik silme işleminden geçer."
+      ],
+      "faqs": [
+        { "q": "Bu sayfa Pasaport Mavisi (#0066CC) arka planını otomatik uygular mı?", "a": "Evet. Bu sayfadan yüklediğinizde Stüdyo Düzenleyicide Pasaport Mavisi hazır seçili gelir; dilediğiniz an Saf Beyaz yapabilirsiniz." },
+        { "q": "Yüklediğim fotoğrafta gözlük veya koyu renk kıyafet giyebilir miyim?", "a": "Koyu veya orta tonlu kıyafetler Pasaport Mavisi üzerinde temiz kontrast sağlar. Çekerken gözlük camlarında aşırı parlama olmamasına dikkat edin." },
+        { "q": "Pasaport Mavisi fotoğraflarda filigran kaldırmak için üyelik gerekir mi?", "a": "Hayır. Ziyaretçiler kayıt olmadan filigransız %100 Orijinal HD kalitede günde 5 ücretsiz dekupe alır." },
+        { "q": "Fotoğraf stüdyoları müşteriler için Telegram üzerinden kredi eşitleyebilir mi?", "a": "Evet! Fotoğraf noktaları hesaplarını Telegram'da @TveezalBgBot ile bağlayabilir veya hızlı toplu işler için VIP Grup Moduna geçebilir." }
+      ],
+      "ctaLabel": "Pasaport Mavisi İçin Fotoğraf Yükle"
+    },
+    "bulk-background-remover": {
+      "badge": "VIP Grup Modu",
+      "h1": "Tek Seferde 10 Fotoğrafa Kadar Toplu Arka Plan Kaldırıcı",
+      "subtitle": "Her dosyada %100 Orijinal Full-HD netliğini koruyarak 10 katalog, araç veya portre fotoğrafını tek eşzamanlı grupta yükleyip temizleyin.",
+      "imageAlt": "VIP Toplu Grup Modunda şeffaf ızgara üzerindeki 10 ürün dekupesi",
+      "highlights": [
+        { "title": "10 Eşzamanlı Yükleme", "desc": "Ürünleri tek tek temizlemeyi bırakın — tüm koleksiyonları tek kuyrukta işleyin." },
+        { "title": "₹69/aydan VIP Paketler", "desc": "Tekrarlayan otomatik ödeme olmadan aylık 1.000 ila 5.000 HD dekupe açın." },
+        { "title": "Tutarlı Stüdyo Ayarları", "desc": "Amazon, Flipkart ve Shopify için eksiksiz pazar yeri serileri hazırlayın." }
+      ],
+      "longCopyHeading": "10 Fotoğraflı Grup Modu ile E-Ticaret Vitrin ve Katalog Üretimini Hızlandırın",
+      "longCopy": [
+        "Yeni bir giyim koleksiyonu, sezonluk ayakkabı serisi, elektronik mağazası veya ikinci el araç ilanı açarken elli ya da iki yüz fotoğrafın arka planını tek tek kaldırmak bütün bir iş gününü tüketir.",
+        "Tveezal BG VIP Grup Modu, tek seferde 10 adede kadar yüksek çözünürlüklü JPG, PNG veya WEBP ürün, portre ya da araç fotoğrafını seçmenizi sağlayarak tekrarı bitirir; küçük ambalaj yazıları bozulmaz.",
+        "Kurumsal dosya başı ücretler veya zorunlu yenilemeler yerine tek seferlik VIP paketlerimiz ayda ₹69 (1.000 görsel VIP Temel), ₹119 (2.500 görsel VIP Plus) ve ₹199 (5.000 görsel VIP Pro Stüdyo) fiyatlarıyla @TveezalBgBot ile ortak çalışır.",
+        "Ayakkabı, kozmetik, saat, mobilya ve galeri araçlarını Shopify, Meesho, Etsy ve katalog PDF'leri için tek tip Saf Beyaz (#FFFFFF) veya Şeffaf PNG tuvallere standartlaştırın.",
+        "Her toplu oturumda öncelikli işleme hızı, reklamsız düzenleyici, sıfır otomatik çekim ve tam gizlilik için anında önbellek temizliği sunulur."
+      ],
+      "faqs": [
+        { "q": "Tek bir VIP grubunda kaç görsel yükleyebilirim?", "a": "VIP Temel, VIP Plus ve VIP Pro üyeleri her grupta aynı anda 10 adede kadar yüksek çözünürlüklü fotoğraf yükleyip işleyebilir." },
+        { "q": "Grup modu dışa aktarılan PNG'leri sıkıştırır veya küçültür mü?", "a": "Asla. 10 görsellik grubunuzdaki her dekupe %100 orijinal çözünürlüğünü ve kenar keskinliğini korur." },
+        { "q": "VIP grup planları her ay otomatik olarak yenilenir mi?", "a": "Hayır. Tveezal BG üzerindeki her VIP paketi sıfır otomatik çekimli şeffaf tek seferlik ödemedir." },
+        { "q": "Ekibim masaüstü tarayıcı ve Telegram arasında VIP kotası paylaşabilir mi?", "a": "Evet! Google ve Telegram'ı bağladığınızda aylık grup erişiminiz ve kredi havuzunuz iki platformda paylaşılır." }
+      ],
+      "ctaLabel": "10 Görsellik Grubu Başlat (VIP)"
+    },
+    "blur-background": {
+      "badge": "DSLR Derinlik Stüdyosu",
+      "h1": "Profesyonel DSLR Lens Gibi Arka Planı Bulanıklaştırın",
+      "subtitle": "Öznenizi net ve canlı tutarken portrenizin veya ürününüzün arkasındaki dağınık odaları, kalabalığı ve ofis ortamını temizce yumuşatın.",
+      "imageAlt": "Tveezal BG içinde pürüzsüz DSLR lens arka plan bulanıklığı uygulanmış portre",
+      "highlights": [
+        { "title": "Ayarlanabilir Derinlik Kaydırıcısı", "desc": "Stüdyo Düzenleyicide 0px ile 20px arası bokeh yumuşaklığını hassasça ayarlayın." },
+        { "title": "Saç Kenarlarında Çamurlanma Yok", "desc": "Özne önce ayrıldığı için saç, omuz ve yakalar jilet gibi keskin kalır." },
+        { "title": "Hafif Alt Gölge ile Birleştirin", "desc": "Stüdyo kalitesi için yumuşak arka plan bulanıklığını doğal alt gölgeyle eşleştirin." }
+      ],
+      "longCopyHeading": "Ağır Kamera Ekipmanı Olmadan Doğal Alan Derinliği Bokeh Etkisi",
+      "longCopy": [
+        "Standart akıllı telefon çekimleri yüzünüzün veya ürününüzün hemen arkasındaki dağınık masaları, kabloları ya da kitaplıkları keskin biçimde gösterir. Basit dairesel bulanıklaştırma uygulamaları önce özneyi ayırmadığı için saç ve kulakları da bulandırır.",
+        "Tveezal BG, ön plan katmanını önce tam HD olarak netleştirip ardından yalnızca gerçek arka plan üzerinde 0px–20px arası pürüzsüz DSLR bulanıklığı uygulayarak hale hatalarını önler.",
+        "Bir portre, CV fotoğrafı veya el sanatı ürünü yükledikten hemen sonra Bulanıklık & Gölge sekmesini açın. Doğal iç mekan için hafif 4px deneyin ya da LinkedIn profilleri için 16px+ ile güçlü odak yaratın.",
+        "Işık yönünün uyumsuz kalabildiği yapay arka plan değiştirmelerin aksine, kendi ortamınızı hafifçe bulanıklaştırmak gerçek ten yansımalarını ve doğal sıcaklığı korur.",
+        "DSLR bulanıklığı kayıt olmadan günde 5 ücretsiz %100 Orijinal HD indirme ile bir arada kullanabilirsiniz."
+      ],
+      "faqs": [
+        { "q": "Arka plan bulanıklığının yoğunluğunu kontrol edebilir miyim?", "a": "Evet! Bulanıklık & Gölge sekmesinde DSLR Arka Plan Bulanıklığı kaydırıcısını 0px'den 20px'e kadar rahatça ayarlayabilirsiniz." },
+        { "q": "Arka planı bulanıklaştırmak yanlışlıkla yüzümü veya kıyafetimi yumuşatır mı?", "a": "Hayır. Tveezal BG ön plan öznenizi önce temizce ayırdığı için bulanıklık yalnızca arka katmana uygulanır." },
+        { "q": "DSLR Arka Plan Bulanıklığı ürünlerde ve Etsy el işlerinde de çalışır mı?", "a": "Evet. Üreticiler ve butikler atölye dokusunu sıcak tutarken masa dağınıklığını yumuşatmak için sıklıkla 4px–8px kullanır." },
+        { "q": "Bulanıklaştırılmış HD çıktı sıkıştırılır mı veya filigran eklenir mi?", "a": "Asla. Tveezal BG filigransız %100 Orijinal HD fotoğraflar dışa aktarır." }
+      ],
+      "ctaLabel": "Arka Planı Bulanıklaştırmak İçin Yükle"
+    },
+    "ecommerce-background-remover": {
+      "badge": "Amazon • Flipkart • Shopify",
+      "h1": "Full HD E-Ticaret Ürün Arka Plan Kaldırıcı",
+      "subtitle": "Sıkı pazar yeri kurallarını karşılayan ve satın alma dönüşümünü artıran net Saf Beyaz (#FFFFFF) katalog fotoğrafları ve Şeffaf PNG üretin.",
+      "imageAlt": "Çevrimiçi mağazalar için temiz tuvalde hazırlanmış parfüm şişesi dekupesi",
+      "highlights": [
+        { "title": "Saf Beyaz #FFFFFF Uyumu", "desc": "Amazon, Flipkart, Trendyol ve Meesho ana görsel kurallarını zahmetsizce karşılayın." },
+        { "title": "Doğal Zemin Alt Gölgesi", "desc": "Ayakkabıların, çantaların ve elektroniklerin düz yerine üç boyutlu durmasını sağlayın." },
+        { "title": "Okunaklı Etiket Yazıları", "desc": "Küçük içindekiler yazıları, metal kadranlar ve ambalaj folyoları net kalır." }
+      ],
+      "longCopyHeading": "Günlük Stok Fotoğraflarını Yüksek Dönüşümlü Mağaza İlanlarına Çevirin",
+      "longCopy": [
+        "Çevrimiçi alışveriş yapanlar arama sonuçlarını hızla kaydırır ve düzenli Saf Beyaz (#FFFFFF) zemin üzerinde canlı ürün detayları gösteren ilanlara tıklar. Büyük platformlar loş depo masalarını ve kirli ışık kutusu birleşimlerini anında reddeder.",
+        "Tveezal BG perakende satıcılarına, D2C markalara ve butiklere pazar yeri gereksinimlerine göre tasarlanmış hızlı bir tarayıcı alanı sunar. Kozmetik, cam şişe, deri çanta veya mutfak gereçlerini telefondan yükleyin ve dağınık masayı saniyeler içinde silin.",
+        "Zorunlu ana fotoğraflar için Saf Beyaz (#FFFFFF) seçin, Shopify kampanya banner'ları için Şeffaf PNG alın ya da saatlere 3B temas derinliği kazandırmak için Gerçekçi Alt Gölge ekleyin.",
+        "Tüm sezonluk ürün kodlarını mı yüklemeniz gerekiyor? Ayda ₹69'dan başlayan VIP Grup Modu tek seferde 10 ürün açısını %100 Orijinal HD olarak temizlemenizi sağlar.",
+        "Tarayıcıda günlük 5 ücretsiz dekupe ve Telegram'daki @TveezalBgBot eşitlemesi ile e-ticaret ekipleri vitrinlerini çok daha hızlı günceller."
+      ],
+      "faqs": [
+        { "q": "Saf Beyaz (#FFFFFF) Amazon ve Flipkart ana görsel kurallarına uygun mu?", "a": "Evet! Tveezal BG içinde Saf Beyaz seçmek her dış pikseli soluk gri köşeler olmadan tam #FFFFFF değerine ayarlar." },
+        { "q": "Parlak cam şişeler veya yansımalı metal saatler temiz ayrılır mı?", "a": "Evet. Yansıtıcı şişeler, saatler, elektronikler ve krom detaylar temiz dış hatları ve net etiket yazılarını korur." },
+        { "q": "Beyaz arka planlı ayakkabı veya çantalara nasıl gerçekçi zemin derinliği veririm?", "a": "Stüdyo Düzenleyicide Bulanıklık & Gölge sekmesine geçin ve doğal zemin kontrastı için Gerçekçi Alt Gölge'yi açın." },
+        { "q": "Onlarca katalog ürününü düzenlemenin en hızlı yolu nedir?", "a": "10 Görsellik Toplu İşleme ve öncelikli stüdyo kuyruğunu açmak için ayda ₹69'dan başlayan bir VIP paketi etkinleştirin." }
+      ],
+      "ctaLabel": "Ürün Fotoğrafını Şimdi Temizle"
+    },
+    "logo-background-remover": {
+      "badge": "Marka & Logo Aracı",
+      "h1": "Logolardan ve Çıkartmalardan Arka Plan Kaldırma",
+      "subtitle": "Şirket logolarını, altın amblemleri, rozetleri ve çıkartmaları pürüzsüz eğrilerle kayıpsız Şeffaf PNG'ye temizce çıkarın.",
+      "imageAlt": "Şeffaf dama tahtası katmanına temizce ayrılmış marka amblemi",
+      "highlights": [
+        { "title": "Harf İç Boşlukları Temiz", "desc": "A, B, D, O, P ve R gibi harflerin içindeki kapalı boşlukları düzgünce şeffaf yapar." },
+        { "title": "Kenarda Beyaz Hale Yok", "desc": "Logoları koyu alt bilgilere, sunumlara ve tişört maketlerine güvenle yerleştirin." },
+        { "title": "Filigransız PNG Kaydı", "desc": "Kayıt olmadan saniyeler içinde kristal netliğinde şeffaf marka işaretleri indirin." }
+      ],
+      "longCopyHeading": "Düz Ekran Görüntülerinden ve JPEG Dosyalarından Anında Şeffaf Logo Kurtarın",
+      "longCopy": [
+        "Hiçbir şey bir web sitesi lansmanını, sunumu veya baskıyı, müşterinin logosunu etrafında garip bir beyaz dikdörtgen bulunan düz bir JPG içinde almak kadar yavaşlatmaz. Karmaşık amblemleri elle çizmek saatlerce tasarım işi demektir.",
+        "Tveezal BG yazı tiplerinin kapalı iç boşluklarını, kavisli kalkan hatlarını ve çok renkli rozetleri algılayarak kağıt ya da koyu zemini saniyeler içinde pürüzsüz 32-bit Şeffaf PNG'ye ayırır.",
+        "İndirmeden önce temizliği test etmek için arka plan sekmesindeki Kömür Siyahı rengine tıklayıp koyu zemin kontrolü yapın — ardından tekrar Şeffaf seçeneğine dönüp HD İndir'e basın.",
+        "Temiz logolarınızı Figma prototiplerinde, Canva sunumlarında, faturalarda, e-posta imzalarında ve kupa, kapüşonlu ya da kutu baskılarında sorunsuz kullanın.",
+        "Dosyalarınızın işlemden sonra otomatik silindiğini bilerek kayıt olmadan günde 5 ücretsiz logo ayırma hakkıyla hemen başlayın."
+      ],
+      "faqs": [
+        { "q": "O, A ve B gibi harflerin içindeki kapalı alanlar da şeffaf olur mu?", "a": "Evet! Harflerin iç boşlukları ile kalkan şekilleri ve sloganlar arasındaki ince aralıklar otomatik olarak gerçek şeffaflığa ayrılır." },
+        { "q": "Beyazın yanında logoların arkasındaki koyu veya renkli kutuları da kaldırabilir miyim?", "a": "Evet. Kaynak logonuz ister beyaz kağıtta ister koyu kadifede ister ekran görüntüsünde olsun ön plan temizce ayrılır." },
+        { "q": "Tveezal BG simgenin altındaki küçük slogan metnini net tutar mı?", "a": "Evet. %100 orijinal piksel çözünürlüğünün korunması alt başlıkların ve ince harf hatlarının keskin kalmasını sağlar." },
+        { "q": "Baskı öncesi logo kenar kalitesini nasıl iki kez kontrol etmeliyim?", "a": "Stüdyo Düzenleyici arka plan seçeneklerinden kısa süreliğine Kömür Siyahı'nı seçip koyu zeminlerde kenarları kontrol ettikten sonra Şeffaf'a dönün." }
+      ],
+      "ctaLabel": "Logoyu Şimdi Şeffaf Yap"
+    },
+    "car-background-remover": {
+      "badge": "Galeri Stüdyosu",
+      "h1": "Oto Galeriler İçin Araç & Otomobil Arka Plan Kaldırıcı",
+      "subtitle": "Metalik parlaklığı ve cam detaylarını koruyarak otomobilleri, SUV'ları, motosikletleri ve galeri stoklarını kalabalık parklardan ayırın.",
+      "imageAlt": "Otopark kalabalığı olmadan şeffaf tuvale ayrılmış kırmızı arazi SUV aracı",
+      "highlights": [
+        { "title": "Tekerlek, Jant & Çamurluk Korunur", "desc": "Dağınık asfaltı, elektrik direklerini ve yandaki araçları temizce ayırır." },
+        { "title": "Metalik Boya Parlaklığı Bozulmaz", "desc": "Kaput üzerindeki parlak yansımaları ve krom ızgaraları gerçekçi tutar." },
+        { "title": "10 Araçlık Grup Yüklemeye Hazır", "desc": "VIP Grup Modu ile aracın tam çevre fotoğraf serisini birlikte temizleyin." }
+      ],
+      "longCopyHeading": "Kalabalık Açık Alan Çekimlerini Tutarlı Sanal Galeri İlanlarına Dönüştürün",
+      "longCopy": [
+        "Otomobil ilan siteleri, yetkili ikinci el galeriler, motosiklet mağazaları ve kiralama filoları temiz stüdyo fotoğraflarının direkler, dubalar ve park etmiş minibüslerle dolu çekimlerden çok daha hızlı satış getirdiğini bilir.",
+        "Tveezal BG, galeri fotoğrafçılarının açık alanda aracın etrafında tur çekimleri yapıp sayfaya yüklemesine ve üç ila altı saniye içinde çitleri ve çevre araçları kaldırmasına olanak tanır — lastik dişleri ve jant kolları korunur.",
+        "Ayrılan otomobil ve motosikletleri standart galeri şablonlarına koymak için kayıpsız Şeffaf PNG olarak alın, ilan portalları için Saf Beyaz ya da Kömür Siyahı seçin veya otoparkı yumuşatmak için DSLR arka plan bulanıklaştırma kullanın.",
+        "Her gün çok sayıda dış ve iç açı yükleyen büyük galeriler, tam orijinal HD çözünürlükte tek seferde 10 araç fotoğrafını temizlemek için ayda ₹69'dan başlayan VIP Grup Modunu açabilir.",
+        "İster yerel bir motosiklet dükkanı işletin ister @TveezalBgBot üzerinden bölgesel stok yönetin, her fotoğraf filigransız hızla dışa aktarılır."
+      ],
+      "faqs": [
+        { "q": "İnce alaşım jant kollarını ve koyu lastikleri temizce ayırabilir mi?", "a": "Evet. Tveezal BG çamurluk içlerini, lastik dişlerini, krom şeritleri ve camları dış mekan zeminine karşı temizce izler." },
+        { "q": "Galeri fotoğrafları hangi çözünürlükte indirilir?", "a": "Her çıktı %100 orijinal kamera boyutlarını (Full-HD ve 4K destekli) korur, böylece ilanlardaki yakınlaştırma kristal netliğinde kalır." },
+        { "q": "Tek seferde 10 açılık bir araç fotoğraf setinin arka planını kaldırabilir miyim?", "a": "Evet! 10 Görsellik Grup Modunu açmak için ayda ₹69'dan başlayan herhangi bir VIP planına geçin." },
+        { "q": "Arka plan bulanıklaştırma açık hava galeri çekimlerinde iyi çalışır mı?", "a": "Evet. Aracı tamamen kesmeden kalabalık otoparkı profesyonel bir telefoto lens gibi yumuşatmak için Bulanıklık kaydırıcısını kullanın." }
+      ],
+      "ctaLabel": "Araç Fotoğrafını Şimdi Temizle"
+    },
+    "signature-background-remover": {
+      "badge": "PDF & Sözleşmelere Hazır",
+      "h1": "HD Kalitede Dijital İmza Arka Plan Kaldırıcı",
+      "subtitle": "Çizgili veya beyaz kağıttaki mürekkepli imza fotoğraflarını PDF'ler, faturalar ve sözleşmeler için keskin Şeffaf PNG'lere dönüştürün.",
+      "imageAlt": "PDF sözleşmelerin üzerine eklenmeye hazır çıkarılmış keskin imza kesimi",
+      "highlights": [
+        { "title": "Kağıt Tonunu & Çizgileri Siler", "desc": "Mürekkebin arkasındaki sarı kağıt tonlarını, kat izlerini ve çizgileri temizler." },
+        { "title": "Keskin Dolma & Tükenmez Kalem", "desc": "Doğal el yazısı kalınlığı ve kalem baskı kıvrımları net biçimde kalır." },
+        { "title": "Katı Gizlilik Sıfır Kayıt", "desc": "İmzalar indirildikten hemen sonra saklanmadan otomatik olarak silinir." }
+      ],
+      "longCopyHeading": "El Yazısı İmza Telefon Fotoğraflarını Güvenle Dijital Katmanlara Dönüştürün",
+      "longCopy": [
+        "Dijital iş tekliflerini, faturaları, kira kontratlarını, mühendis kaşelerini veya teklifleri imzalamak için sayfaları yazdırıp düşük DPI ile yeniden taramanız ya da beyaz PDF satırlarının üstüne çirkin gri bir fotoğraf dikdörtgeni yapıştırmanız gerekmez.",
+        "Tveezal BG ile imzanızı düz beyaz kağıda koyu mavi veya siyah mürekkeple bir kez atın, iyi ışıkta telefonla çekin ve aracımıza yükleyin. Saniyeler içinde bej kağıt tonu ve gölgeler tamamen silinir, geriye gerçek Şeffaf PNG üzerinde net mürekkep kalır.",
+        "Şeffaf imzanızı Google Dokümanlar, Adobe Acrobat PDF, Microsoft Word sözleşmeleri, Canva sertifikaları ve antetli kağıtlara yerleştirin; altındaki satırlar imzanın altında temizce görünmeye devam eder.",
+        "İmzanız son derece hassas kişisel bir veridir; bu nedenle Tveezal BG görselleri şifreli HTTPS bağlantılarıyla işler ve veri kümesi saklamadan hemen otomatik siler.",
+        "Çalıştığınız her yerde hızlı ve düzenli dijital evraklar için kayıt olmadan günde 5 ücretsiz imza veya mühür çıkarma hakkının keyfini çıkarın."
+      ],
+      "faqs": [
+        { "q": "İmzamın fotoğrafını çekmeden önce hangi mürekkep rengi en iyi sonucu verir?", "a": "Düz çizgisiz beyaz kağıt üzerinde koyu siyah veya canlı mavi jel ya da dolma kalem mürekkebi en yüksek kontrastı verir." },
+        { "q": "Kağıt fotoğrafındaki telefon gölgesini ve sararmayı kaldırabilir miyim?", "a": "Evet. Tveezal BG mürekkep kontrastını bej aydınlatma gölgelerinden ve dengesiz telefon ışığından temizce ayırır." },
+        { "q": "Kişisel imzalar Tveezal BG sunucularında saklanır veya tutulur mu?", "a": "Hayır! Yüklenen tüm imzalar ve kesimler gerçek zamanlı işlenir ve dışa aktarımdan hemen sonra kalıcı olarak silinir." },
+        { "q": "İndirilen şeffaf imzayı hangi yazılımlar kabul eder?", "a": "Kayıpsız Şeffaf PNG dosyamız doğrudan PDF düzenleyicilerde, Google Dokümanlar'da, Microsoft Word'de, Excel'de, Canva'da ve fatura uygulamalarında çalışır." }
+      ],
+      "ctaLabel": "İmzayı Şeffaf Yap"
+    }
+  }
+}
