@@ -1,0 +1,6 @@
+{
+  "name": "Tveezal BG - AI Background Remover",
+  "description": "100% Original HD Image Background Remover & Studio Editor with batch processing, Telegram sync, and VIP plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
