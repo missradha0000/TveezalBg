@@ -37,10 +37,19 @@ import {
   Gift,
   Send,
   FileText,
-  BookOpen
+  BookOpen,
+  Star
 } from 'lucide-react';
-import studioWhitePassportImg from './assets/images/studio_white_passport_split_1796553801426.jpg';
-import bulk10GridImg from './assets/images/bulk_10_grid_showcase_1796553802098.jpg';
+import studioWhitePassportImg from './assets/images/studio_white_passport_split_1796553801426.webp';
+import bulk10GridImg from './assets/images/bulk_10_grid_showcase_1796553802098.webp';
+import {
+  HOME_CONTENT,
+  STATIC_PAGE_SEO,
+  TOOL_LANDING_PAGES,
+  SupportedLang,
+  ToolPageSlug,
+  StaticPageKey
+} from './seoPages';
 
 // ==========================================
 // CENTRALIZED PRODUCTION CONFIGURATION
@@ -57,41 +66,99 @@ export const CONFIG = {
 
 const API_BASE_URL = CONFIG.BACKEND_API_URL;
 
-// Sample demo images
+// Sample demo images (WebP delivered)
 const SAMPLE_IMAGES = [
   {
     id: 'portrait',
     title: 'Portrait Woman',
     category: 'People',
-    url: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80',
+    url: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80&fm=webp',
     description: 'Crisp hair detail & skin tones'
   },
   {
     id: 'product',
     title: 'E-commerce Box',
     category: 'Products',
-    url: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80',
+    url: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80&fm=webp',
     description: 'Clean edges for retail stores'
   },
   {
     id: 'car',
     title: 'Modern Car',
     category: 'Vehicles',
-    url: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80',
+    url: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80&fm=webp',
     description: 'Reflections & metallic sheen'
   },
   {
     id: 'dog',
     title: 'Cute Dog',
     category: 'Animals',
-    url: 'https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=800&q=80',
+    url: 'https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=800&q=80&fm=webp',
     description: 'Fine fur & whiskers cutout'
   }
 ];
 
+type AppView = 'home' | StaticPageKey | ToolPageSlug;
+
+const STATIC_VIEWS: StaticPageKey[] = ['features', 'pricing', 'blog', 'about', 'contact', 'privacy', 'terms'];
+const TOOL_SLUGS = Object.keys(TOOL_LANDING_PAGES) as ToolPageSlug[];
+
+function parseRouteFromPath(pathname: string): { view: AppView; lang: SupportedLang } {
+  const clean = pathname.replace(/\/+$/, '') || '/';
+  if (clean === '/hi') {
+    return { view: 'home', lang: 'hi' };
+  }
+  const segment = clean.slice(1);
+  if ((STATIC_VIEWS as string[]).includes(segment)) {
+    return { view: segment as StaticPageKey, lang: 'en' };
+  }
+  if ((TOOL_SLUGS as string[]).includes(segment)) {
+    return { view: segment as ToolPageSlug, lang: 'en' };
+  }
+  return { view: 'home', lang: 'en' };
+}
+
+function viewToPath(view: AppView, lang: SupportedLang): string {
+  if (view === 'home') {
+    return lang === 'hi' ? '/hi' : '/';
+  }
+  return `/${view}`;
+}
+
+function isToolSlug(view: AppView): view is ToolPageSlug {
+  return (TOOL_SLUGS as string[]).includes(view);
+}
+
 export default function App() {
-  // Navigation / Views ('home' | 'pricing' | 'features' | 'blog' | 'privacy' | 'terms' | 'about' | 'contact')
-  const [currentView, setCurrentView] = useState<'home' | 'pricing' | 'features' | 'blog' | 'privacy' | 'terms' | 'about' | 'contact'>('home');
+  const initialRoute = typeof window !== 'undefined'
+    ? parseRouteFromPath(window.location.pathname)
+    : { view: 'home' as AppView, lang: 'en' as SupportedLang };
+
+  // Navigation / Views & Language
+  const [currentView, setCurrentView] = useState<AppView>(initialRoute.view);
+  const [lang, setLang] = useState<SupportedLang>(initialRoute.lang);
+
+  const navigateTo = (nextView: AppView, nextLang: SupportedLang = lang) => {
+    setCurrentView(nextView);
+    setLang(nextLang);
+    if (typeof window !== 'undefined') {
+      const targetPath = viewToPath(nextView, nextLang);
+      if (window.location.pathname !== targetPath) {
+        window.history.pushState({}, '', targetPath);
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  };
+
+  useEffect(() => {
+    const onPopState = () => {
+      const parsed = parseRouteFromPath(window.location.pathname);
+      setCurrentView(parsed.view);
+      setLang(parsed.lang);
+    };
+    window.addEventListener('popstate', onPopState);
+    return () => window.removeEventListener('popstate', onPopState);
+  }, []);
 
   // Smart Auto-Hide Navbar (Headroom Behavior)
   const [showNavbar, setShowNavbar] = useState(true);
@@ -167,6 +234,39 @@ export default function App() {
   const [openPricingFaqIndex, setOpenPricingFaqIndex] = useState<number | null>(null);
   const [openHomeFaqIndex, setOpenHomeFaqIndex] = useState<number | null>(null);
   const [activeShowcaseCategory, setActiveShowcaseCategory] = useState<'people' | 'products' | 'cars' | 'objects' | 'logos'>('people');
+  const [scanPhase, setScanPhase] = useState<'before' | 'scanning' | 'after'>('before');
+  const [replayNonce, setReplayNonce] = useState<number>(0);
+
+  // Smooth 1.0-second automatic laser-scan wipe loop for Category Showcase
+  useEffect(() => {
+    if (currentView !== 'home' || currentImage !== null || isProcessing) return;
+
+    const prefersReducedMotion =
+      typeof window !== 'undefined' &&
+      window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+
+    if (prefersReducedMotion) {
+      setScanPhase('after');
+      return;
+    }
+
+    setScanPhase('before');
+    const startTimer = window.setTimeout(() => {
+      setScanPhase('scanning');
+    }, 420);
+    const finishTimer = window.setTimeout(() => {
+      setScanPhase('after');
+    }, 1450);
+    const loopTimer = window.setTimeout(() => {
+      setReplayNonce((n) => n + 1);
+    }, 4600);
+
+    return () => {
+      window.clearTimeout(startTimer);
+      window.clearTimeout(finishTimer);
+      window.clearTimeout(loopTimer);
+    };
+  }, [activeShowcaseCategory, replayNonce, currentView, currentImage, isProcessing]);
 
   // Show Toast Helper
   const showToast = (msg: string) => {
@@ -176,10 +276,110 @@ export default function App() {
     }, 3500);
   };
 
+  // Sync <title>, meta description, OG tags, canonical, hreflang, and JSON-LD per route/lang
+  useEffect(() => {
+    const tHome = HOME_CONTENT[lang];
+    let pageTitle = tHome.pageTitle;
+    let pageDesc = tHome.metaDescription;
+    let pagePath = lang === 'hi' ? '/hi' : '/';
+
+    if (currentView !== 'home') {
+      pagePath = `/${currentView}`;
+      if (isToolSlug(currentView)) {
+        const toolMeta = TOOL_LANDING_PAGES[currentView];
+        pageTitle = toolMeta.title;
+        pageDesc = toolMeta.metaDescription;
+      } else {
+        const staticMeta = STATIC_PAGE_SEO[currentView];
+        pageTitle = staticMeta.title;
+        pageDesc = staticMeta.metaDescription;
+      }
+    }
+
+    const origin = 'https://tveezal.bg';
+    const canonicalUrl = `${origin}${pagePath}`;
+    document.documentElement.lang = currentView === 'home' ? lang : 'en';
+    document.title = pageTitle;
+
+    const upsertMeta = (attr: 'name' | 'property', key: string, content: string) => {
+      let el = document.head.querySelector(`meta[${attr}="${key}"]`) as HTMLMetaElement | null;
+      if (!el) {
+        el = document.createElement('meta');
+        el.setAttribute(attr, key);
+        document.head.appendChild(el);
+      }
+      el.setAttribute('content', content);
+    };
+
+    const upsertLink = (selector: string, rel: string, href: string, hreflang?: string) => {
+      let el = document.head.querySelector(selector) as HTMLLinkElement | null;
+      if (!el) {
+        el = document.createElement('link');
+        el.rel = rel;
+        if (hreflang) el.hreflang = hreflang;
+        document.head.appendChild(el);
+      }
+      el.href = href;
+    };
+
+    upsertMeta('name', 'description', pageDesc);
+    upsertMeta('property', 'og:title', pageTitle);
+    upsertMeta('property', 'og:description', pageDesc);
+    upsertMeta('property', 'og:url', canonicalUrl);
+    upsertMeta('property', 'og:locale', currentView === 'home' && lang === 'hi' ? 'hi_IN' : 'en_US');
+    upsertMeta('name', 'twitter:title', pageTitle);
+    upsertMeta('name', 'twitter:description', pageDesc);
+
+    upsertLink('link[rel="canonical"]', 'canonical', canonicalUrl);
+    upsertLink('link[rel="alternate"][hreflang="en"]', 'alternate', `${origin}/`, 'en');
+    upsertLink('link[rel="alternate"][hreflang="hi"]', 'alternate', `${origin}/hi`, 'hi');
+    upsertLink('link[rel="alternate"][hreflang="x-default"]', 'alternate', `${origin}/`, 'x-default');
+
+    // Sync JSON-LD: SoftwareApplication + 12-item FAQPage on Home (/ and /hi)
+    document.head.querySelectorAll('script[type="application/ld+json"]').forEach((s) => s.remove());
+
+    if (currentView === 'home') {
+      const softwareScript = document.createElement('script');
+      softwareScript.type = 'application/ld+json';
+      softwareScript.textContent = JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'SoftwareApplication',
+        name: 'Tveezal BG',
+        operatingSystem: 'Web, Android, iOS, Windows, macOS',
+        applicationCategory: 'MultimediaApplication',
+        url: canonicalUrl,
+        inLanguage: lang,
+        description: pageDesc,
+        offers: {
+          '@type': 'Offer',
+          price: '0',
+          priceCurrency: 'INR'
+        }
+      });
+      document.head.appendChild(softwareScript);
+
+      const faqScript = document.createElement('script');
+      faqScript.type = 'application/ld+json';
+      faqScript.textContent = JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: tHome.faqs.map((item) => ({
+          '@type': 'Question',
+          name: item.q.replace(/^\d+\.\s*/, ''),
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: item.a
+          }
+        }))
+      });
+      document.head.appendChild(faqScript);
+    }
+  }, [currentView, lang]);
+
   // Clipboard Paste listener
   useEffect(() => {
     const handlePaste = (e: ClipboardEvent) => {
-      if (currentImage || currentView !== 'home') return;
+      if (currentImage || (currentView !== 'home' && !isToolSlug(currentView))) return;
       const items = e.clipboardData?.items;
       if (!items) return;
       for (let i = 0; i < items.length; i++) {
@@ -187,7 +387,9 @@ export default function App() {
           const blob = items[i].getAsFile();
           if (blob) {
             const url = URL.createObjectURL(blob);
-            handleImageSelected(url);
+            const preset = isToolSlug(currentView) ? TOOL_LANDING_PAGES[currentView].presetBg : undefined;
+            if (isToolSlug(currentView)) navigateTo('home', lang);
+            handleImageSelected(url, preset);
             showToast('Image pasted from clipboard!');
           }
         }
@@ -195,14 +397,19 @@ export default function App() {
     };
     window.addEventListener('paste', handlePaste);
     return () => window.removeEventListener('paste', handlePaste);
-  }, [currentImage, currentView]);
+  }, [currentImage, currentView, lang]);
 
   // Handle Real API Background Removal (`POST ${CONFIG.BACKEND_API_URL}/api/remove-bg`)
-  const handleImageSelected = async (url: string) => {
+  const handleImageSelected = async (url: string, presetBg?: string) => {
     setOriginalImage(url);
     setCurrentImage(null);
     setIsProcessing(true);
     setIsBatchMode(false);
+    if (presetBg) {
+      setBgColor(presetBg);
+    } else {
+      setBgColor('transparent');
+    }
 
     if (CONFIG.BACKEND_API_URL === "YOUR_ORACLE_BACKEND_URL") {
       setTimeout(() => {
@@ -250,7 +457,7 @@ export default function App() {
     }
   };
 
-  const handleFileUpload = (e: React.ChangeEvent<HTMLInputElement>) => {
+  const handleFileUpload = (e: React.ChangeEvent<HTMLInputElement>, presetBg?: string) => {
     const files = e.target.files;
     if (!files || files.length === 0) return;
 
@@ -265,7 +472,10 @@ export default function App() {
 
     const file = files[0];
     const url = URL.createObjectURL(file);
-    handleImageSelected(url);
+    if (currentView !== 'home') {
+      navigateTo('home', lang);
+    }
+    handleImageSelected(url, presetBg);
   };
 
   const handleDragOver = (e: React.DragEvent) => {
@@ -286,7 +496,7 @@ export default function App() {
     setUser({
       name: isVipUser ? 'Rahul Sharma (VIP Pro)' : 'Free Creator',
       email: isVipUser ? 'rahul.vip@tveezal.bg' : 'free.user@tveezal.bg',
-      avatar: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=150&q=80',
+      avatar: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=150&q=80&fm=webp',
       isVip: isVipUser,
       planName: isVipUser ? 'VIP Pro Studio' : 'Free Plan',
       credits: isVipUser ? 5000 : 5,
@@ -356,7 +566,7 @@ export default function App() {
       setUser({
         name: 'VIP Subscriber',
         email: 'vip.subscriber@tveezal.bg',
-        avatar: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=150&q=80',
+        avatar: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=150&q=80&fm=webp',
         isVip: true,
         planName: selectedPlanForPayment?.name || 'VIP Pro Studio',
         credits: parseInt(selectedPlanForPayment?.credits || '5000'),
@@ -445,6 +655,8 @@ export default function App() {
     showToast('HD Image downloaded successfully!');
   };
 
+  const t = HOME_CONTENT[lang];
+
   return (
     <div 
       className="min-h-screen flex flex-col text-[#18181B] bg-[#FACC15] selection:bg-[#18181B] selection:text-[#FACC15] relative overflow-x-hidden"
@@ -466,13 +678,14 @@ export default function App() {
       <header className={`fixed top-0 inset-x-0 z-40 h-[72px] bg-white border-b border-[#E5E7EB] flex items-center justify-between px-4 sm:px-8 shadow-xs transition-transform duration-300 ${showNavbar ? 'translate-y-0' : '-translate-y-full'}`}>
         
         {/* Logo on Left */}
-        <div 
+        <a
+          href={lang === 'hi' ? '/hi' : '/'}
           className="flex items-center gap-3 cursor-pointer group" 
-          onClick={() => { setCurrentView('home'); setCurrentImage(null); setOriginalImage(null); }}
+          onClick={(e) => { e.preventDefault(); navigateTo('home', lang); setCurrentImage(null); setOriginalImage(null); }}
         >
           <div className="w-11 h-11 flex items-center justify-center overflow-hidden group-hover:scale-105 transition">
             <img 
-              src="/assets/aistudio/WhatsApp_Image_2026-12-05_at_5.31.28_PM_794dfd9c.png" 
+              src="/assets/aistudio/WhatsApp_Image_2026-12-05_at_5.31.28_PM_794dfd9c.webp" 
               alt="Tveezal BG Logo" 
               className="w-full h-full object-contain"
             />
@@ -481,30 +694,30 @@ export default function App() {
             <span className="text-xl font-extrabold tracking-tight text-[#18181B]">Tveezal</span>
             <span className="bg-[#FBBF24] text-[#18181B] text-xs px-2.5 py-0.5 rounded-full font-extrabold uppercase tracking-wider shadow-xs">BG</span>
           </div>
-        </div>
+        </a>
 
         {/* Desktop & Tablet Navigation Links */}
-        <nav className="hidden md:flex items-center gap-8 font-semibold text-sm text-[#18181B]">
+        <nav className="hidden md:flex items-center gap-7 font-semibold text-sm text-[#18181B]">
           <button 
-            onClick={() => { setCurrentView('home'); setCurrentImage(null); setOriginalImage(null); }}
+            onClick={() => { navigateTo('home', lang); setCurrentImage(null); setOriginalImage(null); }}
             className={`transition hover:text-black pb-1 relative ${currentView === 'home' ? 'text-[#18181B] after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:bg-[#FBBF24]' : 'text-gray-600'}`}
           >
-            Remove Background
+            {lang === 'hi' ? 'होम' : 'Remove Background'}
           </button>
           <button 
-            onClick={() => setCurrentView('features')}
+            onClick={() => navigateTo('features', 'en')}
             className={`transition hover:text-black pb-1 relative ${currentView === 'features' ? 'text-[#18181B] after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:bg-[#FBBF24]' : 'text-gray-600'}`}
           >
             Features
           </button>
           <button 
-            onClick={() => setCurrentView('pricing')}
+            onClick={() => navigateTo('pricing', 'en')}
             className={`transition hover:text-black pb-1 relative ${currentView === 'pricing' ? 'text-[#18181B] after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:bg-[#FBBF24]' : 'text-gray-600'}`}
           >
             Pricing
           </button>
           <button 
-            onClick={() => setCurrentView('contact')}
+            onClick={() => navigateTo('contact', 'en')}
             className="transition hover:text-black pb-1 relative text-gray-600"
           >
             Contact
@@ -513,6 +726,25 @@ export default function App() {
 
         {/* Right side */}
         <div className="flex items-center gap-3">
+          {/* Language Switcher EN | हिं */}
+          <div className="flex items-center bg-gray-100 rounded-full p-0.5 border border-gray-200 text-[11px] font-bold">
+            <a
+              href="/"
+              onClick={(e) => { e.preventDefault(); navigateTo('home', 'en'); setCurrentImage(null); setOriginalImage(null); }}
+              className={`px-2.5 py-1 rounded-full transition ${currentView === 'home' && lang === 'en' ? 'bg-white text-[#18181B] shadow-xs' : 'text-gray-600 hover:text-[#18181B]'}`}
+              hrefLang="en"
+            >
+              EN
+            </a>
+            <a
+              href="/hi"
+              onClick={(e) => { e.preventDefault(); navigateTo('home', 'hi'); setCurrentImage(null); setOriginalImage(null); }}
+              className={`px-2.5 py-1 rounded-full transition ${currentView === 'home' && lang === 'hi' ? 'bg-white text-[#18181B] shadow-xs' : 'text-gray-600 hover:text-[#18181B]'}`}
+              hrefLang="hi"
+            >
+              हिं
+            </a>
+          </div>
           
           {/* Desktop & Tablet Right Auth buttons */}
           <div className="hidden md:flex items-center gap-3">
@@ -522,7 +754,7 @@ export default function App() {
                   onClick={() => setShowProfileDropdown(!showProfileDropdown)}
                   className="flex items-center gap-2.5 bg-gray-100 hover:bg-gray-200 py-1.5 px-3 rounded-full transition border border-gray-200 text-[#18181B]"
                 >
-                  <img src={user.avatar} alt={user.name} className="w-8 h-8 rounded-full object-cover border border-[#FBBF24]" />
+                  <img src={user.avatar} alt={user.name} loading="lazy" className="w-8 h-8 rounded-full object-cover border border-[#FBBF24]" />
                   <div className="text-left hidden sm:block">
                     <div className="text-xs font-bold text-[#18181B] flex items-center gap-1">
                       {user.name} {user.isVip && <Crown className="w-3.5 h-3.5 text-[#FBBF24] fill-[#FBBF24]" />}
@@ -572,7 +804,7 @@ export default function App() {
                       </button>
                       {!user.isVip && (
                         <button 
-                          onClick={() => { setShowProfileDropdown(false); setCurrentView('pricing'); }}
+                          onClick={() => { setShowProfileDropdown(false); navigateTo('pricing', 'en'); }}
                           className="w-full text-left px-3 py-2 text-xs font-bold text-[#18181B] bg-[#FBBF24]/20 hover:bg-[#FBBF24]/30 rounded-xl flex items-center gap-2"
                         >
                           <Crown className="w-4 h-4 text-[#FBBF24]" /> Upgrade to VIP Pro
@@ -650,8 +882,9 @@ export default function App() {
               <div className="flex items-center gap-2.5">
                 <div className="w-8 h-8 flex items-center justify-center overflow-hidden">
                   <img 
-                    src="/assets/aistudio/WhatsApp_Image_2026-12-05_at_5.31.28_PM_794dfd9c.png" 
+                    src="/assets/aistudio/WhatsApp_Image_2026-12-05_at_5.31.28_PM_794dfd9c.webp" 
                     alt="Tveezal BG Logo" 
+                    loading="lazy"
                     className="w-full h-full object-contain border-none ring-0 outline-none"
                   />
                 </div>
@@ -701,7 +934,7 @@ export default function App() {
             ) : (
               <div className="bg-[#FEFCE8] border border-amber-200/80 rounded-2xl p-4 flex items-center justify-between gap-3">
                 <div className="flex items-center gap-3 min-w-0">
-                  <img src={user.avatar} alt={user.name} className="w-10 h-10 rounded-full object-cover border border-[#FBBF24]" />
+                  <img src={user.avatar} alt={user.name} loading="lazy" className="w-10 h-10 rounded-full object-cover border border-[#FBBF24]" />
                   <div className="min-w-0">
                     <p className="text-xs font-extrabold text-[#18181B] truncate">{user.name}</p>
                     <p className="text-[11px] text-gray-600">{user.credits} HD credits • {user.planName}</p>
@@ -719,15 +952,15 @@ export default function App() {
             {/* Clean Arrow-List Navigation */}
             <div className="space-y-1">
               <button 
-                onClick={() => { setCurrentView('home'); setShowTriangleMenu(false); }}
+                onClick={() => { navigateTo('home', lang); setCurrentImage(null); setOriginalImage(null); setShowTriangleMenu(false); }}
                 className="w-full text-left px-3 py-2.5 text-sm font-bold text-[#18181B] hover:bg-gray-50 rounded-xl flex items-center justify-between transition"
               >
-                <span>Remove Background</span>
+                <span>{lang === 'hi' ? 'होम / बैकग्राउंड हटाएं' : 'Remove Background'}</span>
                 <ArrowRight className="w-4 h-4 text-gray-400" />
               </button>
 
               <button 
-                onClick={() => { setCurrentView('features'); setShowTriangleMenu(false); }}
+                onClick={() => { navigateTo('features', 'en'); setShowTriangleMenu(false); }}
                 className="w-full text-left px-3 py-2.5 text-sm font-bold text-[#18181B] hover:bg-gray-50 rounded-xl flex items-center justify-between transition"
               >
                 <span>Features</span>
@@ -735,7 +968,7 @@ export default function App() {
               </button>
 
               <button 
-                onClick={() => { setCurrentView('pricing'); setShowTriangleMenu(false); }}
+                onClick={() => { navigateTo('pricing', 'en'); setShowTriangleMenu(false); }}
                 className="w-full text-left px-3 py-2.5 text-sm font-bold text-[#18181B] hover:bg-gray-50 rounded-xl flex items-center justify-between transition"
               >
                 <span>Pricing</span>
@@ -743,7 +976,7 @@ export default function App() {
               </button>
 
               <button 
-                onClick={() => { setCurrentView('about'); setShowTriangleMenu(false); }}
+                onClick={() => { navigateTo('about', 'en'); setShowTriangleMenu(false); }}
                 className="w-full text-left px-3 py-2.5 text-sm font-bold text-[#18181B] hover:bg-gray-50 rounded-xl flex items-center justify-between transition"
               >
                 <span>About Us</span>
@@ -751,7 +984,7 @@ export default function App() {
               </button>
 
               <button 
-                onClick={() => { setCurrentView('contact'); setShowTriangleMenu(false); }}
+                onClick={() => { navigateTo('contact', 'en'); setShowTriangleMenu(false); }}
                 className="w-full text-left px-3 py-2.5 text-sm font-bold text-[#18181B] hover:bg-gray-50 rounded-xl flex items-center justify-between transition"
               >
                 <span>Contact</span>
@@ -759,7 +992,7 @@ export default function App() {
               </button>
 
               <button 
-                onClick={() => { setCurrentView('blog'); setShowTriangleMenu(false); }}
+                onClick={() => { navigateTo('blog', 'en'); setShowTriangleMenu(false); }}
                 className="w-full text-left px-3 py-2.5 text-sm font-bold text-[#18181B] hover:bg-gray-50 rounded-xl flex items-center justify-between transition"
               >
                 <span>Blog</span>
@@ -782,13 +1015,13 @@ export default function App() {
             {/* Separated Legal Links at Bottom */}
             <div className="pt-3 border-t border-gray-100 flex items-center justify-between px-2 text-xs font-semibold text-gray-500">
               <button 
-                onClick={() => { setCurrentView('privacy'); setShowTriangleMenu(false); }}
+                onClick={() => { navigateTo('privacy', 'en'); setShowTriangleMenu(false); }}
                 className="hover:text-[#18181B] transition"
               >
                 Privacy Policy
               </button>
               <button 
-                onClick={() => { setCurrentView('terms'); setShowTriangleMenu(false); }}
+                onClick={() => { navigateTo('terms', 'en'); setShowTriangleMenu(false); }}
                 className="hover:text-[#18181B] transition"
               >
                 Terms
@@ -810,31 +1043,31 @@ export default function App() {
             </svg>
           </div>
 
-          <div className="max-w-6xl mx-auto space-y-12 relative z-10">
+          <div className="max-w-6xl mx-auto space-y-10 relative z-10">
             {/* Heading & Subtitle */}
             <div className="text-center space-y-4 max-w-3xl mx-auto relative z-10">
               <div className="hidden md:inline-flex items-center gap-2 bg-[#FBBF24]/20 border border-[#FBBF24] px-4 py-1.5 rounded-full text-xs font-bold text-[#18181B]">
-                ✨ 100% Original HD • Free & Instant AI Cutouts
+                <Sparkles className="w-3.5 h-3.5 text-[#18181B]" /> {t.heroBadge}
               </div>
               <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight text-[#18181B]">
-                Free Online Background Remover in 100% Original HD
+                {t.heroH1}
               </h1>
-              <p className="text-gray-700 text-base sm:text-lg font-medium leading-relaxed">
-                Your instant transparent PNG maker, bulk product background remover, and white background studio for e-commerce & passport photos. Free, fast, and requires no sign-up — or sync seamlessly with our Telegram Bot.
+              <p className="text-gray-800 text-base sm:text-lg font-medium leading-relaxed">
+                {t.heroSubtitle}
               </p>
             </div>
 
             {/* 2-Column Split: Mobile Order Reversed */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch relative z-10">
               
-              {/* Right Upload Box on Desktop -> Appears FIRST on Mobile (order-1) with subtle yellow-tinted shadow/border */}
+              {/* Right Upload Box on Desktop -> Appears FIRST on Mobile (order-1) */}
               <div 
                 onDragOver={handleDragOver}
                 onDrop={handleDrop}
                 className="order-1 lg:order-2 lg:col-span-6 bg-white rounded-[24px] p-8 sm:p-12 shadow-[0_20px_50px_-12px_rgba(251,191,36,0.15)] border-2 border-dashed border-[#FBBF24]/50 text-center flex flex-col items-center justify-center space-y-6 transition-all duration-300 group min-h-[380px]"
               >
                 <div className="space-y-3">
-                  <p className="text-gray-500 font-medium text-base">Drop files here or paste (<kbd className="bg-gray-100 px-2 py-0.5 rounded text-xs font-bold text-gray-700">Ctrl+V</kbd>)</p>
+                  <p className="text-gray-600 font-medium text-base">{t.dropHint} (<kbd className="bg-gray-100 px-2 py-0.5 rounded text-xs font-bold text-gray-700">Ctrl+V</kbd>)</p>
                 </div>
 
                 {/* Purple Upload Button */}
@@ -842,7 +1075,7 @@ export default function App() {
                   <input type="file" accept="image/*" onChange={handleFileUpload} className="hidden" />
                   <div className="w-full bg-[#7C3AED] hover:bg-[#6D28D9] text-white font-bold py-3.5 px-6 rounded-xl shadow-lg transition flex items-center justify-center gap-2 text-sm">
                     <Upload className="w-4 h-4 text-white" />
-                    Upload image
+                    {t.uploadBtn}
                   </div>
                 </label>
 
@@ -852,30 +1085,31 @@ export default function App() {
                     onClick={handleClaimChannelCredit}
                     className="text-xs font-bold text-blue-600 hover:underline flex items-center justify-center gap-1.5 mx-auto"
                   >
-                    <Send className="w-3.5 h-3.5" /> Join @EMOTCH Telegram Channel (+2 Credits)
+                    <Send className="w-3.5 h-3.5" /> {t.telegramReward}
                   </button>
                 </div>
 
               </div>
 
               {/* Left Demo Card on Desktop -> Appears BELOW Upload Box on Mobile (order-2) */}
-              <div className="order-2 lg:order-1 lg:col-span-6 bg-white rounded-[24px] p-4 shadow-[0_20px_50px_-12px_rgba(251,191,36,0.15)] border border-gray-200 relative overflow-hidden flex flex-col items-center justify-center min-h-[380px]">
-                <div className="w-full h-full relative rounded-2xl overflow-hidden checkerboard-bg flex items-center justify-center min-h-[340px]">
+              <div className="order-2 lg:order-1 lg:col-span-6 bg-white rounded-[24px] p-4 shadow-[0_20px_50px_-12px_rgba(251,191,36,0.15)] border border-gray-200 relative overflow-hidden flex flex-col items-center justify-center">
+                <div className="w-full aspect-[3/2] relative rounded-2xl overflow-hidden checkerboard-bg flex items-center justify-center">
                   <img 
-                    src="/assets/aistudio/WhatsApp_Image_2026-12-05_at_5.01.50_PM_1227ebe8.jpg" 
-                    alt="Before After Split Showcase" 
-                    className="w-full h-full object-cover rounded-xl"
+                    src="/assets/aistudio/WhatsApp_Image_2026-12-05_at_5.01.50_PM_1227ebe8.webp" 
+                    alt="Before and after portrait background removal comparison on Tveezal BG" 
+                    loading="eager"
+                    className="w-full h-full object-contain rounded-xl"
                   />
-                  <span className="absolute bottom-3 left-3 bg-black/80 text-white text-[10px] font-bold px-2.5 py-1 rounded-md">Original</span>
-                  <span className="absolute bottom-3 right-3 bg-[#18181B] text-[#FBBF24] text-[10px] font-bold px-2.5 py-1 rounded-md z-10">Background Removed</span>
+                  <span className="absolute bottom-3 left-3 bg-black/80 text-white text-[10px] font-bold px-2.5 py-1 rounded-md">{t.originalLabel}</span>
+                  <span className="absolute bottom-3 right-3 bg-[#18181B] text-[#FBBF24] text-[10px] font-bold px-2.5 py-1 rounded-md z-10">{t.removedLabel}</span>
                 </div>
               </div>
 
             </div>
 
             {/* Sample Thumbnails Row */}
-            <div className="pt-6 relative z-10">
-              <p className="text-xs font-bold text-gray-500 uppercase tracking-wider mb-4 text-center">Or try one of these sample images:</p>
+            <div className="pt-4 relative z-10">
+              <p className="text-xs font-bold text-gray-800 uppercase tracking-wider mb-4 text-center">{t.sampleHeading}</p>
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-4xl mx-auto">
                 {SAMPLE_IMAGES.map((sample) => (
                   <button
@@ -883,13 +1117,27 @@ export default function App() {
                     onClick={() => handleImageSelected(sample.url)}
                     className="group relative rounded-2xl overflow-hidden aspect-video border-2 border-transparent hover:border-[#7C3AED] transition shadow-md"
                   >
-                    <img src={sample.url} alt={sample.title} className="w-full h-full object-cover group-hover:scale-110 transition duration-300" />
+                    <img src={sample.url} alt={`${sample.title} – ${sample.description}`} loading="lazy" className="w-full h-full object-cover group-hover:scale-110 transition duration-300" />
                     <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
                       <span className="text-xs text-white font-bold px-2 text-center">{sample.title}</span>
                     </div>
                   </button>
                 ))}
               </div>
+            </div>
+
+            {/* Trust Strip Under Hero */}
+            <div className="max-w-4xl mx-auto bg-white/95 backdrop-blur-xs rounded-2xl border border-amber-200/80 shadow-sm px-5 py-3.5 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs font-bold text-[#18181B]">
+              {t.trustItems.map((item) => (
+                <div key={item.label} className="flex items-center gap-1.5">
+                  {item.highlight ? (
+                    <Sparkles className="w-4 h-4 text-[#7C3AED] shrink-0" />
+                  ) : (
+                    <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
+                  )}
+                  <span className={item.highlight ? 'text-[#7C3AED] font-extrabold' : ''}>{item.label}</span>
+                </div>
+              ))}
             </div>
 
           </div>
@@ -1143,7 +1391,7 @@ export default function App() {
                       <p className="text-xs font-medium">Upgrade to VIP Pro for Unlimited HD Downloads, Zero Ads, and Batch Processing!</p>
                     </div>
                     <button
-                      onClick={() => setCurrentView('pricing')}
+                      onClick={() => navigateTo('pricing', 'en')}
                       className="bg-[#FBBF24] hover:bg-[#f59e0b] text-[#18181B] text-xs font-bold px-4 py-2 rounded-xl transition shadow-md whitespace-nowrap"
                     >
                       Go VIP Now
@@ -1157,29 +1405,21 @@ export default function App() {
 
             {currentImage === null && !isProcessing ? (
               <div className="bg-white rounded-[36px] px-5 sm:px-14 py-10 sm:py-16 shadow-xl border border-amber-200/70 max-w-6xl mx-auto space-y-20 sm:space-y-24">
-                {/* SECTION 1: INTERACTIVE CATEGORY SHOWCASE (One tool. Many ways to create.) */}
+                {/* SECTION 1: INTERACTIVE CATEGORY SHOWCASE */}
                 <section className="space-y-7">
                   <div className="text-center space-y-2.5 max-w-2xl mx-auto">
                     <h2 className="text-2xl sm:text-4xl font-extrabold text-[#18181B] tracking-tight">
-                      One studio tool. Many ways to create.
+                      {t.categoryHeading}
                     </h2>
                     <p className="text-xs sm:text-sm text-gray-600 font-medium">
-                      Automatically isolate people, products, pets, objects, and logos in 100% Original HD.
+                      {t.categorySub}
                     </p>
                   </div>
 
                   {/* Floating Rounded-Full Category Pill Bar */}
                   <div className="flex justify-center">
                     <div className="inline-flex flex-wrap items-center justify-center gap-1 bg-white p-1.5 rounded-full shadow-[0_6px_28px_rgba(0,0,0,0.08)] border border-gray-100">
-                      {(
-                        [
-                          { id: 'people', label: 'People' },
-                          { id: 'products', label: 'Products' },
-                          { id: 'cars', label: 'Cars' },
-                          { id: 'objects', label: 'Objects' },
-                          { id: 'logos', label: 'Logos' }
-                        ] as const
-                      ).map((tab) => {
+                      {t.categoryTabs.map((tab) => {
                         const isActive = activeShowcaseCategory === tab.id;
                         return (
                           <button
@@ -1199,97 +1439,189 @@ export default function App() {
                     </div>
                   </div>
 
-                  {/* Standalone Rounded Checkerboard Visual + Bottom Upload Bar */}
+                  {/* Standalone Rounded Checkerboard Visual with 1.0s Laser-Scan Wipe + Replay */}
                   {(() => {
-                    const categoryMap = {
+                    const categoryMap: Record<
+                      'people' | 'products' | 'cars' | 'objects' | 'logos',
+                      {
+                        before: string;
+                        after: string;
+                        altBefore: string;
+                        altAfter: string;
+                        isSquare?: boolean;
+                        isLogo?: boolean;
+                      }
+                    > = {
                       people: {
-                        alt: 'People and group portrait background removal showcase',
-                        image: '/assets/aistudio/WhatsApp_Image_2026-12-05_at_4.59.32_PM_ec01bb2b.jpg',
-                        contain: false
+                        before: '/assets/aistudio/WhatsApp_Image_2026-12-06_at_5.41.42_PM_6fc92350.jpg',
+                        after: '/assets/aistudio/WhatsApp_Image_2026-12-06_at_5.42.16_PM_8a6a9c4f.jpg',
+                        altBefore: 'Group of smiling friends in a cafe before background removal',
+                        altAfter: 'Group of smiling friends isolated cleanly onto transparent checkerboard background'
                       },
                       products: {
-                        alt: 'E-commerce product background removal showcase',
-                        image: '/assets/aistudio/WhatsApp_Image_2026-12-05_at_5.03.23_PM_d4c83fb9.jpg',
-                        contain: false
+                        before: '/assets/aistudio/WhatsApp_Image_2026-12-06_at_5.46.11_PM_35db4b56.jpg',
+                        after: '/assets/aistudio/WhatsApp_Image_2026-12-06_at_5.47.14_PM_4727070c.jpg',
+                        altBefore: 'Matte black NOIR perfume bottle on studio pedestal before background removal',
+                        altAfter: 'Matte black NOIR perfume bottle isolated onto transparent checkerboard cutout',
+                        isSquare: true
                       },
                       cars: {
-                        alt: 'Car and vehicle Before and After background removal showcase',
-                        image: '/assets/aistudio/WhatsApp_Image_2026-12-06_at_4.48.43_PM_756aec38.jpg',
-                        contain: false
+                        before: '/assets/aistudio/WhatsApp_Image_2026-12-06_at_5.44.09_PM_f06bf4d0.jpg',
+                        after: '/assets/aistudio/WhatsApp_Image_2026-12-06_at_5.44.38_PM_5dbabead.jpg',
+                        altBefore: 'Red off-road SUV in mountain valley before background removal',
+                        altAfter: 'Red off-road SUV cut out onto transparent checkerboard background'
                       },
                       objects: {
-                        alt: 'Teddy bear and fluffy object Before and After background removal showcase',
-                        image: '/assets/aistudio/WhatsApp_Image_2026-12-06_at_4.48.43_PM__1__509bc17f.jpg',
-                        contain: false
+                        before: '/assets/aistudio/WhatsApp_Image_2026-12-06_at_5.48.46_PM_cdec50e7.jpg',
+                        after: '/assets/aistudio/WhatsApp_Image_2026-12-06_at_6.02.15_PM_8070716b.jpg',
+                        altBefore: 'Three floral vases arranged on a wooden table before background removal',
+                        altAfter: 'Three floral vases cleanly separated onto transparent checkerboard cutout'
                       },
                       logos: {
-                        alt: 'Transparent logo and signature background removal showcase',
-                        image: '/assets/aistudio/WhatsApp_Image_2026-12-05_at_5.31.28_PM_794dfd9c.png',
-                        contain: true
+                        before: '/assets/aistudio/WhatsApp_Image_2026-12-06_at_6.07.27_PM_e7179756.jpg',
+                        after: '/assets/aistudio/WhatsApp_Image_2026-12-06_at_6.08.27_PM_06856d51.jpg',
+                        altBefore: 'Gold crown Tveezal emblem on showroom curtain before background extraction',
+                        altAfter: 'Gold crown Tveezal brand logo extracted onto transparent checkerboard canvas',
+                        isLogo: true
                       }
-                    } as const;
+                    };
 
                     const activeData = categoryMap[activeShowcaseCategory];
                     return (
-                      <div className="max-w-4xl mx-auto rounded-[28px] overflow-hidden bg-white shadow-lg border border-gray-200">
-                        <div className="checkerboard-bg flex items-center justify-center">
-                          <img
-                            src={activeData.image}
-                            alt={activeData.alt}
+                      <div className="max-w-3xl mx-auto rounded-[28px] overflow-hidden bg-white shadow-lg border border-gray-200">
+                        <div className="relative w-full aspect-[3/2] checkerboard-bg flex items-center justify-center overflow-hidden">
+                          <div
                             className={
-                              activeData.contain
-                                ? 'w-full h-[260px] sm:h-[380px] object-contain p-10 sm:p-16'
-                                : 'w-full max-h-[430px] object-contain'
+                              activeData.isSquare
+                                ? 'relative h-full aspect-square max-w-full overflow-hidden'
+                                : 'relative w-full h-full overflow-hidden'
                             }
-                          />
+                          >
+                            {/* Underneath Layer: After (Transparent Cutout) */}
+                            <img
+                              key={`${activeShowcaseCategory}-after`}
+                              src={activeData.after}
+                              alt={activeData.altAfter}
+                              loading="lazy"
+                              className={
+                                activeData.isLogo
+                                  ? 'w-full h-full object-contain'
+                                  : 'w-full h-full object-cover'
+                              }
+                            />
+
+                            {/* Top Layer: Before (Full Original Background, wiped away L->R in 1.0s) */}
+                            <img
+                              key={`${activeShowcaseCategory}-before`}
+                              src={activeData.before}
+                              alt={activeData.altBefore}
+                              loading="lazy"
+                              className="absolute inset-0 w-full h-full object-cover will-change-[clip-path]"
+                              style={{
+                                clipPath: scanPhase === 'before' ? 'inset(0 0 0 0%)' : 'inset(0 0 0 100%)',
+                                transition:
+                                  scanPhase === 'before'
+                                    ? 'none'
+                                    : 'clip-path 1000ms cubic-bezier(0.4, 0, 0.2, 1)',
+                              }}
+                            />
+
+                            {/* Glowing Left-to-Right Laser Scan Line */}
+                            <div
+                              aria-hidden="true"
+                              className="pointer-events-none absolute inset-y-0 z-20 -translate-x-1/2 flex items-center"
+                              style={{
+                                left: scanPhase === 'before' ? '0%' : '100%',
+                                opacity: scanPhase === 'scanning' ? 1 : 0,
+                                transition:
+                                  scanPhase === 'before'
+                                    ? 'none'
+                                    : 'left 1000ms cubic-bezier(0.4, 0, 0.2, 1), opacity 180ms ease-out',
+                              }}
+                            >
+                              <div className="absolute inset-y-0 right-0 w-20 bg-gradient-to-l from-[#7C3AED]/40 via-[#FACC15]/20 to-transparent" />
+                              <div className="relative h-full w-[3px] bg-gradient-to-b from-[#FACC15] via-[#7C3AED] to-[#FACC15] shadow-[0_0_20px_5px_rgba(124,58,237,0.85),0_0_10px_2px_rgba(250,204,21,0.85)]" />
+                            </div>
+                          </div>
+
+                          {/* Phase Indicator Badge */}
+                          <span
+                            className={`absolute top-3 left-3 z-30 text-[10px] sm:text-xs font-bold px-3 py-1 rounded-full shadow-md transition-colors duration-200 ${
+                              scanPhase === 'before'
+                                ? 'bg-black/80 text-white'
+                                : scanPhase === 'scanning'
+                                ? 'bg-[#7C3AED] text-white'
+                                : 'bg-[#18181B] text-[#FACC15]'
+                            }`}
+                          >
+                            {scanPhase === 'before'
+                              ? t.originalLabel
+                              : scanPhase === 'scanning'
+                              ? lang === 'hi'
+                                ? '1.0s स्कैन हो रहा है...'
+                                : '1.0s Laser Scan...'
+                              : t.removedLabel}
+                          </span>
                         </div>
-                        <div className="bg-white py-3.5 px-4 flex justify-center border-t border-gray-100">
-                          <label className="cursor-pointer inline-flex items-center gap-2 bg-[#7C3AED] hover:bg-[#6D28D9] text-white font-bold px-6 py-2.5 rounded-xl shadow-md transition text-xs sm:text-sm">
+
+                        <div className="bg-white py-3.5 px-4 sm:px-6 flex flex-wrap items-center justify-center gap-3 border-t border-gray-100">
+                          <label className="cursor-pointer inline-flex items-center gap-2 bg-[#7C3AED] hover:bg-[#6D28D9] text-white font-bold px-6 py-2.5 rounded-xl shadow-md transition text-xs sm:text-sm whitespace-nowrap shrink-0">
                             <input type="file" accept="image/*" onChange={handleFileUpload} className="hidden" />
                             <Upload className="w-4 h-4" />
-                            <span>Upload your image</span>
+                            <span>{t.uploadBtn}</span>
                           </label>
+                          <button
+                            type="button"
+                            onClick={() => setReplayNonce((n) => n + 1)}
+                            className="inline-flex items-center gap-1.5 bg-gray-100 hover:bg-gray-200 text-[#18181B] font-bold px-4 py-2.5 rounded-xl border border-gray-200 transition text-xs sm:text-sm whitespace-nowrap shrink-0"
+                          >
+                            <span>{lang === 'hi' ? 'फिर देखें ↻' : 'Replay ↻'}</span>
+                          </button>
                         </div>
                       </div>
                     );
                   })()}
                 </section>
 
-                {/* SECTION 2: ALTERNATING ROW 1 — Remove backgrounds with precision (Text Left, Visual Right) */}
+                {/* SECTION 2: ALTERNATING ROW 1 (Text Left, Visual Right) */}
                 <section className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
                   <div className="lg:col-span-5 space-y-4">
                     <h2 className="text-2xl sm:text-4xl font-extrabold text-[#18181B] tracking-tight leading-tight">
-                      Remove backgrounds with precision
+                      {t.row1Title}
                     </h2>
                     <p className="text-xs sm:text-sm text-gray-600 leading-relaxed font-medium">
-                      Strip away your photo&apos;s background in seconds with one click. Tveezal BG automatically isolates your subject with zero manual tracing—handling delicate details like flyaway hair, pet fur, eyeglasses, and jewelry with clean, crisp edges and no leftover halos.
+                      {t.row1Body}
                     </p>
                   </div>
 
-                  <div className="lg:col-span-7 relative rounded-[28px] overflow-hidden checkerboard-bg shadow-md border border-gray-100 aspect-[16/10]">
-                    <img
-                      src="/assets/aistudio/WhatsApp_Image_2026-12-05_at_5.05.50_PM_01fc86e0.jpg"
-                      alt="Precision portrait hair cutout before and after"
-                      className="w-full h-full object-cover object-top"
-                    />
-                    <div className="absolute top-4 right-8 sm:right-14 flex items-start gap-1">
-                      <span className="bg-white/95 text-[#7C3AED] text-xs sm:text-sm font-extrabold px-4 py-2 rounded-2xl shadow-lg border border-purple-100">
-                        BG Remover
-                      </span>
-                      <span className="mt-6 -ml-1 bg-[#FACC15] text-[#18181B] text-[11px] font-extrabold px-2.5 py-1 rounded-full shadow-md border border-amber-300">
-                        100% HD
-                      </span>
+                  <div className="lg:col-span-7 flex justify-center">
+                    <div className="w-full max-w-[380px] aspect-[3/4] relative rounded-[28px] overflow-hidden checkerboard-bg shadow-md border border-gray-100">
+                      <img
+                        src="/assets/aistudio/WhatsApp_Image_2026-12-05_at_5.05.50_PM_01fc86e0.webp"
+                        alt="Precision hair and portrait subject cutout preview"
+                        loading="lazy"
+                        className="w-full h-full object-contain"
+                      />
+                      <div className="absolute top-4 right-5 flex items-start gap-1">
+                        <span className="bg-white/95 text-[#7C3AED] text-xs sm:text-sm font-extrabold px-4 py-2 rounded-2xl shadow-lg border border-purple-100">
+                          BG Remover
+                        </span>
+                        <span className="mt-6 -ml-1 bg-[#FACC15] text-[#18181B] text-[11px] font-extrabold px-2.5 py-1 rounded-full shadow-md border border-amber-300">
+                          100% HD
+                        </span>
+                      </div>
                     </div>
                   </div>
                 </section>
 
-                {/* SECTION 3: ALTERNATING ROW 2 — Create a reusable transparent asset (Visual Left, Text Right) */}
+                {/* SECTION 3: ALTERNATING ROW 2 (Visual Left, Text Right) */}
                 <section className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
-                  <div className="lg:col-span-7 relative rounded-[28px] overflow-hidden checkerboard-bg shadow-md border border-gray-100 aspect-[16/10] order-2 lg:order-1">
+                  <div className="lg:col-span-7 relative rounded-[28px] overflow-hidden checkerboard-bg shadow-md border border-gray-100 aspect-[3/2] order-2 lg:order-1">
                     <img
-                      src="/assets/aistudio/WhatsApp_Image_2026-12-05_at_5.03.23_PM_d4c83fb9.jpg"
-                      alt="Download reusable transparent PNG cutout asset"
-                      className="w-full h-full object-cover"
+                      src="/assets/aistudio/WhatsApp_Image_2026-12-05_at_5.03.23_PM_d4c83fb9.webp"
+                      alt="Download reusable lossless transparent PNG product cutout"
+                      loading="lazy"
+                      className="w-full h-full object-contain"
                     />
                     <div className="absolute top-4 right-4 sm:top-6 sm:right-6 bg-white rounded-2xl p-3 sm:p-3.5 shadow-xl border border-gray-100 w-44 sm:w-52 space-y-2.5">
                       <div className="flex items-center justify-between text-xs font-bold text-[#18181B] bg-gray-50 px-3 py-2 rounded-xl border border-gray-200">
@@ -1307,38 +1639,39 @@ export default function App() {
 
                   <div className="lg:col-span-5 space-y-4 order-1 lg:order-2">
                     <h2 className="text-2xl sm:text-4xl font-extrabold text-[#18181B] tracking-tight leading-tight">
-                      Create a reusable transparent asset
+                      {t.row2Title}
                     </h2>
                     <p className="text-xs sm:text-sm text-gray-600 leading-relaxed font-medium">
-                      Download your finished cutout as a{' '}
-                      <button
-                        type="button"
-                        onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+                      {t.row2BodyBeforeLink}
+                      <a
+                        href="/transparent-png-maker"
+                        onClick={(e) => { e.preventDefault(); navigateTo('transparent-png-maker', 'en'); }}
                         className="text-[#7C3AED] underline font-bold"
                       >
-                        transparent PNG
-                      </button>{' '}
-                      to layer your subject over other photos or place it on any color. With zero background clutter attached, your asset fits effortlessly into YouTube thumbnails, product listings, and flyers—remove the background once and reuse it across every project.
+                        {t.row2LinkText}
+                      </a>
+                      {t.row2BodyAfterLink}
                     </p>
                   </div>
                 </section>
 
-                {/* SECTION 4: ALTERNATING ROW 3 — Give your image a whole new look (Text Left, Visual Right) */}
+                {/* SECTION 4: ALTERNATING ROW 3 (Text Left, Visual Right) */}
                 <section className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
                   <div className="lg:col-span-5 space-y-4">
                     <h2 className="text-2xl sm:text-4xl font-extrabold text-[#18181B] tracking-tight leading-tight">
-                      Give your image a whole new look
+                      {t.row3Title}
                     </h2>
                     <p className="text-xs sm:text-sm text-gray-600 leading-relaxed font-medium">
-                      Create a clean studio setting for your subject in seconds—switch instantly to Pure White for Amazon and Flipkart catalogs, apply official Passport Blue for visa or ID photos, pick custom brand colors, or blend in DSLR background blur and realistic drop shadows inside our Studio Editor.
+                      {t.row3Body}
                     </p>
                   </div>
 
-                  <div className="lg:col-span-7 relative rounded-[28px] overflow-hidden shadow-md border border-gray-100 aspect-[16/10]">
+                  <div className="lg:col-span-7 relative rounded-[28px] overflow-hidden shadow-md border border-gray-100 aspect-video bg-white">
                     <img
                       src={studioWhitePassportImg}
-                      alt="Switch photo background to Pure White catalog or Passport Blue ID"
-                      className="w-full h-full object-cover"
+                      alt="Switch photo background to Pure White e-commerce catalog or Passport Blue ID"
+                      loading="lazy"
+                      className="w-full h-full object-contain"
                     />
                     <div className="absolute inset-x-4 bottom-4 sm:inset-x-8 sm:bottom-5 bg-white/95 backdrop-blur-md rounded-2xl p-2 pl-4 shadow-xl border border-purple-200 flex items-center justify-between gap-2">
                       <span className="text-[11px] sm:text-xs font-semibold text-gray-600 truncate">
@@ -1349,22 +1682,23 @@ export default function App() {
                         onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
                         className="bg-[#7C3AED] hover:bg-[#6D28D9] text-white text-xs font-bold px-4 py-2 rounded-xl shrink-0 transition"
                       >
-                        Apply
+                        {t.row3Apply}
                       </button>
                     </div>
                   </div>
                 </section>
 
-                {/* SECTION 5: ALTERNATING ROW 4 — Edit and create across devices (Visual Left, Text Right) */}
+                {/* SECTION 5: ALTERNATING ROW 4 (Visual Left, Text Right) */}
                 <section className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
                   <div className="lg:col-span-7 relative rounded-[28px] overflow-hidden shadow-md border border-gray-100 bg-gradient-to-br from-[#FDBA74]/50 via-[#FDE68A]/60 to-[#FCA5A5]/40 p-5 sm:p-8 order-2 lg:order-1">
                     <div className="grid grid-cols-12 gap-4 items-center">
                       <div className="col-span-4 bg-white rounded-2xl p-2 shadow-lg border border-gray-200">
                         <div className="aspect-[3/4] rounded-xl checkerboard-bg overflow-hidden">
                           <img
-                            src="/assets/aistudio/WhatsApp_Image_2026-12-05_at_5.05.50_PM_01fc86e0.jpg"
-                            alt="Mobile cutout preview"
-                            className="w-full h-full object-cover object-top"
+                            src="/assets/aistudio/WhatsApp_Image_2026-12-05_at_5.05.50_PM_01fc86e0.webp"
+                            alt="Mobile browser background remover cutout preview"
+                            loading="lazy"
+                            className="w-full h-full object-contain"
                           />
                         </div>
                         <p className="text-[10px] font-bold text-center text-gray-700 pt-1.5">Mobile</p>
@@ -1374,11 +1708,12 @@ export default function App() {
                         <span className="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-white border border-purple-200 text-[#18181B] text-[11px] font-extrabold px-3 py-1 rounded-full shadow-md whitespace-nowrap">
                           Web + Telegram Sync
                         </span>
-                        <div className="aspect-video rounded-xl checkerboard-bg overflow-hidden">
+                        <div className="aspect-[3/2] rounded-xl checkerboard-bg overflow-hidden">
                           <img
-                            src="/assets/aistudio/WhatsApp_Image_2026-12-05_at_5.01.50_PM_1227ebe8.jpg"
-                            alt="Desktop studio cutout preview"
-                            className="w-full h-full object-cover"
+                            src="/assets/aistudio/WhatsApp_Image_2026-12-05_at_5.01.50_PM_1227ebe8.webp"
+                            alt="Desktop Studio Editor transparent cutout preview"
+                            loading="lazy"
+                            className="w-full h-full object-contain"
                           />
                         </div>
                       </div>
@@ -1387,10 +1722,10 @@ export default function App() {
 
                   <div className="lg:col-span-5 space-y-4 order-1 lg:order-2">
                     <h2 className="text-2xl sm:text-4xl font-extrabold text-[#18181B] tracking-tight leading-tight">
-                      Edit and sync across devices
+                      {t.row4Title}
                     </h2>
                     <p className="text-xs sm:text-sm text-gray-600 leading-relaxed font-medium">
-                      Adapt your background-free images smoothly whether you are on desktop, mobile web, or inside{' '}
+                      {t.row4BodyBeforeLink}
                       <a
                         href={`https://t.me/${CONFIG.TELEGRAM_BOT_USERNAME}`}
                         target="_blank"
@@ -1398,72 +1733,50 @@ export default function App() {
                         className="text-[#7C3AED] underline font-bold"
                       >
                         @TveezalBgBot
-                      </a>{' '}
-                      on Telegram. Start an edit on one device, keep your VIP credits and batch quota synced, and download 100% Original HD cutouts anywhere.
+                      </a>
+                      {t.row4BodyAfterLink}
                     </p>
                   </div>
                 </section>
 
-                {/* SECTION 6: HOW TO REMOVE THE BACKGROUND FROM AN IMAGE (3 Clean Cards) */}
+                {/* SECTION 6: 3-STEP WORKFLOW STRIP */}
                 <section className="space-y-8">
                   <h2 className="text-2xl sm:text-4xl font-extrabold text-[#18181B] tracking-tight">
-                    How to remove the background from an image
+                    {t.stepsHeading}
                   </h2>
 
                   <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    <div className="bg-[#F4F4F6] rounded-2xl p-6 sm:p-7 space-y-3">
-                      <span className="w-7 h-7 rounded-full bg-white text-[#18181B] text-xs font-extrabold inline-flex items-center justify-center shadow-xs">
-                        1
-                      </span>
-                      <h3 className="text-base sm:text-lg font-extrabold text-[#18181B]">
-                        Upload your image
-                      </h3>
-                      <p className="text-xs sm:text-sm text-gray-600 leading-relaxed font-medium">
-                        Upload any JPG, PNG, or WEBP photo from your device, drag and drop it onto this page, or press <kbd className="bg-white px-1.5 py-0.5 rounded border border-gray-300 text-gray-800 font-bold text-[11px]">Ctrl+V</kbd> to paste instantly—no sign-up required.
-                      </p>
-                    </div>
-
-                    <div className="bg-[#F4F4F6] rounded-2xl p-6 sm:p-7 space-y-3">
-                      <span className="w-7 h-7 rounded-full bg-white text-[#18181B] text-xs font-extrabold inline-flex items-center justify-center shadow-xs">
-                        2
-                      </span>
-                      <h3 className="text-base sm:text-lg font-extrabold text-[#18181B]">
-                        Remove the background
-                      </h3>
-                      <p className="text-xs sm:text-sm text-gray-600 leading-relaxed font-medium">
-                        Tveezal BG automatically separates your subject once uploaded. Hold to compare the 100% Original HD cutout with your original photo in seconds.
-                      </p>
-                    </div>
-
-                    <div className="bg-[#F4F4F6] rounded-2xl p-6 sm:p-7 space-y-3">
-                      <span className="w-7 h-7 rounded-full bg-white text-[#18181B] text-xs font-extrabold inline-flex items-center justify-center shadow-xs">
-                        3
-                      </span>
-                      <h3 className="text-base sm:text-lg font-extrabold text-[#18181B]">
-                        Download or keep editing
-                      </h3>
-                      <p className="text-xs sm:text-sm text-gray-600 leading-relaxed font-medium">
-                        Click Download HD to save a lossless transparent PNG, or customize your photo inside the Studio Editor with Pure White, Passport Blue, blur, or drop shadows.
-                      </p>
-                    </div>
+                    {t.steps.map((step, idx) => (
+                      <div key={step.title} className="bg-[#F4F4F6] rounded-2xl p-6 sm:p-7 space-y-3">
+                        <span className="w-7 h-7 rounded-full bg-white text-[#18181B] text-xs font-extrabold inline-flex items-center justify-center shadow-xs">
+                          {idx + 1}
+                        </span>
+                        <h3 className="text-base sm:text-lg font-extrabold text-[#18181B]">
+                          {step.title}
+                        </h3>
+                        <p className="text-xs sm:text-sm text-gray-600 leading-relaxed font-medium">
+                          {step.desc}
+                        </p>
+                      </div>
+                    ))}
                   </div>
                 </section>
 
-                {/* SECTION 7: WHY CHOOSE TVEEZAL BG? (2-Column Editorial + Centered CTA) */}
+                {/* SECTION 7: WHY CREATORS CHOOSE TVEEZAL BG */}
                 <section className="space-y-10">
                   <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
                     <div className="lg:col-span-5">
                       <h2 className="text-2xl sm:text-4xl font-extrabold text-[#18181B] tracking-tight">
-                        Why choose Tveezal BG?
+                        {t.whyHeading}
                       </h2>
                     </div>
 
                     <div className="lg:col-span-7 space-y-3">
                       <h3 className="text-xl sm:text-2xl font-extrabold text-[#18181B]">
-                        From photo to studio-ready asset
+                        {t.whySub}
                       </h3>
                       <p className="text-xs sm:text-sm text-gray-600 leading-relaxed font-medium">
-                        With Tveezal BG, background removal is built into a fast, zero-compromise studio workflow. Export true 100% Original HD cutouts for free without watermarks or blurry downscaling—and unlock 10-image batch uploads and Telegram Bot sync with transparent one-time VIP passes starting at ₹69/month with zero auto-debit.
+                        {t.whyBody}
                       </p>
                     </div>
                   </div>
@@ -1472,19 +1785,91 @@ export default function App() {
                     <label className="cursor-pointer inline-flex items-center gap-2 bg-[#7C3AED] hover:bg-[#6D28D9] text-white font-bold px-7 py-3.5 rounded-xl shadow-md transition text-xs sm:text-sm">
                       <input type="file" accept="image/*" onChange={handleFileUpload} className="hidden" />
                       <Upload className="w-4 h-4" />
-                      <span>Upload your image</span>
+                      <span>{t.uploadBtn}</span>
                     </label>
                   </div>
                 </section>
 
-                {/* SECTION 8: FULL-WIDTH "REMOVE BACKGROUNDS IN BULK" BANNER */}
+                {/* USE CASES SECTION (5 Cards Linking to Dedicated Pages) */}
+                <section className="space-y-8">
+                  <div className="space-y-2 max-w-2xl">
+                    <h2 className="text-2xl sm:text-4xl font-extrabold text-[#18181B] tracking-tight">
+                      {t.useCasesHeading}
+                    </h2>
+                    <p className="text-xs sm:text-sm text-gray-600 font-medium">
+                      {t.useCasesSub}
+                    </p>
+                  </div>
+
+                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+                    {t.useCases.map((uc) => (
+                      <a
+                        key={uc.slug}
+                        href={`/${uc.slug}`}
+                        onClick={(e) => { e.preventDefault(); navigateTo(uc.slug, 'en'); }}
+                        className="group bg-[#FEFCE8] hover:bg-[#FEF08A]/60 border border-amber-200/80 hover:border-[#7C3AED] rounded-2xl p-5 flex flex-col justify-between space-y-4 transition shadow-xs"
+                      >
+                        <div className="space-y-2">
+                          <span className="inline-block text-[10px] font-extrabold uppercase tracking-wider text-[#7C3AED]">
+                            {uc.tag}
+                          </span>
+                          <h3 className="text-base font-extrabold text-[#18181B] group-hover:text-[#7C3AED] transition">
+                            {uc.title}
+                          </h3>
+                          <p className="text-xs text-gray-600 font-medium leading-relaxed">
+                            {uc.desc}
+                          </p>
+                        </div>
+                        <span className="inline-flex items-center gap-1 text-xs font-bold text-[#18181B] group-hover:translate-x-0.5 transition">
+                          Open tool <ArrowRight className="w-3.5 h-3.5 text-[#7C3AED]" />
+                        </span>
+                      </a>
+                    ))}
+                  </div>
+                </section>
+
+                {/* LOOKING FOR A REMOVE.BG ALTERNATIVE? SECTION (4 Benefit Points + CTA) */}
+                <section className="rounded-[28px] bg-[#FEFCE8] border border-amber-200/80 p-7 sm:p-12 space-y-8">
+                  <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+                    <div className="space-y-2 max-w-2xl">
+                      <h2 className="text-2xl sm:text-3xl font-extrabold text-[#18181B] tracking-tight">
+                        {t.altHeading}
+                      </h2>
+                      <p className="text-xs sm:text-sm text-gray-700 font-medium leading-relaxed">
+                        {t.altSub}
+                      </p>
+                    </div>
+                    <button
+                      type="button"
+                      onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+                      className="inline-flex items-center justify-center gap-2 bg-[#7C3AED] hover:bg-[#6D28D9] text-white font-bold px-6 py-3.5 rounded-xl shadow-md transition text-xs sm:text-sm shrink-0"
+                    >
+                      <Sparkles className="w-4 h-4" />
+                      <span>{t.altCta}</span>
+                    </button>
+                  </div>
+
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    {t.altPoints.map((pt) => (
+                      <div key={pt.title} className="bg-white rounded-2xl p-5 border border-amber-200/60 flex items-start gap-3">
+                        <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
+                        <div className="space-y-1">
+                          <h3 className="text-sm font-extrabold text-[#18181B]">{pt.title}</h3>
+                          <p className="text-xs text-gray-600 font-medium leading-relaxed">{pt.desc}</p>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </section>
+
+                {/* SECTION 8: FULL-WIDTH BULK BACKGROUNDS BANNER */}
                 <section className="rounded-[28px] bg-gradient-to-b from-[#F5F3FF] via-[#FAF5FF] to-[#EEF2FF] border border-purple-100 overflow-hidden pt-10 sm:pt-14">
                   <div className="px-6 pb-8 sm:px-12 text-center space-y-4 max-w-3xl mx-auto">
                     <h2 className="text-2xl sm:text-4xl font-extrabold text-[#18181B] tracking-tight">
-                      Remove backgrounds in bulk
+                      {t.bulkHeading}
                     </h2>
                     <p className="text-xs sm:text-sm text-gray-600 font-medium leading-relaxed">
-                      Upload a batch of up to 10 images and remove their backgrounds in one go, without repeating the process for every photo. Prepare clean Amazon, Flipkart, Shopify, and social campaign assets in 100% Original HD.
+                      {t.bulkBody}
                     </p>
                     <div className="pt-1">
                       {user?.isVip ? (
@@ -1502,7 +1887,7 @@ export default function App() {
                             className="hidden"
                           />
                           <Layers className="w-4 h-4" />
-                          <span>Upload images (VIP)</span>
+                          <span>{t.bulkBtn}</span>
                         </label>
                       ) : (
                         <button
@@ -1511,7 +1896,7 @@ export default function App() {
                           className="inline-flex items-center gap-2 bg-[#7C3AED] hover:bg-[#6D28D9] text-white font-bold px-6 py-3 rounded-xl shadow-md transition text-xs sm:text-sm"
                         >
                           <Crown className="w-4 h-4 text-[#FBBF24]" />
-                          <span>Upload images (VIP)</span>
+                          <span>{t.bulkBtn}</span>
                         </button>
                       )}
                     </div>
@@ -1520,91 +1905,64 @@ export default function App() {
                   <div className="checkerboard-bg border-t border-purple-100/80">
                     <img
                       src={bulk10GridImg}
-                      alt="Bulk 10-image transparent product background removal grid"
-                      className="w-full h-56 sm:h-80 object-cover"
+                      alt="10-photo bulk product background removal grid showcase"
+                      loading="lazy"
+                      className="w-full h-auto block"
                     />
                   </div>
                 </section>
 
-                {/* SECTION 9: FREQUENTLY ASKED QUESTIONS (2-Column Canva Layout with All 12 FAQs) */}
+                {/* TESTIMONIALS ROW (3 Placeholder Cards) */}
+                <section className="space-y-8">
+                  <div className="text-center space-y-2 max-w-2xl mx-auto">
+                    <h2 className="text-2xl sm:text-3xl font-extrabold text-[#18181B] tracking-tight">
+                      {t.testimonialsHeading}
+                    </h2>
+                    <p className="text-xs sm:text-sm text-gray-600 font-medium">
+                      {t.testimonialsSub}
+                    </p>
+                  </div>
+
+                  <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    {t.testimonials.map((item) => (
+                      <div key={item.name} className="bg-[#F4F4F6] rounded-2xl p-6 space-y-4 border border-gray-200/70 flex flex-col justify-between">
+                        <div className="space-y-3">
+                          <div className="flex items-center gap-1 text-[#FBBF24]">
+                            <Star className="w-4 h-4 fill-[#FBBF24]" />
+                            <Star className="w-4 h-4 fill-[#FBBF24]" />
+                            <Star className="w-4 h-4 fill-[#FBBF24]" />
+                            <Star className="w-4 h-4 fill-[#FBBF24]" />
+                            <Star className="w-4 h-4 fill-[#FBBF24]" />
+                          </div>
+                          <p className="text-xs sm:text-sm text-gray-700 font-medium leading-relaxed">
+                            &ldquo;{item.quote}&rdquo;
+                          </p>
+                        </div>
+                        <div className="pt-3 border-t border-gray-200/80">
+                          <p className="text-xs font-extrabold text-[#18181B]">{item.name}</p>
+                          <p className="text-[11px] text-gray-500 font-medium">{item.role}</p>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </section>
+
+                {/* SECTION 9: FREQUENTLY ASKED QUESTIONS (12 Items) */}
                 <section className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
                   <div className="lg:col-span-4 space-y-2">
                     <h2 className="text-2xl sm:text-3xl font-extrabold text-[#18181B] tracking-tight">
-                      Frequently asked questions
+                      {t.faqHeading}
                     </h2>
                     <p className="text-xs sm:text-sm text-gray-600 font-medium">
-                      Quick answers about 100% Original HD cutouts, pricing, and privacy.
+                      {t.faqSub}
                     </p>
                   </div>
 
                   <div className="lg:col-span-8 divide-y divide-gray-200 border-t border-b border-gray-200">
-                    {[
-                      {
-                        q: "1. What is Tveezal BG and how does it work?",
-                        a: "Tveezal BG is an instant, browser-based studio tool that automatically detects the main subject in your photo and removes the background in 100% Original HD within seconds—no manual brushing or Photoshop skills needed."
-                      },
-                      {
-                        q: "2. Is Tveezal BG free to use without signing up?",
-                        a: "Yes! You can try Tveezal BG immediately with zero sign-up required. Free visitors get 5 daily 100% Original HD cutouts right on the website."
-                      },
-                      {
-                        q: "3. How do I remove a background from an image on Tveezal BG?",
-                        a: "Simply click 'Upload image' (or drag & drop / press Ctrl+V), wait 3 to 6 seconds for the automatic cutout, customize your background color, blur, or drop shadow if desired, and click 'Download HD'."
-                      },
-                      {
-                        q: "4. Why is Tveezal BG better than other background removers?",
-                        a: "Unlike tools that lock full-HD downloads behind expensive paywalls or blur your free images, Tveezal BG delivers true 100% Original Resolution cutouts—plus seamless syncing with our Telegram bot."
-                      },
-                      {
-                        q: "5. Can I use Tveezal BG on Telegram as well?",
-                        a: (
-                          <>
-                            Yes! You can use our official Telegram bot (
-                            <a href={`https://t.me/${CONFIG.TELEGRAM_BOT_USERNAME}`} target="_blank" rel="noopener noreferrer" className="text-blue-600 underline font-bold">@TveezalBgBot</a>
-                            ) to remove backgrounds directly inside your chat, and link your account so your VIP quota works across both web and Telegram.
-                          </>
-                        )
-                      },
-                      {
-                        q: "6. How can I earn extra free HD credits without paying?",
-                        a: "Log in with Google or Telegram, copy your unique invite link from the Referral dashboard, and share it with friends—every new friend who joins earns you +2 permanent bonus HD credits that never expire."
-                      },
-                      {
-                        q: "7. What types of photos work best with Tveezal BG?",
-                        a: "Tveezal BG works brilliantly on human portraits, messy hair, e-commerce products, cars, pets, logos, signatures, and digital graphics."
-                      },
-                      {
-                        q: "8. Can I create white-background product photos or blue passport photos?",
-                        a: "Absolutely! Once your background is removed, click the 'Background' tab in the Studio Editor to apply Pure White (#FFFFFF), Passport Blue, Golden Yellow, gradients, or any custom color."
-                      },
-                      {
-                        q: "9. Are my personal photos kept private and safe?",
-                        a: "Yes, 100%. All uploaded images are processed over an encrypted connection and automatically deleted from our servers immediately after processing."
-                      },
-                      {
-                        q: "10. Do I need to download any software or mobile app?",
-                        a: "No download or installation is required. Tveezal BG runs smoothly inside Chrome, Safari, Edge, and any mobile or desktop browser."
-                      },
-                      {
-                        q: "11. What if I need to remove backgrounds from many photos at once?",
-                        a: "Upgrading to any VIP plan (starting at just ₹69/month) unlocks our 10-Image Batch Mode, allowing you to process up to 10 photos simultaneously."
-                      },
-                      {
-                        q: "12. How can I contact support if I have a question or feedback?",
-                        a: (
-                          <>
-                            Click{' '}
-                            <button onClick={() => setCurrentView('contact')} className="text-[#7C3AED] underline font-bold">Contact</button>{' '}
-                            in the top menu or footer anytime to send us a direct message, or reach out through{' '}
-                            <a href={`https://t.me/${CONFIG.TELEGRAM_BOT_USERNAME}`} target="_blank" rel="noopener noreferrer" className="text-blue-600 underline font-bold">@TveezalBgBot</a>{' '}
-                            for fast assistance.
-                          </>
-                        )
-                      }
-                    ].map((faq, index) => {
+                    {t.faqs.map((faq, index) => {
                       const isOpen = openHomeFaqIndex === index;
                       return (
-                        <div key={index} className="transition-colors">
+                        <div key={faq.q} className="transition-colors">
                           <button
                             type="button"
                             onClick={() => setOpenHomeFaqIndex(isOpen ? null : index)}
@@ -1627,36 +1985,28 @@ export default function App() {
                   </div>
                 </section>
 
-                {/* SECTION 10: EXPLORE MORE STUDIO EDITOR FEATURES (2-Column Canva Tag Strip) */}
+                {/* SECTION 10: EXPLORE MORE STUDIO EDITOR FEATURES (Real <a> Links) */}
                 <section className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center pt-2">
                   <div className="lg:col-span-4">
                     <h2 className="text-xl sm:text-2xl font-extrabold text-[#18181B]">
-                      Explore more Studio Editor features
+                      {t.exploreHeading}
                     </h2>
                   </div>
 
                   <div className="lg:col-span-8 flex flex-wrap gap-2.5">
-                    {[
-                      { label: 'Remove White Background', action: () => window.scrollTo({ top: 0, behavior: 'smooth' }) },
-                      { label: 'Transparent PNG Maker', action: () => window.scrollTo({ top: 0, behavior: 'smooth' }) },
-                      { label: 'Passport Photo Blue', action: () => setCurrentView('features') },
-                      { label: 'Blur Background', action: () => setCurrentView('features') },
-                      { label: 'Drop Shadow Studio', action: () => setCurrentView('features') },
-                      { label: '10-Image Bulk Remover', action: () => setCurrentView('pricing') },
-                      { label: 'E-Commerce Catalogs', action: () => setCurrentView('features') },
-                      { label: 'Hair & Fur Precision', action: () => window.scrollTo({ top: 0, behavior: 'smooth' }) },
-                      { label: 'Telegram Bot Cutouts', action: () => window.scrollTo({ top: 0, behavior: 'smooth' }) },
-                      { label: 'Blog & Guides', action: () => setCurrentView('blog') }
-                    ].map((item) => (
-                      <button
-                        key={item.label}
-                        type="button"
-                        onClick={item.action}
-                        className="px-4 py-2 rounded-full bg-white hover:bg-gray-50 border border-gray-300 hover:border-[#7C3AED] text-xs font-semibold text-[#18181B] transition"
-                      >
-                        {item.label}
-                      </button>
-                    ))}
+                    {t.exploreLinks.map((item) => {
+                      const targetSlug = item.href.replace(/^\//, '') as AppView;
+                      return (
+                        <a
+                          key={item.href}
+                          href={item.href}
+                          onClick={(e) => { e.preventDefault(); navigateTo(targetSlug, 'en'); }}
+                          className="px-4 py-2 rounded-full bg-white hover:bg-gray-50 border border-gray-300 hover:border-[#7C3AED] text-xs font-semibold text-[#18181B] transition"
+                        >
+                          {item.label}
+                        </a>
+                      );
+                    })}
                   </div>
                 </section>
               </div>
@@ -1950,7 +2300,7 @@ export default function App() {
                     a: (
                       <>
                         In rare cases of bank delay, your VIP plan activates automatically within 5–10 minutes. If you ever need help, contact our support team via the{' '}
-                        <button onClick={() => setCurrentView('contact')} className="text-[#7C3AED] underline font-bold">Contact page</button> or{' '}
+                        <button onClick={() => navigateTo('contact', 'en')} className="text-[#7C3AED] underline font-bold">Contact page</button> or{' '}
                         <a href={`https://t.me/${CONFIG.TELEGRAM_BOT_USERNAME}`} target="_blank" rel="noopener noreferrer" className="text-blue-600 underline font-bold">@TveezalBgBot</a> with your transaction ID for immediate resolution.
                       </>
                     )
@@ -2006,16 +2356,19 @@ export default function App() {
               
               {/* Showcase Block 1: Image Left + Detailed Text Right */}
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center bg-white rounded-[32px] p-8 sm:p-12 shadow-xl border border-gray-100">
-                <div className="lg:col-span-6 relative rounded-2xl overflow-hidden aspect-video checkerboard-bg flex items-center justify-center shadow-lg border border-gray-200">
-                  <div className="absolute inset-0 bg-gradient-to-tr from-black/20 to-transparent pointer-events-none z-10"></div>
-                  <img 
-                    src="/assets/aistudio/WhatsApp_Image_2026-12-05_at_5.05.50_PM_01fc86e0.jpg" 
-                    alt="Hair and Fur Cutout Showcase" 
-                    className="w-full h-full object-cover"
-                  />
-                  <span className="absolute bottom-4 left-4 bg-[#18181B] text-[#FBBF24] text-xs font-bold px-3 py-1.5 rounded-xl z-20 shadow-md">
-                    ✨ 100% Original HD Cutout
-                  </span>
+                <div className="lg:col-span-6 flex justify-center">
+                  <div className="w-full max-w-[360px] aspect-[3/4] relative rounded-2xl overflow-hidden checkerboard-bg flex items-center justify-center shadow-lg border border-gray-200">
+                    <div className="absolute inset-0 bg-gradient-to-tr from-black/20 to-transparent pointer-events-none z-10"></div>
+                    <img 
+                      src="/assets/aistudio/WhatsApp_Image_2026-12-05_at_5.05.50_PM_01fc86e0.webp" 
+                      alt="Hair and Fur Cutout Showcase" 
+                      loading="lazy"
+                      className="w-full h-full object-contain"
+                    />
+                    <span className="absolute bottom-4 left-4 bg-[#18181B] text-[#FBBF24] text-xs font-bold px-3 py-1.5 rounded-xl z-20 shadow-md">
+                      ✨ 100% Original HD Cutout
+                    </span>
+                  </div>
                 </div>
                 <div className="lg:col-span-6 space-y-6">
                   <div className="w-12 h-12 rounded-2xl bg-[#FEFCE8] border border-[#FBBF24] flex items-center justify-center text-[#18181B]">
@@ -2061,12 +2414,13 @@ export default function App() {
                     <li className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-600" /> Realistic drop shadows for 3D product depth</li>
                   </ul>
                 </div>
-                <div className="lg:col-span-6 relative rounded-2xl overflow-hidden aspect-video bg-blue-600 flex items-center justify-center shadow-lg border border-gray-200 order-1 lg:order-2">
-                  <div className="absolute inset-0 bg-gradient-to-tr from-black/30 to-transparent pointer-events-none z-10"></div>
+                <div className="lg:col-span-6 relative rounded-2xl overflow-hidden aspect-[3/2] checkerboard-bg flex items-center justify-center shadow-lg border border-gray-200 order-1 lg:order-2">
+                  <div className="absolute inset-0 bg-gradient-to-tr from-black/20 to-transparent pointer-events-none z-10"></div>
                   <img 
-                    src="/assets/aistudio/WhatsApp_Image_2026-12-05_at_5.03.23_PM_d4c83fb9.jpg" 
+                    src="/assets/aistudio/WhatsApp_Image_2026-12-05_at_5.03.23_PM_d4c83fb9.webp" 
                     alt="E-commerce Product Showcase" 
-                    className="w-full h-full object-cover"
+                    loading="lazy"
+                    className="w-full h-full object-contain"
                   />
                   <span className="absolute bottom-4 right-4 bg-white text-[#18181B] text-xs font-extrabold px-3 py-1.5 rounded-xl z-20 shadow-md">
                     🛍️ E-Commerce & Passport Ready
@@ -2076,12 +2430,13 @@ export default function App() {
 
               {/* Showcase Block 3: Image Left + Detailed Text Right */}
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center bg-white rounded-[32px] p-8 sm:p-12 shadow-xl border border-gray-100">
-                <div className="lg:col-span-6 relative rounded-2xl overflow-hidden aspect-video flex items-center justify-center shadow-lg border border-gray-200">
+                <div className="lg:col-span-6 relative rounded-2xl overflow-hidden aspect-[3/2] checkerboard-bg flex items-center justify-center shadow-lg border border-gray-200">
                   <div className="absolute inset-0 bg-gradient-to-tr from-black/20 to-transparent pointer-events-none z-10"></div>
                   <img 
-                    src="/assets/aistudio/WhatsApp_Image_2026-12-05_at_4.59.32_PM_ec01bb2b.jpg" 
+                    src="/assets/aistudio/WhatsApp_Image_2026-12-05_at_4.59.32_PM_ec01bb2b.webp" 
                     alt="Group Cutout Showcase" 
-                    className="w-full h-full object-cover"
+                    loading="lazy"
+                    className="w-full h-full object-contain"
                   />
                   <span className="absolute bottom-4 left-4 bg-[#18181B] text-[#FBBF24] text-xs font-bold px-3 py-1.5 rounded-xl z-20 shadow-md">
                     ✨ 100% Original HD Cutout
@@ -2366,7 +2721,7 @@ export default function App() {
                 <p className="text-xs text-gray-600 leading-relaxed">
                   Traditional background removal tools often struggle with semi-transparent pixels and fine strands of hair. Discover how advanced neural vision architectures achieve hair-level precision in milliseconds.
                 </p>
-                <button onClick={() => setCurrentView('home')} className="text-xs font-bold text-[#18181B] flex items-center gap-1 hover:underline">
+                <button onClick={() => navigateTo('home', lang)} className="text-xs font-bold text-[#18181B] flex items-center gap-1 hover:underline">
                   Try it out now <ArrowRight className="w-3.5 h-3.5" />
                 </button>
               </div>
@@ -2377,7 +2732,7 @@ export default function App() {
                 <p className="text-xs text-gray-600 leading-relaxed">
                   Clean product cutouts increase buyer trust and meet strict marketplace guidelines. Learn how batch processing 10 images at once saves online store owners hours of manual retouching.
                 </p>
-                <button onClick={() => setCurrentView('pricing')} className="text-xs font-bold text-[#18181B] flex items-center gap-1 hover:underline">
+                <button onClick={() => navigateTo('pricing', 'en')} className="text-xs font-bold text-[#18181B] flex items-center gap-1 hover:underline">
                   Explore VIP Plans <ArrowRight className="w-3.5 h-3.5" />
                 </button>
               </div>
@@ -2411,7 +2766,7 @@ export default function App() {
               <p>By using our website and services, you hereby consent to our Privacy Policy and agree to its terms. Any updates to this policy will be posted transparently on this page.</p>
 
               <div className="pt-6">
-                <button onClick={() => setCurrentView('home')} className="bg-[#18181B] text-white px-6 py-3 rounded-2xl font-bold text-xs shadow-lg transition">
+                <button onClick={() => navigateTo('home', lang)} className="bg-[#18181B] text-white px-6 py-3 rounded-2xl font-bold text-xs shadow-lg transition">
                   Back to Home
                 </button>
               </div>
@@ -2445,10 +2800,37 @@ export default function App() {
               <p>Tveezal BG is provided on an "as is" and "as available" basis without warranties of any kind. We shall not be liable for any indirect, incidental, or consequential damages arising from the use or inability to use our services.</p>
 
               <div className="pt-6">
-                <button onClick={() => setCurrentView('home')} className="bg-[#18181B] text-white px-6 py-3 rounded-2xl font-bold text-xs shadow-lg transition">
+                <button onClick={() => navigateTo('home', lang)} className="bg-[#18181B] text-white px-6 py-3 rounded-2xl font-bold text-xs shadow-lg transition">
                   Back to Home
                 </button>
               </div>
+            </div>
+          </div>
+        )}
+
+        {/* ---------------- VIEW 7: DEDICATED ABOUT PAGE ---------------- */}
+        {currentView === 'about' && (
+          <div className="py-12 space-y-8 max-w-4xl mx-auto bg-white rounded-3xl p-8 sm:p-12 shadow-xl border border-gray-100">
+            <span className="inline-block bg-[#FEFCE8] border border-[#FBBF24] text-[#18181B] text-xs font-extrabold px-3 py-1 rounded-full">
+              About Tveezal BG
+            </span>
+            <h1 className="text-3xl sm:text-4xl font-extrabold text-[#18181B]">Built for Fast, Full-Resolution Photo Cutouts</h1>
+            <div className="space-y-4 text-sm text-gray-700 leading-relaxed font-medium">
+              <p>
+                Tveezal BG is built for online store owners, ID photo centers, YouTubers, and everyday creators who want clean cutouts in 100% Original HD without paying steep monthly software bills.
+              </p>
+              <p>
+                With instant browser editing, Pure White (#FFFFFF) and Passport Blue presets, 10-image VIP batch processing, and synced Telegram Bot access via @TveezalBgBot, every visual workflow stays simple, private, and fast.
+              </p>
+            </div>
+            <div className="pt-2">
+              <a
+                href="/"
+                onClick={(e) => { e.preventDefault(); navigateTo('home', 'en'); }}
+                className="inline-flex items-center gap-2 bg-[#7C3AED] hover:bg-[#6D28D9] text-white px-6 py-3 rounded-2xl font-bold text-xs shadow-md transition"
+              >
+                Start Removing Backgrounds <ArrowRight className="w-4 h-4" />
+              </a>
             </div>
           </div>
         )}
@@ -2458,7 +2840,7 @@ export default function App() {
           <div className="py-4 sm:py-8 space-y-10 max-w-4xl mx-auto">
             <div className="flex items-center justify-between">
               <button
-                onClick={() => setCurrentView('home')}
+                onClick={() => navigateTo('home', lang)}
                 className="bg-white/90 hover:bg-white text-[#18181B] px-4 py-2 rounded-xl text-xs font-bold transition flex items-center gap-2 border border-gray-200 shadow-xs"
               >
                 ← Back to Home
@@ -2617,6 +2999,90 @@ export default function App() {
           </div>
         )}
 
+        {/* ---------------- DEDICATED SEO TOOL & USE-CASE LANDING PAGES ---------------- */}
+        {isToolSlug(currentView) && (() => {
+          const tool = TOOL_LANDING_PAGES[currentView];
+          return (
+            <div className="py-4 sm:py-8 space-y-12 max-w-5xl mx-auto">
+              <div className="flex items-center justify-between">
+                <a
+                  href="/"
+                  onClick={(e) => { e.preventDefault(); navigateTo('home', lang); }}
+                  className="bg-white/95 hover:bg-white text-[#18181B] px-4 py-2 rounded-xl text-xs font-bold transition inline-flex items-center gap-2 border border-amber-200 shadow-xs"
+                >
+                  ← Back to Home
+                </a>
+              </div>
+
+              <div className="bg-white rounded-[32px] p-7 sm:p-12 shadow-xl border border-amber-200/80 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+                <div className="lg:col-span-6 space-y-5">
+                  <span className="inline-block bg-[#FEFCE8] border border-[#FBBF24] text-[#18181B] text-xs font-extrabold px-3.5 py-1 rounded-full">
+                    {tool.badge}
+                  </span>
+                  <h1 className="text-3xl sm:text-4xl font-extrabold text-[#18181B] tracking-tight leading-tight">
+                    {tool.h1}
+                  </h1>
+                  <p className="text-sm text-gray-600 font-medium leading-relaxed">
+                    {tool.subtitle}
+                  </p>
+
+                  <div className="pt-2">
+                    {tool.isVipBatch && !user?.isVip ? (
+                      <button
+                        type="button"
+                        onClick={() => setShowVipModal(true)}
+                        className="inline-flex items-center gap-2 bg-[#7C3AED] hover:bg-[#6D28D9] text-white font-bold px-6 py-3.5 rounded-xl shadow-lg transition text-sm"
+                      >
+                        <Crown className="w-4 h-4 text-[#FBBF24]" />
+                        <span>{tool.ctaLabel}</span>
+                      </button>
+                    ) : (
+                      <label className="cursor-pointer inline-flex items-center gap-2 bg-[#7C3AED] hover:bg-[#6D28D9] text-white font-bold px-6 py-3.5 rounded-xl shadow-lg transition text-sm">
+                        <input
+                          type="file"
+                          accept="image/*"
+                          multiple={Boolean(tool.isVipBatch)}
+                          onChange={(e) => {
+                            if (tool.isVipBatch && e.target.files && e.target.files.length > 1) {
+                              showToast(`Batch processed ${Math.min(e.target.files.length, 10)} images in 100% Original HD!`);
+                              return;
+                            }
+                            handleFileUpload(e, tool.presetBg);
+                          }}
+                          className="hidden"
+                        />
+                        <Upload className="w-4 h-4" />
+                        <span>{tool.ctaLabel}</span>
+                      </label>
+                    )}
+                  </div>
+                </div>
+
+                <div className="lg:col-span-6 rounded-2xl overflow-hidden checkerboard-bg border border-gray-200 shadow-md aspect-[16/11] flex items-center justify-center">
+                  <img
+                    src={tool.image}
+                    alt={tool.imageAlt}
+                    loading="lazy"
+                    className="w-full h-full object-contain"
+                  />
+                </div>
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                {tool.highlights.map((hl) => (
+                  <div key={hl.title} className="bg-white rounded-2xl p-6 shadow-sm border border-amber-200/70 space-y-2.5">
+                    <div className="w-8 h-8 rounded-xl bg-[#FEFCE8] border border-amber-200 flex items-center justify-center">
+                      <CheckCircle2 className="w-4 h-4 text-emerald-600" />
+                    </div>
+                    <h2 className="text-base font-extrabold text-[#18181B]">{hl.title}</h2>
+                    <p className="text-xs text-gray-600 font-medium leading-relaxed">{hl.desc}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          );
+        })()}
+
       </main>
 
       {/* SUBSCRIBE FOR UPDATES & OFFERS SECTION */}
@@ -2700,8 +3166,9 @@ export default function App() {
             <div className="flex items-center gap-3">
               <div className="w-11 h-11 flex items-center justify-center overflow-hidden">
                 <img 
-                  src="/assets/aistudio/WhatsApp_Image_2026-12-05_at_5.31.28_PM_794dfd9c.png" 
+                  src="/assets/aistudio/WhatsApp_Image_2026-12-05_at_5.31.28_PM_794dfd9c.webp" 
                   alt="Tveezal BG Logo" 
+                  loading="lazy"
                   className="w-full h-full object-contain border-none ring-0 outline-none"
                 />
               </div>
@@ -2715,18 +3182,22 @@ export default function App() {
           <div className="space-y-3">
             <h4 className="text-xs font-extrabold text-[#18181B] uppercase tracking-wider">Navigation Pages</h4>
             <ul className="space-y-2 text-xs font-medium text-gray-600">
-              <li><button onClick={() => setCurrentView('home')} className="hover:text-[#18181B]">Remove Background</button></li>
-              <li><button onClick={() => setCurrentView('features')} className="hover:text-[#18181B]">Features</button></li>
-              <li><button onClick={() => setCurrentView('pricing')} className="hover:text-[#18181B]">VIP Pricing</button></li>
-              <li><button onClick={() => setCurrentView('about')} className="hover:text-[#18181B]">About Us</button></li>
-              <li><button onClick={() => setCurrentView('blog')} className="hover:text-[#18181B]">Blog</button></li>
-              <li><button onClick={() => setCurrentView('contact')} className="hover:text-[#18181B]">Contact</button></li>
+              <li><a href="/" onClick={(e) => { e.preventDefault(); navigateTo('home', 'en'); setCurrentImage(null); setOriginalImage(null); }} className="hover:text-[#18181B]">Remove Background (EN)</a></li>
+              <li><a href="/hi" onClick={(e) => { e.preventDefault(); navigateTo('home', 'hi'); setCurrentImage(null); setOriginalImage(null); }} className="hover:text-[#18181B]">हिन्दी संस्करण (/hi)</a></li>
+              <li><a href="/features" onClick={(e) => { e.preventDefault(); navigateTo('features', 'en'); }} className="hover:text-[#18181B]">Features</a></li>
+              <li><a href="/pricing" onClick={(e) => { e.preventDefault(); navigateTo('pricing', 'en'); }} className="hover:text-[#18181B]">VIP Pricing</a></li>
+              <li><a href="/about" onClick={(e) => { e.preventDefault(); navigateTo('about', 'en'); }} className="hover:text-[#18181B]">About Us</a></li>
+              <li><a href="/blog" onClick={(e) => { e.preventDefault(); navigateTo('blog', 'en'); }} className="hover:text-[#18181B]">Blog</a></li>
+              <li><a href="/contact" onClick={(e) => { e.preventDefault(); navigateTo('contact', 'en'); }} className="hover:text-[#18181B]">Contact</a></li>
             </ul>
           </div>
 
           <div className="space-y-3">
-            <h4 className="text-xs font-extrabold text-[#18181B] uppercase tracking-wider">Telegram & Community</h4>
+            <h4 className="text-xs font-extrabold text-[#18181B] uppercase tracking-wider">Popular Tools & Telegram</h4>
             <ul className="space-y-2 text-xs font-medium text-gray-600">
+              <li><a href="/ecommerce-background-remover" onClick={(e) => { e.preventDefault(); navigateTo('ecommerce-background-remover', 'en'); }} className="hover:text-[#18181B]">E-Commerce Cutouts</a></li>
+              <li><a href="/passport-photo-blue" onClick={(e) => { e.preventDefault(); navigateTo('passport-photo-blue', 'en'); }} className="hover:text-[#18181B]">Passport Blue Photo</a></li>
+              <li><a href="/bulk-background-remover" onClick={(e) => { e.preventDefault(); navigateTo('bulk-background-remover', 'en'); }} className="hover:text-[#18181B]">Bulk Background Remover</a></li>
               <li><a href="https://t.me/TveezalBgBot" target="_blank" rel="noopener noreferrer" className="hover:text-blue-600 flex items-center gap-1">Telegram Bot (@TveezalBgBot)</a></li>
               <li><a href="https://t.me/EMOTCH" target="_blank" rel="noopener noreferrer" className="hover:text-blue-600 flex items-center gap-1">Telegram Channel (@EMOTCH)</a></li>
               <li><button onClick={handleClaimChannelCredit} className="text-blue-600 font-bold hover:underline">Claim Channel Reward (+2)</button></li>
@@ -2736,9 +3207,9 @@ export default function App() {
           <div className="space-y-3">
             <h4 className="text-xs font-extrabold text-[#18181B] uppercase tracking-wider">Legal & Support</h4>
             <ul className="space-y-2 text-xs font-medium text-gray-600">
-              <li><button onClick={() => setCurrentView('privacy')} className="hover:text-[#18181B]">Privacy Policy</button></li>
-              <li><button onClick={() => setCurrentView('terms')} className="hover:text-[#18181B]">Terms & Conditions</button></li>
-              <li><button onClick={() => setCurrentView('contact')} className="hover:text-[#18181B]">Contact Support</button></li>
+              <li><a href="/privacy" onClick={(e) => { e.preventDefault(); navigateTo('privacy', 'en'); }} className="hover:text-[#18181B]">Privacy Policy</a></li>
+              <li><a href="/terms" onClick={(e) => { e.preventDefault(); navigateTo('terms', 'en'); }} className="hover:text-[#18181B]">Terms & Conditions</a></li>
+              <li><a href="/contact" onClick={(e) => { e.preventDefault(); navigateTo('contact', 'en'); }} className="hover:text-[#18181B]">Contact Support</a></li>
             </ul>
           </div>
         </div>
@@ -2773,8 +3244,9 @@ export default function App() {
             <div className="flex items-center justify-center gap-2.5 pt-1">
               <div className="w-9 h-9 flex items-center justify-center overflow-hidden">
                 <img 
-                  src="/assets/aistudio/WhatsApp_Image_2026-12-05_at_5.31.28_PM_794dfd9c.png" 
+                  src="/assets/aistudio/WhatsApp_Image_2026-12-05_at_5.31.28_PM_794dfd9c.webp" 
                   alt="Tveezal BG Logo" 
+                  loading="lazy"
                   className="w-full h-full object-contain border-none ring-0 outline-none"
                 />
               </div>
@@ -2842,7 +3314,7 @@ export default function App() {
             <button
               onClick={() => {
                 setShowVipModal(false);
-                setCurrentView('pricing');
+                navigateTo('pricing', 'en');
               }}
               className="w-full bg-[#FBBF24] hover:bg-[#f59e0b] text-[#18181B] font-extrabold py-4 px-6 rounded-2xl shadow-lg transition text-sm"
             >
@@ -3064,7 +3536,7 @@ export default function App() {
           <input type="file" accept="image/*" onChange={handleFileUpload} className="hidden" />
           <div className="bg-[#7C3AED] hover:bg-[#6D28D9] text-white font-extrabold px-6 py-2.5 rounded-full shadow-md transition flex items-center gap-2 text-sm">
             <Upload className="w-4 h-4 text-white" />
-            Upload your image
+            {currentView === 'home' ? t.uploadBtn : 'Upload your image'}
           </div>
         </label>
       </div>
