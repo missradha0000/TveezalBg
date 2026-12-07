@@ -636,7 +636,7 @@ ${faqs
       </main>`;
   }
 
-  return `<div dir="${langMeta.rtl ? 'rtl' : 'ltr'}" style="font-family:${escapeHtml(langMeta.fontFamily)};background:#FFFBEB;color:#18181B;padding:24px;">
+  return `<div dir="${langMeta.rtl ? 'rtl' : 'ltr'}" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;">
       <header>
         <a href="${escapeHtml(buildLocalizedPath('home', lang))}"><strong>${escapeHtml(
           msg.common.brandName
