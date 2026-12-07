@@ -33,7 +33,11 @@
     "cookieBannerText": "Wir verwenden ein essenzielles Präferenz-Cookie, um Ihre gewählte Sprache zu speichern und den Editor flüssig zu halten. Hochgeladene Fotos werden nach der Verarbeitung automatisch gelöscht.",
     "cookieAccept": "Einstellungen akzeptieren",
     "cookieLearnMore": "Datenschutz",
-    "softAppDesc": "Kostenloser Online-Hintergrund-Entferner für Transparenter PNG Freisteller in 100% Original-HD, Reinweiß Produktfotos, Pass-Blau Passfoto und Stapel-Upload bis 10 Bilder."
+    "softAppDesc": "Kostenloser Online-Hintergrund-Entferner für Transparenter PNG Freisteller in 100% Original-HD, Reinweiß Produktfotos, Pass-Blau Passfoto und Stapel-Upload bis 10 Bilder.",
+    "shareBtn": "Teilen",
+    "shareTveezal": "Tveezal BG teilen",
+    "shareWebsite": "Website teilen",
+    "shareTitle": "Tveezal BG – Kostenloser 100% Original-HD Hintergrund-Entferner"
   },
   "meta": {
     "home": {
@@ -166,7 +170,8 @@
     "invalidFileType": "Nicht unterstütztes Dateiformat. Bitte lade ein JPG-, PNG- oder WEBP-Bild hoch.",
     "fileTooLarge": "Das Bild überschreitet das Limit von 15 MB. Bitte wähle eine kleinere Datei.",
     "formSubmitError": "Deine Anfrage konnte nicht gesendet werden. Prüfe deine Verbindung und versuche es erneut.",
-    "invalidEmail": "Bitte gib eine gültige E-Mail-Adresse ein."
+    "invalidEmail": "Bitte gib eine gültige E-Mail-Adresse ein.",
+    "linkCopied": "✓ Link kopiert!"
   },
   "home": {
     "heroBadge": "100% Original-HD • Ohne Wasserzeichen • Web & Telegram",

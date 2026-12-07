@@ -20,38 +20,38 @@ const distDir = path.join(rootDir, 'dist');
 const messagesDir = path.join(rootDir, 'messages');
 
 const LEGAL_DATE_ISO = '2026-12-06';
-const OG_IMAGE_URL = 'https://tveezalbg.vercel.app/tveezal-bg-features-hd-cutout.png';
+const OG_IMAGE_URL = 'https://tveezalbg.vercel.app/tveezal-bg-og-preview.png';
 const SOFTWARE_APP_ID = 'https://tveezalbg.vercel.app/#software';
 const FORMSPREE_URL = 'https://formspree.io/f/mbgyjyev';
 
 const GALLERY_MEDIA = [
   {
-    before: '/assets/media/WhatsApp_Image_2026-12-06_at_5.41.42_PM_6fc92350.webp',
-    after: '/assets/media/WhatsApp_Image_2026-12-06_at_5.42.16_PM_8a6a9c4f.webp',
+    before: '/assets/media/tveezal-bg-people-before.webp',
+    after: '/assets/media/tveezal-bg-people-after.webp',
     w: 1920,
     h: 1280,
   },
   {
-    before: '/assets/media/WhatsApp_Image_2026-12-06_at_5.46.11_PM_35db4b56.webp',
-    after: '/assets/media/WhatsApp_Image_2026-12-06_at_5.47.14_PM_4727070c.webp',
+    before: '/assets/media/tveezal-bg-product-before.webp',
+    after: '/assets/media/tveezal-bg-product-after.webp',
     w: 1600,
     h: 1600,
   },
   {
-    before: '/assets/media/WhatsApp_Image_2026-12-06_at_5.44.09_PM_f06bf4d0.webp',
-    after: '/assets/media/WhatsApp_Image_2026-12-06_at_5.44.38_PM_5dbabead.webp',
+    before: '/assets/media/tveezal-bg-car-before.webp',
+    after: '/assets/media/tveezal-bg-car-after.webp',
     w: 1920,
     h: 1280,
   },
   {
-    before: '/assets/media/WhatsApp_Image_2026-12-06_at_5.48.46_PM_cdec50e7.webp',
-    after: '/assets/media/WhatsApp_Image_2026-12-06_at_6.02.15_PM_8070716b.webp',
+    before: '/assets/media/tveezal-bg-object-before.webp',
+    after: '/assets/media/tveezal-bg-object-after.webp',
     w: 1920,
     h: 1280,
   },
   {
-    before: '/assets/media/WhatsApp_Image_2026-12-06_at_6.07.27_PM_e7179756.webp',
-    after: '/assets/media/WhatsApp_Image_2026-12-06_at_6.08.27_PM_06856d51.webp',
+    before: '/assets/media/tveezal-bg-logo-before.webp',
+    after: '/assets/media/tveezal-bg-logo-cutout.webp',
     w: 1600,
     h: 1600,
   },
@@ -351,7 +351,7 @@ function buildFeaturesMainHtml(lang, msg) {
           <h2>${escapeHtml(f.keyFeaturesHeading)}</h2>
 
           <article>
-            <img src="/assets/media/WhatsApp_Image_2026-12-05_at_5.05.50_PM_01fc86e0.webp" alt="${escapeHtml(f.block1Alt)}" width="1264" height="1632" loading="lazy" />
+            <img src="/assets/media/tveezal-bg-portrait-hair-cutout.webp" alt="${escapeHtml(f.block1Alt)}" width="1264" height="1632" loading="lazy" />
             <span>${escapeHtml(f.block1Badge)}</span>
             <h3>${escapeHtml(f.block1Title)}</h3>
             <p>${escapeHtml(f.block1P1)}</p>
@@ -364,7 +364,7 @@ function buildFeaturesMainHtml(lang, msg) {
           </article>
 
           <article>
-            <img src="/assets/media/WhatsApp_Image_2026-12-05_at_5.03.23_PM_d4c83fb9.webp" alt="${escapeHtml(f.block2Alt)}" width="1920" height="1280" loading="lazy" />
+            <img src="/assets/media/tveezal-bg-product-ecommerce-cutout.webp" alt="${escapeHtml(f.block2Alt)}" width="1920" height="1280" loading="lazy" />
             <span>${escapeHtml(f.block2Badge)}</span>
             <h3>${escapeHtml(f.block2Title)}</h3>
             <p>${escapeHtml(f.block2P1)}</p>
@@ -377,7 +377,7 @@ function buildFeaturesMainHtml(lang, msg) {
           </article>
 
           <article>
-            <img src="/assets/media/WhatsApp_Image_2026-12-05_at_4.59.32_PM_ec01bb2b.webp" alt="${escapeHtml(f.block3Alt)}" width="1920" height="1280" loading="lazy" />
+            <img src="/assets/media/tveezal-bg-hd-batch-showcase.webp" alt="${escapeHtml(f.block3Alt)}" width="1920" height="1280" loading="lazy" />
             <span>${escapeHtml(f.block3Badge)}</span>
             <h3>${escapeHtml(f.block3Title)}</h3>
             <p>${escapeHtml(f.block3P1)}</p>

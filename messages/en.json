@@ -33,7 +33,11 @@
     "cookieBannerText": "We use an essential preference cookie to remember your selected language and keep your editing workspace responsive. Uploaded photos are deleted automatically after processing.",
     "cookieAccept": "Accept Preferences",
     "cookieLearnMore": "Privacy Policy",
-    "softAppDesc": "Free online background remover delivering 100% Original HD transparent PNG cutouts, Pure White e-commerce product backdrops, Passport Blue ID photos, and 10-image batch processing."
+    "softAppDesc": "Free online background remover delivering 100% Original HD transparent PNG cutouts, Pure White e-commerce product backdrops, Passport Blue ID photos, and 10-image batch processing.",
+    "shareBtn": "Share",
+    "shareTveezal": "Share Tveezal BG",
+    "shareWebsite": "Share Website",
+    "shareTitle": "Tveezal BG – Free 100% Original HD Background Remover"
   },
   "meta": {
     "home": {
@@ -166,7 +170,8 @@
     "invalidFileType": "Unsupported file format. Please upload a JPG, PNG, or WEBP image.",
     "fileTooLarge": "Image exceeds the 15 MB size limit. Please choose a smaller file.",
     "formSubmitError": "Could not submit your request. Please check your connection and try again.",
-    "invalidEmail": "Please enter a valid email address."
+    "invalidEmail": "Please enter a valid email address.",
+    "linkCopied": "✓ Link Copied!"
   },
   "home": {
     "heroBadge": "100% Original HD • Zero Watermarks • Web & Telegram",

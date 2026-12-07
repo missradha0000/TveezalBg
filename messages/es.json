@@ -33,7 +33,11 @@
     "cookieBannerText": "Usamos una cookie esencial de preferencias para recordar el idioma elegido y mantener fluido tu espacio de edición. Las fotos subidas se borran automáticamente tras procesarlas.",
     "cookieAccept": "Aceptar preferencias",
     "cookieLearnMore": "Política de privacidad",
-    "softAppDesc": "Quitafondos online gratuito que ofrece recortes PNG transparente en 100% HD original, fondos Blanco Puro para comercio electrónico, foto de pasaporte Azul Pasaporte y carga masiva de 10 imágenes."
+    "softAppDesc": "Quitafondos online gratuito que ofrece recortes PNG transparente en 100% HD original, fondos Blanco Puro para comercio electrónico, foto de pasaporte Azul Pasaporte y carga masiva de 10 imágenes.",
+    "shareBtn": "Compartir",
+    "shareTveezal": "Compartir Tveezal BG",
+    "shareWebsite": "Compartir sitio web",
+    "shareTitle": "Tveezal BG – Quitafondos HD 100% Original gratis"
   },
   "meta": {
     "home": {
@@ -166,7 +170,8 @@
     "invalidFileType": "Formato de archivo no admitido. Sube una imagen JPG, PNG o WEBP.",
     "fileTooLarge": "La imagen supera el límite de 15 MB. Elige un archivo más pequeño.",
     "formSubmitError": "No se pudo enviar tu solicitud. Comprueba tu conexión e inténtalo de nuevo.",
-    "invalidEmail": "Introduce una dirección de correo electrónico válida."
+    "invalidEmail": "Introduce una dirección de correo electrónico válida.",
+    "linkCopied": "✓ ¡Enlace copiado!"
   },
   "home": {
     "heroBadge": "100% HD Original • Cero Marcas de Agua • Web y Telegram",

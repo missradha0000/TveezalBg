@@ -33,7 +33,11 @@
     "cookieBannerText": "Używamy niezbędnego pliku cookie preferencji, aby zapamiętać wybrany język i zachować płynność pracy edytora. Przesłane zdjęcia są automatycznie usuwane po przetworzeniu.",
     "cookieAccept": "Akceptuj preferencje",
     "cookieLearnMore": "Polityka prywatności",
-    "softAppDesc": "Darmowe usuwanie tła online zapewniające wycięcia Przezroczysty PNG w 100% oryginalnym HD, tła Czysta Biel do e-commerce, Paszportowy Błękit oraz partie po 10 zdjęć."
+    "softAppDesc": "Darmowe usuwanie tła online zapewniające wycięcia Przezroczysty PNG w 100% oryginalnym HD, tła Czysta Biel do e-commerce, Paszportowy Błękit oraz partie po 10 zdjęć.",
+    "shareBtn": "Udostępnij",
+    "shareTveezal": "Udostępnij Tveezal BG",
+    "shareWebsite": "Udostępnij stronę",
+    "shareTitle": "Tveezal BG – Darmowe usuwanie tła w 100% oryginalnym HD"
   },
   "meta": {
     "home": {
@@ -166,7 +170,8 @@
     "invalidFileType": "Nieobsługiwany format pliku. Prześlij obraz JPG, PNG lub WEBP.",
     "fileTooLarge": "Obraz przekracza limit 15 MB. Wybierz mniejszy plik.",
     "formSubmitError": "Nie udało się wysłać zgłoszenia. Sprawdź połączenie i spróbuj ponownie.",
-    "invalidEmail": "Wpisz prawidłowy adres e-mail."
+    "invalidEmail": "Wpisz prawidłowy adres e-mail.",
+    "linkCopied": "✓ Link skopiowany!"
   },
   "home": {
     "heroBadge": "100% Oryginalne HD • Bez Znaków Wodnych • Strona i Telegram",

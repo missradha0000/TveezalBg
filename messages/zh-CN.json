@@ -33,7 +33,11 @@
     "cookieBannerText": "我们使用必要的功能偏好 Cookie 来记住您选择的界面语言，并保持编辑工作区流畅运行。您上传的照片将在处理完成后自动删除。",
     "cookieAccept": "接受偏好设置",
     "cookieLearnMore": "隐私政策",
-    "softAppDesc": "免费在线背景移除工具，支持导出 100% 原图 HD 透明 PNG 抠图、电商商品纯白色背景、证件蓝标准证件照以及单次 10 张批量处理。"
+    "softAppDesc": "免费在线背景移除工具，支持导出 100% 原图 HD 透明 PNG 抠图、电商商品纯白色背景、证件蓝标准证件照以及单次 10 张批量处理。",
+    "shareBtn": "分享",
+    "shareTveezal": "分享 Tveezal BG",
+    "shareWebsite": "分享网站",
+    "shareTitle": "Tveezal BG – 免费100%原画质HD背景去除工具"
   },
   "meta": {
     "home": {
@@ -166,7 +170,8 @@
     "invalidFileType": "不支持的文件格式。请上传 JPG、PNG 或 WEBP 图片。",
     "fileTooLarge": "图片超过 15 MB 大小限制，请选择更小的文件。",
     "formSubmitError": "无法提交请求，请检查网络连接后重试。",
-    "invalidEmail": "请输入有效的电子邮箱地址。"
+    "invalidEmail": "请输入有效的电子邮箱地址。",
+    "linkCopied": "✓ 链接已复制！"
   },
   "home": {
     "heroBadge": "100% 原图 HD • 无水印 • 网页端 & Telegram",

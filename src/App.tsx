@@ -32,8 +32,8 @@ import {
   Upload,
   X,
 } from 'lucide-react';
-import studioWhitePassportImg from './assets/images/studio_white_passport_split_1796553801426.webp';
-import bulk10GridImg from './assets/images/bulk_10_grid_showcase_1796553802098.webp';
+import studioWhitePassportImg from './assets/images/tveezal-bg-passport-blue-studio.webp';
+import bulk10GridImg from './assets/images/tveezal-bg-bulk-10-grid.webp';
 import { TOOL_MEDIA_CONFIG } from './toolLandingPages';
 import {
   acceptCookieConsent,
@@ -182,32 +182,32 @@ const PASSPORT_SWATCHES = ['#FFFFFF', '#F8FAFC', '#E2E8F0', '#DBEAFE'] as const;
 
 const GALLERY_MEDIA = [
   {
-    before: '/assets/media/WhatsApp_Image_2026-12-06_at_5.41.42_PM_6fc92350.webp',
-    after: '/assets/media/WhatsApp_Image_2026-12-06_at_5.42.16_PM_8a6a9c4f.webp',
+    before: '/assets/media/tveezal-bg-people-before.webp',
+    after: '/assets/media/tveezal-bg-people-after.webp',
     w: 1920,
     h: 1280,
   },
   {
-    before: '/assets/media/WhatsApp_Image_2026-12-06_at_5.46.11_PM_35db4b56.webp',
-    after: '/assets/media/WhatsApp_Image_2026-12-06_at_5.47.14_PM_4727070c.webp',
+    before: '/assets/media/tveezal-bg-product-before.webp',
+    after: '/assets/media/tveezal-bg-product-after.webp',
     w: 1600,
     h: 1600,
   },
   {
-    before: '/assets/media/WhatsApp_Image_2026-12-06_at_5.44.09_PM_f06bf4d0.webp',
-    after: '/assets/media/WhatsApp_Image_2026-12-06_at_5.44.38_PM_5dbabead.webp',
+    before: '/assets/media/tveezal-bg-car-before.webp',
+    after: '/assets/media/tveezal-bg-car-after.webp',
     w: 1920,
     h: 1280,
   },
   {
-    before: '/assets/media/WhatsApp_Image_2026-12-06_at_5.48.46_PM_cdec50e7.webp',
-    after: '/assets/media/WhatsApp_Image_2026-12-06_at_6.02.15_PM_8070716b.webp',
+    before: '/assets/media/tveezal-bg-object-before.webp',
+    after: '/assets/media/tveezal-bg-object-after.webp',
     w: 1920,
     h: 1280,
   },
   {
-    before: '/assets/media/WhatsApp_Image_2026-12-06_at_6.07.27_PM_e7179756.webp',
-    after: '/assets/media/WhatsApp_Image_2026-12-06_at_6.08.27_PM_06856d51.webp',
+    before: '/assets/media/tveezal-bg-logo-before.webp',
+    after: '/assets/media/tveezal-bg-logo-cutout.webp',
     w: 1600,
     h: 1600,
   },
@@ -476,7 +476,7 @@ export default function App({
       el.href = href;
     };
 
-    const ogImageUrl = `${SITE_ORIGIN}/tveezal-bg-features-hd-cutout.png`;
+    const ogImageUrl = `${SITE_ORIGIN}/tveezal-bg-og-preview.png`;
     const softwareAppId = `${SITE_ORIGIN}/#software`;
 
     upsertMeta('name', 'description', pageDesc);
@@ -840,6 +840,49 @@ export default function App({
   const getNavLabel = (navView: 'home' | 'features' | 'pricing' | 'about' | 'contact' | 'blog') =>
     navView === 'home' ? m.nav.removeBackground : m.meta[navView].breadcrumbLabel;
 
+  const copyShareFallback = async (urlToCopy: string) => {
+    try {
+      if (navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(urlToCopy);
+        showToast(m.toasts.linkCopied);
+        return;
+      }
+    } catch {
+      /* fallback below */
+    }
+    try {
+      const tempInput = document.createElement('textarea');
+      tempInput.value = urlToCopy;
+      tempInput.setAttribute('readonly', '');
+      tempInput.style.position = 'fixed';
+      tempInput.style.opacity = '0';
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempInput);
+      showToast(m.toasts.linkCopied);
+    } catch {
+      showToast(m.toasts.linkCopied);
+    }
+  };
+
+  const handleShareWebsite = async () => {
+    if (typeof navigator !== 'undefined' && typeof navigator.share === 'function') {
+      try {
+        await navigator.share({
+          title: m.common.shareTitle,
+          url: window.location.origin,
+        });
+        return;
+      } catch (err) {
+        if (err instanceof DOMException && err.name === 'AbortError') {
+          return;
+        }
+      }
+    }
+    await copyShareFallback(SITE_ORIGIN);
+  };
+
   const handleGoogleLogin = async () => {
     if (!isConfiguredUrl(CONFIG.BACKEND_API_URL) || !isConfiguredKey(CONFIG.GOOGLE_CLIENT_ID)) {
       showToast(m.toasts.authServiceConnecting);
@@ -1088,7 +1131,7 @@ export default function App({
           >
             <div className="w-11 h-11 flex items-center justify-center overflow-hidden group-hover:scale-105 transition">
               <img
-                src="/assets/media/WhatsApp_Image_2026-12-05_at_5.31.28_PM_794dfd9c.webp"
+                src="/assets/media/tveezal-bg-brand-logo.webp"
                 alt={m.common.brandName}
                 width={1600}
                 height={1600}
@@ -1266,6 +1309,18 @@ export default function App({
               labels={languageDropdownLabels}
             />
 
+            {/* Compact Share Pill Button */}
+            <button
+              type="button"
+              onClick={() => void handleShareWebsite()}
+              aria-label={m.common.shareWebsite}
+              title={m.common.shareWebsite}
+              className="inline-flex items-center gap-1.5 bg-gray-100 hover:bg-gray-200/80 text-[#18181B] border border-gray-200 px-2.5 sm:px-3.5 py-1.5 rounded-full text-xs font-bold shadow-xs transition whitespace-nowrap"
+            >
+              <Share2 className="w-3.5 h-3.5 text-[#18181B] shrink-0" />
+              <span>{m.common.shareBtn}</span>
+            </button>
+
             {/* 3-Dot Triangle Menu Button */}
             <div className="flex items-center">
               <button
@@ -1300,7 +1355,7 @@ export default function App({
               <div className="flex items-center gap-2.5">
                 <div className="w-8 h-8 flex items-center justify-center overflow-hidden">
                   <img
-                    src="/assets/media/WhatsApp_Image_2026-12-05_at_5.31.28_PM_794dfd9c.webp"
+                    src="/assets/media/tveezal-bg-brand-logo.webp"
                     alt={m.common.brandName}
                     width={1600}
                     height={1600}
@@ -1432,6 +1487,19 @@ export default function App({
               <ExternalLink className="w-3.5 h-3.5 opacity-80" />
             </a>
 
+            {/* Full-Width Share Tveezal BG Button */}
+            <button
+              type="button"
+              onClick={() => {
+                setShowTriangleMenu(false);
+                void handleShareWebsite();
+              }}
+              className="w-full bg-[#FEFCE8] hover:bg-amber-100 text-[#18181B] border border-amber-200/80 font-bold py-3 px-4 rounded-2xl shadow-xs transition flex items-center justify-center gap-2 text-sm"
+            >
+              <Share2 className="w-4 h-4 text-[#18181B]" />
+              <span>{m.common.shareTveezal}</span>
+            </button>
+
             {/* Legal Links */}
             <div className="pt-3 border-t border-gray-100 flex items-center justify-between px-2 text-xs font-semibold text-gray-500">
               <button
@@ -1522,7 +1590,7 @@ export default function App({
               >
                 <div className="w-full aspect-[3/2] relative rounded-2xl overflow-hidden checkerboard-bg flex items-center justify-center">
                   <img
-                    src="/assets/media/WhatsApp_Image_2026-12-05_at_5.01.50_PM_1227ebe8.webp"
+                    src="/assets/media/tveezal-bg-hero-before-after.webp"
                     alt={t.heroImageAlt}
                     width={1920}
                     height={1280}
@@ -1964,16 +2032,16 @@ export default function App({
                       }
                     > = {
                       people: {
-                        before: '/assets/media/WhatsApp_Image_2026-12-06_at_5.41.42_PM_6fc92350.webp',
-                        after: '/assets/media/WhatsApp_Image_2026-12-06_at_5.42.16_PM_8a6a9c4f.webp',
+                        before: '/assets/media/tveezal-bg-people-before.webp',
+                        after: '/assets/media/tveezal-bg-people-after.webp',
                         altBefore: t.categoryAlts.peopleBefore,
                         altAfter: t.categoryAlts.peopleAfter,
                         w: 1920,
                         h: 1280,
                       },
                       products: {
-                        before: '/assets/media/WhatsApp_Image_2026-12-06_at_5.46.11_PM_35db4b56.webp',
-                        after: '/assets/media/WhatsApp_Image_2026-12-06_at_5.47.14_PM_4727070c.webp',
+                        before: '/assets/media/tveezal-bg-product-before.webp',
+                        after: '/assets/media/tveezal-bg-product-after.webp',
                         altBefore: t.categoryAlts.productsBefore,
                         altAfter: t.categoryAlts.productsAfter,
                         w: 1600,
@@ -1981,24 +2049,24 @@ export default function App({
                         isSquare: true,
                       },
                       cars: {
-                        before: '/assets/media/WhatsApp_Image_2026-12-06_at_5.44.09_PM_f06bf4d0.webp',
-                        after: '/assets/media/WhatsApp_Image_2026-12-06_at_5.44.38_PM_5dbabead.webp',
+                        before: '/assets/media/tveezal-bg-car-before.webp',
+                        after: '/assets/media/tveezal-bg-car-after.webp',
                         altBefore: t.categoryAlts.carsBefore,
                         altAfter: t.categoryAlts.carsAfter,
                         w: 1920,
                         h: 1280,
                       },
                       objects: {
-                        before: '/assets/media/WhatsApp_Image_2026-12-06_at_5.48.46_PM_cdec50e7.webp',
-                        after: '/assets/media/WhatsApp_Image_2026-12-06_at_6.02.15_PM_8070716b.webp',
+                        before: '/assets/media/tveezal-bg-object-before.webp',
+                        after: '/assets/media/tveezal-bg-object-after.webp',
                         altBefore: t.categoryAlts.objectsBefore,
                         altAfter: t.categoryAlts.objectsAfter,
                         w: 1920,
                         h: 1280,
                       },
                       logos: {
-                        before: '/assets/media/WhatsApp_Image_2026-12-06_at_6.07.27_PM_e7179756.webp',
-                        after: '/assets/media/WhatsApp_Image_2026-12-06_at_6.08.27_PM_06856d51.webp',
+                        before: '/assets/media/tveezal-bg-logo-before.webp',
+                        after: '/assets/media/tveezal-bg-logo-cutout.webp',
                         altBefore: t.categoryAlts.logosBefore,
                         altAfter: t.categoryAlts.logosAfter,
                         w: 1600,
@@ -2115,7 +2183,7 @@ export default function App({
                   <div className="lg:col-span-7 flex justify-center">
                     <div className="w-full max-w-[380px] aspect-[3/4] relative rounded-[28px] overflow-hidden checkerboard-bg shadow-md border border-gray-100">
                       <img
-                        src="/assets/media/WhatsApp_Image_2026-12-05_at_5.05.50_PM_01fc86e0.webp"
+                        src="/assets/media/tveezal-bg-portrait-hair-cutout.webp"
                         alt={t.row1Alt}
                         width={1264}
                         height={1632}
@@ -2138,7 +2206,7 @@ export default function App({
                 <section className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
                   <div className="lg:col-span-7 relative rounded-[28px] overflow-hidden checkerboard-bg shadow-md border border-gray-100 aspect-[3/2] order-2 lg:order-1">
                     <img
-                      src="/assets/media/WhatsApp_Image_2026-12-05_at_5.03.23_PM_d4c83fb9.webp"
+                      src="/assets/media/tveezal-bg-product-ecommerce-cutout.webp"
                       alt={t.row2Alt}
                       width={1920}
                       height={1280}
@@ -2222,7 +2290,7 @@ export default function App({
                       <div className="col-span-4 bg-white rounded-2xl p-2 shadow-lg border border-gray-200">
                         <div className="aspect-[3/4] rounded-xl checkerboard-bg overflow-hidden">
                           <img
-                            src="/assets/media/WhatsApp_Image_2026-12-05_at_5.05.50_PM_01fc86e0.webp"
+                            src="/assets/media/tveezal-bg-portrait-hair-cutout.webp"
                             alt={t.row4MobileAlt}
                             width={1264}
                             height={1632}
@@ -2241,7 +2309,7 @@ export default function App({
                         </span>
                         <div className="aspect-[3/2] rounded-xl checkerboard-bg overflow-hidden">
                           <img
-                            src="/assets/media/WhatsApp_Image_2026-12-05_at_5.01.50_PM_1227ebe8.webp"
+                            src="/assets/media/tveezal-bg-hero-before-after.webp"
                             alt={t.row4DesktopAlt}
                             width={1920}
                             height={1280}
@@ -2862,7 +2930,7 @@ export default function App({
                   <div className="w-full max-w-[360px] aspect-[3/4] relative rounded-2xl overflow-hidden checkerboard-bg flex items-center justify-center shadow-lg border border-gray-200">
                     <div className="absolute inset-0 bg-gradient-to-tr from-black/20 to-transparent pointer-events-none z-10"></div>
                     <img
-                      src="/assets/media/WhatsApp_Image_2026-12-05_at_5.05.50_PM_01fc86e0.webp"
+                      src="/assets/media/tveezal-bg-portrait-hair-cutout.webp"
                       alt={fui.block1Alt}
                       width={1264}
                       height={1632}
@@ -2959,7 +3027,7 @@ export default function App({
                 <div className="lg:col-span-6 relative rounded-2xl overflow-hidden aspect-[3/2] checkerboard-bg flex items-center justify-center shadow-lg border border-gray-200 order-1 lg:order-2">
                   <div className="absolute inset-0 bg-gradient-to-tr from-black/20 to-transparent pointer-events-none z-10"></div>
                   <img
-                    src="/assets/media/WhatsApp_Image_2026-12-05_at_5.03.23_PM_d4c83fb9.webp"
+                    src="/assets/media/tveezal-bg-product-ecommerce-cutout.webp"
                     alt={fui.block2Alt}
                     width={1920}
                     height={1280}
@@ -2977,7 +3045,7 @@ export default function App({
                 <div className="lg:col-span-6 relative rounded-2xl overflow-hidden aspect-[3/2] checkerboard-bg flex items-center justify-center shadow-lg border border-gray-200">
                   <div className="absolute inset-0 bg-gradient-to-tr from-black/20 to-transparent pointer-events-none z-10"></div>
                   <img
-                    src="/assets/media/WhatsApp_Image_2026-12-05_at_4.59.32_PM_ec01bb2b.webp"
+                    src="/assets/media/tveezal-bg-hd-batch-showcase.webp"
                     alt={fui.block3Alt}
                     width={1920}
                     height={1280}
@@ -4153,7 +4221,7 @@ export default function App({
             <div className="flex items-center gap-3">
               <div className="w-11 h-11 flex items-center justify-center overflow-hidden">
                 <img
-                  src="/assets/media/WhatsApp_Image_2026-12-05_at_5.31.28_PM_794dfd9c.webp"
+                  src="/assets/media/tveezal-bg-brand-logo.webp"
                   alt={m.common.brandName}
                   width={1600}
                   height={1600}
@@ -4272,6 +4340,16 @@ export default function App({
                   </a>
                 </li>
               ))}
+              <li>
+                <button
+                  type="button"
+                  onClick={() => void handleShareWebsite()}
+                  className="hover:text-[#18181B] inline-flex items-center gap-1.5 transition"
+                >
+                  <Share2 className="w-3.5 h-3.5" />
+                  <span>{m.common.shareWebsite}</span>
+                </button>
+              </li>
             </ul>
           </div>
         </div>
@@ -4303,7 +4381,7 @@ export default function App({
             <div className="flex items-center justify-center gap-2.5 pt-1">
               <div className="w-9 h-9 flex items-center justify-center overflow-hidden">
                 <img
-                  src="/assets/media/WhatsApp_Image_2026-12-05_at_5.31.28_PM_794dfd9c.webp"
+                  src="/assets/media/tveezal-bg-brand-logo.webp"
                   alt={m.common.brandName}
                   width={1600}
                   height={1600}

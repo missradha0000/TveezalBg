@@ -33,7 +33,11 @@
     "cookieBannerText": "We gebruiken een essentiële voorkeurscookie om uw gekozen taal te onthouden en uw bewerkingsruimte snel te houden. Geüploade foto's worden direct na verwerking automatisch verwijderd.",
     "cookieAccept": "Voorkeuren accepteren",
     "cookieLearnMore": "Privacybeleid",
-    "softAppDesc": "Gratis online achtergrondverwijderaar voor 100% originele HD Transparante PNG uitsneden, Zuiver Wit productachtergronden, Paspoortblauw pasfoto's en 10-foto bulkverwerking."
+    "softAppDesc": "Gratis online achtergrondverwijderaar voor 100% originele HD Transparante PNG uitsneden, Zuiver Wit productachtergronden, Paspoortblauw pasfoto's en 10-foto bulkverwerking.",
+    "shareBtn": "Delen",
+    "shareTveezal": "Deel Tveezal BG",
+    "shareWebsite": "Website delen",
+    "shareTitle": "Tveezal BG – Gratis 100% originele HD achtergrondverwijderaar"
   },
   "meta": {
     "home": {
@@ -166,7 +170,8 @@
     "invalidFileType": "Niet-ondersteund bestandsformaat. Upload een JPG-, PNG- of WEBP-afbeelding.",
     "fileTooLarge": "De afbeelding overschrijdt de limiet van 15 MB. Kies een kleiner bestand.",
     "formSubmitError": "Uw verzoek kon niet worden verzonden. Controleer uw verbinding en probeer het opnieuw.",
-    "invalidEmail": "Voer een geldig e-mailadres in."
+    "invalidEmail": "Voer een geldig e-mailadres in.",
+    "linkCopied": "✓ Link gekopieerd!"
   },
   "home": {
     "heroBadge": "100% Originele HD • Geen Watermerken • Web & Telegram",

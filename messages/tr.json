@@ -33,7 +33,11 @@
     "cookieBannerText": "Seçtiğiniz dili hatırlamak ve düzenleme alanını hızlı tutmak için zorunlu bir tercih çerezi kullanıyoruz. Yüklenen fotoğraflar işlemden hemen sonra otomatik olarak silinir.",
     "cookieAccept": "Tercihleri Kabul Et",
     "cookieLearnMore": "Gizlilik Politikası",
-    "softAppDesc": "%100 Orijinal HD Şeffaf PNG dekupe çıktıları, Saf Beyaz e-ticaret ürün arka planları, Pasaport Mavisi vesikalık fotoğraflar ve 10 görsellik grup işleme sunan ücretsiz çevrimiçi arka plan kaldırıcı."
+    "softAppDesc": "%100 Orijinal HD Şeffaf PNG dekupe çıktıları, Saf Beyaz e-ticaret ürün arka planları, Pasaport Mavisi vesikalık fotoğraflar ve 10 görsellik grup işleme sunan ücretsiz çevrimiçi arka plan kaldırıcı.",
+    "shareBtn": "Paylaş",
+    "shareTveezal": "Tveezal BG'yi Paylaş",
+    "shareWebsite": "Web Sitesini Paylaş",
+    "shareTitle": "Tveezal BG – Ücretsiz %100 Orijinal HD Arka Plan Kaldırıcı"
   },
   "meta": {
     "home": {
@@ -166,7 +170,8 @@
     "invalidFileType": "Desteklenmeyen dosya biçimi. Lütfen JPG, PNG veya WEBP görseli yükleyin.",
     "fileTooLarge": "Görsel 15 MB boyut sınırını aşıyor. Lütfen daha küçük bir dosya seçin.",
     "formSubmitError": "İsteğiniz gönderilemedi. Bağlantınızı kontrol edip tekrar deneyin.",
-    "invalidEmail": "Lütfen geçerli bir e-posta adresi girin."
+    "invalidEmail": "Lütfen geçerli bir e-posta adresi girin.",
+    "linkCopied": "✓ Bağlantı kopyalandı!"
   },
   "home": {
     "heroBadge": "%100 Orijinal HD • Filigransız • Web & Telegram",

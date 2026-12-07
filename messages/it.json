@@ -33,7 +33,11 @@
     "cookieBannerText": "Utilizziamo un cookie tecnico essenziale per ricordare la lingua scelta e mantenere reattivo l'editor. Le foto caricate vengono eliminate automaticamente dopo l'elaborazione.",
     "cookieAccept": "Accetta preferenze",
     "cookieLearnMore": "Informativa Privacy",
-    "softAppDesc": "Strumento gratuito online per rimuovere lo sfondo in HD 100% originale con PNG trasparente, sfondi Bianco Puro per e-commerce, Blu Passaporto e lotti da 10 immagini."
+    "softAppDesc": "Strumento gratuito online per rimuovere lo sfondo in HD 100% originale con PNG trasparente, sfondi Bianco Puro per e-commerce, Blu Passaporto e lotti da 10 immagini.",
+    "shareBtn": "Condividi",
+    "shareTveezal": "Condividi Tveezal BG",
+    "shareWebsite": "Condividi sito web",
+    "shareTitle": "Tveezal BG – Rimozione sfondo HD 100% originale gratuita"
   },
   "meta": {
     "home": {
@@ -166,7 +170,8 @@
     "invalidFileType": "Formato file non supportato. Carica un'immagine JPG, PNG o WEBP.",
     "fileTooLarge": "L'immagine supera il limite di 15 MB. Scegli un file più piccolo.",
     "formSubmitError": "Impossibile inviare la richiesta. Controlla la connessione e riprova.",
-    "invalidEmail": "Inserisci un indirizzo email valido."
+    "invalidEmail": "Inserisci un indirizzo email valido.",
+    "linkCopied": "✓ Link copiato!"
   },
   "home": {
     "heroBadge": "HD 100% Originale • Zero Filigrane • Web & Telegram",

@@ -33,7 +33,11 @@
     "cookieBannerText": "選択した言語設定を記憶し、編集作業画面を快適に保つために必須の設定Cookieを使用します。アップロードされた写真は処理後に自動削除されます。",
     "cookieAccept": "設定を許可する",
     "cookieLearnMore": "プライバシーポリシー",
-    "softAppDesc": "100%オリジナルHDの透過PNG切り抜き、EC商品向けのピュアホワイト背景、パスポートブルー証明写真、10枚一括処理を提供する無料オンライン背景切り抜きツール。"
+    "softAppDesc": "100%オリジナルHDの透過PNG切り抜き、EC商品向けのピュアホワイト背景、パスポートブルー証明写真、10枚一括処理を提供する無料オンライン背景切り抜きツール。",
+    "shareBtn": "共有",
+    "shareTveezal": "Tveezal BG を共有",
+    "shareWebsite": "サイトを共有",
+    "shareTitle": "Tveezal BG – 無料100%オリジナルHD背景透過ツール"
   },
   "meta": {
     "home": {
@@ -166,7 +170,8 @@
     "invalidFileType": "非対応のファイル形式です。JPG、PNG、または WEBP 画像をアップロードしてください。",
     "fileTooLarge": "画像サイズが 15 MB の上限を超えています。より小さいファイルを選択してください。",
     "formSubmitError": "リクエストを送信できませんでした。接続を確認してもう一度お試しください。",
-    "invalidEmail": "有効なメールアドレスを入力してください。"
+    "invalidEmail": "有効なメールアドレスを入力してください。",
+    "linkCopied": "✓ リンクをコピーしました！"
   },
   "home": {
     "heroBadge": "100%オリジナルHD • 透かしなし • Web & Telegram",

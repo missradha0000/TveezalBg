@@ -33,7 +33,11 @@
     "cookieBannerText": "Kami menggunakan cookie preferensi penting untuk mengingat bahasa pilihan Anda dan menjaga ruang edit tetap responsif. Foto yang diunggah terhapus otomatis setelah selesai diproses.",
     "cookieAccept": "Terima Preferensi",
     "cookieLearnMore": "Kebijakan Privasi",
-    "softAppDesc": "Penghapus Latar Belakang online gratis yang menghasilkan potongan objek PNG Transparan 100% HD asli, latar Putih Murni untuk toko online, pasfoto Biru Paspor, dan unggah massal 10 foto."
+    "softAppDesc": "Penghapus Latar Belakang online gratis yang menghasilkan potongan objek PNG Transparan 100% HD asli, latar Putih Murni untuk toko online, pasfoto Biru Paspor, dan unggah massal 10 foto.",
+    "shareBtn": "Bagikan",
+    "shareTveezal": "Bagikan Tveezal BG",
+    "shareWebsite": "Bagikan Situs Web",
+    "shareTitle": "Tveezal BG – Penghapus Latar Belakang HD 100% Asli Gratis"
   },
   "meta": {
     "home": {
@@ -166,7 +170,8 @@
     "invalidFileType": "Format file tidak didukung. Unggah gambar JPG, PNG, atau WEBP.",
     "fileTooLarge": "Ukuran gambar melebihi batas 15 MB. Pilih file yang lebih kecil.",
     "formSubmitError": "Permintaan Anda tidak dapat dikirim. Periksa koneksi Anda dan coba lagi.",
-    "invalidEmail": "Masukkan alamat email yang valid."
+    "invalidEmail": "Masukkan alamat email yang valid.",
+    "linkCopied": "✓ Tautan Disalin!"
   },
   "home": {
     "heroBadge": "100% HD Asli • Tanpa Tanda Air • Web & Telegram",

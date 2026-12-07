@@ -33,7 +33,11 @@
     "cookieBannerText": "Nous utilisons un cookie de préférence essentiel pour mémoriser votre langue choisie et préserver la fluidité de votre atelier. Vos photos sont supprimées automatiquement après traitement.",
     "cookieAccept": "Accepter les préférences",
     "cookieLearnMore": "Politique de confidentialité",
-    "softAppDesc": "Suppresseur d'arrière-plan en ligne gratuit offrant détourage PNG transparent 100% HD original, fonds Blanc Pur e-commerce, photo d'identité Bleu Passeport et lot de 10 images."
+    "softAppDesc": "Suppresseur d'arrière-plan en ligne gratuit offrant détourage PNG transparent 100% HD original, fonds Blanc Pur e-commerce, photo d'identité Bleu Passeport et lot de 10 images.",
+    "shareBtn": "Partager",
+    "shareTveezal": "Partager Tveezal BG",
+    "shareWebsite": "Partager le site",
+    "shareTitle": "Tveezal BG – Suppresseur d'arrière-plan HD 100% original gratuit"
   },
   "meta": {
     "home": {
@@ -166,7 +170,8 @@
     "invalidFileType": "Format de fichier non pris en charge. Veuillez importer une image JPG, PNG ou WEBP.",
     "fileTooLarge": "L'image dépasse la limite de 15 Mo. Veuillez choisir un fichier plus petit.",
     "formSubmitError": "Impossible d'envoyer votre demande. Vérifiez votre connexion et réessayez.",
-    "invalidEmail": "Veuillez saisir une adresse e-mail valide."
+    "invalidEmail": "Veuillez saisir une adresse e-mail valide.",
+    "linkCopied": "✓ Lien copié !"
   },
   "home": {
     "heroBadge": "100% HD Original • Zéro Filigrane • Web & Telegram",

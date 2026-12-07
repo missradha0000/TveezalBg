@@ -33,7 +33,11 @@
     "cookieBannerText": "Usamos um cookie essencial de preferência para lembrar o idioma escolhido e manter seu espaço de edição rápido. As fotos enviadas são apagadas automaticamente após o processamento.",
     "cookieAccept": "Aceitar preferências",
     "cookieLearnMore": "Política de Privacidade",
-    "softAppDesc": "Removedor de Fundo online gratuito com recortes PNG transparente em 100% HD original, fundo Branco Puro para e-commerce, foto para passaporte Azul Passaporte e envio em massa de 10 imagens."
+    "softAppDesc": "Removedor de Fundo online gratuito com recortes PNG transparente em 100% HD original, fundo Branco Puro para e-commerce, foto para passaporte Azul Passaporte e envio em massa de 10 imagens.",
+    "shareBtn": "Compartilhar",
+    "shareTveezal": "Compartilhar Tveezal BG",
+    "shareWebsite": "Compartilhar site",
+    "shareTitle": "Tveezal BG – Removedor de Fundo HD 100% Original grátis"
   },
   "meta": {
     "home": {
@@ -166,7 +170,8 @@
     "invalidFileType": "Formato de arquivo não suportado. Envie uma imagem JPG, PNG ou WEBP.",
     "fileTooLarge": "A imagem excede o limite de 15 MB. Escolha um arquivo menor.",
     "formSubmitError": "Não foi possível enviar sua solicitação. Verifique sua conexão e tente novamente.",
-    "invalidEmail": "Digite um endereço de e-mail válido."
+    "invalidEmail": "Digite um endereço de e-mail válido.",
+    "linkCopied": "✓ Link copiado!"
   },
   "home": {
     "heroBadge": "100% HD Original • Zero Marcas d'Água • Web e Telegram",

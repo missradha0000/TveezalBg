@@ -33,7 +33,11 @@
     "cookieBannerText": "선택한 언어 설정을 기억하고 쾌적한 편집 작업 환경을 유지하기 위해 필수 환경설정 쿠키를 사용합니다. 업로드한 사진은 처리 직후 자동 삭제됩니다.",
     "cookieAccept": "환경설정 동의",
     "cookieLearnMore": "개인정보 처리방침",
-    "softAppDesc": "100% 원본 HD 투명 PNG 누끼 컷아웃, 이커머스 순백색 상품 배경, 여권 블루 증명사진 및 10장 대량 처리를 지원하는 무료 온라인 배경 제거 도구."
+    "softAppDesc": "100% 원본 HD 투명 PNG 누끼 컷아웃, 이커머스 순백색 상품 배경, 여권 블루 증명사진 및 10장 대량 처리를 지원하는 무료 온라인 배경 제거 도구.",
+    "shareBtn": "공유",
+    "shareTveezal": "Tveezal BG 공유",
+    "shareWebsite": "웹사이트 공유",
+    "shareTitle": "Tveezal BG – 무료 100% 원본 HD 배경 제거"
   },
   "meta": {
     "home": {
@@ -166,7 +170,8 @@
     "invalidFileType": "지원하지 않는 파일 형식입니다. JPG, PNG 또는 WEBP 이미지를 업로드해 주세요.",
     "fileTooLarge": "이미지 크기가 15 MB 제한을 초과합니다. 더 작은 파일을 선택해 주세요.",
     "formSubmitError": "요청을 전송할 수 없습니다. 연결 상태를 확인한 후 다시 시도해 주세요.",
-    "invalidEmail": "유효한 이메일 주소를 입력해 주세요."
+    "invalidEmail": "유효한 이메일 주소를 입력해 주세요.",
+    "linkCopied": "✓ 링크가 복사되었습니다!"
   },
   "home": {
     "heroBadge": "100% 원본 HD • 워터마크 없음 • 웹 & Telegram",

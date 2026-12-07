@@ -33,7 +33,11 @@
     "cookieBannerText": "Chúng tôi sử dụng cookie tùy chọn thiết yếu để ghi nhớ ngôn ngữ bạn đã chọn và giúp không gian chỉnh sửa hoạt động mượt mà. Ảnh tải lên được xóa tự động sau khi xử lý.",
     "cookieAccept": "Chấp nhận Tùy chọn",
     "cookieLearnMore": "Chính sách Bảo mật",
-    "softAppDesc": "Công cụ xóa phông nền trực tuyến miễn phí xuất ảnh tách nền PNG trong suốt 100% HD Gốc, nền Trắng Tinh Khiết cho sản phẩm thương mại điện tử, ảnh hộ chiếu xanh và xử lý hàng loạt 10 ảnh."
+    "softAppDesc": "Công cụ xóa phông nền trực tuyến miễn phí xuất ảnh tách nền PNG trong suốt 100% HD Gốc, nền Trắng Tinh Khiết cho sản phẩm thương mại điện tử, ảnh hộ chiếu xanh và xử lý hàng loạt 10 ảnh.",
+    "shareBtn": "Chia sẻ",
+    "shareTveezal": "Chia sẻ Tveezal BG",
+    "shareWebsite": "Chia sẻ trang web",
+    "shareTitle": "Tveezal BG – Công cụ xóa nền HD 100% gốc miễn phí"
   },
   "meta": {
     "home": {
@@ -166,7 +170,8 @@
     "invalidFileType": "Định dạng tệp không được hỗ trợ. Vui lòng tải lên ảnh JPG, PNG hoặc WEBP.",
     "fileTooLarge": "Ảnh vượt quá giới hạn 15 MB. Vui lòng chọn tệp nhỏ hơn.",
     "formSubmitError": "Không thể gửi yêu cầu của bạn. Vui lòng kiểm tra kết nối và thử lại.",
-    "invalidEmail": "Vui lòng nhập địa chỉ email hợp lệ."
+    "invalidEmail": "Vui lòng nhập địa chỉ email hợp lệ.",
+    "linkCopied": "✓ Đã sao chép liên kết!"
   },
   "home": {
     "heroBadge": "100% HD Gốc • Không Logo Chìm • Web & Telegram",

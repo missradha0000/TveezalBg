@@ -33,7 +33,11 @@
     "cookieBannerText": "我們使用必要的偏好設定 Cookie 來記住您所選的介面語言，並維持編輯工作區順暢運作。您上傳的照片會在處理完成後自動刪除。",
     "cookieAccept": "接受偏好設定",
     "cookieLearnMore": "隱私權政策",
-    "softAppDesc": "免費線上背景移除工具，提供 100% 原圖 HD 透明 PNG 去背圖、電商純白色商品背景、證件藍證件照與單次 10 張批次處理功能。"
+    "softAppDesc": "免費線上背景移除工具，提供 100% 原圖 HD 透明 PNG 去背圖、電商純白色商品背景、證件藍證件照與單次 10 張批次處理功能。",
+    "shareBtn": "分享",
+    "shareTveezal": "分享 Tveezal BG",
+    "shareWebsite": "分享網站",
+    "shareTitle": "Tveezal BG – 免費100%原畫質HD去背工具"
   },
   "meta": {
     "home": {
@@ -166,7 +170,8 @@
     "invalidFileType": "不支援的檔案格式。請上傳 JPG、PNG 或 WEBP 圖片。",
     "fileTooLarge": "圖片超過 15 MB 大小限制，請選擇較小的檔案。",
     "formSubmitError": "無法送出請求，請檢查網路連線後重試。",
-    "invalidEmail": "請輸入有效的電子郵件地址。"
+    "invalidEmail": "請輸入有效的電子郵件地址。",
+    "linkCopied": "✓ 連結已複製！"
   },
   "home": {
     "heroBadge": "100% 原圖 HD • 無浮水印 • 網頁 & Telegram",
