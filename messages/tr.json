@@ -158,7 +158,15 @@
     "videoWaitlistToast": "Video Arka Plan Kaldırma bekleme listesine eklendiniz!",
     "contactSentToast": "Mesaj başarıyla gönderildi! 24 saat içinde size dönüş yapacağız.",
     "inviteCopied": "Davet bağlantısı panoya kopyalandı!",
-    "supportSent": "Destek mesajı gönderildi! 24 saat içinde yanıt vereceğiz."
+    "supportSent": "Destek mesajı gönderildi! 24 saat içinde yanıt vereceğiz.",
+    "authServiceConnecting": "Kimlik doğrulama hizmeti bağlanıyor. Lütfen biraz sonra tekrar deneyin.",
+    "paymentInitializing": "Ödeme ağ geçidi başlatılıyor. Canlı ödeme yakında aktif olacak.",
+    "processingServiceConnecting": "Görüntü işleme hizmeti bağlanıyor. Lütfen biraz sonra tekrar deneyin.",
+    "processingFailed": "Görüntü şu anda işlenemedi. Lütfen biraz sonra tekrar deneyin.",
+    "invalidFileType": "Desteklenmeyen dosya biçimi. Lütfen JPG, PNG veya WEBP görseli yükleyin.",
+    "fileTooLarge": "Görsel 15 MB boyut sınırını aşıyor. Lütfen daha küçük bir dosya seçin.",
+    "formSubmitError": "İsteğiniz gönderilemedi. Bağlantınızı kontrol edip tekrar deneyin.",
+    "invalidEmail": "Lütfen geçerli bir e-posta adresi girin."
   },
   "home": {
     "heroBadge": "%100 Orijinal HD • Filigransız • Web & Telegram",
@@ -480,10 +488,10 @@
     "copyBtn": "Kopyala",
     "payTitle": "VIP Ödemesini Tamamla",
     "payPlanPrefix": "Seçilen Paket:",
-    "paySimHeading": "Ödeme Ağ Geçidi Simülasyonu:",
+    "paySimHeading": "Güvenli Ödeme:",
     "paySimInr": "UPI / Hindistan Kartları ile güvenli öde (Razorpay)",
     "paySimUsd": "Uluslararası Kart / PayPal ile güvenli öde",
-    "paySimBtn": "Başarılı Ödemeyi Simüle Et",
+    "paySimBtn": "Güvenli Ödemeye Geç",
     "supportTitle": "Desteğe Ulaşın",
     "supportSub": "7/24 yanınızdayız. Telegram üzerinden ulaşın veya buradan mesaj gönderin.",
     "supportChannelTitle": "Telegram Kanalı",
@@ -944,7 +952,7 @@
   "privacy": {
     "h1": "Gizlilik Politikası",
     "updatedLabel": "Son güncelleme: {date}",
-    "intro": "tveezal.bg üzerinden erişilen Tveezal BG'de gizliliğiniz en yüksek önceliğimizdir. Bu Politika web stüdyomuzda ve Telegram botumuzda (@TveezalBgBot) bilgilerin nasıl toplandığını, işlendiğini ve korunduğunu açıklar.",
+    "intro": "tveezalbg.vercel.app üzerinden erişilen Tveezal BG'de gizliliğiniz en yüksek önceliğimizdir. Bu Politika web stüdyomuzda ve Telegram botumuzda (@TveezalBgBot) bilgilerin nasıl toplandığını, işlendiğini ve korunduğunu açıklar.",
     "sec1Title": "1. Hangi Bilgileri Neden Topluyoruz?",
     "sec1Body": "Google ya da Telegram ile giriş yaptığınızda veya çalışma alanını kullandığınızda yalnızca oturumunuzu yönetmek ve kotanızı eşitlemek amacıyla görünen ad, e-posta, profil resmi ve kredi bakiyesi gibi temel bilgileri saklayabiliriz.",
     "sec2Title": "2. Gerçek Zamanlı İşleme & Sıfır Saklama",
@@ -1484,5 +1492,8 @@
       ],
       "ctaLabel": "İmzayı Şeffaf Yap"
     }
+  },
+  "nav": {
+    "removeBackground": "Arka Planı Kaldır"
   }
 }

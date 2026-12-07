@@ -158,7 +158,15 @@
     "videoWaitlistToast": "Dodano do listy oczekujących na usuwanie tła z wideo!",
     "contactSentToast": "Wiadomość wysłana! Odpowiemy w ciągu 24 godzin.",
     "inviteCopied": "Link polecający skopiowano do schowka!",
-    "supportSent": "Zgłoszenie wysłane! Odpowiemy w ciągu 24 godzin."
+    "supportSent": "Zgłoszenie wysłane! Odpowiemy w ciągu 24 godzin.",
+    "authServiceConnecting": "Trwa łączenie z usługą uwierzytelniania. Spróbuj ponownie za chwilę.",
+    "paymentInitializing": "Bramka płatności jest inicjalizowana. Płatności na żywo będą wkrótce dostępne.",
+    "processingServiceConnecting": "Trwa łączenie z usługą przetwarzania obrazów. Spróbuj ponownie za chwilę.",
+    "processingFailed": "Nie można teraz przetworzyć obrazu. Spróbuj ponownie za chwilę.",
+    "invalidFileType": "Nieobsługiwany format pliku. Prześlij obraz JPG, PNG lub WEBP.",
+    "fileTooLarge": "Obraz przekracza limit 15 MB. Wybierz mniejszy plik.",
+    "formSubmitError": "Nie udało się wysłać zgłoszenia. Sprawdź połączenie i spróbuj ponownie.",
+    "invalidEmail": "Wpisz prawidłowy adres e-mail."
   },
   "home": {
     "heroBadge": "100% Oryginalne HD • Bez Znaków Wodnych • Strona i Telegram",
@@ -480,10 +488,10 @@
     "copyBtn": "Kopiuj",
     "payTitle": "Dokończ zakup VIP",
     "payPlanPrefix": "Wybrany pakiet:",
-    "paySimHeading": "Symulacja bramki płatności:",
+    "paySimHeading": "Bezpieczna płatność:",
     "paySimInr": "Płać bezpiecznie przez UPI / karty indyjskie (Razorpay)",
     "paySimUsd": "Płać bezpiecznie kartą międzynarodową / PayPal",
-    "paySimBtn": "Symuluj udaną płatność",
+    "paySimBtn": "Przejdź do bezpiecznej płatności",
     "supportTitle": "Kontakt z pomocą",
     "supportSub": "Pomagamy przez całą dobę 24/7. Napisz na Telegramie lub wyślij wiadomość poniżej.",
     "supportChannelTitle": "Kanał Telegram",
@@ -944,7 +952,7 @@
   "privacy": {
     "h1": "Polityka prywatności",
     "updatedLabel": "Ostatnia aktualizacja: {date}",
-    "intro": "W Tveezal BG (tveezal.bg) Twoja prywatność jest naszym najwyższym priorytetem. Ten dokument wyjaśnia sposób gromadzenia, przetwarzania i ochrony danych w studiu webowym i bocie Telegram (@TveezalBgBot).",
+    "intro": "W Tveezal BG (tveezalbg.vercel.app) Twoja prywatność jest naszym najwyższym priorytetem. Ten dokument wyjaśnia sposób gromadzenia, przetwarzania i ochrony danych w studiu webowym i bocie Telegram (@TveezalBgBot).",
     "sec1Title": "1. Jakie informacje zbieramy i dlaczego",
     "sec1Body": "Po zalogowaniu przez Google lub Telegram możemy zapisać podstawowe dane profilu (nazwę wyświetlaną, adres e-mail, awatar i saldo kredytów) wyłącznie w celu obsługi sesji i synchronizacji limitu.",
     "sec2Title": "2. Przetwarzanie na żywo bez przechowywania",
@@ -1484,5 +1492,8 @@
       ],
       "ctaLabel": "Ustaw przezroczysty podpis"
     }
+  },
+  "nav": {
+    "removeBackground": "Usuń tło"
   }
 }

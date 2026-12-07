@@ -158,7 +158,15 @@
     "videoWaitlistToast": "동영상 배경 제거 대기자 명단에 등록되었습니다!",
     "contactSentToast": "메시지가 전송되었습니다! 24시간 이내에 답변드리겠습니다.",
     "inviteCopied": "초대 링크가 클립보드에 복사되었습니다!",
-    "supportSent": "지원 메시지가 전송되었습니다! 24시간 내에 회신해 드립니다."
+    "supportSent": "지원 메시지가 전송되었습니다! 24시간 내에 회신해 드립니다.",
+    "authServiceConnecting": "인증 서비스에 연결 중입니다. 잠시 후 다시 시도해 주세요.",
+    "paymentInitializing": "결제 게이트웨이를 초기화하고 있습니다. 곧 실시간 결제가 지원됩니다.",
+    "processingServiceConnecting": "이미지 처리 서비스에 연결 중입니다. 잠시 후 다시 시도해 주세요.",
+    "processingFailed": "지금 이미지를 처리할 수 없습니다. 잠시 후 다시 시도해 주세요.",
+    "invalidFileType": "지원하지 않는 파일 형식입니다. JPG, PNG 또는 WEBP 이미지를 업로드해 주세요.",
+    "fileTooLarge": "이미지 크기가 15 MB 제한을 초과합니다. 더 작은 파일을 선택해 주세요.",
+    "formSubmitError": "요청을 전송할 수 없습니다. 연결 상태를 확인한 후 다시 시도해 주세요.",
+    "invalidEmail": "유효한 이메일 주소를 입력해 주세요."
   },
   "home": {
     "heroBadge": "100% 원본 HD • 워터마크 없음 • 웹 & Telegram",
@@ -480,10 +488,10 @@
     "copyBtn": "복사",
     "payTitle": "VIP 결제 완료하기",
     "payPlanPrefix": "플랜:",
-    "paySimHeading": "결제 게이트웨이 시뮬레이션:",
+    "paySimHeading": "안전한 결제:",
     "paySimInr": "UPI / 인도 카드(Razorpay)로 안전하게 결제",
     "paySimUsd": "해외 카드 / PayPal 로 안전하게 결제",
-    "paySimBtn": "결제 성공 시뮬레이션",
+    "paySimBtn": "안전한 결제로 진행",
     "supportTitle": "고객 지원 문의",
     "supportSub": "연중무휴 24시간 도움을 드립니다. Telegram이나 메시지 폼으로 문의해 주세요.",
     "supportChannelTitle": "Telegram 채널",
@@ -944,7 +952,7 @@
   "privacy": {
     "h1": "개인정보 처리방침",
     "updatedLabel": "최종 업데이트: {date}",
-    "intro": "tveezal.bg 에서 운영되는 Tveezal BG는 사용자의 개인정보 보호를 최우선 가치로 삼습니다. 본 개인정보 처리방침은 웹 스튜디오 및 Telegram 봇(@TveezalBgBot) 전반에서 정보가 수집, 처리, 보호되는 방식을 설명합니다.",
+    "intro": "tveezalbg.vercel.app 에서 운영되는 Tveezal BG는 사용자의 개인정보 보호를 최우선 가치로 삼습니다. 본 개인정보 처리방침은 웹 스튜디오 및 Telegram 봇(@TveezalBgBot) 전반에서 정보가 수집, 처리, 보호되는 방식을 설명합니다.",
     "sec1Title": "1. 수집하는 정보와 목적",
     "sec1Body": "Google 또는 Telegram으로 로그인하거나 배경 제거 작업 공간을 이용할 때, 세션 관리 및 크레딧 할당량 동기화 목적에 한하여 표시 이름, 이메일 주소, 아바타 URL 및 활성 크레딧 잔액 등 기본 프로필 정보를 저장할 수 있습니다.",
     "sec2Title": "2. 실시간 이미지 처리 및 무보관 원칙",
@@ -1484,5 +1492,8 @@
       ],
       "ctaLabel": "서명 배경 투명화하기"
     }
+  },
+  "nav": {
+    "removeBackground": "배경 제거"
   }
 }

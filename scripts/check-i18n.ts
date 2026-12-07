@@ -166,7 +166,7 @@ function scanTsxHardcodedStrings(): { file: string; line: number; text: string }
           val === '@TveezalBgBot' ||
           val === 'support@tveezal.com' ||
           val === 'Ctrl+V' ||
-          val === 'tveezal.bg' ||
+          val === 'tveezalbg.vercel.app' ||
           /^[₹$]\d/.test(val)
         ) {
           continue;

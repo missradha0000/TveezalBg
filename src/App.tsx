@@ -17,7 +17,6 @@ import {
   Download,
   ExternalLink,
   Eye,
-  FileText,
   HelpCircle,
   Image as ImageIcon,
   Layers,
@@ -56,6 +55,7 @@ import {
   LocaleMessages,
   parseLocalizedRoute,
   setLanguageCookie,
+  SITE_ORIGIN,
   SUPPORTED_LANGS,
   SupportedLang,
   TOOL_SLUGS,
@@ -66,20 +66,93 @@ import {
   WorldLanguageCode,
 } from './components/LanguageDropdown';
 
-// ==========================================
-// CENTRALIZED PRODUCTION CONFIGURATION
-// ==========================================
 export const CONFIG = {
-  BACKEND_API_URL: import.meta.env.VITE_BACKEND_API_URL || 'YOUR_ORACLE_BACKEND_URL',
-  GOOGLE_CLIENT_ID: import.meta.env.VITE_GOOGLE_CLIENT_ID || 'YOUR_GOOGLE_CLIENT_ID',
-  TELEGRAM_BOT_USERNAME: import.meta.env.VITE_TELEGRAM_BOT_USERNAME || 'TveezalBgBot',
-  RAZORPAY_KEY_ID: import.meta.env.VITE_RAZORPAY_KEY_ID || 'YOUR_RAZORPAY_KEY_ID',
-  PAYPAL_CLIENT_ID: import.meta.env.VITE_PAYPAL_CLIENT_ID || 'YOUR_PAYPAL_CLIENT_ID',
-  ADSENSE_CLIENT_ID: import.meta.env.VITE_ADSENSE_CLIENT_ID || 'YOUR_ADSENSE_PUBLISHER_ID',
-  FORMSPREE_URL: import.meta.env.VITE_FORMSPREE_URL || 'https://formspree.io/f/mbgyjyev',
+  BACKEND_API_URL: (import.meta.env.VITE_BACKEND_API_URL || '').trim().replace(/\/+$/, ''),
+  GOOGLE_CLIENT_ID: (import.meta.env.VITE_GOOGLE_CLIENT_ID || '').trim(),
+  TELEGRAM_BOT_USERNAME: (import.meta.env.VITE_TELEGRAM_BOT_USERNAME || 'TveezalBgBot').trim(),
+  RAZORPAY_KEY_ID: (import.meta.env.VITE_RAZORPAY_KEY_ID || '').trim(),
+  PAYPAL_CLIENT_ID: (import.meta.env.VITE_PAYPAL_CLIENT_ID || '').trim(),
+  FORMSPREE_URL: (import.meta.env.VITE_FORMSPREE_URL || 'https://formspree.io/f/mbgyjyev').trim(),
 };
 
+const FILE_INPUT_ACCEPT = 'image/jpeg,image/png,image/webp';
+const ALLOWED_IMAGE_MIME_TYPES = new Set(['image/jpeg', 'image/png', 'image/webp']);
+const ALLOWED_IMAGE_EXTENSIONS = /\.(jpe?g|png|webp)$/i;
+const MAX_IMAGE_BYTES = 15 * 1024 * 1024;
+const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+function sanitizeTextInput(value: string, maxLength = 500): string {
+  return value
+    .replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g, '')
+    .replace(/[<>]/g, '')
+    .trim()
+    .slice(0, maxLength);
+}
+
+function isValidEmail(email: string): boolean {
+  return EMAIL_PATTERN.test(email) && email.length <= 254;
+}
+
+function isConfiguredUrl(url: string): boolean {
+  if (!url || /^YOUR_/i.test(url)) return false;
+  try {
+    const parsed = new URL(url);
+    return parsed.protocol === 'https:' || parsed.protocol === 'http:';
+  } catch {
+    return false;
+  }
+}
+
+function isConfiguredKey(key: string): boolean {
+  return Boolean(key) && !/^YOUR_/i.test(key);
+}
+
+function validateImageFile(file: File): 'ok' | 'type' | 'size' {
+  const validMime = ALLOWED_IMAGE_MIME_TYPES.has(file.type.toLowerCase());
+  const validExt = file.name ? ALLOWED_IMAGE_EXTENSIONS.test(file.name) : validMime;
+  if (!validMime || !validExt) return 'type';
+  if (file.size <= 0 || file.size > MAX_IMAGE_BYTES) return 'size';
+  return 'ok';
+}
+
 type AppView = CanonicalView;
+
+interface UserProfile {
+  name: string;
+  email: string;
+  avatar: string;
+  isVip: boolean;
+  planTier: 'free' | 'basic' | 'plus' | 'pro';
+  credits: number;
+  walletBalance: number;
+  referralCount: number;
+  referralCode?: string;
+  hasJoinedChannel: boolean;
+  claimedDailyBonus: boolean;
+}
+
+interface ExternalSdkWindow extends Window {
+  google?: {
+    accounts?: {
+      id?: {
+        initialize: (cfg: {
+          client_id: string;
+          callback: (resp: { credential?: string }) => void;
+        }) => void;
+        prompt: () => void;
+      };
+    };
+  };
+  Telegram?: {
+    Login?: {
+      auth: (
+        options: { bot_id: string; request_access?: string },
+        callback: (data: Record<string, unknown> | false) => void
+      ) => void;
+    };
+  };
+  Razorpay?: new (options: Record<string, unknown>) => { open: () => void };
+}
 
 interface AppProps {
   initialView?: AppView;
@@ -109,32 +182,32 @@ const PASSPORT_SWATCHES = ['#FFFFFF', '#F8FAFC', '#E2E8F0', '#DBEAFE'] as const;
 
 const GALLERY_MEDIA = [
   {
-    before: '/assets/aistudio/WhatsApp_Image_2026-12-06_at_5.41.42_PM_6fc92350.webp',
-    after: '/assets/aistudio/WhatsApp_Image_2026-12-06_at_5.42.16_PM_8a6a9c4f.webp',
+    before: '/assets/media/WhatsApp_Image_2026-12-06_at_5.41.42_PM_6fc92350.webp',
+    after: '/assets/media/WhatsApp_Image_2026-12-06_at_5.42.16_PM_8a6a9c4f.webp',
     w: 1920,
     h: 1280,
   },
   {
-    before: '/assets/aistudio/WhatsApp_Image_2026-12-06_at_5.46.11_PM_35db4b56.webp',
-    after: '/assets/aistudio/WhatsApp_Image_2026-12-06_at_5.47.14_PM_4727070c.webp',
+    before: '/assets/media/WhatsApp_Image_2026-12-06_at_5.46.11_PM_35db4b56.webp',
+    after: '/assets/media/WhatsApp_Image_2026-12-06_at_5.47.14_PM_4727070c.webp',
     w: 1600,
     h: 1600,
   },
   {
-    before: '/assets/aistudio/WhatsApp_Image_2026-12-06_at_5.44.09_PM_f06bf4d0.webp',
-    after: '/assets/aistudio/WhatsApp_Image_2026-12-06_at_5.44.38_PM_5dbabead.webp',
+    before: '/assets/media/WhatsApp_Image_2026-12-06_at_5.44.09_PM_f06bf4d0.webp',
+    after: '/assets/media/WhatsApp_Image_2026-12-06_at_5.44.38_PM_5dbabead.webp',
     w: 1920,
     h: 1280,
   },
   {
-    before: '/assets/aistudio/WhatsApp_Image_2026-12-06_at_5.48.46_PM_cdec50e7.webp',
-    after: '/assets/aistudio/WhatsApp_Image_2026-12-06_at_6.02.15_PM_8070716b.webp',
+    before: '/assets/media/WhatsApp_Image_2026-12-06_at_5.48.46_PM_cdec50e7.webp',
+    after: '/assets/media/WhatsApp_Image_2026-12-06_at_6.02.15_PM_8070716b.webp',
     w: 1920,
     h: 1280,
   },
   {
-    before: '/assets/aistudio/WhatsApp_Image_2026-12-06_at_6.07.27_PM_e7179756.webp',
-    after: '/assets/aistudio/WhatsApp_Image_2026-12-06_at_6.08.27_PM_06856d51.webp',
+    before: '/assets/media/WhatsApp_Image_2026-12-06_at_6.07.27_PM_e7179756.webp',
+    after: '/assets/media/WhatsApp_Image_2026-12-06_at_6.08.27_PM_06856d51.webp',
     w: 1600,
     h: 1600,
   },
@@ -246,28 +319,15 @@ export default function App({
     return () => window.removeEventListener('scroll', handleScroll);
   }, [lastScrollY]);
 
-  // Auth & User State
-  const [user, setUser] = useState<{
-    name: string;
-    email: string;
-    avatar: string;
-    isVip: boolean;
-    planTier: 'free' | 'basic' | 'plus' | 'pro';
-    credits: number;
-    walletBalance: number;
-    referralCount: number;
-    hasJoinedChannel: boolean;
-    claimedDailyBonus: boolean;
-  } | null>(null);
+  const [user, setUser] = useState<UserProfile | null>(null);
+  const [authToken, setAuthToken] = useState<string | null>(null);
 
-  // Modals & Menu
   const [showLoginModal, setShowLoginModal] = useState(false);
   const [showVipModal, setShowVipModal] = useState(false);
   const [showReferralModal, setShowReferralModal] = useState(false);
   const [showPaymentModal, setShowPaymentModal] = useState(false);
   const [showProfileDropdown, setShowProfileDropdown] = useState(false);
   const [showTriangleMenu, setShowTriangleMenu] = useState(false);
-  const [showContactModal, setShowContactModal] = useState(false);
   const [contactName, setContactName] = useState('');
   const [contactEmail, setContactEmail] = useState('');
   const [contactCategoryIndex, setContactCategoryIndex] = useState(0);
@@ -283,11 +343,9 @@ export default function App({
     setContactSubject(m.contact.categories[contactCategoryIndex] || m.contact.categories[0]);
   }, [m, contactCategoryIndex]);
 
-  // App Workflow State
   const [currentImage, setCurrentImage] = useState<string | null>(null);
   const [originalImage, setOriginalImage] = useState<string | null>(null);
   const [isProcessing, setIsProcessing] = useState(false);
-  const [isBatchMode, setIsBatchMode] = useState(false);
 
   // Studio Editor State
   const [bgColor, setBgColor] = useState<string>('transparent');
@@ -418,8 +476,8 @@ export default function App({
       el.href = href;
     };
 
-    const ogImageUrl = 'https://tveezalbg.vercel.app/tveezal-bg-features-hd-cutout.png';
-    const softwareAppId = 'https://tveezalbg.vercel.app/#software';
+    const ogImageUrl = `${SITE_ORIGIN}/tveezal-bg-features-hd-cutout.png`;
+    const softwareAppId = `${SITE_ORIGIN}/#software`;
 
     upsertMeta('name', 'description', pageDesc);
     upsertMeta('property', 'og:title', pageTitle);
@@ -590,20 +648,19 @@ export default function App({
     }
   }, [currentView, lang, m]);
 
-  // Clipboard Paste listener
   useEffect(() => {
     const handlePaste = (e: ClipboardEvent) => {
       if (currentImage || (currentView !== 'home' && !isToolSlug(currentView))) return;
       const items = e.clipboardData?.items;
       if (!items) return;
       for (let i = 0; i < items.length; i++) {
-        if (items[i].type.indexOf('image') !== -1) {
-          const blob = items[i].getAsFile();
-          if (blob) {
-            const url = URL.createObjectURL(blob);
+        if (items[i].type.startsWith('image/')) {
+          const pastedFile = items[i].getAsFile();
+          if (pastedFile) {
             const preset = isToolSlug(currentView) ? TOOL_MEDIA_CONFIG[currentView].presetBg : undefined;
             if (isToolSlug(currentView)) navigateTo('home', lang);
-            handleImageSelected(url, preset);
+            handleImageSelected(pastedFile, preset);
+            return;
           }
         }
       }
@@ -612,56 +669,140 @@ export default function App({
     return () => window.removeEventListener('paste', handlePaste);
   }, [currentImage, currentView, lang, m]);
 
-  // Handle Background Removal
-  const handleImageSelected = async (url: string, presetBg?: string) => {
-    setOriginalImage(url);
-    setCurrentImage(null);
-    setIsProcessing(true);
-    setIsBatchMode(false);
-    setBgColor(presetBg || 'transparent');
+  const buildAuthHeaders = (): Record<string, string> =>
+    authToken ? { Authorization: `Bearer ${authToken}` } : {};
 
-    if (CONFIG.BACKEND_API_URL === 'YOUR_ORACLE_BACKEND_URL') {
-      setTimeout(() => {
-        setCurrentImage(url);
-        setIsProcessing(false);
-        if (user) {
-          setUser((prev) => (prev ? { ...prev, credits: Math.max(0, prev.credits - 1) } : null));
+  const handleImageSelected = async (source: File | string, presetBg?: string) => {
+    let uploadBlob: Blob;
+    let uploadFileName = 'upload.jpg';
+    let previewUrl: string;
+
+    if (source instanceof File) {
+      const validation = validateImageFile(source);
+      if (validation === 'type') {
+        showToast(m.toasts.invalidFileType);
+        return;
+      }
+      if (validation === 'size') {
+        showToast(m.toasts.fileTooLarge);
+        return;
+      }
+      uploadBlob = source;
+      uploadFileName = source.name || 'upload.png';
+      previewUrl = URL.createObjectURL(source);
+    } else {
+      previewUrl = source;
+      if (!isConfiguredUrl(CONFIG.BACKEND_API_URL)) {
+        showToast(m.toasts.processingServiceConnecting);
+        return;
+      }
+      try {
+        const res = await fetch(source);
+        if (!res.ok) throw new Error('Failed to load image');
+        uploadBlob = await res.blob();
+        if (!ALLOWED_IMAGE_MIME_TYPES.has(uploadBlob.type.toLowerCase())) {
+          showToast(m.toasts.invalidFileType);
+          return;
         }
-        showToast(m.toasts.bgRemovedSuccess);
-      }, 2000);
+        if (uploadBlob.size > MAX_IMAGE_BYTES) {
+          showToast(m.toasts.fileTooLarge);
+          return;
+        }
+      } catch {
+        showToast(m.toasts.processingFailed);
+        return;
+      }
+    }
+
+    if (!isConfiguredUrl(CONFIG.BACKEND_API_URL)) {
+      if (source instanceof File) URL.revokeObjectURL(previewUrl);
+      showToast(m.toasts.processingServiceConnecting);
       return;
     }
 
+    setOriginalImage(previewUrl);
+    setCurrentImage(null);
+    setIsProcessing(true);
+    setBgColor(presetBg || 'transparent');
+
     try {
-      const res = await fetch(url);
-      const blob = await res.blob();
       const formData = new FormData();
-      formData.append('image', blob, 'upload.jpg');
+      formData.append('image', uploadBlob, uploadFileName);
 
       const apiResponse = await fetch(`${CONFIG.BACKEND_API_URL}/api/remove-bg`, {
         method: 'POST',
+        headers: buildAuthHeaders(),
+        credentials: 'include',
         body: formData,
       });
 
-      if (!apiResponse.ok) throw new Error('API background removal failed');
+      if (!apiResponse.ok) throw new Error('Background removal failed');
 
       const resultBlob = await apiResponse.blob();
       const resultUrl = URL.createObjectURL(resultBlob);
+      const remainingCreditsHeader = apiResponse.headers.get('X-Remaining-Credits');
       setCurrentImage(resultUrl);
       setIsProcessing(false);
-      if (user) {
-        setUser((prev) => (prev ? { ...prev, credits: Math.max(0, prev.credits - 1) } : null));
+      if (remainingCreditsHeader !== null) {
+        const parsedCredits = Number.parseInt(remainingCreditsHeader, 10);
+        if (Number.isFinite(parsedCredits) && parsedCredits >= 0) {
+          setUser((prev) => (prev ? { ...prev, credits: parsedCredits } : null));
+        }
       }
       showToast(m.toasts.bgRemovedSuccess);
     } catch {
-      setTimeout(() => {
-        setCurrentImage(url);
-        setIsProcessing(false);
-        if (user) {
-          setUser((prev) => (prev ? { ...prev, credits: Math.max(0, prev.credits - 1) } : null));
-        }
-        showToast(m.toasts.bgRemovedSuccess);
-      }, 1500);
+      setIsProcessing(false);
+      setOriginalImage(null);
+      if (source instanceof File) URL.revokeObjectURL(previewUrl);
+      showToast(m.toasts.processingFailed);
+    }
+  };
+
+  const handleBatchUpload = async (fileList: FileList) => {
+    if (!user?.isVip) {
+      setShowVipModal(true);
+      return;
+    }
+    if (!isConfiguredUrl(CONFIG.BACKEND_API_URL)) {
+      showToast(m.toasts.processingServiceConnecting);
+      return;
+    }
+
+    const selectedFiles = Array.from(fileList).slice(0, 10);
+    for (const file of selectedFiles) {
+      const validation = validateImageFile(file);
+      if (validation === 'type') {
+        showToast(m.toasts.invalidFileType);
+        return;
+      }
+      if (validation === 'size') {
+        showToast(m.toasts.fileTooLarge);
+        return;
+      }
+    }
+
+    setIsProcessing(true);
+    try {
+      const formData = new FormData();
+      selectedFiles.forEach((file) => formData.append('images', file, file.name));
+
+      const apiResponse = await fetch(`${CONFIG.BACKEND_API_URL}/api/remove-bg-batch`, {
+        method: 'POST',
+        headers: buildAuthHeaders(),
+        credentials: 'include',
+        body: formData,
+      });
+
+      if (!apiResponse.ok) throw new Error('Batch processing failed');
+      const data = await apiResponse.json().catch(() => null);
+      if (data?.user) {
+        setUser(data.user as UserProfile);
+      }
+      showToast(formatMessage(m.toasts.batchProcessed, lang, { count: selectedFiles.length }));
+    } catch {
+      showToast(m.toasts.processingFailed);
+    } finally {
+      setIsProcessing(false);
     }
   };
 
@@ -669,21 +810,12 @@ export default function App({
     const files = e.target.files;
     if (!files || files.length === 0) return;
 
-    if (isBatchMode) {
-      if (!user?.isVip) {
-        setShowVipModal(true);
-        return;
-      }
-      showToast(formatMessage(m.toasts.batchProcessed, lang, { count: Math.min(files.length, 10) }));
-      return;
-    }
-
     const file = files[0];
-    const url = URL.createObjectURL(file);
+    e.target.value = '';
     if (currentView !== 'home') {
       navigateTo('home', lang);
     }
-    handleImageSelected(url, presetBg);
+    handleImageSelected(file, presetBg);
   };
 
   const handleDragOver = (e: React.DragEvent) => {
@@ -694,8 +826,7 @@ export default function App({
     e.preventDefault();
     const files = e.dataTransfer.files;
     if (files && files.length > 0) {
-      const url = URL.createObjectURL(files[0]);
-      handleImageSelected(url);
+      handleImageSelected(files[0]);
     }
   };
 
@@ -706,105 +837,160 @@ export default function App({
     return m.features.comparisonCol2;
   };
 
-  const simulateLogin = (isVipUser: boolean) => {
-    setUser({
-      name: isVipUser ? m.pricing.proName : m.common.brandName,
-      email: isVipUser ? 'vip@tveezal.bg' : 'creator@tveezal.bg',
-      avatar:
-        'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=150&q=80&fm=webp',
-      isVip: isVipUser,
-      planTier: isVipUser ? 'pro' : 'free',
-      credits: isVipUser ? 5000 : 5,
-      walletBalance: isVipUser ? 450 : 20,
-      referralCount: isVipUser ? 12 : 1,
-      hasJoinedChannel: false,
-      claimedDailyBonus: false,
-    });
-    setShowLoginModal(false);
-    setShowTriangleMenu(false);
-    showToast(isVipUser ? m.toasts.loggedInTelegram : m.toasts.loggedInGoogle);
-  };
+  const getNavLabel = (navView: 'home' | 'features' | 'pricing' | 'about' | 'contact' | 'blog') =>
+    navView === 'home' ? m.nav.removeBackground : m.meta[navView].breadcrumbLabel;
 
   const handleGoogleLogin = async () => {
-    if (CONFIG.BACKEND_API_URL === 'YOUR_ORACLE_BACKEND_URL') {
-      simulateLogin(false);
+    if (!isConfiguredUrl(CONFIG.BACKEND_API_URL) || !isConfiguredKey(CONFIG.GOOGLE_CLIENT_ID)) {
+      showToast(m.toasts.authServiceConnecting);
       return;
     }
-    try {
-      const resp = await fetch(`${CONFIG.BACKEND_API_URL}/api/auth/google`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ clientId: CONFIG.GOOGLE_CLIENT_ID }),
-      });
-      const data = await resp.json();
-      if (data.user) {
-        setUser(data.user);
-        setShowLoginModal(false);
-        setShowTriangleMenu(false);
-        showToast(m.toasts.loggedInGoogle);
-      } else {
-        simulateLogin(false);
-      }
-    } catch {
-      simulateLogin(false);
+
+    const sdkWin = window as ExternalSdkWindow;
+    const googleId = sdkWin.google?.accounts?.id;
+    if (!googleId) {
+      showToast(m.toasts.authServiceConnecting);
+      return;
     }
+
+    googleId.initialize({
+      client_id: CONFIG.GOOGLE_CLIENT_ID,
+      callback: async (response) => {
+        if (!response.credential) {
+          showToast(m.toasts.authServiceConnecting);
+          return;
+        }
+        try {
+          const resp = await fetch(`${CONFIG.BACKEND_API_URL}/api/auth/google`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            credentials: 'include',
+            body: JSON.stringify({ idToken: response.credential }),
+          });
+          if (!resp.ok) throw new Error('Google auth failed');
+          const data = await resp.json();
+          if (!data?.user) throw new Error('Invalid auth response');
+          if (typeof data.token === 'string') setAuthToken(data.token);
+          setUser(data.user as UserProfile);
+          setShowLoginModal(false);
+          setShowTriangleMenu(false);
+          showToast(m.toasts.loggedInGoogle);
+        } catch {
+          showToast(m.toasts.authServiceConnecting);
+        }
+      },
+    });
+    googleId.prompt();
   };
 
   const handleTelegramLogin = async () => {
-    if (CONFIG.BACKEND_API_URL === 'YOUR_ORACLE_BACKEND_URL') {
-      simulateLogin(true);
+    if (!isConfiguredUrl(CONFIG.BACKEND_API_URL) || !isConfiguredKey(CONFIG.TELEGRAM_BOT_USERNAME)) {
+      showToast(m.toasts.authServiceConnecting);
       return;
     }
-    try {
-      const resp = await fetch(`${CONFIG.BACKEND_API_URL}/api/auth/telegram`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ botUsername: CONFIG.TELEGRAM_BOT_USERNAME }),
-      });
-      const data = await resp.json();
-      if (data.user) {
-        setUser(data.user);
+
+    const sdkWin = window as ExternalSdkWindow;
+    const tgAuth = sdkWin.Telegram?.Login?.auth;
+    if (!tgAuth) {
+      showToast(m.toasts.authServiceConnecting);
+      return;
+    }
+
+    tgAuth({ bot_id: CONFIG.TELEGRAM_BOT_USERNAME, request_access: 'write' }, async (tgPayload) => {
+      if (!tgPayload) return;
+      try {
+        const resp = await fetch(`${CONFIG.BACKEND_API_URL}/api/auth/telegram`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          credentials: 'include',
+          body: JSON.stringify(tgPayload),
+        });
+        if (!resp.ok) throw new Error('Telegram auth failed');
+        const data = await resp.json();
+        if (!data?.user) throw new Error('Invalid auth response');
+        if (typeof data.token === 'string') setAuthToken(data.token);
+        setUser(data.user as UserProfile);
         setShowLoginModal(false);
         setShowTriangleMenu(false);
         showToast(m.toasts.loggedInTelegram);
+      } catch {
+        showToast(m.toasts.authServiceConnecting);
+      }
+    });
+  };
+
+  const handleStartCheckout = async () => {
+    if (!selectedPlanForPayment) return;
+    const activeGatewayKey = currency === 'INR' ? CONFIG.RAZORPAY_KEY_ID : CONFIG.PAYPAL_CLIENT_ID;
+    if (!isConfiguredUrl(CONFIG.BACKEND_API_URL) || !isConfiguredKey(activeGatewayKey)) {
+      showToast(m.toasts.paymentInitializing);
+      return;
+    }
+
+    try {
+      const resp = await fetch(`${CONFIG.BACKEND_API_URL}/api/payment/create-order`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          ...buildAuthHeaders(),
+        },
+        credentials: 'include',
+        body: JSON.stringify({
+          tier: selectedPlanForPayment.tier,
+          billingCycle,
+          currency,
+        }),
+      });
+      if (!resp.ok) throw new Error('Order creation failed');
+      const order = await resp.json();
+
+      if (currency === 'INR') {
+        const sdkWin = window as ExternalSdkWindow;
+        if (!sdkWin.Razorpay || !order?.orderId) {
+          showToast(m.toasts.paymentInitializing);
+          return;
+        }
+        const checkout = new sdkWin.Razorpay({
+          key: CONFIG.RAZORPAY_KEY_ID,
+          order_id: order.orderId,
+          amount: order.amount,
+          currency: 'INR',
+          name: m.common.brandName,
+          description: selectedPlanForPayment.name,
+          handler: async (paymentResult: Record<string, unknown>) => {
+            const verifyResp = await fetch(`${CONFIG.BACKEND_API_URL}/api/payment/verify`, {
+              method: 'POST',
+              headers: {
+                'Content-Type': 'application/json',
+                ...buildAuthHeaders(),
+              },
+              credentials: 'include',
+              body: JSON.stringify(paymentResult),
+            });
+            if (!verifyResp.ok) {
+              showToast(m.toasts.paymentInitializing);
+              return;
+            }
+            const verified = await verifyResp.json();
+            if (verified?.user) {
+              setUser(verified.user as UserProfile);
+              setShowPaymentModal(false);
+              showToast(m.toasts.paymentSuccess);
+            }
+          },
+        });
+        checkout.open();
+      } else if (typeof order?.approvalUrl === 'string' && isConfiguredUrl(order.approvalUrl)) {
+        window.location.assign(order.approvalUrl);
       } else {
-        simulateLogin(true);
+        showToast(m.toasts.paymentInitializing);
       }
     } catch {
-      simulateLogin(true);
+      showToast(m.toasts.paymentInitializing);
     }
   };
 
-  const handleSimulatePayment = () => {
-    const tier = selectedPlanForPayment?.tier || 'pro';
-    const addedCredits = parseInt(selectedPlanForPayment?.credits || '5000', 10);
-    if (!user) {
-      setUser({
-        name: selectedPlanForPayment?.name || m.pricing.proName,
-        email: 'vip@tveezal.bg',
-        avatar:
-          'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=150&q=80&fm=webp',
-        isVip: true,
-        planTier: tier,
-        credits: addedCredits,
-        walletBalance: 1000,
-        referralCount: 5,
-        hasJoinedChannel: true,
-        claimedDailyBonus: true,
-      });
-    } else {
-      setUser({
-        ...user,
-        isVip: true,
-        planTier: tier,
-        credits: user.credits + addedCredits,
-      });
-    }
-    setShowPaymentModal(false);
-    showToast(m.toasts.paymentSuccess);
-  };
-
-  const handleClaimChannelCredit = () => {
+  const handleClaimChannelCredit = async () => {
     if (!user) {
       setShowLoginModal(true);
       return;
@@ -813,12 +999,25 @@ export default function App({
       showToast(m.toasts.channelAlreadyClaimed);
       return;
     }
-    setUser({
-      ...user,
-      hasJoinedChannel: true,
-      credits: user.credits + 2,
-    });
-    showToast(m.toasts.channelClaimedToast);
+    if (!isConfiguredUrl(CONFIG.BACKEND_API_URL)) {
+      showToast(m.toasts.authServiceConnecting);
+      return;
+    }
+    try {
+      const resp = await fetch(`${CONFIG.BACKEND_API_URL}/api/rewards/claim-channel`, {
+        method: 'POST',
+        headers: buildAuthHeaders(),
+        credentials: 'include',
+      });
+      if (!resp.ok) throw new Error('Claim failed');
+      const data = await resp.json();
+      if (data?.user) {
+        setUser(data.user as UserProfile);
+        showToast(m.toasts.channelClaimedToast);
+      }
+    } catch {
+      showToast(m.toasts.authServiceConnecting);
+    }
   };
 
   const handleDownloadHD = () => {
@@ -889,7 +1088,7 @@ export default function App({
           >
             <div className="w-11 h-11 flex items-center justify-center overflow-hidden group-hover:scale-105 transition">
               <img
-                src="/assets/aistudio/WhatsApp_Image_2026-12-05_at_5.31.28_PM_794dfd9c.webp"
+                src="/assets/media/WhatsApp_Image_2026-12-05_at_5.31.28_PM_794dfd9c.webp"
                 alt={m.common.brandName}
                 width={1600}
                 height={1600}
@@ -918,7 +1117,7 @@ export default function App({
                   : 'text-gray-600'
               }`}
             >
-              {m.meta.home.breadcrumbLabel}
+              {getNavLabel('home')}
             </button>
             <button
               onClick={() => navigateTo('features', lang)}
@@ -1044,6 +1243,7 @@ export default function App({
                         <button
                           onClick={() => {
                             setUser(null);
+                            setAuthToken(null);
                             setShowProfileDropdown(false);
                             showToast(m.toasts.loggedOut);
                           }}
@@ -1100,7 +1300,7 @@ export default function App({
               <div className="flex items-center gap-2.5">
                 <div className="w-8 h-8 flex items-center justify-center overflow-hidden">
                   <img
-                    src="/assets/aistudio/WhatsApp_Image_2026-12-05_at_5.31.28_PM_794dfd9c.webp"
+                    src="/assets/media/WhatsApp_Image_2026-12-05_at_5.31.28_PM_794dfd9c.webp"
                     alt={m.common.brandName}
                     width={1600}
                     height={1600}
@@ -1173,6 +1373,7 @@ export default function App({
                 <button
                   onClick={() => {
                     setUser(null);
+                    setAuthToken(null);
                     setShowTriangleMenu(false);
                     showToast(m.toasts.loggedOut);
                   }}
@@ -1213,7 +1414,7 @@ export default function App({
                   }}
                   className="w-full text-start px-3 py-2.5 text-sm font-bold text-[#18181B] hover:bg-gray-50 rounded-xl flex items-center justify-between transition"
                 >
-                  <span>{m.meta[navKey].breadcrumbLabel}</span>
+                  <span>{getNavLabel(navKey)}</span>
                   <ArrowRight className="w-4 h-4 text-gray-400 rtl:rotate-180" />
                 </button>
               ))}
@@ -1297,7 +1498,7 @@ export default function App({
                 </div>
 
                 <label className="block cursor-pointer w-full max-w-xs">
-                  <input type="file" accept="image/*" onChange={handleFileUpload} className="hidden" />
+                  <input type="file" accept={FILE_INPUT_ACCEPT} onChange={handleFileUpload} className="hidden" />
                   <div className="w-full bg-[#7C3AED] hover:bg-[#6D28D9] text-white font-bold py-3.5 px-6 rounded-xl shadow-lg transition flex items-center justify-center gap-2 text-sm">
                     <Upload className="w-4 h-4 text-white" />
                     {t.uploadBtn}
@@ -1314,14 +1515,14 @@ export default function App({
                 </div>
               </div>
 
-              {/* Hero Demo Image (keep pixel comparison container dir="ltr") */}
+              {/* Hero Comparison Preview (keep pixel comparison container dir="ltr") */}
               <div
                 dir="ltr"
                 className="order-2 lg:order-1 lg:col-span-6 bg-white rounded-[24px] p-4 shadow-[0_20px_50px_-12px_rgba(251,191,36,0.15)] border border-gray-200 relative overflow-hidden flex flex-col items-center justify-center"
               >
                 <div className="w-full aspect-[3/2] relative rounded-2xl overflow-hidden checkerboard-bg flex items-center justify-center">
                   <img
-                    src="/assets/aistudio/WhatsApp_Image_2026-12-05_at_5.01.50_PM_1227ebe8.webp"
+                    src="/assets/media/WhatsApp_Image_2026-12-05_at_5.01.50_PM_1227ebe8.webp"
                     alt={t.heroImageAlt}
                     width={1920}
                     height={1280}
@@ -1763,16 +1964,16 @@ export default function App({
                       }
                     > = {
                       people: {
-                        before: '/assets/aistudio/WhatsApp_Image_2026-12-06_at_5.41.42_PM_6fc92350.webp',
-                        after: '/assets/aistudio/WhatsApp_Image_2026-12-06_at_5.42.16_PM_8a6a9c4f.webp',
+                        before: '/assets/media/WhatsApp_Image_2026-12-06_at_5.41.42_PM_6fc92350.webp',
+                        after: '/assets/media/WhatsApp_Image_2026-12-06_at_5.42.16_PM_8a6a9c4f.webp',
                         altBefore: t.categoryAlts.peopleBefore,
                         altAfter: t.categoryAlts.peopleAfter,
                         w: 1920,
                         h: 1280,
                       },
                       products: {
-                        before: '/assets/aistudio/WhatsApp_Image_2026-12-06_at_5.46.11_PM_35db4b56.webp',
-                        after: '/assets/aistudio/WhatsApp_Image_2026-12-06_at_5.47.14_PM_4727070c.webp',
+                        before: '/assets/media/WhatsApp_Image_2026-12-06_at_5.46.11_PM_35db4b56.webp',
+                        after: '/assets/media/WhatsApp_Image_2026-12-06_at_5.47.14_PM_4727070c.webp',
                         altBefore: t.categoryAlts.productsBefore,
                         altAfter: t.categoryAlts.productsAfter,
                         w: 1600,
@@ -1780,24 +1981,24 @@ export default function App({
                         isSquare: true,
                       },
                       cars: {
-                        before: '/assets/aistudio/WhatsApp_Image_2026-12-06_at_5.44.09_PM_f06bf4d0.webp',
-                        after: '/assets/aistudio/WhatsApp_Image_2026-12-06_at_5.44.38_PM_5dbabead.webp',
+                        before: '/assets/media/WhatsApp_Image_2026-12-06_at_5.44.09_PM_f06bf4d0.webp',
+                        after: '/assets/media/WhatsApp_Image_2026-12-06_at_5.44.38_PM_5dbabead.webp',
                         altBefore: t.categoryAlts.carsBefore,
                         altAfter: t.categoryAlts.carsAfter,
                         w: 1920,
                         h: 1280,
                       },
                       objects: {
-                        before: '/assets/aistudio/WhatsApp_Image_2026-12-06_at_5.48.46_PM_cdec50e7.webp',
-                        after: '/assets/aistudio/WhatsApp_Image_2026-12-06_at_6.02.15_PM_8070716b.webp',
+                        before: '/assets/media/WhatsApp_Image_2026-12-06_at_5.48.46_PM_cdec50e7.webp',
+                        after: '/assets/media/WhatsApp_Image_2026-12-06_at_6.02.15_PM_8070716b.webp',
                         altBefore: t.categoryAlts.objectsBefore,
                         altAfter: t.categoryAlts.objectsAfter,
                         w: 1920,
                         h: 1280,
                       },
                       logos: {
-                        before: '/assets/aistudio/WhatsApp_Image_2026-12-06_at_6.07.27_PM_e7179756.webp',
-                        after: '/assets/aistudio/WhatsApp_Image_2026-12-06_at_6.08.27_PM_06856d51.webp',
+                        before: '/assets/media/WhatsApp_Image_2026-12-06_at_6.07.27_PM_e7179756.webp',
+                        after: '/assets/media/WhatsApp_Image_2026-12-06_at_6.08.27_PM_06856d51.webp',
                         altBefore: t.categoryAlts.logosBefore,
                         altAfter: t.categoryAlts.logosAfter,
                         w: 1600,
@@ -1883,7 +2084,7 @@ export default function App({
 
                         <div className="bg-white py-3.5 px-4 sm:px-6 flex flex-wrap items-center justify-center gap-3 border-t border-gray-100">
                           <label className="cursor-pointer inline-flex items-center gap-2 bg-[#7C3AED] hover:bg-[#6D28D9] text-white font-bold px-6 py-2.5 rounded-xl shadow-md transition text-xs sm:text-sm whitespace-nowrap shrink-0">
-                            <input type="file" accept="image/*" onChange={handleFileUpload} className="hidden" />
+                            <input type="file" accept={FILE_INPUT_ACCEPT} onChange={handleFileUpload} className="hidden" />
                             <Upload className="w-4 h-4" />
                             <span>{t.uploadBtn}</span>
                           </label>
@@ -1914,7 +2115,7 @@ export default function App({
                   <div className="lg:col-span-7 flex justify-center">
                     <div className="w-full max-w-[380px] aspect-[3/4] relative rounded-[28px] overflow-hidden checkerboard-bg shadow-md border border-gray-100">
                       <img
-                        src="/assets/aistudio/WhatsApp_Image_2026-12-05_at_5.05.50_PM_01fc86e0.webp"
+                        src="/assets/media/WhatsApp_Image_2026-12-05_at_5.05.50_PM_01fc86e0.webp"
                         alt={t.row1Alt}
                         width={1264}
                         height={1632}
@@ -1937,7 +2138,7 @@ export default function App({
                 <section className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
                   <div className="lg:col-span-7 relative rounded-[28px] overflow-hidden checkerboard-bg shadow-md border border-gray-100 aspect-[3/2] order-2 lg:order-1">
                     <img
-                      src="/assets/aistudio/WhatsApp_Image_2026-12-05_at_5.03.23_PM_d4c83fb9.webp"
+                      src="/assets/media/WhatsApp_Image_2026-12-05_at_5.03.23_PM_d4c83fb9.webp"
                       alt={t.row2Alt}
                       width={1920}
                       height={1280}
@@ -2021,7 +2222,7 @@ export default function App({
                       <div className="col-span-4 bg-white rounded-2xl p-2 shadow-lg border border-gray-200">
                         <div className="aspect-[3/4] rounded-xl checkerboard-bg overflow-hidden">
                           <img
-                            src="/assets/aistudio/WhatsApp_Image_2026-12-05_at_5.05.50_PM_01fc86e0.webp"
+                            src="/assets/media/WhatsApp_Image_2026-12-05_at_5.05.50_PM_01fc86e0.webp"
                             alt={t.row4MobileAlt}
                             width={1264}
                             height={1632}
@@ -2040,7 +2241,7 @@ export default function App({
                         </span>
                         <div className="aspect-[3/2] rounded-xl checkerboard-bg overflow-hidden">
                           <img
-                            src="/assets/aistudio/WhatsApp_Image_2026-12-05_at_5.01.50_PM_1227ebe8.webp"
+                            src="/assets/media/WhatsApp_Image_2026-12-05_at_5.01.50_PM_1227ebe8.webp"
                             alt={t.row4DesktopAlt}
                             width={1920}
                             height={1280}
@@ -2112,7 +2313,7 @@ export default function App({
 
                   <div className="flex justify-center">
                     <label className="cursor-pointer inline-flex items-center gap-2 bg-[#7C3AED] hover:bg-[#6D28D9] text-white font-bold px-7 py-3.5 rounded-xl shadow-md transition text-xs sm:text-sm">
-                      <input type="file" accept="image/*" onChange={handleFileUpload} className="hidden" />
+                      <input type="file" accept={FILE_INPUT_ACCEPT} onChange={handleFileUpload} className="hidden" />
                       <Upload className="w-4 h-4" />
                       <span>{t.uploadBtn}</span>
                     </label>
@@ -2207,17 +2408,14 @@ export default function App({
                         <label className="inline-flex items-center gap-2 bg-[#7C3AED] hover:bg-[#6D28D9] text-white font-bold px-6 py-3 rounded-xl shadow-md transition cursor-pointer text-xs sm:text-sm">
                           <input
                             type="file"
-                            accept="image/*"
+                            accept={FILE_INPUT_ACCEPT}
                             multiple
                             onChange={(e) => {
                               const files = e.target.files;
                               if (files && files.length > 0) {
-                                showToast(
-                                  formatMessage(m.toasts.batchProcessed, lang, {
-                                    count: Math.min(files.length, 10),
-                                  })
-                                );
+                                void handleBatchUpload(files);
                               }
+                              e.target.value = '';
                             }}
                             className="hidden"
                           />
@@ -2664,7 +2862,7 @@ export default function App({
                   <div className="w-full max-w-[360px] aspect-[3/4] relative rounded-2xl overflow-hidden checkerboard-bg flex items-center justify-center shadow-lg border border-gray-200">
                     <div className="absolute inset-0 bg-gradient-to-tr from-black/20 to-transparent pointer-events-none z-10"></div>
                     <img
-                      src="/assets/aistudio/WhatsApp_Image_2026-12-05_at_5.05.50_PM_01fc86e0.webp"
+                      src="/assets/media/WhatsApp_Image_2026-12-05_at_5.05.50_PM_01fc86e0.webp"
                       alt={fui.block1Alt}
                       width={1264}
                       height={1632}
@@ -2761,7 +2959,7 @@ export default function App({
                 <div className="lg:col-span-6 relative rounded-2xl overflow-hidden aspect-[3/2] checkerboard-bg flex items-center justify-center shadow-lg border border-gray-200 order-1 lg:order-2">
                   <div className="absolute inset-0 bg-gradient-to-tr from-black/20 to-transparent pointer-events-none z-10"></div>
                   <img
-                    src="/assets/aistudio/WhatsApp_Image_2026-12-05_at_5.03.23_PM_d4c83fb9.webp"
+                    src="/assets/media/WhatsApp_Image_2026-12-05_at_5.03.23_PM_d4c83fb9.webp"
                     alt={fui.block2Alt}
                     width={1920}
                     height={1280}
@@ -2779,7 +2977,7 @@ export default function App({
                 <div className="lg:col-span-6 relative rounded-2xl overflow-hidden aspect-[3/2] checkerboard-bg flex items-center justify-center shadow-lg border border-gray-200">
                   <div className="absolute inset-0 bg-gradient-to-tr from-black/20 to-transparent pointer-events-none z-10"></div>
                   <img
-                    src="/assets/aistudio/WhatsApp_Image_2026-12-05_at_4.59.32_PM_ec01bb2b.webp"
+                    src="/assets/media/WhatsApp_Image_2026-12-05_at_4.59.32_PM_ec01bb2b.webp"
                     alt={fui.block3Alt}
                     width={1920}
                     height={1280}
@@ -3190,23 +3388,31 @@ export default function App({
                 <form
                   onSubmit={async (e) => {
                     e.preventDefault();
-                    if (!apiWaitlistEmail.trim()) return;
+                    const cleanEmail = sanitizeTextInput(apiWaitlistEmail, 200);
+                    if (!isValidEmail(cleanEmail)) {
+                      showToast(m.toasts.invalidEmail);
+                      return;
+                    }
                     try {
-                      await fetch(CONFIG.FORMSPREE_URL, {
+                      const resp = await fetch(CONFIG.FORMSPREE_URL, {
                         method: 'POST',
                         headers: { Accept: 'application/json', 'Content-Type': 'application/json' },
                         body: JSON.stringify({
-                          email: apiWaitlistEmail,
+                          email: cleanEmail,
                           type: 'API Waitlist',
                           subject: 'Tveezal BG API Waitlist',
                         }),
                       });
+                      if (!resp.ok) {
+                        showToast(m.toasts.formSubmitError);
+                        return;
+                      }
+                      setApiWaitlistJoined(true);
+                      setApiWaitlistEmail('');
+                      showToast(m.toasts.apiWaitlistToast);
                     } catch {
-                      /* fallback inline success */
+                      showToast(m.toasts.formSubmitError);
                     }
-                    setApiWaitlistJoined(true);
-                    setApiWaitlistEmail('');
-                    showToast(m.toasts.apiWaitlistToast);
                   }}
                   className="flex flex-col sm:flex-row gap-2.5"
                 >
@@ -3249,23 +3455,31 @@ export default function App({
                 <form
                   onSubmit={async (e) => {
                     e.preventDefault();
-                    if (!videoWaitlistEmail.trim()) return;
+                    const cleanEmail = sanitizeTextInput(videoWaitlistEmail, 200);
+                    if (!isValidEmail(cleanEmail)) {
+                      showToast(m.toasts.invalidEmail);
+                      return;
+                    }
                     try {
-                      await fetch(CONFIG.FORMSPREE_URL, {
+                      const resp = await fetch(CONFIG.FORMSPREE_URL, {
                         method: 'POST',
                         headers: { Accept: 'application/json', 'Content-Type': 'application/json' },
                         body: JSON.stringify({
-                          email: videoWaitlistEmail,
+                          email: cleanEmail,
                           type: 'Video BG Waitlist',
                           subject: 'Tveezal BG Video Removal Waitlist',
                         }),
                       });
+                      if (!resp.ok) {
+                        showToast(m.toasts.formSubmitError);
+                        return;
+                      }
+                      setVideoWaitlistJoined(true);
+                      setVideoWaitlistEmail('');
+                      showToast(m.toasts.videoWaitlistToast);
                     } catch {
-                      /* fallback inline success */
+                      showToast(m.toasts.formSubmitError);
                     }
-                    setVideoWaitlistJoined(true);
-                    setVideoWaitlistEmail('');
-                    showToast(m.toasts.videoWaitlistToast);
                   }}
                   className="flex flex-col sm:flex-row gap-2.5"
                 >
@@ -3507,31 +3721,48 @@ export default function App({
                 onSubmit={async (e) => {
                   e.preventDefault();
                   const activeCat = m.contact.categories[contactCategoryIndex] || m.contact.categories[0];
+                  const cleanName = sanitizeTextInput(contactName, 120);
+                  const cleanEmail = sanitizeTextInput(contactEmail, 200);
+                  const cleanCompany = sanitizeTextInput(companyName, 120);
+                  const cleanSubject = sanitizeTextInput(contactSubject || activeCat, 200);
+                  const cleanMessage = sanitizeTextInput(contactMessage, 2000);
+                  if (!isValidEmail(cleanEmail)) {
+                    showToast(m.toasts.invalidEmail);
+                    return;
+                  }
+                  if (!cleanName || !cleanMessage) {
+                    showToast(m.toasts.formSubmitError);
+                    return;
+                  }
                   try {
-                    await fetch(CONFIG.FORMSPREE_URL, {
+                    const resp = await fetch(CONFIG.FORMSPREE_URL, {
                       method: 'POST',
                       headers: {
                         Accept: 'application/json',
                         'Content-Type': 'application/json',
                       },
                       body: JSON.stringify({
-                        name: contactName,
-                        email: contactEmail,
+                        name: cleanName,
+                        email: cleanEmail,
                         category: activeCat,
-                        companyOrChannel: companyName,
-                        subject: contactSubject,
-                        message: contactMessage,
+                        companyOrChannel: cleanCompany,
+                        subject: cleanSubject,
+                        message: cleanMessage,
                       }),
                     });
+                    if (!resp.ok) {
+                      showToast(m.toasts.formSubmitError);
+                      return;
+                    }
+                    showToast(m.toasts.contactSentToast);
+                    setContactName('');
+                    setContactEmail('');
+                    setCompanyName('');
+                    setContactSubject(activeCat);
+                    setContactMessage('');
                   } catch {
-                    /* fallback toast */
+                    showToast(m.toasts.formSubmitError);
                   }
-                  showToast(m.toasts.contactSentToast);
-                  setContactName('');
-                  setContactEmail('');
-                  setCompanyName('');
-                  setContactSubject(activeCat);
-                  setContactMessage('');
                 }}
                 className="space-y-6"
               >
@@ -3703,15 +3934,12 @@ export default function App({
                         <label className="cursor-pointer inline-flex items-center gap-2 bg-[#7C3AED] hover:bg-[#6D28D9] text-white font-bold px-6 py-3.5 rounded-xl shadow-lg transition text-sm">
                           <input
                             type="file"
-                            accept="image/*"
+                            accept={FILE_INPUT_ACCEPT}
                             multiple={Boolean(toolMedia.isVipBatch)}
                             onChange={(e) => {
                               if (toolMedia.isVipBatch && e.target.files && e.target.files.length > 1) {
-                                showToast(
-                                  formatMessage(m.toasts.batchProcessed, lang, {
-                                    count: Math.min(e.target.files.length, 10),
-                                  })
-                                );
+                                void handleBatchUpload(e.target.files);
+                                e.target.value = '';
                                 return;
                               }
                               handleFileUpload(e, toolMedia.presetBg);
@@ -3854,28 +4082,34 @@ export default function App({
               <form
                 onSubmit={async (e) => {
                   e.preventDefault();
-                  if (!subscribeEmail.trim()) return;
+                  const cleanEmail = sanitizeTextInput(subscribeEmail, 200);
+                  if (!isValidEmail(cleanEmail)) {
+                    showToast(m.toasts.invalidEmail);
+                    return;
+                  }
                   setIsSubscribing(true);
                   try {
-                    await fetch(CONFIG.FORMSPREE_URL, {
+                    const resp = await fetch(CONFIG.FORMSPREE_URL, {
                       method: 'POST',
                       headers: {
                         Accept: 'application/json',
                         'Content-Type': 'application/json',
                       },
                       body: JSON.stringify({
-                        email: subscribeEmail,
+                        email: cleanEmail,
                         type: 'Newsletter Subscription',
                         subject: m.subscribe.heading,
                       }),
                     });
+                    if (!resp.ok) {
+                      showToast(m.toasts.formSubmitError);
+                      return;
+                    }
                     setSubscribeSuccess(true);
                     setSubscribeEmail('');
                     showToast(m.toasts.subscribed);
                   } catch {
-                    setSubscribeSuccess(true);
-                    setSubscribeEmail('');
-                    showToast(m.toasts.subscribed);
+                    showToast(m.toasts.formSubmitError);
                   } finally {
                     setIsSubscribing(false);
                   }
@@ -3919,7 +4153,7 @@ export default function App({
             <div className="flex items-center gap-3">
               <div className="w-11 h-11 flex items-center justify-center overflow-hidden">
                 <img
-                  src="/assets/aistudio/WhatsApp_Image_2026-12-05_at_5.31.28_PM_794dfd9c.webp"
+                  src="/assets/media/WhatsApp_Image_2026-12-05_at_5.31.28_PM_794dfd9c.webp"
                   alt={m.common.brandName}
                   width={1600}
                   height={1600}
@@ -3972,7 +4206,7 @@ export default function App({
                     }}
                     className="hover:text-[#18181B]"
                   >
-                    {m.meta[viewKey].breadcrumbLabel}
+                    {getNavLabel(viewKey)}
                   </a>
                 </li>
               ))}
@@ -4069,7 +4303,7 @@ export default function App({
             <div className="flex items-center justify-center gap-2.5 pt-1">
               <div className="w-9 h-9 flex items-center justify-center overflow-hidden">
                 <img
-                  src="/assets/aistudio/WhatsApp_Image_2026-12-05_at_5.31.28_PM_794dfd9c.webp"
+                  src="/assets/media/WhatsApp_Image_2026-12-05_at_5.31.28_PM_794dfd9c.webp"
                   alt={m.common.brandName}
                   width={1600}
                   height={1600}
@@ -4194,12 +4428,13 @@ export default function App({
                   type="text"
                   dir="ltr"
                   readOnly
-                  value="https://tveezalbg.vercel.app/?ref=user_demo_99"
+                  value={`${SITE_ORIGIN}/${user?.referralCode ? `?ref=${encodeURIComponent(user.referralCode)}` : ''}`}
                   className="w-full bg-gray-100 border border-gray-200 rounded-xl px-3 py-2 text-xs text-gray-700 outline-none"
                 />
                 <button
                   onClick={() => {
-                    navigator.clipboard.writeText('https://tveezalbg.vercel.app/?ref=user_demo_99');
+                    const referralUrl = `${SITE_ORIGIN}/${user?.referralCode ? `?ref=${encodeURIComponent(user.referralCode)}` : ''}`;
+                    void navigator.clipboard.writeText(referralUrl);
                     showToast(m.toasts.inviteCopied);
                   }}
                   className="bg-[#18181B] hover:bg-black text-[#FEFCE8] text-xs font-bold px-4 py-2 rounded-xl transition shadow-md whitespace-nowrap flex items-center gap-1.5"
@@ -4244,123 +4479,12 @@ export default function App({
               </div>
 
               <button
-                onClick={handleSimulatePayment}
+                onClick={handleStartCheckout}
                 className="w-full bg-[#18181B] hover:bg-black text-[#FEFCE8] font-bold py-4 px-6 rounded-2xl shadow-xl transition flex items-center justify-center gap-2 text-sm"
               >
                 <Check className="w-4 h-4 text-[#FBBF24]" /> {m.modals.paySimBtn}
               </button>
             </div>
-          </div>
-        </div>
-      )}
-
-      {showContactModal && (
-        <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-4">
-          <div className="bg-white rounded-[32px] p-8 max-w-lg w-full shadow-2xl space-y-6 relative border border-gray-100">
-            <button
-              onClick={() => setShowContactModal(false)}
-              className="absolute top-6 end-6 p-2 rounded-full bg-gray-100 text-gray-600 hover:bg-gray-200 transition"
-              aria-label={m.common.closeMenuAria}
-            >
-              <X className="w-5 h-5" />
-            </button>
-
-            <div className="text-center space-y-2">
-              <div className="w-16 h-16 bg-[#FEFCE8] rounded-3xl mx-auto flex items-center justify-center border border-[#FBBF24]/40 shadow-inner">
-                <HelpCircle className="w-8 h-8 text-[#18181B]" />
-              </div>
-              <h3 className="text-2xl font-extrabold text-[#18181B]">{m.modals.supportTitle}</h3>
-              <p className="text-xs text-gray-500">{m.modals.supportSub}</p>
-            </div>
-
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <a
-                href="https://t.me/EMOTCH"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="bg-blue-50 hover:bg-blue-100 border border-blue-200 p-4 rounded-2xl flex items-center gap-3 transition"
-              >
-                <div className="w-10 h-10 rounded-xl bg-blue-600 text-white flex items-center justify-center shrink-0">
-                  <Send className="w-5 h-5" />
-                </div>
-                <div>
-                  <h4 className="text-xs font-bold text-blue-900">{m.modals.supportChannelTitle}</h4>
-                  <p className="text-[11px] text-blue-600 font-medium" dir="ltr">
-                    @EMOTCH
-                  </p>
-                </div>
-              </a>
-
-              <a
-                href="mailto:support@tveezal.com"
-                className="bg-purple-50 hover:bg-purple-100 border border-purple-200 p-4 rounded-2xl flex items-center gap-3 transition"
-              >
-                <div className="w-10 h-10 rounded-xl bg-[#7C3AED] text-white flex items-center justify-center shrink-0">
-                  <FileText className="w-5 h-5" />
-                </div>
-                <div>
-                  <h4 className="text-xs font-bold text-purple-900">{m.modals.supportEmailTitle}</h4>
-                  <p className="text-[11px] text-purple-600 font-medium" dir="ltr">
-                    support@tveezal.com
-                  </p>
-                </div>
-              </a>
-            </div>
-
-            <form
-              onSubmit={(e) => {
-                e.preventDefault();
-                setShowContactModal(false);
-                showToast(m.toasts.supportSent);
-                setContactName('');
-                setContactEmail('');
-                setContactSubject('');
-                setContactMessage('');
-              }}
-              className="space-y-4 pt-2"
-            >
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                <input
-                  type="text"
-                  placeholder={m.modals.supportNamePh}
-                  required
-                  value={contactName}
-                  onChange={(e) => setContactName(e.target.value)}
-                  className="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-xs text-gray-800 outline-none focus:border-[#7C3AED]"
-                />
-                <input
-                  type="email"
-                  dir="ltr"
-                  placeholder={m.modals.supportEmailPh}
-                  required
-                  value={contactEmail}
-                  onChange={(e) => setContactEmail(e.target.value)}
-                  className="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-xs text-gray-800 outline-none focus:border-[#7C3AED] text-start"
-                />
-              </div>
-              <input
-                type="text"
-                placeholder={m.modals.supportSubjectPh}
-                required
-                value={contactSubject}
-                onChange={(e) => setContactSubject(e.target.value)}
-                className="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-xs text-gray-800 outline-none focus:border-[#7C3AED]"
-              />
-              <textarea
-                placeholder={m.modals.supportMsgPh}
-                rows={3}
-                required
-                value={contactMessage}
-                onChange={(e) => setContactMessage(e.target.value)}
-                className="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-xs text-gray-800 outline-none focus:border-[#7C3AED] resize-none"
-              ></textarea>
-              <button
-                type="submit"
-                className="w-full bg-[#18181B] hover:bg-black text-[#FEFCE8] font-bold py-3.5 px-6 rounded-2xl shadow-xl transition text-sm flex items-center justify-center gap-2"
-              >
-                <Send className="w-4 h-4 text-[#FBBF24]" /> {m.modals.supportSendBtn}
-              </button>
-            </form>
           </div>
         </div>
       )}
@@ -4394,7 +4518,7 @@ export default function App({
       {/* Persistent Frosted Bottom Bar with Upload Button */}
       <div className="fixed bottom-0 left-0 right-0 z-40 h-16 bg-white/80 backdrop-blur-md border-t border-gray-200/60 flex items-center justify-center px-4 shadow-lg">
         <label className="cursor-pointer">
-          <input type="file" accept="image/*" onChange={handleFileUpload} className="hidden" />
+          <input type="file" accept={FILE_INPUT_ACCEPT} onChange={handleFileUpload} className="hidden" />
           <div className="bg-[#7C3AED] hover:bg-[#6D28D9] text-white font-extrabold px-6 py-2.5 rounded-full shadow-md transition flex items-center gap-2 text-sm">
             <Upload className="w-4 h-4 text-white" />
             {currentView === 'home' ? t.uploadBtn : m.common.uploadYourImage}

@@ -158,7 +158,15 @@
     "videoWaitlistToast": "Adicionado à lista de espera de remoção de fundo em vídeo!",
     "contactSentToast": "Mensagem enviada com sucesso! Responderemos em até 24 horas.",
     "inviteCopied": "Link de convite copiado para a área de transferência!",
-    "supportSent": "Mensagem de suporte enviada! Responderemos em até 24 horas."
+    "supportSent": "Mensagem de suporte enviada! Responderemos em até 24 horas.",
+    "authServiceConnecting": "O serviço de autenticação está sendo conectado. Tente novamente em instantes.",
+    "paymentInitializing": "O gateway de pagamento está sendo inicializado. O checkout ao vivo chegará em breve.",
+    "processingServiceConnecting": "O serviço de processamento de imagens está sendo conectado. Tente novamente em instantes.",
+    "processingFailed": "Não foi possível processar a imagem agora. Tente novamente em breve.",
+    "invalidFileType": "Formato de arquivo não suportado. Envie uma imagem JPG, PNG ou WEBP.",
+    "fileTooLarge": "A imagem excede o limite de 15 MB. Escolha um arquivo menor.",
+    "formSubmitError": "Não foi possível enviar sua solicitação. Verifique sua conexão e tente novamente.",
+    "invalidEmail": "Digite um endereço de e-mail válido."
   },
   "home": {
     "heroBadge": "100% HD Original • Zero Marcas d'Água • Web e Telegram",
@@ -480,10 +488,10 @@
     "copyBtn": "Copiar",
     "payTitle": "Concluir compra VIP",
     "payPlanPrefix": "Plano:",
-    "paySimHeading": "Simulação de gateway de pagamento:",
+    "paySimHeading": "Checkout seguro:",
     "paySimInr": "Pagar com segurança via UPI / cartões da Índia (Razorpay)",
     "paySimUsd": "Pagar com segurança via cartão internacional / PayPal",
-    "paySimBtn": "Simular pagamento aprovado",
+    "paySimBtn": "Prosseguir para o pagamento seguro",
     "supportTitle": "Falar com o suporte",
     "supportSub": "Estamos disponíveis 24/7 para ajudar. Fale pelo Telegram ou envie uma mensagem.",
     "supportChannelTitle": "Canal do Telegram",
@@ -944,7 +952,7 @@
   "privacy": {
     "h1": "Política de Privacidade",
     "updatedLabel": "Última atualização: {date}",
-    "intro": "No Tveezal BG, acessível em tveezal.bg, sua privacidade é prioridade absoluta. Esta Política de Privacidade explica como dados são coletados, processados e protegidos em nosso estúdio web e bot do Telegram (@TveezalBgBot).",
+    "intro": "No Tveezal BG, acessível em tveezalbg.vercel.app, sua privacidade é prioridade absoluta. Esta Política de Privacidade explica como dados são coletados, processados e protegidos em nosso estúdio web e bot do Telegram (@TveezalBgBot).",
     "sec1Title": "1. Informações que coletamos e motivo",
     "sec1Body": "Ao entrar com Google ou Telegram ou usar nossa área de remoção de fundo, armazenamos dados básicos de perfil como nome de exibição, e-mail, URL do avatar e saldo de créditos apenas para gerenciar sua sessão e sincronizar sua cota.",
     "sec2Title": "2. Processamento em tempo real e retenção zero",
@@ -1484,5 +1492,8 @@
       ],
       "ctaLabel": "Deixar assinatura transparente"
     }
+  },
+  "nav": {
+    "removeBackground": "Remover fundo"
   }
 }

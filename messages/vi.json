@@ -158,7 +158,15 @@
     "videoWaitlistToast": "Đã thêm bạn vào danh sách chờ Xóa Nền Video!",
     "contactSentToast": "Đã gửi tin nhắn thành công! Chúng tôi sẽ phản hồi trong vòng 24 giờ.",
     "inviteCopied": "Đã sao chép liên kết mời vào khay nhớ tạm!",
-    "supportSent": "Đã gửi yêu cầu hỗ trợ thành công! Chúng tôi sẽ trả lời trong vòng 24 giờ."
+    "supportSent": "Đã gửi yêu cầu hỗ trợ thành công! Chúng tôi sẽ trả lời trong vòng 24 giờ.",
+    "authServiceConnecting": "Dịch vụ xác thực đang được kết nối. Vui lòng thử lại sau ít phút.",
+    "paymentInitializing": "Cổng thanh toán đang khởi tạo. Thanh toán trực tiếp sẽ sớm hoạt động.",
+    "processingServiceConnecting": "Dịch vụ xử lý ảnh đang được kết nối. Vui lòng thử lại sau ít phút.",
+    "processingFailed": "Không thể xử lý ảnh lúc này. Vui lòng thử lại sau ít phút.",
+    "invalidFileType": "Định dạng tệp không được hỗ trợ. Vui lòng tải lên ảnh JPG, PNG hoặc WEBP.",
+    "fileTooLarge": "Ảnh vượt quá giới hạn 15 MB. Vui lòng chọn tệp nhỏ hơn.",
+    "formSubmitError": "Không thể gửi yêu cầu của bạn. Vui lòng kiểm tra kết nối và thử lại.",
+    "invalidEmail": "Vui lòng nhập địa chỉ email hợp lệ."
   },
   "home": {
     "heroBadge": "100% HD Gốc • Không Logo Chìm • Web & Telegram",
@@ -480,10 +488,10 @@
     "copyBtn": "Sao chép",
     "payTitle": "Hoàn tất Thanh toán VIP",
     "payPlanPrefix": "Gói đã chọn:",
-    "paySimHeading": "Mô phỏng Cổng Thanh toán:",
+    "paySimHeading": "Thanh toán an toàn:",
     "paySimInr": "Thanh toán an toàn qua UPI / Thẻ Ấn Độ (Razorpay)",
     "paySimUsd": "Thanh toán an toàn qua Thẻ Quốc tế / PayPal",
-    "paySimBtn": "Mô phỏng Thanh toán Thành công",
+    "paySimBtn": "Tiếp tục thanh toán an toàn",
     "supportTitle": "Liên hệ Hỗ trợ",
     "supportSub": "Chúng tôi luôn sẵn sàng hỗ trợ 24/7. Nhắn qua Telegram hoặc gửi thư cho chúng tôi.",
     "supportChannelTitle": "Kênh Telegram",
@@ -944,7 +952,7 @@
   "privacy": {
     "h1": "Chính sách Bảo mật",
     "updatedLabel": "Cập nhật lần cuối: {date}",
-    "intro": "Tại Tveezal BG (tên miền tveezal.bg), quyền riêng tư của bạn là ưu tiên hàng đầu. Chính sách Bảo mật này giải thích cách thông tin được thu thập, xử lý và bảo vệ trên studio web cùng bot Telegram (@TveezalBgBot) của chúng tôi.",
+    "intro": "Tại Tveezal BG (tên miền tveezalbg.vercel.app), quyền riêng tư của bạn là ưu tiên hàng đầu. Chính sách Bảo mật này giải thích cách thông tin được thu thập, xử lý và bảo vệ trên studio web cùng bot Telegram (@TveezalBgBot) của chúng tôi.",
     "sec1Title": "1. Thông tin Chúng tôi Thu thập & Lý do",
     "sec1Body": "Khi bạn đăng nhập qua Google hoặc Telegram hay sử dụng không gian xóa phông nền, chúng tôi chỉ lưu các thông tin hồ sơ cơ bản gồm tên hiển thị, email, liên kết ảnh đại diện và số dư lượt hiện tại nhằm quản lý phiên làm việc và đồng bộ hạn mức của bạn.",
     "sec2Title": "2. Xử lý Ảnh Thời gian Thực & Cam kết Không Lưu trữ",
@@ -1484,5 +1492,8 @@
       ],
       "ctaLabel": "Tách Nền Chữ Ký Ngay"
     }
+  },
+  "nav": {
+    "removeBackground": "Xóa nền"
   }
 }
