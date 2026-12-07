@@ -43,7 +43,7 @@
     },
     "features": {
       "title": "Fitur Penghapus Latar & Edit Massal – Tveezal BG",
-      "metaDescription": "Jelajahi fitur Tveezal BG: potongan objek 100% HD asli, unggah massal 10 foto, preset Putih Murni & Biru Paspor, blur DSLR, serta daftar tunggu API.",
+      "metaDescription": "Fitur Tveezal BG: potongan 100% HD Asli, mode batch 10 foto, preset Amazon, Flipkart, Shopify & Meesho, paspor India/AS, dan daftar tunggu API.",
       "breadcrumbLabel": "Fitur"
     },
     "pricing": {
@@ -182,10 +182,22 @@
       "dogDesc": "Potongan bulu halus & kumis"
     },
     "trustItems": [
-      { "label": "Tanpa daftar", "highlight": false },
-      { "label": "Unduh HD gratis", "highlight": false },
-      { "label": "Foto terhapus otomatis", "highlight": false },
-      { "label": "125.400+ potongan diproses (statistik contoh)", "highlight": true }
+      {
+        "label": "Tanpa daftar",
+        "highlight": false
+      },
+      {
+        "label": "Unduh HD gratis",
+        "highlight": false
+      },
+      {
+        "label": "Foto terhapus otomatis",
+        "highlight": false
+      },
+      {
+        "label": "125.400+ potongan diproses (statistik contoh)",
+        "highlight": true
+      }
     ],
     "categoryHeading": "Satu Studio Potong Latar. Dibangun untuk Setiap Subjek.",
     "categorySub": "Pisahkan orang, produk marketplace, kendaraan, benda, dan logo merek otomatis dengan kejernihan asli penuh.",
@@ -383,12 +395,30 @@
     ],
     "exploreHeading": "Jelajahi fitur Studio Editor lainnya",
     "exploreLinks": [
-      { "label": "Hapus Latar Putih", "href": "/id/hapus-background-putih" },
-      { "label": "Pembuat PNG Transparan", "href": "/id/pembuat-png-transparan" },
-      { "label": "Pasfoto Biru Paspor", "href": "/id/foto-paspor-biru" },
-      { "label": "Blur Latar Belakang", "href": "/id/blur-background-foto" },
-      { "label": "Mode Massal 10 Foto", "href": "/id/hapus-background-massal" },
-      { "label": "Blog Studio", "href": "/id/blog" }
+      {
+        "label": "Hapus Latar Putih",
+        "href": "/id/hapus-background-putih"
+      },
+      {
+        "label": "Pembuat PNG Transparan",
+        "href": "/id/pembuat-png-transparan"
+      },
+      {
+        "label": "Pasfoto Biru Paspor",
+        "href": "/id/foto-paspor-biru"
+      },
+      {
+        "label": "Blur Latar Belakang",
+        "href": "/id/blur-background-foto"
+      },
+      {
+        "label": "Mode Massal 10 Foto",
+        "href": "/id/hapus-background-massal"
+      },
+      {
+        "label": "Blog Studio",
+        "href": "/id/blog"
+      }
     ]
   },
   "editor": {
@@ -488,7 +518,7 @@
     "block2Alt": "Tampilan Produk E-Commerce",
     "block2Badge": "Siap E-Commerce & Paspor",
     "block2Title": "Latar Studio Instan untuk Toko Online & Foto ID",
-    "block2P1": "Penjual online di Amazon, Flipkart, Shopify, dan Etsy mengandalkan potongan produk jernih demi membangun kepercayaan pembeli, memenuhi syarat marketplace, serta menaikkan penjualan.",
+    "block2P1": "Penjual di Amazon, Flipkart, Shopify, dan Meesho mengandalkan potongan produk yang jernih untuk meningkatkan kepercayaan pembeli dan memenuhi aturan marketplace.",
     "block2P2": "Ubah latar transparan dalam sekejap ke Putih Murni, Biru Paspor, warna merek pilihan, atau tambahkan blur latar belakang DSLR dan bayangan jatuh dalam satu klik.",
     "block2Bullets": [
       "Potongan katalog e-commerce Putih Murni instan",
@@ -513,15 +543,51 @@
     "comparisonHeading": "Paket Gratis vs. Pas VIP — Perbandingan Fitur",
     "comparisonSub": "Bandingkan akses peramban harian dengan pas VIP sekali bayar bervolume tinggi (tanpa auto-debit).",
     "comparisonCol1": "Kemampuan Studio",
-    "comparisonCol2": "Studio Peramban Gratis",
+    "comparisonCol2": "Gratis",
     "comparisonCol3": "Pas VIP (mulai ₹69/bln)",
     "comparisonRows": [
-      { "cap": "Kuota Harian / Bulanan", "free": "5 potongan HD gratis tiap hari + bonus rujukan", "vip": "300 hingga 5.000+ kredit/bulan (pas sekali bayar)" },
-      { "cap": "Resolusi Keluaran", "free": "100% HD Asli (tanpa kunci pratinjau kecil)", "vip": "Prioritas 100% Asli Full-HD & 4K" },
-      { "cap": "Unggah Massal Sekaligus", "free": "1 foto per proses", "vip": "Hingga 10 foto per kelompok" },
-      { "cap": "Tanda Air saat Unduh", "free": "Tanpa tanda air", "vip": "Tanpa tanda air + Ruang Kerja Bebas Iklan" },
-      { "cap": "Latar Studio, Blur & Bayangan", "free": "Termasuk (Putih Murni, Biru Paspor, Blur, Bayangan)", "vip": "Termasuk + Sinkron Telegram @TveezalBgBot" },
-      { "cap": "Model Penagihan", "free": "Gratis selamanya (tanpa kartu)", "vip": "Tanpa auto-debit — perpanjangan manual saja" }
+      {
+        "cap": "Kuota HD Harian / Bulanan",
+        "free": "5 potongan gratis / hari",
+        "basic": "1.000 / bln (35 / hr)",
+        "plus": "2.500 / bln (85 / hr)",
+        "pro": "5.000 / bln (170 / hr)"
+      },
+      {
+        "cap": "Mode Batch 10 Gambar",
+        "free": "1 gambar per unggahan",
+        "basic": "Hingga 10 gambar / batch",
+        "plus": "Hingga 10 gambar / batch",
+        "pro": "Hingga 10 gambar / batch"
+      },
+      {
+        "cap": "Studio Bebas Iklan",
+        "free": "Tampilan standar",
+        "basic": "100% Bebas Iklan",
+        "plus": "100% Bebas Iklan",
+        "pro": "100% Bebas Iklan"
+      },
+      {
+        "cap": "Sinkronisasi Web + Telegram",
+        "free": "Kuota harian",
+        "basic": "Web + @TveezalBgBot",
+        "plus": "Web + @TveezalBgBot",
+        "pro": "Web + @TveezalBgBot"
+      },
+      {
+        "cap": "Resolusi Output",
+        "free": "100% HD Asli",
+        "basic": "Full-HD Asli",
+        "plus": "Prioritas Full-HD & 4K",
+        "pro": "Prioritas Utama 4K"
+      },
+      {
+        "cap": "Sekali Bayar (Tanpa Auto-Debit)",
+        "free": "₹0 Selamanya",
+        "basic": "₹69 / bulan",
+        "plus": "₹119 / bulan",
+        "pro": "₹199 / bulan"
+      }
     ],
     "formatsHeading": "Format Didukung, Dimensi & Batas Kecepatan",
     "formatsSub": "Rangkuman format file masuk, file ekspor, bobot maksimal, serta kapasitas kelompok secara sekilas.",
@@ -529,27 +595,92 @@
     "formatsCol2": "Standar Didukung",
     "formatsCol3": "Catatan",
     "formatsRows": [
-      { "spec": "Format Gambar Masukan", "std": "JPG, JPEG, PNG, WEBP", "note": "Unggah dari galeri, seret dan lepas, atau tempel lewat Ctrl+V / Cmd+V" },
-      { "spec": "Ukuran File Maksimal", "std": "Hingga 15 MB per foto", "note": "Menangani potret DSLR tanpa kompresi & foto produk resolusi tinggi" },
-      { "spec": "Format Keluaran", "std": "PNG Transparan 32-bit & JPG Solid", "note": "Default PNG alfa tanpa hilang; Putih Murni, Biru Paspor & warna kustom di Studio" },
-      { "spec": "Ketahanan Resolusi", "std": "100% Dimensi Piksel Asli (Full-HD & 4K)", "note": "Tanpa kompresi paksa pada unduhan gratis maupun VIP" },
-      { "spec": "Waktu Proses Umum", "std": "3 hingga 6 detik per gambar", "note": "Antrean render prioritas aktif untuk VIP Plus & VIP Pro" }
+      {
+        "spec": "Format Input",
+        "std": "JPG, PNG, WEBP hingga 15 MB",
+        "note": "Unggah langsung, seret-lepas, atau tempel lewat Ctrl+V / Cmd+V"
+      },
+      {
+        "spec": "Format Output",
+        "std": "PNG Transparan Lossless & JPG Studio HD",
+        "note": "Transparansi alfa 32-bit default; Putih Murni atau Biru Paspor JPG jika dipilih"
+      },
+      {
+        "spec": "Penanganan Resolusi",
+        "std": "Tanpa penurunan resolusi (Zero Downscaling)",
+        "note": "Menjaga dimensi piksel 100% HD Asli & 4K di paket Gratis dan VIP"
+      },
+      {
+        "spec": "Kapasitas Batch Simultan",
+        "std": "1 foto (Gratis) • 10 foto (VIP)",
+        "note": "Proses 10 foto katalog sekaligus di VIP Basic, VIP Plus, dan VIP Pro"
+      },
+      {
+        "spec": "Kecepatan Proses",
+        "std": "3 hingga 6 detik per gambar",
+        "note": "Antrean render prioritas aktif untuk VIP Plus dan VIP Pro"
+      }
     ],
     "passportHeading": "Preset Ukuran Pasfoto & Visa Resmi",
     "passportSub": "Penggantian latar satu klik yang sesuai dengan panduan bingkai foto internasional.",
     "passportUseCta": "Pakai Pembuat Pasfoto",
     "passportPresets": [
-      { "country": "Paspor & Visa India", "dims": "35 × 45 mm", "bg": "Putih Murni (#FFFFFF) / Biru Muda", "note": "Memenuhi syarat paspor India, kartu PAN & unggahan ujian UPSC/SSC." },
-      { "country": "Paspor AS & Green Card", "dims": "2 × 2 in (51 × 51 mm)", "bg": "Putih Murni / Putih Netral", "note": "Bingkai studio persegi 1:1 dengan pemisahan kepala dan bahu yang jelas." },
-      { "country": "Paspor Inggris & BRP", "dims": "35 × 45 mm", "bg": "Abu-abu Muda Netral / Krem", "note": "Tepi kacamata dan kerah tajam dengan latar rata bebas bayangan." },
-      { "country": "Visa Schengen & ID UE", "dims": "35 × 45 mm", "bg": "Biru Langit Muda / Abu Dingin / Putih Murni", "note": "Tepi bersih kelas studio yang disetel untuk pemeriksaan biometrik kedutaan." }
+      {
+        "country": "Paspor & Visa India",
+        "dims": "35 × 45 mm",
+        "bg": "Putih Murni (#FFFFFF) / Biru Paspor (#0066CC)",
+        "note": "Ukuran resmi 35×45 mm untuk paspor India, portal Seva, dan visa internasional."
+      },
+      {
+        "country": "Visa AS & Global",
+        "dims": "2 × 2 in (51 × 51 mm)",
+        "bg": "Putih Murni (#FFFFFF) / Putih Gading",
+        "note": "Bingkai persegi 2×2 inci dengan tepi kepala, rambut, dan bahu yang bersih."
+      },
+      {
+        "country": "Kartu PAN & Aadhaar",
+        "dims": "35 × 45 mm / 25 × 35 mm",
+        "bg": "Putih Murni (#FFFFFF) / Biru Muda",
+        "note": "Sesuai standar NSDL/UTIITSL PAN, pembaruan Aadhaar, dan ujian UPSC/SSC."
+      },
+      {
+        "country": "LinkedIn & Profil Persegi",
+        "dims": "1:1 (800 × 800 px)",
+        "bg": "Biru Paspor (#0066CC) / Abu Studio",
+        "note": "Potongan potret rapi dengan opsi blur lensa DSLR lembut untuk CV dan profil."
+      }
     ],
     "marketplaceHeading": "Preset Katalog Marketplace E-Commerce",
     "marketplaceSub": "Latar belakang studio siap unggah yang disesuaikan dengan platform jualan online terkemuka.",
     "marketplacePresets": [
-      { "platform": "Amazon Seller Central", "spec": "Putih Murni #FFFFFF • Garis Produk Tajam", "desc": "Otomatis penuhi aturan gambar utama Amazon tanpa sudut abu-abu dan label sangat jelas.", "slug": "remove-white-background", "cta": "Siapkan Foto Amazon" },
-      { "platform": "Etalase Shopify", "spec": "PNG Transparan atau Pastel Senada", "desc": "Ekspor PNG Transparan seragam atau terapkan warna hex toko yang serasi untuk tiap koleksi.", "slug": "transparent-png-maker", "cta": "Buka PNG Shopify" },
-      { "platform": "Etsy Kerajinan & Antik", "spec": "Bayangan jatuh alami + Blur DSLR halus", "desc": "Jaga tekstur buatan tangan tetap autentik sambil mengisolasi meja kerja dengan bayangan lembut.", "slug": "blur-background", "cta": "Percantik Foto Etsy" }
+      {
+        "platform": "Amazon",
+        "spec": "Putih Murni #FFFFFF • Tepi Produk Tajam",
+        "desc": "Memenuhi syarat gambar utama Amazon otomatis dengan label produk terbaca jelas.",
+        "slug": "remove-white-background",
+        "cta": "Hapus Latar Putih"
+      },
+      {
+        "platform": "Flipkart",
+        "spec": "Putih Murni #FFFFFF • Siap Batch 10 Foto",
+        "desc": "Siapkan gambar Flipkart Seller Hub hingga 10 foto katalog dalam satu batch.",
+        "slug": "bulk-background-remover",
+        "cta": "Buka Mode Massal"
+      },
+      {
+        "platform": "Shopify",
+        "spec": "PNG Transparan • Warna HEX Tema",
+        "desc": "Ekspor PNG transparan siap pakai atau terapkan latar pastel toko Anda.",
+        "slug": "transparent-png-maker",
+        "cta": "Buat PNG Transparan"
+      },
+      {
+        "platform": "Meesho",
+        "spec": "Putih Murni #FFFFFF • Tanpa Blur Label",
+        "desc": "Ubah foto HP menjadi thumbnail katalog Meesho tajam dengan bayangan realistis.",
+        "slug": "remove-white-background",
+        "cta": "Siapkan Katalog"
+      }
     ],
     "galleryHeading": "Galeri Sebelum / Sesudah 100% HD Asli",
     "gallerySub": "Periksa pemisahan objek beresolusi penuh nyata pada potret, produk ritel, mobil, vas, dan logo.",
@@ -558,14 +689,24 @@
     "galleryAltBeforeSuffix": "latar asli",
     "galleryAltAfterSuffix": "potongan transparan",
     "galleryPairs": [
-      { "title": "Pemisahan Potret & Rambut" },
-      { "title": "Potongan Botol Produk" },
-      { "title": "Foto Kendaraan Showroom" },
-      { "title": "Benda Vas Bunga & Kaca" },
-      { "title": "Logo Merek Kanal Alfa" }
+      {
+        "title": "Pemisahan Potret & Rambut"
+      },
+      {
+        "title": "Potongan Botol Produk"
+      },
+      {
+        "title": "Foto Kendaraan Showroom"
+      },
+      {
+        "title": "Benda Vas Bunga & Kaca"
+      },
+      {
+        "title": "Logo Merek Kanal Alfa"
+      }
     ],
     "guideBadge": "Pembuat PNG Transparan",
-    "guideHeading": "Cara Menggunakan Tveezal BG — Panduan Lengkap Langkah demi Langkah",
+    "guideHeading": "Cara menggunakan",
     "guideSub": "Ikuti tiga langkah mudah untuk mengisolasi subjek rapi, menyesuaikan latar studio, dan mengekspor file 100% HD asli tanpa kurva belajar.",
     "guideSteps": [
       {
@@ -585,91 +726,103 @@
       }
     ],
     "builtForBadge": "Panduan Industri & Unggah Massal Produk",
-    "builtForHeading": "Untuk Siapa Tveezal BG Dibuat?",
+    "builtForHeading": "Untuk siapa ini",
     "builtForSub": "Lihat bagaimana penjual online, studio pasfoto, kreator, agensi, dan tim otomotif mengandalkan Tveezal BG dalam produksi visual rapi.",
     "builtForCards": [
       {
         "title": "E-Commerce & Penjual Online",
         "p1": "Penjual di Amazon, Flipkart, Meesho, dan Shopify bergantung pada daftar produk Putih Murni untuk mematuhi aturan dan meningkatkan kepercayaan pembeli.",
-        "p2": "Gunakan studio latar putih serta unggah massal 10 gambar untuk memproses seluruh katalog dalam menit tanpa kehilangan detail kemasan."
+        "p2": "Gunakan studio latar putih serta unggah massal 10 gambar untuk memproses seluruh katalog dalam menit tanpa kehilangan detail kemasan.",
+        "slug": "remove-white-background",
+        "cta": "Rapikan Foto Toko Online"
       },
       {
         "title": "Studio Foto & Pusat Paspor/Visa",
         "p1": "Ubah potret biasa menjadi pasfoto & visa Putih Murni atau Biru Paspor resmi dalam detik dengan tepi rapi di rambut, kacamata, dan kerah.",
-        "p2": "Pusat cetak dapat melayani pelanggan lebih cepat sambil menjaga ketajaman 100% asli siap untuk cetak fisik resolusi tinggi."
+        "p2": "Pusat cetak dapat melayani pelanggan lebih cepat sambil menjaga ketajaman 100% asli siap untuk cetak fisik resolusi tinggi.",
+        "slug": "passport-photo-maker",
+        "cta": "Buka Pembuat Foto Paspor"
       },
       {
         "title": "Kreator Video & Desainer",
         "p1": "Buat thumbnail video mencolok, stiker, story media sosial, dan grafis promo dengan potongan objek PNG Transparan serta bayangan jatuh natural.",
-        "p2": "Ekspor langsung dalam resolusi penuh agar mudah dilapis di aplikasi desain ponsel maupun komputer tanpa tepi bergerigi."
+        "p2": "Ekspor langsung dalam resolusi penuh agar mudah dilapis di aplikasi desain ponsel maupun komputer tanpa tepi bergerigi.",
+        "slug": "transparent-png-maker",
+        "cta": "Ekspor PNG Transparan"
       },
       {
         "title": "Desainer Grafis & Agensi",
         "p1": "Hilangkan berjam-jam masking manual yang membosankan saat menyiapkan kampanye klien, mockup produk, selebaran, dan iklan digital.",
-        "p2": "Retensi Full-HD dan 4K memastikan setiap potongan tampak tajam baik di feed sosial maupun cetakan berskala besar."
+        "p2": "Retensi Full-HD dan 4K memastikan setiap potongan tampak tajam baik di feed sosial maupun cetakan berskala besar.",
+        "slug": "bulk-background-remover",
+        "cta": "Proses 10 Foto Sekaligus"
       },
       {
         "title": "Profesional Otomotif & Properti",
         "p1": "Pisahkan mobil, sepeda motor, dan stok diler dari parkiran luar ramai untuk menampilkan tiap kendaraan di latar pamer seragam.",
-        "p2": "Pemasar properti juga dapat memisahkan sorotan ruangan serta perabotan interior dengan rapi untuk brosur promosi."
+        "p2": "Pemasar properti juga dapat memisahkan sorotan ruangan serta perabotan interior dengan rapi untuk brosur promosi.",
+        "slug": "bulk-background-remover",
+        "cta": "Mode Batch Inventaris"
       },
       {
         "title": "Foto Pribadi & Profil",
         "p1": "Ubah swafoto harian menjadi foto profil karier rapi, foto CV, dan avatar pribadi bersih dengan latar studio netral dalam detik.",
-        "p2": "Terapkan blur latar belakang DSLR lembut untuk meredam ruangan berantakan sambil menjaga wajah tetap tajam autentik."
+        "p2": "Terapkan blur latar belakang DSLR lembut untuk meredam ruangan berantakan sambil menjaga wajah tetap tajam autentik.",
+        "slug": "blur-background",
+        "cta": "Terapkan Blur Potret DSLR"
       }
     ],
     "faqBadge": "Panduan Fitur & Alat",
-    "faqHeading": "Pertanyaan Umum Seputar Fitur & Alat",
+    "faqHeading": "Pertanyaan yang Sering Diajukan",
     "faqSub": "Segala hal tentang kualitas resolusi, alat edit studio, mode kelompok, serta privasi.",
     "faqs": [
       {
-        "q": "1. Apakah Tveezal BG mengurangi atau mengompres resolusi gambar saya?",
-        "a": "Tidak pernah! Berbeda dari alat gratis lain yang memperkecil foto, Tveezal BG mempertahankan 100% resolusi Full-HD dan ketajaman asli dari unggah hingga unduh."
+        "q": "1. Format file input dan ekspor apa saja yang didukung di /features?",
+        "a": "Unggah file JPG, PNG, atau WEBP hingga 15 MB per gambar. Hasil unduhan berformat PNG Transparan 32-bit lossless secara default, atau JPG Studio HD saat warna latar solid dipilih."
       },
       {
-        "q": "2. Seberapa baik kemampuannya menangani rambut kusut, bulu, dan tepi transparan?",
-        "a": "Mesin studio kami memisahkan tiap helai rambut, bulu hewan peliharaan, kacamata, perhiasan, dan kain halus tanpa meninggalkan tepi bergerigi atau bias warna."
+        "q": "2. Bagaimana kebijakan tanpa downscaling menjaga ketajaman Full-HD dan 4K?",
+        "a": "Tveezal BG mempertahankan setiap piksel lebar dan tinggi asli dari unggahan hingga unduhan tanpa membatasi akun gratis ke thumbnail kecil."
       },
       {
-        "q": "3. Format gambar dan ukuran file apa saja yang didukung?",
-        "a": "Anda dapat mengunggah gambar JPG, PNG, dan WEBP hingga 15 MB per file. Potongan transparan diunduh sebagai PNG tanpa hilang (atau JPG resolusi tinggi dengan latar solid)."
+        "q": "3. Seberapa fleksibel penggeser Blur Latar DSLR di Editor Studio?",
+        "a": "Di tab Blur & Bayangan, geser intensitas blur mulus dari 0px hingga 20px untuk memisahkan potret sekaligus mengaburkan latar kamar yang ramai."
       },
       {
-        "q": "4. Bisakah saya mengganti warna latar atau membuat pasfoto langsung di situs?",
-        "a": "Ya! Di dalam Studio Editor, Anda dapat mengubah latar transparan menjadi Putih Murni, Biru Paspor, Kuning Keemasan, atau warna kustom apa pun dalam satu klik."
+        "q": "4. Kapan sebaiknya mengaktifkan tombol Bayangan Jatuh Realistis?",
+        "a": "Aktifkan bayangan pada botol produk, sepatu, gadget, dan furnitur agar produk tampak menapak alami di atas kartu Putih Murni atau pastel."
       },
       {
-        "q": "5. Bagaimana cara kerja alat Blur Latar Belakang DSLR dan Bayangan Jatuh?",
-        "a": "Dengan satu tombol, Anda dapat memburamkan latar asli secara halus untuk tampilan potret DSLR atau memberi bayangan jatuh realistis di belakang produk dan orang."
+        "q": "5. Preset paspor dan kartu identitas resmi apa saja yang tersedia?",
+        "a": "Tersedia ukuran Paspor India (35×45 mm), Visa AS/Global (2×2 inci / 51×51 mm), formulir PAN/Aadhaar, serta potret 1:1 LinkedIn dengan latar Putih Murni atau Biru Paspor."
       },
       {
-        "q": "6. Bisakah saya menghapus latar belakang dari banyak gambar sekaligus?",
-        "a": "Ya! Dengan Mode Kelompok 10 Gambar VIP kami, Anda dapat mengunggah massal hingga 10 foto produk atau potret bersamaan lalu memproses semuanya sekaligus."
+        "q": "6. Bagaimana Putih Murni (#FFFFFF) dan Biru Paspor (#0066CC) mencegah efek halo?",
+        "a": "Penekan pinggiran alfa sub-piksel membersihkan sisa warna di sekitar kemeja putih, kacamata, dan rambut ikal sebelum mengisi warna solid Studio."
       },
       {
-        "q": "7. Apakah foto yang saya unggah disimpan atau ditahan di server?",
-        "a": "Privasi Anda terlindungi di setiap langkah. Semua foto dan potongan diproses aman secara real time lalu langsung dihapus permanen."
+        "q": "7. Apakah Amazon, Flipkart, Shopify, dan Meesho menerima hasil latar putih ini?",
+        "a": "Ya. Ekspor Putih Murni (#FFFFFF) memenuhi spesifikasi gambar utama di Amazon, Flipkart, Shopify, dan Meesho tanpa tepi abu-abu."
       },
       {
-        "q": "8. Apakah saya perlu menginstal perangkat lunak atau aplikasi untuk memakai Tveezal BG?",
-        "a": "Tidak perlu instalasi! Tveezal BG bekerja langsung di peramban ponsel, tablet, atau desktop apa pun—serta di Telegram melalui @TveezalBgBot."
+        "q": "8. Seberapa akurat pemisahan helaian rambut halus, kaca transparan, dan ritsleting?",
+        "a": "Alpha matting multi-tahap memisahkan helai rambut tipis, kumis hewan peliharaan, botol parfum kaca, dan kain tipis tanpa kuas penghapus manual."
       },
       {
-        "q": "9. Bisakah saya menggunakan Tveezal BG tanpa membuat akun?",
-        "a": "Ya! Anda dapat mengunggah gambar lalu langsung mengunduh potongan 100% HD asli tanpa perlu mendaftar."
+        "q": "9. Apa perbedaan mode tunggal Gratis dengan VIP Basic, VIP Plus, dan VIP Pro?",
+        "a": "Pengunjung gratis mendapat 5 potongan HD tunggal per hari; VIP Basic (₹69), VIP Plus (₹119), dan VIP Pro (₹199) membuka batch 10 gambar, ruang bebas iklan, dan 1.000–5.000 kredit/bulan."
       },
       {
-        "q": "10. Bolehkah hasil potongan digunakan untuk e-commerce komersial dan proyek klien?",
-        "a": "Tentu saja! Anda memegang 100% hak cipta atas gambar hasil edit untuk dipakai di Amazon, Flipkart, Shopify, thumbnail, iklan, dan kerja klien."
+        "q": "10. Bagaimana cara kerja pemeriksa Tahan untuk Bandingkan sebelum mengunduh?",
+        "a": "Tahan tombol Bandingkan di Editor Studio untuk beralih cepat ke foto asli pada zoom penuh dan memeriksa kerah baju, ban, atau label produk."
       },
       {
-        "q": "11. Apakah Tveezal BG berfungsi di iPhone, Android, dan komputer desktop?",
-        "a": "Ya, Studio Editor responsif kami dioptimalkan untuk Android, iOS, Windows, dan Mac—mendukung ketuk unggah, seret-lepas, dan tempel papan klip Ctrl+V."
+        "q": "11. Bisakah developer mengotomatiskan proses massal melalui Daftar Tunggu API?",
+        "a": "Ya. Kirimkan email Anda di formulir Daftar Tunggu API Massal & Developer di bagian bawah halaman untuk akses awal webhook REST Shopify dan sistem kustom."
       },
       {
-        "q": "12. Berapa lama proses penghapusan latar belakang berlangsung?",
-        "a": "Sebagian besar gambar selesai diproses dalam 3 hingga 6 detik pada resolusi asli penuh, dengan kecepatan antrean prioritas bagi anggota VIP Plus dan VIP Pro."
+        "q": "12. Apakah Pembuat Foto Paspor mempertahankan warna kulit asli tanpa filter?",
+        "a": "Ya. Pemisahan hanya memotong masker latar belakang dan menjaga warna kulit, detail mata, dan tekstur pakaian 100% utuh untuk standar biometrik."
       }
     ],
     "privacyBadge": "Keamanan Tanpa Penyimpanan",
@@ -680,7 +833,7 @@
     "privacyPill3": "Tanpa Penyimpanan Dataset",
     "privacyCta": "Baca Kebijakan Privasi",
     "apiBadge": "Pengembang • REST API",
-    "apiHeading": "REST API Tveezal BG untuk Pengembang",
+    "apiHeading": "Daftar Tunggu API Massal & Developer",
     "apiSub": "Otomatiskan alur kerja e-commerce bervolume tinggi langsung dari layanan web modern atau webhook Shopify.",
     "apiEmailPh": "developer@company.com",
     "apiSuccess": "Anda telah masuk ke daftar tunggu pengembang API!",
@@ -692,7 +845,8 @@
     "waitlistBtn": "Gabung daftar tunggu",
     "testimonialsHeading": "Ulasan Kreator & Studio (Testimoni Contoh)",
     "testimonialsSub": "Kartu testimoni contoh yang memperlihatkan pemakaian harian di toko online, lab potret, dan thumbnail.",
-    "backToFeaturesLabel": "Kembali ke Semua Fitur"
+    "backToFeaturesLabel": "Kembali ke Semua Fitur",
+    "keyFeaturesHeading": "Fitur utama"
   },
   "pricing": {
     "badge": "Harga & Paket VIP Tveezal BG",
@@ -713,7 +867,7 @@
     "plusName": "VIP Plus",
     "plusQuota": "2.500 Gambar HD / Bulan (hingga 85/hari)",
     "plusCta": "Pilih VIP Plus",
-    "proName": "VIP Pro Studio",
+    "proName": "VIP Pro",
     "proQuota": "5.000 Gambar HD / Bulan (hingga 170/hari)",
     "proCta": "Pilih VIP Pro",
     "sharedFeat1": "Resolusi Full-HD 100% Asli",
@@ -724,18 +878,54 @@
     "faqHeading": "Pertanyaan Umum Seputar Harga",
     "faqSub": "Jawaban jelas tentang pembayaran sekali bayar, kuota HD bulanan, sinkron lintas platform, dan metode bayar.",
     "faqs": [
-      { "q": "1. Apakah saldo saya akan dipotong otomatis setiap bulan (Auto-Debit)?", "a": "Tidak! Semua paket Tveezal BG (Bulanan, Triwulanan, dan Tahunan) adalah pembayaran satu kali tanpa auto-debit. Anda hanya membayar lagi jika memilih memperpanjang." },
-      { "q": "2. Bisakah saya membatalkan paket dan meminta pengembalian dana?", "a": "Setelah dibeli, paket tidak dapat dibatalkan atau diuangkan kembali di tengah periode dan tetap aktif penuh hingga masa berlaku habis. Tanpa auto-debit, Anda cukup tidak membeli lagi." },
-      { "q": "3. Bagaimana cara kerja kuota foto bulanan saya?", "a": "Paket aktif memberi 1.000 (VIP Basic), 2.500 (VIP Plus), atau 5.000 (VIP Pro) potongan objek 100% HD asli per bulan dengan batas wajar harian (35 / 85 / 170 per hari)." },
-      { "q": "4. Apakah kredit bulanan yang tidak terpakai terbawa ke bulan berikutnya?", "a": "Kuota paket bulanan berlaku selama siklus aktif 30 hari dan tidak diakumulasikan. Namun, kredit bonus tambahan dari Program Rujukan tidak pernah kedaluwarsa!" },
-      { "q": "5. Apakah satu paket VIP berlaku di Situs Web sekaligus Bot Telegram?", "a": "Ya! Satu langganan VIP bekerja di kedua platform secara bersamaan. Cukup tautkan Google dan Telegram untuk berbagi kuota antara situs dan @TveezalBgBot." },
-      { "q": "6. Apa yang terjadi bila saya meningkatkan dari VIP Basic ke Plus atau Pro di tengah bulan?", "a": "Saat meningkatkan paket ke tingkat lebih tinggi, batas harian dan bulanan HD baru Anda langsung terbuka seketika." },
-      { "q": "7. Metode pembayaran apa yang diterima di India dan internasional?", "a": "Di India kami menerima UPI instan dan semua kartu Debit/Kredit via Razorpay. Pengguna internasional membayar aman via PayPal dan semua kartu utama." },
-      { "q": "8. Apakah ada pajak tersembunyi atau biaya tambahan selain harga tampil?", "a": "Tidak ada kejutan! Harga yang tertera pada kartu paket adalah total transparan yang dibayar saat checkout." },
-      { "q": "9. Berapa hemat yang didapat dari paket Triwulan dan Tahunan?", "a": "Memilih tagihan Triwulan memberi hemat langsung 15% dibanding bulanan, sedangkan paket Tahunan memberi diskon terbesar kami sebesar 30%." },
-      { "q": "10. Apa saja yang termasuk dalam fitur Pemrosesan Kelompok 10 Gambar?", "a": "Tersedia di semua paket VIP (Basic, Plus, dan Pro), Mode Kelompok memungkinkan unggah dan hapus latar hingga 10 foto sekaligus alih-alih satu per satu." },
-      { "q": "11. Bisakah saya berganti antara Situs & Telegram jika batas harian habis?", "a": "Kuota harian dan bulanan Anda terlacak serentak di akun terhubung Situs + Telegram, dan kredit rujukan bonus selalu siap dipakai kapan saja." },
-      { "q": "12. Bagaimana cara memeriksa bukti pembayaran dan status VIP saya?", "a": "Tepat setelah pembayaran selesai, lencana profil langsung berubah ke VIP dan menampilkan sisa kuota terbaru di bilah atas maupun menu." }
+      {
+        "q": "1. Apakah saldo saya akan dipotong otomatis setiap bulan (Auto-Debit)?",
+        "a": "Tidak! Semua paket Tveezal BG (Bulanan, Triwulanan, dan Tahunan) adalah pembayaran satu kali tanpa auto-debit. Anda hanya membayar lagi jika memilih memperpanjang."
+      },
+      {
+        "q": "2. Bisakah saya membatalkan paket dan meminta pengembalian dana?",
+        "a": "Setelah dibeli, paket tidak dapat dibatalkan atau diuangkan kembali di tengah periode dan tetap aktif penuh hingga masa berlaku habis. Tanpa auto-debit, Anda cukup tidak membeli lagi."
+      },
+      {
+        "q": "3. Bagaimana cara kerja kuota foto bulanan saya?",
+        "a": "Paket aktif memberi 1.000 (VIP Basic), 2.500 (VIP Plus), atau 5.000 (VIP Pro) potongan objek 100% HD asli per bulan dengan batas wajar harian (35 / 85 / 170 per hari)."
+      },
+      {
+        "q": "4. Apakah kredit bulanan yang tidak terpakai terbawa ke bulan berikutnya?",
+        "a": "Kuota paket bulanan berlaku selama siklus aktif 30 hari dan tidak diakumulasikan. Namun, kredit bonus tambahan dari Program Rujukan tidak pernah kedaluwarsa!"
+      },
+      {
+        "q": "5. Apakah satu paket VIP berlaku di Situs Web sekaligus Bot Telegram?",
+        "a": "Ya! Satu langganan VIP bekerja di kedua platform secara bersamaan. Cukup tautkan Google dan Telegram untuk berbagi kuota antara situs dan @TveezalBgBot."
+      },
+      {
+        "q": "6. Apa yang terjadi bila saya meningkatkan dari VIP Basic ke Plus atau Pro di tengah bulan?",
+        "a": "Saat meningkatkan paket ke tingkat lebih tinggi, batas harian dan bulanan HD baru Anda langsung terbuka seketika."
+      },
+      {
+        "q": "7. Metode pembayaran apa yang diterima di India dan internasional?",
+        "a": "Di India kami menerima UPI instan dan semua kartu Debit/Kredit via Razorpay. Pengguna internasional membayar aman via PayPal dan semua kartu utama."
+      },
+      {
+        "q": "8. Apakah ada pajak tersembunyi atau biaya tambahan selain harga tampil?",
+        "a": "Tidak ada kejutan! Harga yang tertera pada kartu paket adalah total transparan yang dibayar saat checkout."
+      },
+      {
+        "q": "9. Berapa hemat yang didapat dari paket Triwulan dan Tahunan?",
+        "a": "Memilih tagihan Triwulan memberi hemat langsung 15% dibanding bulanan, sedangkan paket Tahunan memberi diskon terbesar kami sebesar 30%."
+      },
+      {
+        "q": "10. Apa saja yang termasuk dalam fitur Pemrosesan Kelompok 10 Gambar?",
+        "a": "Tersedia di semua paket VIP (Basic, Plus, dan Pro), Mode Kelompok memungkinkan unggah dan hapus latar hingga 10 foto sekaligus alih-alih satu per satu."
+      },
+      {
+        "q": "11. Bisakah saya berganti antara Situs & Telegram jika batas harian habis?",
+        "a": "Kuota harian dan bulanan Anda terlacak serentak di akun terhubung Situs + Telegram, dan kredit rujukan bonus selalu siap dipakai kapan saja."
+      },
+      {
+        "q": "12. Bagaimana cara memeriksa bukti pembayaran dan status VIP saya?",
+        "a": "Tepat setelah pembayaran selesai, lencana profil langsung berubah ke VIP dan menampilkan sisa kuota terbaru di bilah atas maupun menu."
+      }
     ]
   },
   "blog": {
@@ -830,9 +1020,18 @@
       "subtitle": "Ubah foto studio putih solid, logo, ikon, dan pindaian tanda tangan menjadi lapisan PNG Transparan bersih dalam detik—menjaga ketajaman penuh.",
       "imageAlt": "Logo merek transparan dengan latar putih terhapus di Tveezal BG",
       "highlights": [
-        { "title": "Kanal Alfa Logo & Ikon Bersih", "desc": "Singkirkan kotak putih di sekitar lambang, stiker, dan grafis tanpa piksel bergerigi." },
-        { "title": "Siap untuk Canva, Figma & Slide", "desc": "Ekspor file PNG tajam yang menempel rapi di atas tema gelap, spanduk, dan poster." },
-        { "title": "100% Resolusi Asli", "desc": "Tanpa pengecilan paksa pada unduhan gratis—bahkan teks kecil tetap tajam." }
+        {
+          "title": "Kanal Alfa Logo & Ikon Bersih",
+          "desc": "Singkirkan kotak putih di sekitar lambang, stiker, dan grafis tanpa piksel bergerigi."
+        },
+        {
+          "title": "Siap untuk Canva, Figma & Slide",
+          "desc": "Ekspor file PNG tajam yang menempel rapi di atas tema gelap, spanduk, dan poster."
+        },
+        {
+          "title": "100% Resolusi Asli",
+          "desc": "Tanpa pengecilan paksa pada unduhan gratis—bahkan teks kecil tetap tajam."
+        }
       ],
       "longCopyHeading": "Mengapa Menghapus Kotak Putih Polos Penting untuk Desain & Katalog Modern",
       "longCopy": [
@@ -843,10 +1042,22 @@
         "Baik saat menyusun dinding logo mitra untuk presentasi, merapikan katalog distributor menjadi spanduk seragam, membuat stiker vinil cetak, atau mendigitalkan tanda tangan persetujuan kertas, Tveezal BG menuntaskan semuanya dengan penghapusan otomatis demi privasi."
       ],
       "faqs": [
-        { "q": "Apakah menghapus latar putih akan menghapus detail putih terang pada produk saya?", "a": "Tidak. Tveezal BG membedakan tepi subjek dari kanvas luar sehingga sepatu putih, kerah kemeja, mangkuk porselen, dan label produk tetap utuh." },
-        { "q": "Format file apa yang terbaik setelah menghapus latar belakang putih?", "a": "PNG tanpa hilang dipilih secara baku agar transparansi alfa sejati terjaga saat Anda meletakkan potongan objek di atas spanduk berwarna atau dokumen." },
-        { "q": "Apakah berfungsi rapi pada tangkapan layar, ikon, dan logo teks?", "a": "Ya. Tipografi kontras tinggi, lambang melengkung, stiker, dan celah huruf tertutup terisolasi mulus tanpa pinggiran putih kasar." },
-        { "q": "Apakah ekspor transparan gratis dibatasi pada dimensi mini saja?", "a": "Tidak pernah. Pengunjung dapat mengekspor hingga 5 potongan gratis per hari pada resolusi sumber 100% asli tanpa tanda air." }
+        {
+          "q": "Apakah menghapus latar putih akan menghapus detail putih terang pada produk saya?",
+          "a": "Tidak. Tveezal BG membedakan tepi subjek dari kanvas luar sehingga sepatu putih, kerah kemeja, mangkuk porselen, dan label produk tetap utuh."
+        },
+        {
+          "q": "Format file apa yang terbaik setelah menghapus latar belakang putih?",
+          "a": "PNG tanpa hilang dipilih secara baku agar transparansi alfa sejati terjaga saat Anda meletakkan potongan objek di atas spanduk berwarna atau dokumen."
+        },
+        {
+          "q": "Apakah berfungsi rapi pada tangkapan layar, ikon, dan logo teks?",
+          "a": "Ya. Tipografi kontras tinggi, lambang melengkung, stiker, dan celah huruf tertutup terisolasi mulus tanpa pinggiran putih kasar."
+        },
+        {
+          "q": "Apakah ekspor transparan gratis dibatasi pada dimensi mini saja?",
+          "a": "Tidak pernah. Pengunjung dapat mengekspor hingga 5 potongan gratis per hari pada resolusi sumber 100% asli tanpa tanda air."
+        }
       ],
       "ctaLabel": "Unggah Gambar untuk Jadi Transparan"
     },
@@ -856,9 +1067,18 @@
       "subtitle": "Isolasi orang, botol kaca, hewan peliharaan, dan produk ke atas kanvas alfa bersih tanpa tanda air dan tanpa perlu mendaftar.",
       "imageAlt": "Potongan botol parfum PNG Transparan di atas latar kotak transparan",
       "highlights": [
-        { "title": "Tanpa Perlu Daftar", "desc": "Mulai seketika di Chrome, Safari, atau peramban seluler dengan 5 potongan HD gratis setiap hari." },
-        { "title": "Presisi Kaca, Bulu & Rambut", "desc": "Pemisahan tepi otomatis mempertahankan kaca bening dan helai halus secara bersih." },
-        { "title": "Full-HD & 4K 100% Tanpa Kompresi", "desc": "Pertahankan resolusi penuh pada setiap unduhan gratis untuk poster dan toko online." }
+        {
+          "title": "Tanpa Perlu Daftar",
+          "desc": "Mulai seketika di Chrome, Safari, atau peramban seluler dengan 5 potongan HD gratis setiap hari."
+        },
+        {
+          "title": "Presisi Kaca, Bulu & Rambut",
+          "desc": "Pemisahan tepi otomatis mempertahankan kaca bening dan helai halus secara bersih."
+        },
+        {
+          "title": "Full-HD & 4K 100% Tanpa Kompresi",
+          "desc": "Pertahankan resolusi penuh pada setiap unduhan gratis untuk poster dan toko online."
+        }
       ],
       "longCopyHeading": "Bangun Aset PNG Transparan Siap Pakai Tanpa Software Desktop Berat",
       "longCopy": [
@@ -869,10 +1089,22 @@
         "Dari menyiapkan thumbnail menarik dan mockup suvenir hingga foto tim, brosur acara, dan papan menu kafe, setiap file PNG keluar bersih tanpa tanda air dan siap pakai secara komersial."
       ],
       "faqs": [
-        { "q": "Apakah Pembuat PNG Transparan menjaga resolusi asli foto saya?", "a": "Ya. Gambar Full-HD maupun 4K tetap berada pada 100% dimensi piksel asli saat disimpan dari Tveezal BG." },
-        { "q": "Mengapa potongan saya menampilkan latar kotak abu-putih di layar?", "a": "Pola papan catur halus tersebut menandakan ruang alfa transparan sejati di layar dan tidak pernah ikut tersimpan ke dalam file PNG unduhan." },
-        { "q": "Bisakah saya mengubah gambar JPG atau WEBP menjadi PNG Transparan?", "a": "Ya. Unggah foto JPG, JPEG, WEBP, atau PNG datar hingga 15 MB untuk otomatis diekspor menjadi PNG Transparan kanal alfa." },
-        { "q": "Apakah hasil unduhan PNG membawa tanda air Tveezal BG?", "a": "Tidak. Unduhan gratis harian sekalipun sepenuhnya bebas dari tanda air atau cap sudut." }
+        {
+          "q": "Apakah Pembuat PNG Transparan menjaga resolusi asli foto saya?",
+          "a": "Ya. Gambar Full-HD maupun 4K tetap berada pada 100% dimensi piksel asli saat disimpan dari Tveezal BG."
+        },
+        {
+          "q": "Mengapa potongan saya menampilkan latar kotak abu-putih di layar?",
+          "a": "Pola papan catur halus tersebut menandakan ruang alfa transparan sejati di layar dan tidak pernah ikut tersimpan ke dalam file PNG unduhan."
+        },
+        {
+          "q": "Bisakah saya mengubah gambar JPG atau WEBP menjadi PNG Transparan?",
+          "a": "Ya. Unggah foto JPG, JPEG, WEBP, atau PNG datar hingga 15 MB untuk otomatis diekspor menjadi PNG Transparan kanal alfa."
+        },
+        {
+          "q": "Apakah hasil unduhan PNG membawa tanda air Tveezal BG?",
+          "a": "Tidak. Unduhan gratis harian sekalipun sepenuhnya bebas dari tanda air atau cap sudut."
+        }
       ],
       "ctaLabel": "Buat PNG Transparan Gratis"
     },
@@ -882,9 +1114,18 @@
       "subtitle": "Ubah potret rumah atau ponsel menjadi pasfoto resmi, foto visa, dan kartu ID berlatar Putih Murni atau Biru Paspor seragam dalam detik.",
       "imageAlt": "Potret studio siap untuk bingkai pasfoto latar Putih Murni dan Biru Paspor",
       "highlights": [
-        { "title": "Preset Ukuran Resmi", "desc": "Dibuat untuk paspor India 35×45 mm, AS 2×2 in, Inggris 35×45 mm, serta aplikasi visa Schengen." },
-        { "title": "Tepi Kacamata & Kerah Rapi", "desc": "Mempertahankan rona kulit alami, kacamata, kejelasan telinga, dan garis rambut akurat." },
-        { "title": "Resolusi Asli Siap Cetak", "desc": "Unduh file HD tanpa kompresi yang ideal untuk portal pemerintah dan cetakan studio." }
+        {
+          "title": "Preset Ukuran Resmi",
+          "desc": "Dibuat untuk paspor India 35×45 mm, AS 2×2 in, Inggris 35×45 mm, serta aplikasi visa Schengen."
+        },
+        {
+          "title": "Tepi Kacamata & Kerah Rapi",
+          "desc": "Mempertahankan rona kulit alami, kacamata, kejelasan telinga, dan garis rambut akurat."
+        },
+        {
+          "title": "Resolusi Asli Siap Cetak",
+          "desc": "Unduh file HD tanpa kompresi yang ideal untuk portal pemerintah dan cetakan studio."
+        }
       ],
       "longCopyHeading": "Menyiapkan Foto Paspor, Visa, dan Formulir Resmi dari Rumah atau Studio",
       "longCopy": [
@@ -895,10 +1136,22 @@
         "Baik Anda mengelola kios layanan digital maupun memperbarui berkas perjalanan sendiri di rumah lewat ponsel, Tveezal BG otomatis menghapus foto pribadi segera setelah diproses agar foto identitas sensitif tak pernah tersimpan online."
       ],
       "faqs": [
-        { "q": "Negara mana saja yang dicakup oleh preset latar pasfoto?", "a": "Beralih mulus antara Putih Murni (#FFFFFF) untuk India 35×45mm, AS 2×2in, Inggris, dan Schengen, atau Biru Paspor (#0066CC) resmi." },
-        { "q": "Apakah penghapusan latar akan merusak anting, kacamata, atau rambut keriting?", "a": "Tidak. Tveezal BG menjaga kontur halus di sekitar bingkai kacamata, tekstur rambut keriting alami, dan kerah kemeja." },
-        { "q": "Apakah resolusi unduhan cukup tajam untuk cetak studio 300 DPI?", "a": "Ya. Karena Tveezal BG menjaga 100% piksel kamera asli tanpa kompresi, file potret tercetak sangat tajam." },
-        { "q": "Apakah foto pasfoto dan visa pribadi disimpan di server Anda?", "a": "Tidak. Setiap foto dikirim aman dan otomatis langsung dibersihkan segera setelah proses selesai." }
+        {
+          "q": "Negara mana saja yang dicakup oleh preset latar pasfoto?",
+          "a": "Beralih mulus antara Putih Murni (#FFFFFF) untuk India 35×45mm, AS 2×2in, Inggris, dan Schengen, atau Biru Paspor (#0066CC) resmi."
+        },
+        {
+          "q": "Apakah penghapusan latar akan merusak anting, kacamata, atau rambut keriting?",
+          "a": "Tidak. Tveezal BG menjaga kontur halus di sekitar bingkai kacamata, tekstur rambut keriting alami, dan kerah kemeja."
+        },
+        {
+          "q": "Apakah resolusi unduhan cukup tajam untuk cetak studio 300 DPI?",
+          "a": "Ya. Karena Tveezal BG menjaga 100% piksel kamera asli tanpa kompresi, file potret tercetak sangat tajam."
+        },
+        {
+          "q": "Apakah foto pasfoto dan visa pribadi disimpan di server Anda?",
+          "a": "Tidak. Setiap foto dikirim aman dan otomatis langsung dibersihkan segera setelah proses selesai."
+        }
       ],
       "ctaLabel": "Buat Pasfoto Sekarang"
     },
@@ -908,9 +1161,18 @@
       "subtitle": "Ubah swafoto harian menjadi foto ID, ujian, dan visa bersih berlatar Biru Paspor atau Putih Murni studio terkalibrasi dalam detik.",
       "imageAlt": "Potret yang diubah ke latar studio Biru Paspor seragam",
       "highlights": [
-        { "title": "Biru Studio #0066CC", "desc": "Terapkan biru ID resmi dalam satu klik atau ubah ke Putih Murni untuk portal visa." },
-        { "title": "Tepi Wajah Alami", "desc": "Rambut halus, telinga, kacamata, dan kerah tetap sangat jelas tanpa bias pinggiran." },
-        { "title": "Keluaran Tanpa Kompresi", "desc": "Ekspor potret Full-HD tajam siap cetak untuk pendaftaran kampus, SIM, dan formulir." }
+        {
+          "title": "Biru Studio #0066CC",
+          "desc": "Terapkan biru ID resmi dalam satu klik atau ubah ke Putih Murni untuk portal visa."
+        },
+        {
+          "title": "Tepi Wajah Alami",
+          "desc": "Rambut halus, telinga, kacamata, dan kerah tetap sangat jelas tanpa bias pinggiran."
+        },
+        {
+          "title": "Keluaran Tanpa Kompresi",
+          "desc": "Ekspor potret Full-HD tajam siap cetak untuk pendaftaran kampus, SIM, dan formulir."
+        }
       ],
       "longCopyHeading": "Cara Mendapatkan Pasfoto Latar Biru Seragam Tanpa Biaya Studio",
       "longCopy": [
@@ -921,10 +1183,22 @@
         "Setiap foto ID yang diunduh menyimpan 100% piksel kamera Anda dan otomatis dihapus ketat tepat setelah diunduh guna melindungi dokumen pribadi."
       ],
       "faqs": [
-        { "q": "Apakah halaman ini otomatis menerapkan latar Biru Paspor (#0066CC)?", "a": "Ya. Mengunggah lewat halaman ini langsung memilih Biru Paspor resmi di Studio Editor, dan Anda dapat beralih ke Putih Murni kapan saja." },
-        { "q": "Bolehkah memakai kacamata atau pakaian gelap saat mengunggah?", "a": "Pakaian gelap atau sedang memberi kontras bagus terhadap Biru Paspor. Pastikan tidak ada silau pantulan di lensa kacamata saat memotret." },
-        { "q": "Apakah ada biaya daftar atau hapus tanda air untuk foto Biru Paspor?", "a": "Tidak. Pengunjung memperoleh 5 potongan gratis per hari dalam 100% HD asli tanpa tanda air dan tanpa perlu mendaftar." },
-        { "q": "Dapatkah studio foto menyinkronkan kredit lewat Telegram untuk pelanggan datang?", "a": "Ya! Studio dapat menghubungkan akunnya ke @TveezalBgBot di Telegram atau beralih ke Mode Massal VIP demi layanan cepat." }
+        {
+          "q": "Apakah halaman ini otomatis menerapkan latar Biru Paspor (#0066CC)?",
+          "a": "Ya. Mengunggah lewat halaman ini langsung memilih Biru Paspor resmi di Studio Editor, dan Anda dapat beralih ke Putih Murni kapan saja."
+        },
+        {
+          "q": "Bolehkah memakai kacamata atau pakaian gelap saat mengunggah?",
+          "a": "Pakaian gelap atau sedang memberi kontras bagus terhadap Biru Paspor. Pastikan tidak ada silau pantulan di lensa kacamata saat memotret."
+        },
+        {
+          "q": "Apakah ada biaya daftar atau hapus tanda air untuk foto Biru Paspor?",
+          "a": "Tidak. Pengunjung memperoleh 5 potongan gratis per hari dalam 100% HD asli tanpa tanda air dan tanpa perlu mendaftar."
+        },
+        {
+          "q": "Dapatkah studio foto menyinkronkan kredit lewat Telegram untuk pelanggan datang?",
+          "a": "Ya! Studio dapat menghubungkan akunnya ke @TveezalBgBot di Telegram atau beralih ke Mode Massal VIP demi layanan cepat."
+        }
       ],
       "ctaLabel": "Unggah Foto untuk Biru Paspor"
     },
@@ -934,9 +1208,18 @@
       "subtitle": "Unggah dan bersihkan 10 foto katalog, kendaraan, atau potret dalam satu kelompok tersinkron—menjaga kejernihan 100% Full-HD Asli di tiap file.",
       "imageAlt": "Sepuluh potongan produk tertata pada kisi transparan dalam Mode Kelompok VIP",
       "highlights": [
-        { "title": "10 Unggah Massal Sekaligus", "desc": "Berhenti membersihkan SKU satu per satu—proses seluruh koleksi dalam satu antrean." },
-        { "title": "Pas VIP Mulai ₹69/bln", "desc": "Buka 1.000 hingga 5.000 potongan HD per bulan tanpa tagihan otomatis." },
-        { "title": "Preset Studio Terpadu", "desc": "Siapkan rangkaian marketplace penuh secara rapi untuk Amazon, Flipkart, dan Shopify." }
+        {
+          "title": "10 Unggah Massal Sekaligus",
+          "desc": "Berhenti membersihkan SKU satu per satu—proses seluruh koleksi dalam satu antrean."
+        },
+        {
+          "title": "Pas VIP Mulai ₹69/bln",
+          "desc": "Buka 1.000 hingga 5.000 potongan HD per bulan tanpa tagihan otomatis."
+        },
+        {
+          "title": "Preset Studio Terpadu",
+          "desc": "Siapkan rangkaian marketplace penuh secara rapi untuk Amazon, Flipkart, dan Shopify."
+        }
       ],
       "longCopyHeading": "Percepat Etalase E-Commerce & Produksi Katalog dengan Mode Kelompok 10 Foto",
       "longCopy": [
@@ -947,10 +1230,22 @@
         "Setiap foto kelompok memperoleh prioritas kecepatan, Studio Editor bebas iklan, nol kejutan auto-debit, serta pembersihan tembolok segera agar purwarupa produk tetap rahasia."
       ],
       "faqs": [
-        { "q": "Berapa banyak gambar yang bisa saya unggah dalam satu kelompok VIP?", "a": "Anggota VIP Basic, VIP Plus, dan VIP Pro dapat mengunggah massal dan memproses hingga 10 foto resolusi tinggi sekaligus per kelompok." },
-        { "q": "Apakah mode kelompok mengompres atau memperkecil PNG hasil ekspor?", "a": "Tidak pernah. Setiap potongan objek di kelompok 10 gambar mempertahankan 100% resolusi asli dan ketajaman tepi." },
-        { "q": "Apakah paket kelompok VIP ditagih otomatis setiap bulan?", "a": "Tidak. Setiap pas VIP di Tveezal BG adalah pembayaran sekali bayar yang transparan tanpa auto-debit otomatis." },
-        { "q": "Bisakah tim saya berbagi kuota VIP antara peramban desktop dan Telegram?", "a": "Ya! Menautkan Google dan Telegram langsung membagikan akses kelompok bulanan dan saldo kredit di kedua platform." }
+        {
+          "q": "Berapa banyak gambar yang bisa saya unggah dalam satu kelompok VIP?",
+          "a": "Anggota VIP Basic, VIP Plus, dan VIP Pro dapat mengunggah massal dan memproses hingga 10 foto resolusi tinggi sekaligus per kelompok."
+        },
+        {
+          "q": "Apakah mode kelompok mengompres atau memperkecil PNG hasil ekspor?",
+          "a": "Tidak pernah. Setiap potongan objek di kelompok 10 gambar mempertahankan 100% resolusi asli dan ketajaman tepi."
+        },
+        {
+          "q": "Apakah paket kelompok VIP ditagih otomatis setiap bulan?",
+          "a": "Tidak. Setiap pas VIP di Tveezal BG adalah pembayaran sekali bayar yang transparan tanpa auto-debit otomatis."
+        },
+        {
+          "q": "Bisakah tim saya berbagi kuota VIP antara peramban desktop dan Telegram?",
+          "a": "Ya! Menautkan Google dan Telegram langsung membagikan akses kelompok bulanan dan saldo kredit di kedua platform."
+        }
       ],
       "ctaLabel": "Mulai Kelompok 10 Foto (VIP)"
     },
@@ -960,9 +1255,18 @@
       "subtitle": "Lembutkan kekacauan ruangan, kerumunan, dan ruang kantor di belakang potret atau produk sambil menjaga subjek tetap tajam dan cerah.",
       "imageAlt": "Potret dengan blur latar belakang lensa DSLR halus diterapkan di Tveezal BG",
       "highlights": [
-        { "title": "Penggeser Kedalaman Dapat Diatur", "desc": "Atur kelembutan bokeh tepat dari 0px hingga 20px di dalam Studio Editor." },
-        { "title": "Nol Tepi Lingkaran Keruh", "desc": "Pemisahan subjek dilakukan lebih dulu agar rambut, bahu, dan kerah tetap sangat tajam." },
-        { "title": "Tambahkan Bayangan Jatuh Halus", "desc": "Padukan blur latar belakang lembut dengan bayangan jatuh natural berkelas studio." }
+        {
+          "title": "Penggeser Kedalaman Dapat Diatur",
+          "desc": "Atur kelembutan bokeh tepat dari 0px hingga 20px di dalam Studio Editor."
+        },
+        {
+          "title": "Nol Tepi Lingkaran Keruh",
+          "desc": "Pemisahan subjek dilakukan lebih dulu agar rambut, bahu, dan kerah tetap sangat tajam."
+        },
+        {
+          "title": "Tambahkan Bayangan Jatuh Halus",
+          "desc": "Padukan blur latar belakang lembut dengan bayangan jatuh natural berkelas studio."
+        }
       ],
       "longCopyHeading": "Wujudkan Efek Bokeh Alami Tanpa Peralatan Kamera Berat",
       "longCopy": [
@@ -973,10 +1277,22 @@
         "Padukan blur DSLR dengan unduhan HD penuh gratis hingga 5 kali sehari tanpa daftar, sementara foto pribadi Anda otomatis dihapus tepat setelah disimpan."
       ],
       "faqs": [
-        { "q": "Bisakah saya mengatur tingkat kekuatan blur latar belakang?", "a": "Ya! Di dalam tab Blur & Bayangan di Studio Editor, geser pengatur Blur Latar Belakang DSLR mulus dari 0px hingga 20px sesuai selera." },
-        { "q": "Apakah memburamkan latar akan ikut mengaburkan wajah atau pakaian saya?", "a": "Tidak. Tveezal BG memisahkan subjek utama lebih dahulu sehingga blur hanya mengenai lapisan latar sambil menjaga Anda tetap tajam." },
-        { "q": "Apakah Blur Latar Belakang DSLR cocok untuk produk dan kerajinan Etsy juga?", "a": "Ya. Pengrajin dan toko barang antik sering memakai 4px–8px ringan agar suasana bengkel hangat tanpa meja berantakan yang mengganggu." },
-        { "q": "Apakah hasil ekspor HD dengan blur dikompres atau diberi tanda air?", "a": "Tidak pernah. Tveezal BG mengekspor foto 100% HD asli bebas tanda air." }
+        {
+          "q": "Bisakah saya mengatur tingkat kekuatan blur latar belakang?",
+          "a": "Ya! Di dalam tab Blur & Bayangan di Studio Editor, geser pengatur Blur Latar Belakang DSLR mulus dari 0px hingga 20px sesuai selera."
+        },
+        {
+          "q": "Apakah memburamkan latar akan ikut mengaburkan wajah atau pakaian saya?",
+          "a": "Tidak. Tveezal BG memisahkan subjek utama lebih dahulu sehingga blur hanya mengenai lapisan latar sambil menjaga Anda tetap tajam."
+        },
+        {
+          "q": "Apakah Blur Latar Belakang DSLR cocok untuk produk dan kerajinan Etsy juga?",
+          "a": "Ya. Pengrajin dan toko barang antik sering memakai 4px–8px ringan agar suasana bengkel hangat tanpa meja berantakan yang mengganggu."
+        },
+        {
+          "q": "Apakah hasil ekspor HD dengan blur dikompres atau diberi tanda air?",
+          "a": "Tidak pernah. Tveezal BG mengekspor foto 100% HD asli bebas tanda air."
+        }
       ],
       "ctaLabel": "Unggah Foto untuk Blur Latar"
     },
@@ -986,9 +1302,18 @@
       "subtitle": "Hasilkan foto katalog Putih Murni (#FFFFFF) tajam dan aset PNG Transparan berlapis yang memenuhi syarat marketplace serta menaikkan penjualan.",
       "imageAlt": "Potongan botol parfum siap pakai di atas kanvas bersih untuk marketplace",
       "highlights": [
-        { "title": "Kepatuhan Putih Murni #FFFFFF", "desc": "Penuhi aturan gambar utama Amazon, Flipkart, Walmart, dan Meesho dengan mudah." },
-        { "title": "Bayangan Jatuh Alami", "desc": "Jaga sepatu, tas tangan, dan gawai tampak berdimensi alih-alih datar." },
-        { "title": "Tipografi Label Sangat Tajam", "desc": "Label nutrisi kecil, angka jam logam, dan segel kemasan tetap jelas terbaca." }
+        {
+          "title": "Kepatuhan Putih Murni #FFFFFF",
+          "desc": "Penuhi aturan gambar utama Amazon, Flipkart, Walmart, dan Meesho dengan mudah."
+        },
+        {
+          "title": "Bayangan Jatuh Alami",
+          "desc": "Jaga sepatu, tas tangan, dan gawai tampak berdimensi alih-alih datar."
+        },
+        {
+          "title": "Tipografi Label Sangat Tajam",
+          "desc": "Label nutrisi kecil, angka jam logam, dan segel kemasan tetap jelas terbaca."
+        }
       ],
       "longCopyHeading": "Ubah Foto Stok Harian Menjadi Daftar Toko Berkonversi Tinggi",
       "longCopy": [
@@ -999,10 +1324,22 @@
         "Dengan 5 potongan gratis setiap hari di peramban mana pun serta sinkron kredit lewat @TveezalBgBot di Telegram, tim toko meluncurkan etalase lebih rapi sambil menjaga produk baru tetap rahasia."
       ],
       "faqs": [
-        { "q": "Apakah Putih Murni (#FFFFFF) memenuhi aturan gambar utama Amazon dan Flipkart?", "a": "Ya! Memilih Putih Murni di Tveezal BG mengisi setiap piksel luar tepat pada #FFFFFF tanpa sudut studio abu-abu." },
-        { "q": "Bisakah botol kaca mengilap atau jam tangan logam dipisahkan rapi?", "a": "Ya. Botol reflektif, jam tangan, elektronik, dan aksen krom mempertahankan bentuk luar bersih serta label tajam." },
-        { "q": "Bagaimana cara memberi kedalaman lantai alami pada sepatu atau tas di latar putih?", "a": "Buka tab Blur & Bayangan di Studio Editor lalu aktifkan Bayangan Jatuh Realistis untuk menambah pijakan alami." },
-        { "q": "Apa cara tercepat mengedit puluhan SKU katalog sekaligus?", "a": "Aktifkan pas VIP mulai ₹69/bulan untuk membuka Pemrosesan Kelompok 10 Gambar beserta antrean render prioritas." }
+        {
+          "q": "Apakah Putih Murni (#FFFFFF) memenuhi aturan gambar utama Amazon dan Flipkart?",
+          "a": "Ya! Memilih Putih Murni di Tveezal BG mengisi setiap piksel luar tepat pada #FFFFFF tanpa sudut studio abu-abu."
+        },
+        {
+          "q": "Bisakah botol kaca mengilap atau jam tangan logam dipisahkan rapi?",
+          "a": "Ya. Botol reflektif, jam tangan, elektronik, dan aksen krom mempertahankan bentuk luar bersih serta label tajam."
+        },
+        {
+          "q": "Bagaimana cara memberi kedalaman lantai alami pada sepatu atau tas di latar putih?",
+          "a": "Buka tab Blur & Bayangan di Studio Editor lalu aktifkan Bayangan Jatuh Realistis untuk menambah pijakan alami."
+        },
+        {
+          "q": "Apa cara tercepat mengedit puluhan SKU katalog sekaligus?",
+          "a": "Aktifkan pas VIP mulai ₹69/bulan untuk membuka Pemrosesan Kelompok 10 Gambar beserta antrean render prioritas."
+        }
       ],
       "ctaLabel": "Bersihkan Foto Produk Sekarang"
     },
@@ -1012,9 +1349,18 @@
       "subtitle": "Angkat logo usaha, lambang emas, lencana, dan stiker secara rapi ke PNG Transparan tanpa kehilangan kualitas dengan kurva mulus.",
       "imageAlt": "Lambang merek terisolasi bersih pada lapisan kotak transparan",
       "highlights": [
-        { "title": "Celah Dalam Huruf Terjaga", "desc": "Mempertahankan ruang tertutup di dalam huruf A, B, D, O, P, dan R dengan rapi." },
-        { "title": "Nol Pinggiran Putih Kasar", "desc": "Tempel logo dengan percaya diri di atas footer gelap, dek presentasi, dan kaos." },
-        { "title": "Simpan PNG Tanpa Tanda Air", "desc": "Ekspor tanda merek transparan jernih dalam detik tanpa perlu mendaftar." }
+        {
+          "title": "Celah Dalam Huruf Terjaga",
+          "desc": "Mempertahankan ruang tertutup di dalam huruf A, B, D, O, P, dan R dengan rapi."
+        },
+        {
+          "title": "Nol Pinggiran Putih Kasar",
+          "desc": "Tempel logo dengan percaya diri di atas footer gelap, dek presentasi, dan kaos."
+        },
+        {
+          "title": "Simpan PNG Tanpa Tanda Air",
+          "desc": "Ekspor tanda merek transparan jernih dalam detik tanpa perlu mendaftar."
+        }
       ],
       "longCopyHeading": "Pulihkan Merek Transparan dari Tangkapan Layar & JPEG Datar Seketika",
       "longCopy": [
@@ -1025,10 +1371,22 @@
         "Mulai seketika tanpa daftar untuk 5 ekstraksi logo gratis setiap hari pada kejernihan penuh, dengan penghapusan otomatis segera setelah selesai agar aset klien tetap aman."
       ],
       "faqs": [
-        { "q": "Apakah celah tertutup di dalam huruf seperti O, A, dan B juga menjadi transparan?", "a": "Ya! Ruang negatif tertutup dan celah halus antara perisai dan slogan otomatis terpisah menjadi transparansi sejati." },
-        { "q": "Bisakah saya menghapus kotak gelap atau berwarna di belakang logo selain putih?", "a": "Ya. Baik logo berada di atas putih solid, beludru gelap, maupun tangkapan layar, karya utama akan terpisah bersih." },
-        { "q": "Apakah Tveezal BG menjaga teks slogan kecil di bawah ikon tetap tajam?", "a": "Ya. Mempertahankan 100% resolusi piksel asli menjaga sub-judul dan garis tipografi halus tetap tegas." },
-        { "q": "Bagaimana cara mengecek kualitas tepi logo sebelum dicetak?", "a": "Aktifkan sebentar Hitam Arang pada pilihan warna Studio Editor untuk meninjau tepi di permukaan gelap sebelum kembali ke Transparan dan menyimpan." }
+        {
+          "q": "Apakah celah tertutup di dalam huruf seperti O, A, dan B juga menjadi transparan?",
+          "a": "Ya! Ruang negatif tertutup dan celah halus antara perisai dan slogan otomatis terpisah menjadi transparansi sejati."
+        },
+        {
+          "q": "Bisakah saya menghapus kotak gelap atau berwarna di belakang logo selain putih?",
+          "a": "Ya. Baik logo berada di atas putih solid, beludru gelap, maupun tangkapan layar, karya utama akan terpisah bersih."
+        },
+        {
+          "q": "Apakah Tveezal BG menjaga teks slogan kecil di bawah ikon tetap tajam?",
+          "a": "Ya. Mempertahankan 100% resolusi piksel asli menjaga sub-judul dan garis tipografi halus tetap tegas."
+        },
+        {
+          "q": "Bagaimana cara mengecek kualitas tepi logo sebelum dicetak?",
+          "a": "Aktifkan sebentar Hitam Arang pada pilihan warna Studio Editor untuk meninjau tepi di permukaan gelap sebelum kembali ke Transparan dan menyimpan."
+        }
       ],
       "ctaLabel": "Buat Logo Transparan Sekarang"
     },
@@ -1038,9 +1396,18 @@
       "subtitle": "Pisahkan mobil, SUV, motor, dan stok diler dari parkiran ramai sambil mempertahankan kilau cat metalik serta detail kaca jendela.",
       "imageAlt": "SUV off-road merah terisolasi bersih di kanvas transparan tanpa parkiran",
       "highlights": [
-        { "title": "Roda, Jari-Jari & Spakbor Utuh", "desc": "Membuang aspal berantakan, tiang listrik, dan mobil sebelah secara rapi." },
-        { "title": "Kilau Cat Metalik Tetap Hidup", "desc": "Menjaga pantulan kap mesin mengilap dan gril krom tampak nyata dan tajam." },
-        { "title": "Siap Unggah Massal 10 Mobil", "desc": "Bersihkan rangkaian foto keliling kendaraan bersama dengan Mode Kelompok VIP." }
+        {
+          "title": "Roda, Jari-Jari & Spakbor Utuh",
+          "desc": "Membuang aspal berantakan, tiang listrik, dan mobil sebelah secara rapi."
+        },
+        {
+          "title": "Kilau Cat Metalik Tetap Hidup",
+          "desc": "Menjaga pantulan kap mesin mengilap dan gril krom tampak nyata dan tajam."
+        },
+        {
+          "title": "Siap Unggah Massal 10 Mobil",
+          "desc": "Bersihkan rangkaian foto keliling kendaraan bersama dengan Mode Kelompok VIP."
+        }
       ],
       "longCopyHeading": "Ubah Jepretan Parkiran Ramai Menjadi Daftar Showroom Virtual Seragam",
       "longCopy": [
@@ -1051,10 +1418,22 @@
         "Baik mengelola bengkel motor lokal maupun jaringan diler regional lewat web serta Telegram @TveezalBgBot, setiap foto diekspor cepat tanpa tanda air."
       ],
       "faqs": [
-        { "q": "Apakah dapat memisahkan jari-jari velg rapat dan ban gelap secara bersih?", "a": "Ya. Tveezal BG mengikuti lengkung roda, tapak ban, trim krom, dan kaca jendela secara rapi terhadap aspal luar." },
-        { "q": "Dalam resolusi apa foto kendaraan diler diunduh?", "a": "Setiap ekspor menjaga 100% dimensi kamera asli (mendukung Full-HD dan 4K) agar pemeriksaan zoom pada situs iklan tetap sangat tajam." },
-        { "q": "Bisakah saya menghapus latar rangkaian lengkap 10 foto kendaraan sekaligus?", "a": "Ya! Tingkatkan ke paket VIP mana pun mulai ₹69/bulan untuk membuka Mode Kelompok 10 Gambar." },
-        { "q": "Apakah blur latar belakang bekerja rapi untuk foto mobil luar ruangan?", "a": "Ya. Pakai penggeser Blur di Studio Editor untuk melembutkan parkiran ramai seperti lensa telefoto tanpa memotong mobil keluar penuh." }
+        {
+          "q": "Apakah dapat memisahkan jari-jari velg rapat dan ban gelap secara bersih?",
+          "a": "Ya. Tveezal BG mengikuti lengkung roda, tapak ban, trim krom, dan kaca jendela secara rapi terhadap aspal luar."
+        },
+        {
+          "q": "Dalam resolusi apa foto kendaraan diler diunduh?",
+          "a": "Setiap ekspor menjaga 100% dimensi kamera asli (mendukung Full-HD dan 4K) agar pemeriksaan zoom pada situs iklan tetap sangat tajam."
+        },
+        {
+          "q": "Bisakah saya menghapus latar rangkaian lengkap 10 foto kendaraan sekaligus?",
+          "a": "Ya! Tingkatkan ke paket VIP mana pun mulai ₹69/bulan untuk membuka Mode Kelompok 10 Gambar."
+        },
+        {
+          "q": "Apakah blur latar belakang bekerja rapi untuk foto mobil luar ruangan?",
+          "a": "Ya. Pakai penggeser Blur di Studio Editor untuk melembutkan parkiran ramai seperti lensa telefoto tanpa memotong mobil keluar penuh."
+        }
       ],
       "ctaLabel": "Bersihkan Foto Kendaraan Sekarang"
     },
@@ -1064,9 +1443,18 @@
       "subtitle": "Konversi foto ponsel tanda tangan tinta di kertas bergaris atau putih menjadi tanda tangan PNG Transparan tajam untuk PDF, faktur, dan kontrak.",
       "imageAlt": "Potongan tanda tangan tajam yang diekstrak siap ditempel ke kontrak PDF",
       "highlights": [
-        { "title": "Menghapus Kertas & Garis Bayangan", "desc": "Membersihkan rona buku catatan kekuningan, lipatan, dan garis di balik tinta." },
-        { "title": "Tinta Pena & Bolpoin Tajam", "desc": "Ketebalan tulisan tangan alami dan lekukan tekanan pena tetap utuh." },
-        { "title": "Privasi Ketat Tanpa Simpan", "desc": "Tanda tangan dihapus otomatis tepat sesudah diunduh—tanpa penyimpanan." }
+        {
+          "title": "Menghapus Kertas & Garis Bayangan",
+          "desc": "Membersihkan rona buku catatan kekuningan, lipatan, dan garis di balik tinta."
+        },
+        {
+          "title": "Tinta Pena & Bolpoin Tajam",
+          "desc": "Ketebalan tulisan tangan alami dan lekukan tekanan pena tetap utuh."
+        },
+        {
+          "title": "Privasi Ketat Tanpa Simpan",
+          "desc": "Tanda tangan dihapus otomatis tepat sesudah diunduh—tanpa penyimpanan."
+        }
       ],
       "longCopyHeading": "Ubah Foto Ponsel Tanda Tangan Tulis Tangan Menjadi Lapisan Digital Secara Aman",
       "longCopy": [
@@ -1077,10 +1465,22 @@
         "Nikmati 5 ekstraksi tanda tangan atau stempel gratis setiap hari tanpa daftar untuk urusan dokumen digital yang cepat dan bersih."
       ],
       "faqs": [
-        { "q": "Warna tinta apa yang paling bagus sebelum memotret tanda tangan saya?", "a": "Tinta hitam pekat atau biru cerah dari pena gel/fountain pada kertas putih polos tanpa garis memberi kontras tertinggi dan hasil paling rapi." },
-        { "q": "Bisakah saya menghilangkan bayangan kusam dari foto kertas lewat ponsel?", "a": "Ya. Tveezal BG memisahkan kontras tinta bersih dari bayangan lampu kekuningan serta pencahayaan ponsel yang tidak rata." },
-        { "q": "Apakah tanda tangan pribadi disimpan di server Tveezal BG?", "a": "Tidak! Semua tanda tangan yang diunggah serta potongannya diproses real time dan dihapus permanen tepat setelah ekspor." },
-        { "q": "Aplikasi apa saja yang menerima file tanda tangan transparan unduhan?", "a": "File PNG Transparan tanpa hilang kami langsung berjalan di editor PDF, Google Docs, Microsoft Word, Excel, Canva, dan aplikasi faktur." }
+        {
+          "q": "Warna tinta apa yang paling bagus sebelum memotret tanda tangan saya?",
+          "a": "Tinta hitam pekat atau biru cerah dari pena gel/fountain pada kertas putih polos tanpa garis memberi kontras tertinggi dan hasil paling rapi."
+        },
+        {
+          "q": "Bisakah saya menghilangkan bayangan kusam dari foto kertas lewat ponsel?",
+          "a": "Ya. Tveezal BG memisahkan kontras tinta bersih dari bayangan lampu kekuningan serta pencahayaan ponsel yang tidak rata."
+        },
+        {
+          "q": "Apakah tanda tangan pribadi disimpan di server Tveezal BG?",
+          "a": "Tidak! Semua tanda tangan yang diunggah serta potongannya diproses real time dan dihapus permanen tepat setelah ekspor."
+        },
+        {
+          "q": "Aplikasi apa saja yang menerima file tanda tangan transparan unduhan?",
+          "a": "File PNG Transparan tanpa hilang kami langsung berjalan di editor PDF, Google Docs, Microsoft Word, Excel, Canva, dan aplikasi faktur."
+        }
       ],
       "ctaLabel": "Buat Tanda Tangan Transparan"
     }

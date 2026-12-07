@@ -43,7 +43,7 @@
     },
     "features": {
       "title": "Functies Achtergrond Verwijderen & Bulk – Tveezal BG",
-      "metaDescription": "Ontdek Tveezal BG functies: 100% originele HD uitsneden, 10-foto bulkmodus, Zuiver Wit webshop- en Paspoortblauw presets, DSLR-vervaging en API-wachtlijst.",
+      "metaDescription": "Tveezal BG-functies: 100% Original HD-uitsnijdingen, batchmodus voor 10 foto’s, Amazon/Flipkart/Shopify/Meesho-presets, pasfoto’s en API-wachtlijst.",
       "breadcrumbLabel": "Functies"
     },
     "pricing": {
@@ -182,10 +182,22 @@
       "dogDesc": "Nauwkeurige vacht & snorharen"
     },
     "trustItems": [
-      { "label": "Geen registratie", "highlight": false },
-      { "label": "Gratis HD-download", "highlight": false },
-      { "label": "Foto's automatisch gewist", "highlight": false },
-      { "label": "125.400+ uitsneden verwerkt (voorbeeld)", "highlight": true }
+      {
+        "label": "Geen registratie",
+        "highlight": false
+      },
+      {
+        "label": "Gratis HD-download",
+        "highlight": false
+      },
+      {
+        "label": "Foto's automatisch gewist",
+        "highlight": false
+      },
+      {
+        "label": "125.400+ uitsneden verwerkt (voorbeeld)",
+        "highlight": true
+      }
     ],
     "categoryHeading": "Eén Uitsnijstudio. Gebouwd voor Elk Onderwerp.",
     "categorySub": "Isoleer mensen, webshopproducten, voertuigen, voorwerpen en merklogo's automatisch met behoud van originele scherpte.",
@@ -383,12 +395,30 @@
     ],
     "exploreHeading": "Ontdek meer Studio Editor functies",
     "exploreLinks": [
-      { "label": "Witte Achtergrond Weg", "href": "/nl/witte-achtergrond-verwijderen" },
-      { "label": "Transparante PNG Maker", "href": "/nl/transparante-png-maker" },
-      { "label": "Pasfoto Blauwe Kleur", "href": "/nl/pasfoto-blauwe-achtergrond" },
-      { "label": "Achtergrond Vervagen", "href": "/nl/achtergrond-vervagen" },
-      { "label": "10-Foto Bulkmodus", "href": "/nl/bulk-achtergrond-verwijderen" },
-      { "label": "Studio Dagboek", "href": "/nl/blog" }
+      {
+        "label": "Witte Achtergrond Weg",
+        "href": "/nl/witte-achtergrond-verwijderen"
+      },
+      {
+        "label": "Transparante PNG Maker",
+        "href": "/nl/transparante-png-maker"
+      },
+      {
+        "label": "Pasfoto Blauwe Kleur",
+        "href": "/nl/pasfoto-blauwe-achtergrond"
+      },
+      {
+        "label": "Achtergrond Vervagen",
+        "href": "/nl/achtergrond-vervagen"
+      },
+      {
+        "label": "10-Foto Bulkmodus",
+        "href": "/nl/bulk-achtergrond-verwijderen"
+      },
+      {
+        "label": "Studio Dagboek",
+        "href": "/nl/blog"
+      }
     ]
   },
   "editor": {
@@ -488,7 +518,7 @@
     "block2Alt": "Voorbeeld e-commerce productuitsnede",
     "block2Badge": "Klaar voor Webshops & ID-foto's",
     "block2Title": "Directe Studio-achtergronden voor E-Commerce & Pasfoto's",
-    "block2P1": "Verkopers op Amazon, Flipkart, Shopify en Etsy vertrouwen op heldere productuitsneden om vertrouwen te wekken en conversies te verhogen.",
+    "block2P1": "Verkopers op Amazon, Flipkart, Shopify en Meesho vertrouwen op haarscherpe productuitsnijdingen om vertrouwen te wekken en marktplaatseisen te halen.",
     "block2P2": "Wissel in één klik naar Zuiver Wit, Paspoortblauw of eigen merkkleuren, of voeg realistische DSLR achtergrondvervaging en slagschaduw toe.",
     "block2Bullets": [
       "Directe Zuiver Wit catalogusuitsneden voor webshops",
@@ -513,15 +543,51 @@
     "comparisonHeading": "Gratis Pakket vs. VIP-Passen — Functievergelijking",
     "comparisonSub": "Vergelijk dagelijkse gratis toegang met eenmalige VIP-passen voor grote aantallen (geen automatisch incasso).",
     "comparisonCol1": "Studiomogelijkheid",
-    "comparisonCol2": "Gratis Browserstudio",
+    "comparisonCol2": "Gratis",
     "comparisonCol3": "VIP-Pas (vanaf ₹69/mnd)",
     "comparisonRows": [
-      { "cap": "Dagelijks / maandelijks quotum", "free": "5 gratis HD-uitsneden per dag + uitnodigingsbonus", "vip": "300 tot 5.000+ credits/maand (eenmalige pas)" },
-      { "cap": "Uitvoerresolutie", "free": "100% Originele HD (geen miniatuurlimiet)", "vip": "100% Originele Full-HD & 4K Prioriteit" },
-      { "cap": "Gelijktijdige bulk-upload", "free": "1 foto tegelijk", "vip": "Tot 10 foto's per reeks" },
-      { "cap": "Watermerken op downloads", "free": "Geen watermerken", "vip": "Geen watermerken + reclamevrije editor" },
-      { "cap": "Achtergrond, Vervaging & Schaduw", "free": "Inbegrepen (Zuiver Wit, Paspoortblauw, Vervaging, Schaduw)", "vip": "Inbegrepen + Telegram @TveezalBgBot Sync" },
-      { "cap": "Betaalmodel", "free": "Altijd gratis (geen kaart nodig)", "vip": "Geen automatisch incasso — alleen handmatig verlengen" }
+      {
+        "cap": "Dagelijkse / maandelijkse HD-quota",
+        "free": "5 gratis uitsnijdingen / dag",
+        "basic": "1.000 / mnd (35 / dag)",
+        "plus": "2.500 / mnd (85 / dag)",
+        "pro": "5.000 / mnd (170 / dag)"
+      },
+      {
+        "cap": "Batchmodus voor 10 foto’s",
+        "free": "1 foto per keer",
+        "basic": "Tot 10 foto’s / batch",
+        "plus": "Tot 10 foto’s / batch",
+        "pro": "Tot 10 foto’s / batch"
+      },
+      {
+        "cap": "Reclamevrije Studio",
+        "free": "Standaardweergave",
+        "basic": "100% Reclamevrij",
+        "plus": "100% Reclamevrij",
+        "pro": "100% Reclamevrij"
+      },
+      {
+        "cap": "Web + Telegram-synchronisatie",
+        "free": "Dagelijkse limiet",
+        "basic": "Web + @TveezalBgBot",
+        "plus": "Web + @TveezalBgBot",
+        "pro": "Web + @TveezalBgBot"
+      },
+      {
+        "cap": "Uitvoerresolutie",
+        "free": "100% origineel HD",
+        "basic": "Origineel Full-HD",
+        "plus": "Prioriteit Full-HD & 4K",
+        "pro": "Topprioriteit 4K"
+      },
+      {
+        "cap": "Eenmalige prijs (geen incasso)",
+        "free": "₹0 voor altijd",
+        "basic": "₹69 / maand",
+        "plus": "₹119 / maand",
+        "pro": "₹199 / maand"
+      }
     ],
     "formatsHeading": "Ondersteunde Formaten, Afmetingen & Limieten",
     "formatsSub": "Invoerbestanden, exportformaten, maximale bestandsgrootte en verwerkingscapaciteit in één overzicht.",
@@ -529,27 +595,92 @@
     "formatsCol2": "Ondersteunde Standaard",
     "formatsCol3": "Opmerkingen",
     "formatsRows": [
-      { "spec": "Invoer-bestandsformaten", "std": "JPG, JPEG, PNG, WEBP", "note": "Upload uit galerij, sleep-en-zet of plak direct via Ctrl+V / Cmd+V" },
-      { "spec": "Maximale bestandsgrootte", "std": "Tot 15 MB per foto", "note": "Geschikt voor ongecomprimeerde DSLR-portretten & scherpe productfoto's" },
-      { "spec": "Uitvoerformaten", "std": "32-bit Transparante PNG & Egale JPG", "note": "Verliesvrij alfa-PNG standaard; Zuiver Wit, Paspoortblauw & eigen kleuren" },
-      { "spec": "Resolutiebehoud", "std": "100% originele pixelmaten (Full HD & 4K)", "note": "Geen verplichte compressie op gratis of VIP-exports" },
-      { "spec": "Gemiddelde verwerkingstijd", "std": "3 tot 6 seconden per foto", "note": "Voorrangswachtrij ingeschakeld bij VIP Plus & VIP Pro" }
+      {
+        "spec": "Invoerformaten",
+        "std": "JPG, PNG, WEBP tot 15 MB",
+        "note": "Direct uploaden, slepen en neerzetten of plakken met Ctrl+V / Cmd+V"
+      },
+      {
+        "spec": "Uitvoerformaten",
+        "std": "Verliesvrije transparante PNG & High-Res Studio JPG",
+        "note": "Standaard 32-bits alfa-PNG; zuiver wit of pasfotoblauw als JPG bij kleurkeuze"
+      },
+      {
+        "spec": "Resolutiebehoud",
+        "std": "Geen resolutieverlaging",
+        "note": "Behoudt 100% originele HD- en 4K-pixelafmetingen voor Gratis en VIP"
+      },
+      {
+        "spec": "Gelijktijdige batchcapaciteit",
+        "std": "1 foto (Gratis) • 10 foto’s (VIP)",
+        "note": "Verwerk 10 catalogusfoto’s tegelijk in VIP Basic, VIP Plus en VIP Pro"
+      },
+      {
+        "spec": "Verwerkingssnelheid",
+        "std": "3 tot 6 seconden per foto",
+        "note": "Prioritaire verwerkingswachtrij actief in VIP Plus en VIP Pro"
+      }
     ],
     "passportHeading": "Officiële Paspoort- & Visumformaten",
     "passportSub": "Wissel met één klik van achtergrond conform internationale pasfoto-richtlijnen.",
     "passportUseCta": "Pasfotomaker gebruiken",
     "passportPresets": [
-      { "country": "India Paspoort & Visum", "dims": "35 × 45 mm", "bg": "Zuiver Wit (#FFFFFF) / Lichtblauw", "note": "Geschikt voor Indiaas paspoort, PAN-kaart & UPSC/SSC-examens." },
-      { "country": "VS Paspoort & Green Card", "dims": "2 × 2 in (51 × 51 mm)", "bg": "Zuiver Wit / Gebroken Wit", "note": "Vierkante 1:1 uitsnede met heldere scheiding rond hoofd en schouders." },
-      { "country": "VK Paspoort & BRP", "dims": "35 × 45 mm", "bg": "Neutraal Lichtgrijs / Crème", "note": "Scherpe randen rond brillen en boorden op een schaduwvrije achtergrond." },
-      { "country": "Schengen-visum & EU-ID", "dims": "35 × 45 mm", "bg": "Lichtblauw / Koelgrijs / Zuiver Wit", "note": "Strakke randen afgestemd op biometrische consulaire controles." }
+      {
+        "country": "India Paspoort & Visum",
+        "dims": "35 × 45 mm",
+        "bg": "Zuiver Wit (#FFFFFF) / Pasfoto Blauw (#0066CC)",
+        "note": "Officieel 35×45 mm formaat voor Indiase paspoorten, Seva en visa."
+      },
+      {
+        "country": "VS & Wereldwijd Visum",
+        "dims": "2 × 2 in (51 × 51 mm)",
+        "bg": "Zuiver Wit (#FFFFFF) / Gebroken Wit",
+        "note": "Vierkante 2×2 inch uitsnede met strakke hoofd- en schouderranden."
+      },
+      {
+        "country": "PAN- & Aadhaar-identiteitskaart",
+        "dims": "35 × 45 mm / 25 × 35 mm",
+        "bg": "Zuiver Wit (#FFFFFF) / Lichtblauw",
+        "note": "Geschikt voor PAN-kaarten, Aadhaar-updates en UPSC/SSC-aanvragen."
+      },
+      {
+        "country": "LinkedIn & Vierkant Profiel",
+        "dims": "1:1 (800 × 800 px)",
+        "bg": "Pasfoto Blauw (#0066CC) / Studiogrijs",
+        "note": "Zakelijk portret met optionele DSLR-vervaging voor cv’s en profielen."
+      }
     ],
     "marketplaceHeading": "Cataloguspresets voor E-Commerce Marktplaatsen",
     "marketplaceSub": "Direct uploadklare studio-achtergronden afgestemd op grote verkoopplatforms.",
     "marketplacePresets": [
-      { "platform": "Amazon Seller Central", "spec": "Zuiver Wit #FFFFFF • Strak Productprofiel", "desc": "Voldoe direct aan hoofdbeeldregels van Amazon zonder grijze hoeken met scherpe labels.", "slug": "remove-white-background", "cta": "Amazon-foto's maken" },
-      { "platform": "Shopify Webwinkels", "spec": "Transparante PNG of Pasteltint op Maat", "desc": "Exporteer uniforme Transparante PNG's of gebruik één vaste merkkleur in elke collectie.", "slug": "transparent-png-maker", "cta": "Open Shopify PNG-tool" },
-      { "platform": "Etsy Handgemaakt & Vintage", "spec": "Natuurlijke slagschaduw + milde DSLR-vervaging", "desc": "Behoud ambachtelijke texturen terwijl drukke werkbanken subtiel vervagen.", "slug": "blur-background", "cta": "Etsy-foto's stylen" }
+      {
+        "platform": "Amazon",
+        "spec": "Zuiver Wit #FFFFFF • Strakke Randen",
+        "desc": "Voldoe automatisch aan Amazon-hoofdafbeeldingseisen zonder grijze randen.",
+        "slug": "remove-white-background",
+        "cta": "Wit Verwijderen"
+      },
+      {
+        "platform": "Flipkart",
+        "spec": "Zuiver Wit #FFFFFF • 10-Foto Batch",
+        "desc": "Maak 10 Flipkart Seller Hub productfoto’s tegelijk gereed in één batch.",
+        "slug": "bulk-background-remover",
+        "cta": "Open Batchmodus"
+      },
+      {
+        "platform": "Shopify",
+        "spec": "Transparante PNG • Eigen HEX-kleur",
+        "desc": "Exporteer herbruikbare transparante PNG’s of pas pastel winkelkleuren toe.",
+        "slug": "transparent-png-maker",
+        "cta": "Maak Transparante PNG"
+      },
+      {
+        "platform": "Meesho",
+        "spec": "Zuiver Wit #FFFFFF • Scherpe Labels",
+        "desc": "Zet smartphonefoto’s om in scherpe Meesho-catalogusfoto’s met natuurlijke schaduw.",
+        "slug": "remove-white-background",
+        "cta": "Catalogus Voorbereiden"
+      }
     ],
     "galleryHeading": "100% Originele HD Voor / Na Galerij",
     "gallerySub": "Inspecteer echte scheiding in volledige resolutie van portretten, flessen, auto's, vazen en logo's.",
@@ -558,14 +689,24 @@
     "galleryAltBeforeSuffix": "originele achtergrond",
     "galleryAltAfterSuffix": "transparante uitsnede",
     "galleryPairs": [
-      { "title": "Portret- & Haarscheiding" },
-      { "title": "Productfles Uitsnede" },
-      { "title": "Autodealer Opname" },
-      { "title": "Bloemen- & Glazen Vazen" },
-      { "title": "Merklogo Alfakanaal" }
+      {
+        "title": "Portret- & Haarscheiding"
+      },
+      {
+        "title": "Productfles Uitsnede"
+      },
+      {
+        "title": "Autodealer Opname"
+      },
+      {
+        "title": "Bloemen- & Glazen Vazen"
+      },
+      {
+        "title": "Merklogo Alfakanaal"
+      }
     ],
     "guideBadge": "Transparante PNG Maker",
-    "guideHeading": "Hoe Tveezal BG Gebruiken — Stappenplan",
+    "guideHeading": "Hoe het werkt",
     "guideSub": "Volg drie eenvoudige stappen om onderwerpen zuiver vrij te maken, achtergronden aan te passen en 100% originele HD op te slaan.",
     "guideSteps": [
       {
@@ -585,91 +726,103 @@
       }
     ],
     "builtForBadge": "Branchegidsen & Bulkverwerking",
-    "builtForHeading": "Voor Wie Is Tveezal BG Gebouwd?",
+    "builtForHeading": "Voor wie is het",
     "builtForSub": "Bekijk hoe webshops, pasfotostudio's, videomakers, bureaus en autobedrijven Tveezal BG dagelijks inzetten.",
     "builtForCards": [
       {
         "title": "E-Commerce & Webwinkels",
         "p1": "Verkopers op Amazon, Flipkart, Meesho en Shopify vertrouwen op Zuiver Wit foto's voor naleving en hoger klantvertrouwen.",
-        "p2": "Gebruik onze witte achtergronden en 10-foto bulk-upload om complete voorraadlijsten binnen enkele minuten af te werken."
+        "p2": "Gebruik onze witte achtergronden en 10-foto bulk-upload om complete voorraadlijsten binnen enkele minuten af te werken.",
+        "slug": "remove-white-background",
+        "cta": "Webshopfoto’s Opschonen"
       },
       {
         "title": "Fotostudio's & Pasfoto-punten",
         "p1": "Zet gewone portretten binnen seconden om in Zuiver Wit of Paspoortblauw pasfoto's met strakke bril- en kraagranden.",
-        "p2": "Studio's helpen bezoekers sneller met behoud van 100% originele scherpte voor haarscherpe fotoprints."
+        "p2": "Studio's helpen bezoekers sneller met behoud van 100% originele scherpte voor haarscherpe fotoprints.",
+        "slug": "passport-photo-maker",
+        "cta": "Open Pasfotomaker"
       },
       {
         "title": "Videomakers & Ontwerpers",
         "p1": "Ontwerp pakkende thumbnails, stickers, social-posts en reclamebanners met zuivere Transparante PNG uitsneden en slagschaduw.",
-        "p2": "Exporteer direct op volle scherpte voor naadloze lagen in uw mobiele of desktop ontwerpprogramma's."
+        "p2": "Exporteer direct op volle scherpte voor naadloze lagen in uw mobiele of desktop ontwerpprogramma's.",
+        "slug": "transparent-png-maker",
+        "cta": "Exporteer Transparante PNG"
       },
       {
         "title": "Grafische Bureaus & Marketeers",
         "p1": "Bespaar uren handmatig maskeerwerk bij campagnes, productmockups, brochures en digitale advertenties.",
-        "p2": "Full-HD en 4K resolutiebehoud zorgen voor messcherpe beelden zowel online als op groot drukwerk."
+        "p2": "Full-HD en 4K resolutiebehoud zorgen voor messcherpe beelden zowel online als op groot drukwerk.",
+        "slug": "bulk-background-remover",
+        "cta": "Verwerk 10 Foto’s Samen"
       },
       {
         "title": "Automotive & Makelaars",
         "p1": "Haal auto's, motoren en dealerwagens los uit drukke terreinen op uniforme digitale showroomachtergronden.",
-        "p2": "Makelaars kunnen ook interieurstukken en objecten vrijstaand maken voor verzorgde verkoopbrochures."
+        "p2": "Makelaars kunnen ook interieurstukken en objecten vrijstaand maken voor verzorgde verkoopbrochures.",
+        "slug": "bulk-background-remover",
+        "cta": "Batch Voorraadmodus"
       },
       {
         "title": "Persoonlijke & Profielfoto's",
         "p1": "Maak van alledaagse selfies strakke cv-foto's, zakelijke profielen en heldere avatars tegen neutrale studioachtergronden.",
-        "p2": "Gebruik zachte DSLR achtergrondvervaging om drukke kamers te verzachten terwijl uw gezicht haarscherp blijft."
+        "p2": "Gebruik zachte DSLR achtergrondvervaging om drukke kamers te verzachten terwijl uw gezicht haarscherp blijft.",
+        "slug": "blur-background",
+        "cta": "DSLR Portretvervaging"
       }
     ],
     "faqBadge": "Functiegids",
-    "faqHeading": "Veelgestelde Vragen Over Functies & Tools",
+    "faqHeading": "Veelgestelde vragen",
     "faqSub": "Alles wat u moet weten over resolutie, studiogereedschappen, bulkverwerking en dataveiligheid.",
     "faqs": [
       {
-        "q": "1. Verlaagt of comprimeert Tveezal BG mijn beeldresolutie?",
-        "a": "Nooit! In tegenstelling tot tools die gratis foto's verkleinen, behoudt Tveezal BG 100% van uw oorspronkelijke Full-HD resolutie en scherpte."
+        "q": "1. Welke invoer- en exportformaten worden op /features ondersteund?",
+        "a": "Upload JPG, PNG of WEBP tot 15 MB per afbeelding. Downloads zijn standaard verliesvrije 32-bits transparante PNG’s of High-Res Studio JPG’s bij effen achtergronden."
       },
       {
-        "q": "2. Hoe gaat de tool om met los haar, vacht en transparante randen?",
-        "a": "Onze studio-engine isoleert fijne haarlokken, dierenvacht, brilmonturen, sieraden en lichte stoffen zuiver zonder kartels of kleurranden."
+        "q": "2. Hoe beschermt geen-downscaling de scherpte van Full-HD en 4K?",
+        "a": "Tveezal BG behoudt elk origineel breedte- en hoogtepixel van upload tot export zonder gratis downloads te verkleinen naar kleine voorbeelden."
       },
       {
-        "q": "3. Welke bestandsformaten en groottes worden ondersteund?",
-        "a": "U kunt JPG-, PNG- en WEBP-bestanden tot 15 MB per foto uploaden. Uitsneden downloadt u als verliesvrije PNG (of HD JPG bij een egale kleur)."
+        "q": "3. Hoe nauwkeurig is de DSLR-achtergrondvervaging in de Studio Editor?",
+        "a": "In het tabblad Vervaging & Schaduw schuift u vloeiend van 0px naar 20px om drukke achtergronden natuurlijk zacht te maken."
       },
       {
-        "q": "4. Kan ik achtergrondkleuren wijzigen of direct pasfoto's maken op de site?",
-        "a": "Ja! In de Studio Editor schakelt u met één klik tussen transparant, Zuiver Wit, Paspoortblauw, Goudgeel of elke gewenste kleurcode."
+        "q": "4. Wanneer schakelt u de Realistische Slagschaduw in?",
+        "a": "Schakel slagschaduw in voor flessen, schoenen, elektronica en meubels zodat producten natuurlijk op zuiver witte kaarten staan."
       },
       {
-        "q": "5. Hoe werken DSLR achtergrondvervaging en slagschaduw?",
-        "a": "Met een schuifregelaar vervaagt u uw echte achtergrond voor een spiegelreflex-effect of voegt u realistische slagschaduw toe."
+        "q": "5. Welke officiële paspoort- en ID-presets zijn inbegrepen?",
+        "a": "Vooraf ingesteld voor India Paspoort (35×45 mm), VS Visum (2×2 inch / 51×51 mm), PAN/Aadhaar en 1:1 LinkedIn-profielen op Zuiver Wit of Pasfoto Blauw."
       },
       {
-        "q": "6. Kan ik achtergronden uit meerdere foto's tegelijk verwijderen?",
-        "a": "Ja! Met de VIP 10-Foto Bulkmodus uploadt u tot 10 product- of portretfoto's tegelijk en verwerkt ze in één reeks."
+        "q": "6. Hoe voorkomen Zuiver Wit (#FFFFFF) en Pasfoto Blauw (#0066CC) kleurranden?",
+        "a": "Subpixel alfa-randonderdrukking verwijdert resttinten rond witte overhemden, brillen en krullend haar vóór het vullen van de effen kleur."
       },
       {
-        "q": "7. Worden mijn geüploade foto's bewaard op servers?",
-        "a": "Uw privacy staat centraal. Alle geüploade foto's en uitsneden worden versleuteld in real time verwerkt en daarna direct gewist."
+        "q": "7. Accepteren Amazon, Flipkart, Shopify en Meesho deze witte achtergrondfoto’s?",
+        "a": "Ja. Zuiver Wit (#FFFFFF) voldoet aan de hoofdafbeeldingsregels van Amazon, Flipkart, Shopify en Meesho zonder grijze randjes."
       },
       {
-        "q": "8. Moet ik software of een app downloaden voor Tveezal BG?",
-        "a": "Geen installatie vereist! Tveezal BG draait direct in elke telefoon-, tablet- of desktopbrowser én op Telegram via @TveezalBgBot."
+        "q": "8. Hoe nauwkeurig worden fijne haarlokken, glas en ritsen uitgesneden?",
+        "a": "Multi-pass alfa-matting scheidt losse haren, snorharen van huisdieren, glazen parfumflessen en transparante stoffen zonder handmatig gummen."
       },
       {
-        "q": "9. Kan ik Tveezal BG gebruiken zonder account aan te maken?",
-        "a": "Ja! U kunt direct een foto uploaden en uw 100% originele HD-uitsnede downloaden zonder enige aanmelding."
+        "q": "9. Wat is het verschil tussen Gratis enkelvoudig en VIP Basic, VIP Plus en VIP Pro?",
+        "a": "Gratis bezoekers krijgen 5 HD-uitsnijdingen per dag; VIP Basic (₹69), VIP Plus (₹119) en VIP Pro (₹199) bieden batch voor 10 foto’s, reclamevrij werken en 1.000–5.000 credits/mnd."
       },
       {
-        "q": "10. Mag ik de gedownloade uitsneden commercieel gebruiken?",
-        "a": "Zeker! U behoudt 100% eigendom van uw bewerkte foto's voor Amazon, Flipkart, Shopify, video-thumbnails, advertenties en klanten."
+        "q": "10. Hoe werkt Vasthouden om te vergelijken vóór het downloaden?",
+        "a": "Houd de knop Vergelijken in Studio Editor ingedrukt om op volledige zoom naar het origineel terug te schakelen en kragen of labels te controleren."
       },
       {
-        "q": "11. Werkt Tveezal BG op iPhone, Android en pc?",
-        "a": "Ja, onze responsieve Studio Editor werkt vloeiend op Android, iOS, Windows en Mac met tikken, slepen en Ctrl+V plakken."
+        "q": "11. Kunnen ontwikkelaars bulkverwerking automatiseren via de API-wachtlijst?",
+        "a": "Ja. Vul uw zakelijke e-mail in het formulier Wachtlijst voor Bulk- & Ontwikkelaars-API onderaan deze pagina in voor vroege REST-webhook-toegang."
       },
       {
-        "q": "12. Hoe snel duurt het verwijderen van een achtergrond?",
-        "a": "De meeste foto's worden binnen 3 tot 6 seconden op volledige resolutie verwerkt; VIP Plus en VIP Pro krijgen voorrang."
+        "q": "12. Behoudt de Pasfotomaker exacte huidtinten zonder filters?",
+        "a": "Ja. De isolatie snijdt alleen het achtergrondmasker weg en laat huidtinten, ogen en kledingtextuur 100% onaangeroerd."
       }
     ],
     "privacyBadge": "Zero-Retention Beveiliging",
@@ -680,7 +833,7 @@
     "privacyPill3": "Geen Datasetopslag",
     "privacyCta": "Lees Privacybeleid",
     "apiBadge": "Ontwikkelaars • REST API",
-    "apiHeading": "Tveezal BG REST API voor Ontwikkelaars",
+    "apiHeading": "Wachtlijst voor Bulk- & Ontwikkelaars-API",
     "apiSub": "Automatiseer grote webshopstromen rechtstreeks vanuit moderne webdiensten of Shopify-webhooks.",
     "apiEmailPh": "developer@company.com",
     "apiSuccess": "U staat op de ontwikkelaarswachtlijst voor de API!",
@@ -692,7 +845,8 @@
     "waitlistBtn": "Op wachtlijst plaatsen",
     "testimonialsHeading": "Ervaringen van Makers & Studio's (Voorbeeldkaarten)",
     "testimonialsSub": "Voorbeeldbeoordelingen die dagelijks gebruik in webshops, pasfotolabs en videostudio's illustreren.",
-    "backToFeaturesLabel": "Terug naar Alle Functies"
+    "backToFeaturesLabel": "Terug naar Alle Functies",
+    "keyFeaturesHeading": "Belangrijkste functies"
   },
   "pricing": {
     "badge": "Tveezal BG VIP-Tarieven & Pakketten",
@@ -713,7 +867,7 @@
     "plusName": "VIP Plus",
     "plusQuota": "2.500 HD-foto's / maand (tot 85/dag)",
     "plusCta": "Kies VIP Plus",
-    "proName": "VIP Pro Studio",
+    "proName": "VIP Pro",
     "proQuota": "5.000 HD-foto's / maand (tot 170/dag)",
     "proCta": "Kies VIP Pro",
     "sharedFeat1": "100% originele Full-HD resolutie",
@@ -724,18 +878,54 @@
     "faqHeading": "Veelgestelde Vragen Over Tarieven",
     "faqSub": "Heldere antwoorden over eenmalige betalingen, maandelijkse HD-quota, platformkoppeling en betaalmethoden.",
     "faqs": [
-      { "q": "1. Wordt er elke maand automatisch geld afgeschreven?", "a": "Nee! Alle Tveezal BG pakketten (Maandelijks, Kwartaal en Jaarlijks) zijn eenmalige betalingen zonder automatische incasso. U betaalt alleen opnieuw als u zelf verlengt." },
-      { "q": "2. Kan ik mijn pakket annuleren en terugbetaling vragen na aankoop?", "a": "Na aankoop kan een pakket niet tussentijds worden geannuleerd of terugbetaald; de toegang blijft geldig tot het einde van de looptijd." },
-      { "q": "3. Hoe werkt mijn maandelijkse fotoquotum?", "a": "Uw actieve pakket geeft 1.000 (VIP Basis), 2.500 (VIP Plus) of 5.000 (VIP Pro) originele HD-uitsneden per maand met een ruim daglimiet (35 / 85 / 170 per dag)." },
-      { "q": "4. Gaan ongebruikte maandcredits mee naar volgende maand?", "a": "Maandquota gelden voor de lopende 30-daagse periode en vervallen daarna. Bonuscredits uit ons uitnodigingsprogramma verlopen echter nooit!" },
-      { "q": "5. Werkt één VIP-pakket zowel op de Website als op Telegram?", "a": "Ja! Eén VIP-pas werkt op beide platformen tegelijk. Koppel Google en Telegram om saldo en 10-foto bulk-toegang te delen via @TveezalBgBot." },
-      { "q": "6. Wat gebeurt er als ik tussentijds upgrade naar VIP Plus of VIP Pro?", "a": "Bij een upgrade worden uw nieuwe dag- en maandlimieten direct vrijgegeven zodat u meteen meer beelden kunt verwerken." },
-      { "q": "7. Welke betaalmethoden worden geaccepteerd in India en wereldwijd?", "a": "In India accepteren wij direct UPI en bankpassen via Razorpay. Internationale gebruikers betalen veilig via PayPal en gangbare creditcards." },
-      { "q": "8. Komen er verborgen belastingen of toeslagen bij de getoonde prijs?", "a": "Geen verborgen kosten! De prijs op de prijskaart is het volledige bedrag bij afrekenen." },
-      { "q": "9. Hoeveel bespaar ik met kwartaal- of jaarbetaling?", "a": "Kwartaalfacturering bespaart direct 15% ten opzichte van maandelijks, terwijl jaarlijks afrekenen 30% korting biedt." },
-      { "q": "10. Wat houdt de 10-afbeeldingen bulkverwerking precies in?", "a": "Beschikbaar in alle VIP-pakketten (Basis, Plus en Pro): upload en verwijder achtergronden bij tot 10 foto's tegelijk in één reeks." },
-      { "q": "11. Kan ik wisselen tussen Website en Telegram als mijn daglimiet bereikt is?", "a": "Uw dag- en maandquotum tellen gezamenlijk op uw gekoppelde account, terwijl bonuscredits uit uitnodigingen altijd beschikbaar blijven." },
-      { "q": "12. Hoe controleer ik mijn betaalbewijs en VIP-status?", "a": "Direct na betaling verandert uw profielbadge in VIP en ziet u het vernieuwde creditsaldo in zowel de navigatiebalk als het menu." }
+      {
+        "q": "1. Wordt er elke maand automatisch geld afgeschreven?",
+        "a": "Nee! Alle Tveezal BG pakketten (Maandelijks, Kwartaal en Jaarlijks) zijn eenmalige betalingen zonder automatische incasso. U betaalt alleen opnieuw als u zelf verlengt."
+      },
+      {
+        "q": "2. Kan ik mijn pakket annuleren en terugbetaling vragen na aankoop?",
+        "a": "Na aankoop kan een pakket niet tussentijds worden geannuleerd of terugbetaald; de toegang blijft geldig tot het einde van de looptijd."
+      },
+      {
+        "q": "3. Hoe werkt mijn maandelijkse fotoquotum?",
+        "a": "Uw actieve pakket geeft 1.000 (VIP Basis), 2.500 (VIP Plus) of 5.000 (VIP Pro) originele HD-uitsneden per maand met een ruim daglimiet (35 / 85 / 170 per dag)."
+      },
+      {
+        "q": "4. Gaan ongebruikte maandcredits mee naar volgende maand?",
+        "a": "Maandquota gelden voor de lopende 30-daagse periode en vervallen daarna. Bonuscredits uit ons uitnodigingsprogramma verlopen echter nooit!"
+      },
+      {
+        "q": "5. Werkt één VIP-pakket zowel op de Website als op Telegram?",
+        "a": "Ja! Eén VIP-pas werkt op beide platformen tegelijk. Koppel Google en Telegram om saldo en 10-foto bulk-toegang te delen via @TveezalBgBot."
+      },
+      {
+        "q": "6. Wat gebeurt er als ik tussentijds upgrade naar VIP Plus of VIP Pro?",
+        "a": "Bij een upgrade worden uw nieuwe dag- en maandlimieten direct vrijgegeven zodat u meteen meer beelden kunt verwerken."
+      },
+      {
+        "q": "7. Welke betaalmethoden worden geaccepteerd in India en wereldwijd?",
+        "a": "In India accepteren wij direct UPI en bankpassen via Razorpay. Internationale gebruikers betalen veilig via PayPal en gangbare creditcards."
+      },
+      {
+        "q": "8. Komen er verborgen belastingen of toeslagen bij de getoonde prijs?",
+        "a": "Geen verborgen kosten! De prijs op de prijskaart is het volledige bedrag bij afrekenen."
+      },
+      {
+        "q": "9. Hoeveel bespaar ik met kwartaal- of jaarbetaling?",
+        "a": "Kwartaalfacturering bespaart direct 15% ten opzichte van maandelijks, terwijl jaarlijks afrekenen 30% korting biedt."
+      },
+      {
+        "q": "10. Wat houdt de 10-afbeeldingen bulkverwerking precies in?",
+        "a": "Beschikbaar in alle VIP-pakketten (Basis, Plus en Pro): upload en verwijder achtergronden bij tot 10 foto's tegelijk in één reeks."
+      },
+      {
+        "q": "11. Kan ik wisselen tussen Website en Telegram als mijn daglimiet bereikt is?",
+        "a": "Uw dag- en maandquotum tellen gezamenlijk op uw gekoppelde account, terwijl bonuscredits uit uitnodigingen altijd beschikbaar blijven."
+      },
+      {
+        "q": "12. Hoe controleer ik mijn betaalbewijs en VIP-status?",
+        "a": "Direct na betaling verandert uw profielbadge in VIP en ziet u het vernieuwde creditsaldo in zowel de navigatiebalk als het menu."
+      }
     ]
   },
   "blog": {
@@ -830,9 +1020,18 @@
       "subtitle": "Zet witte studiofoto's, logo's, pictogrammen en gescande handtekeningen in seconden om in zuivere Transparante PNG lagen met volle scherpte.",
       "imageAlt": "Transparant merklogo zonder witte achtergrond op Tveezal BG",
       "highlights": [
-        { "title": "Zuivere Alfakanalen voor Logo's", "desc": "Verwijder witte vakken rond emblemen, stickers en illustraties zonder kartels." },
-        { "title": "Klaar voor Canva, Figma & Slides", "desc": "Exporteer een strak PNG-bestand voor donkere thema's, headers en posters." },
-        { "title": "100% Originele Resolutie", "desc": "Geen verkleining bij gratis downloads: zelfs kleine tekst blijft haarscherp." }
+        {
+          "title": "Zuivere Alfakanalen voor Logo's",
+          "desc": "Verwijder witte vakken rond emblemen, stickers en illustraties zonder kartels."
+        },
+        {
+          "title": "Klaar voor Canva, Figma & Slides",
+          "desc": "Exporteer een strak PNG-bestand voor donkere thema's, headers en posters."
+        },
+        {
+          "title": "100% Originele Resolutie",
+          "desc": "Geen verkleining bij gratis downloads: zelfs kleine tekst blijft haarscherp."
+        }
       ],
       "longCopyHeading": "Waarom Witte Vakken Verwijderen Essentieel Is voor Ontwerp & Webshops",
       "longCopy": [
@@ -843,10 +1042,22 @@
         "Of u nu partnerlogo's voor een pitchdeck verzamelt, leveranciersfoto's uniform maakt, vinylstickers voorbereidt of handtekeningen digitaliseert, Tveezal BG werkt direct in Chrome of Safari en wist geüploade bestanden automatisch na verwerking."
       ],
       "faqs": [
-        { "q": "Wist het verwijderen van wit ook lichte witte productdetails?", "a": "Nee. Tveezal BG onderscheidt onderwerpranden zuiver van het omringende vlak zodat witte sneakers, kragen, porselein en etiketten intact blijven." },
-        { "q": "Welk bestandsformaat is het beste na het verwijderen van wit?", "a": "Verliesvrije Transparante PNG staat standaard gekozen zodat echte alfatransparantie behouden blijft op gekleurde banners en documenten." },
-        { "q": "Werkt dit ook goed bij schermafbeeldingen, iconen en tekstlogo's?", "a": "Ja. Contrastrijke typografie, gebogen logo's, stickers en gesloten letteropeningen worden vloeiend geïsoleerd zonder witte rafelranden." },
-        { "q": "Is gratis transparante export beperkt tot kleine formaten?", "a": "Nooit. Bezoekers exporteren dagelijks tot 5 gratis uitsneden in 100% originele bronresolutie zonder watermerken en zonder inloggen." }
+        {
+          "q": "Wist het verwijderen van wit ook lichte witte productdetails?",
+          "a": "Nee. Tveezal BG onderscheidt onderwerpranden zuiver van het omringende vlak zodat witte sneakers, kragen, porselein en etiketten intact blijven."
+        },
+        {
+          "q": "Welk bestandsformaat is het beste na het verwijderen van wit?",
+          "a": "Verliesvrije Transparante PNG staat standaard gekozen zodat echte alfatransparantie behouden blijft op gekleurde banners en documenten."
+        },
+        {
+          "q": "Werkt dit ook goed bij schermafbeeldingen, iconen en tekstlogo's?",
+          "a": "Ja. Contrastrijke typografie, gebogen logo's, stickers en gesloten letteropeningen worden vloeiend geïsoleerd zonder witte rafelranden."
+        },
+        {
+          "q": "Is gratis transparante export beperkt tot kleine formaten?",
+          "a": "Nooit. Bezoekers exporteren dagelijks tot 5 gratis uitsneden in 100% originele bronresolutie zonder watermerken en zonder inloggen."
+        }
       ],
       "ctaLabel": "Upload Foto om Transparant te Maken"
     },
@@ -856,9 +1067,18 @@
       "subtitle": "Isoleer personen, glazen flessen, huisdieren en producten op een zuiver alfacanvas zonder watermerken en zonder account.",
       "imageAlt": "Transparante PNG parfumfles uitsnede op transparant dambord",
       "highlights": [
-        { "title": "Zonder Aanmelden Beginnen", "desc": "Start direct in Chrome, Safari of mobiele browser met 5 gratis HD-uitsneden per dag." },
-        { "title": "Glas, Vacht & Haar Precisie", "desc": "Automatische randdetectie behoudt doorschijnend glas en fijne haarlokken nauwkeurig." },
-        { "title": "100% Ongecomprimeerd Full-HD & 4K", "desc": "Behoud volledige resolutie op iedere gratis export voor drukwerk, video en winkels." }
+        {
+          "title": "Zonder Aanmelden Beginnen",
+          "desc": "Start direct in Chrome, Safari of mobiele browser met 5 gratis HD-uitsneden per dag."
+        },
+        {
+          "title": "Glas, Vacht & Haar Precisie",
+          "desc": "Automatische randdetectie behoudt doorschijnend glas en fijne haarlokken nauwkeurig."
+        },
+        {
+          "title": "100% Ongecomprimeerd Full-HD & 4K",
+          "desc": "Behoud volledige resolutie op iedere gratis export voor drukwerk, video en winkels."
+        }
       ],
       "longCopyHeading": "Maak Herbruikbare Transparante PNG-Bestanden Zonder Zware Software",
       "longCopy": [
@@ -869,10 +1089,22 @@
         "Van opvallende YouTube-thumbnails en productmockups tot teamportretten en menukaarten: elk gedownload PNG-bestand is vrij van watermerken en klaar voor professioneel gebruik."
       ],
       "faqs": [
-        { "q": "Behoudt de Transparante PNG Maker exact mijn originele resolutie?", "a": "Ja. Zowel Full-HD als 4K foto's behouden bij Tveezal BG 100% van hun oorspronkelijke pixelafmetingen." },
-        { "q": "Waarom toont mijn uitsnede op het scherm een grijs-wit dambord?", "a": "Het subtiele dambord geeft transparante alfadelers weer op uw scherm en wordt nooit opgeslagen in het gedownloade PNG-bestand." },
-        { "q": "Kan ik JPG- of WEBP-foto's omzetten in transparante PNG's?", "a": "Ja. Upload JPG, JPEG, WEBP of PNG bestanden tot 15 MB en exporteer automatisch een echte Transparante PNG met alfakanaal." },
-        { "q": "Bevatten gedownloade PNG's een watermerk van Tveezal BG?", "a": "Nee. Zelfs gratis dagelijkse downloads zijn volledig vrij van logo's of hoekstempels." }
+        {
+          "q": "Behoudt de Transparante PNG Maker exact mijn originele resolutie?",
+          "a": "Ja. Zowel Full-HD als 4K foto's behouden bij Tveezal BG 100% van hun oorspronkelijke pixelafmetingen."
+        },
+        {
+          "q": "Waarom toont mijn uitsnede op het scherm een grijs-wit dambord?",
+          "a": "Het subtiele dambord geeft transparante alfadelers weer op uw scherm en wordt nooit opgeslagen in het gedownloade PNG-bestand."
+        },
+        {
+          "q": "Kan ik JPG- of WEBP-foto's omzetten in transparante PNG's?",
+          "a": "Ja. Upload JPG, JPEG, WEBP of PNG bestanden tot 15 MB en exporteer automatisch een echte Transparante PNG met alfakanaal."
+        },
+        {
+          "q": "Bevatten gedownloade PNG's een watermerk van Tveezal BG?",
+          "a": "Nee. Zelfs gratis dagelijkse downloads zijn volledig vrij van logo's of hoekstempels."
+        }
       ],
       "ctaLabel": "Maak Gratis Transparante PNG"
     },
@@ -882,9 +1114,18 @@
       "subtitle": "Maak van gewone portretten officiële paspoort-, visum- en ID-foto's met egale Zuiver Wit of Paspoortblauw achtergrond in seconden.",
       "imageAlt": "Studioportret klaar voor pasfoto met Zuiver Wit of Paspoortblauw achtergrond",
       "highlights": [
-        { "title": "Officiële Formaatpresets", "desc": "Afgestemd op India 35×45 mm, VS 2×2 in, VK 35×45 mm en Schengenvisum-eisen." },
-        { "title": "Strakke Bril- & Kraagranden", "desc": "Behoudt natuurlijke huidtinten, monturen, oren en haarlijnen nauwkeurig." },
-        { "title": "Drukklare Originele Scherpte", "desc": "Download ongecomprimeerde HD-bestanden geschikt voor overheidsportalen en fotoprints." }
+        {
+          "title": "Officiële Formaatpresets",
+          "desc": "Afgestemd op India 35×45 mm, VS 2×2 in, VK 35×45 mm en Schengenvisum-eisen."
+        },
+        {
+          "title": "Strakke Bril- & Kraagranden",
+          "desc": "Behoudt natuurlijke huidtinten, monturen, oren en haarlijnen nauwkeurig."
+        },
+        {
+          "title": "Drukklare Originele Scherpte",
+          "desc": "Download ongecomprimeerde HD-bestanden geschikt voor overheidsportalen en fotoprints."
+        }
       ],
       "longCopyHeading": "Geschikte Paspoort-, Visum- en ID-Foto's Voorbereiden Thuis of in de Studio",
       "longCopy": [
@@ -895,10 +1136,22 @@
         "Of u nu een servicebalie runt met tientallen bezoekers per dag of thuis op uw telefoon een aanvraag voorbereidt: Tveezal BG wist uw persoonlijke portret direct na verwerking automatisch voor veilige privacy."
       ],
       "faqs": [
-        { "q": "Welke landen dekken de pasfoto-achtergrondpresets?", "a": "Wissel soepel tussen Zuiver Wit (#FFFFFF) voor India 35×45mm, VS 2×2in, VK en Schengen, of officieel Paspoortblauw (#0066CC) voor passen." },
-        { "q": "Vervormt achtergrondverwijdering oorbellen, brillen of krullend haar?", "a": "Nee. Tveezal BG behoudt fijne contouren rond brilmonturen, natuurlijk haar en overhemdboorden." },
-        { "q": "Is de gedownloade kwaliteit scherp genoeg voor 300 DPI studioafdruk?", "a": "Ja. Omdat Tveezal BG 100% van de originele camerapixels zonder compressie bewaart, drukken portretten haarscherp af." },
-        { "q": "Worden persoonlijke pas- en visumfoto's op uw servers bewaard?", "a": "Nee. Elke foto gaat versleuteld en wordt onmiddellijk na verwerking automatisch verwijderd." }
+        {
+          "q": "Welke landen dekken de pasfoto-achtergrondpresets?",
+          "a": "Wissel soepel tussen Zuiver Wit (#FFFFFF) voor India 35×45mm, VS 2×2in, VK en Schengen, of officieel Paspoortblauw (#0066CC) voor passen."
+        },
+        {
+          "q": "Vervormt achtergrondverwijdering oorbellen, brillen of krullend haar?",
+          "a": "Nee. Tveezal BG behoudt fijne contouren rond brilmonturen, natuurlijk haar en overhemdboorden."
+        },
+        {
+          "q": "Is de gedownloade kwaliteit scherp genoeg voor 300 DPI studioafdruk?",
+          "a": "Ja. Omdat Tveezal BG 100% van de originele camerapixels zonder compressie bewaart, drukken portretten haarscherp af."
+        },
+        {
+          "q": "Worden persoonlijke pas- en visumfoto's op uw servers bewaard?",
+          "a": "Nee. Elke foto gaat versleuteld en wordt onmiddellijk na verwerking automatisch verwijderd."
+        }
       ],
       "ctaLabel": "Maak Nu Uw Pasfoto"
     },
@@ -908,9 +1161,18 @@
       "subtitle": "Zet alledaagse selfies om naar strakke ID-, examen- en bedrijfspasfoto's met egaal Paspoortblauw of Zuiver Wit binnen seconden.",
       "imageAlt": "Portret voorzien van egale studioachtergrond in Paspoortblauw",
       "highlights": [
-        { "title": "Studioblauw #0066CC", "desc": "Pas officieel ID-blauw met één klik toe of schakel naar Zuiver Wit voor visa." },
-        { "title": "Natuurlijke Gezichtsranden", "desc": "Fijne haren, oren, brillen en boorden blijven helder zonder witte randen." },
-        { "title": "Export Zonder Compressie", "desc": "Download scherpe Full-HD portretten voor aanmeldingen, rijbewijzen en badges." }
+        {
+          "title": "Studioblauw #0066CC",
+          "desc": "Pas officieel ID-blauw met één klik toe of schakel naar Zuiver Wit voor visa."
+        },
+        {
+          "title": "Natuurlijke Gezichtsranden",
+          "desc": "Fijne haren, oren, brillen en boorden blijven helder zonder witte randen."
+        },
+        {
+          "title": "Export Zonder Compressie",
+          "desc": "Download scherpe Full-HD portretten voor aanmeldingen, rijbewijzen en badges."
+        }
       ],
       "longCopyHeading": "Egale Blauwe ID-Foto's Zonder Studio-Afspraak of Hoge Kosten",
       "longCopy": [
@@ -921,10 +1183,22 @@
         "Elke gedownloade pasfoto behoudt 100% van de originele camerapixels en wordt meteen na verwerking automatisch verwijderd."
       ],
       "faqs": [
-        { "q": "Past deze pagina automatisch de achtergrond Paspoortblauw (#0066CC) toe?", "a": "Ja. Als u vanaf deze pagina uploadt staat Paspoortblauw direct klaar in de Studio Editor en kunt u altijd wisselen naar Zuiver Wit." },
-        { "q": "Mag ik een bril of donkere kleding dragen op de geüploade foto?", "a": "Donkere of middelgrote kleding geeft mooi contrast tegen Paspoortblauw. Voorkom felle schittering op brilglazen bij het fotograferen." },
-        { "q": "Moet ik mij registreren of betalen om watermerken te verwijderen?", "a": "Nee. Bezoekers krijgen 5 gratis uitsneden per dag in 100% originele HD zonder watermerk en zonder account." },
-        { "q": "Kunnen fotowinkels credits via Telegram synchroniseren voor balieklanten?", "a": "Ja! Fotobalies kunnen hun account koppelen aan @TveezalBgBot op Telegram of kiezen voor VIP Bulkmodus voor snelle verwerking." }
+        {
+          "q": "Past deze pagina automatisch de achtergrond Paspoortblauw (#0066CC) toe?",
+          "a": "Ja. Als u vanaf deze pagina uploadt staat Paspoortblauw direct klaar in de Studio Editor en kunt u altijd wisselen naar Zuiver Wit."
+        },
+        {
+          "q": "Mag ik een bril of donkere kleding dragen op de geüploade foto?",
+          "a": "Donkere of middelgrote kleding geeft mooi contrast tegen Paspoortblauw. Voorkom felle schittering op brilglazen bij het fotograferen."
+        },
+        {
+          "q": "Moet ik mij registreren of betalen om watermerken te verwijderen?",
+          "a": "Nee. Bezoekers krijgen 5 gratis uitsneden per dag in 100% originele HD zonder watermerk en zonder account."
+        },
+        {
+          "q": "Kunnen fotowinkels credits via Telegram synchroniseren voor balieklanten?",
+          "a": "Ja! Fotobalies kunnen hun account koppelen aan @TveezalBgBot op Telegram of kiezen voor VIP Bulkmodus voor snelle verwerking."
+        }
       ],
       "ctaLabel": "Upload Foto voor Paspoortblauw"
     },
@@ -934,9 +1208,18 @@
       "subtitle": "Upload en reinig 10 product-, auto- of portretfoto's in één gesynchroniseerde reeks met 100% originele Full-HD scherpte op elk bestand.",
       "imageAlt": "10 productuitsneden op een transparant raster in VIP Bulkmodus",
       "highlights": [
-        { "title": "10 Gelijktijdige Uploads", "desc": "Verwerk volledige productseries in één wachtrij in plaats van één voor één." },
-        { "title": "VIP-Passen Vanaf ₹69/mnd", "desc": "Ontgrendel 1.000 tot 5.000 maandelijkse HD-uitsneden zonder doorlopende incasso." },
-        { "title": "Uniforme Studio-Presets", "desc": "Bereid complete winkelcatalogi voor op Amazon, Flipkart en Shopify." }
+        {
+          "title": "10 Gelijktijdige Uploads",
+          "desc": "Verwerk volledige productseries in één wachtrij in plaats van één voor één."
+        },
+        {
+          "title": "VIP-Passen Vanaf ₹69/mnd",
+          "desc": "Ontgrendel 1.000 tot 5.000 maandelijkse HD-uitsneden zonder doorlopende incasso."
+        },
+        {
+          "title": "Uniforme Studio-Presets",
+          "desc": "Bereid complete winkelcatalogi voor op Amazon, Flipkart en Shopify."
+        }
       ],
       "longCopyHeading": "Schaal Webshopcatalogi Sneller Op Met 10-Foto Bulkverwerking",
       "longCopy": [
@@ -947,10 +1230,22 @@
         "Elke bulksessie profiteert van voorrangsverwerking, geen reclame, geen automatische verlengingen en directe opschoning van tijdelijke bestanden."
       ],
       "faqs": [
-        { "q": "Hoeveel afbeeldingen kan ik in één VIP-reeks uploaden?", "a": "VIP Basis, VIP Plus en VIP Pro leden kunnen tot 10 hoge-resolutie foto's tegelijk uploaden en in één reeks verwerken." },
-        { "q": "Comprimeert of verkleint de bulkmodus geëxporteerde PNG's?", "a": "Nooit. Elke uitsnede in uw 10-foto reeks behoudt 100% originele resolutie en randscherpte." },
-        { "q": "Worden VIP-bulkpakketten maandelijks automatisch verlengd?", "a": "Nee. Elke VIP-pas bij Tveezal BG is een eenmalige transparante betaling zonder automatisch incasso." },
-        { "q": "Kan ons team een VIP-quotum delen tussen desktopbrowser en Telegram?", "a": "Ja! Door Google en Telegram te koppelen deelt u reeks-toegang en credits moeiteloos op beide platformen." }
+        {
+          "q": "Hoeveel afbeeldingen kan ik in één VIP-reeks uploaden?",
+          "a": "VIP Basis, VIP Plus en VIP Pro leden kunnen tot 10 hoge-resolutie foto's tegelijk uploaden en in één reeks verwerken."
+        },
+        {
+          "q": "Comprimeert of verkleint de bulkmodus geëxporteerde PNG's?",
+          "a": "Nooit. Elke uitsnede in uw 10-foto reeks behoudt 100% originele resolutie en randscherpte."
+        },
+        {
+          "q": "Worden VIP-bulkpakketten maandelijks automatisch verlengd?",
+          "a": "Nee. Elke VIP-pas bij Tveezal BG is een eenmalige transparante betaling zonder automatisch incasso."
+        },
+        {
+          "q": "Kan ons team een VIP-quotum delen tussen desktopbrowser en Telegram?",
+          "a": "Ja! Door Google en Telegram te koppelen deelt u reeks-toegang en credits moeiteloos op beide platformen."
+        }
       ],
       "ctaLabel": "Start 10-Foto Reeks (VIP)"
     },
@@ -960,9 +1255,18 @@
       "subtitle": "Verzacht drukke kamers, voorbijgangers en kantoren achter uw portret of product terwijl uw onderwerp haarscherp en levendig blijft.",
       "imageAlt": "Portret met vloeiende DSLR achtergrondvervaging toegepast in Tveezal BG",
       "highlights": [
-        { "title": "Instelbare Diepteschuif", "desc": "Stel de bokeh-zachtheid vloeiend in van 0px tot 20px in de Studio Editor." },
-        { "title": "Geen Modderige Randhalo's", "desc": "Onderwerpsisolatie gaat voorop zodat haarlokken en schouders strak blijven." },
-        { "title": "Combineer Met Slagschaduw", "desc": "Paar zachte achtergrondvervaging met natuurlijke slagschaduw voor studiodiepte." }
+        {
+          "title": "Instelbare Diepteschuif",
+          "desc": "Stel de bokeh-zachtheid vloeiend in van 0px tot 20px in de Studio Editor."
+        },
+        {
+          "title": "Geen Modderige Randhalo's",
+          "desc": "Onderwerpsisolatie gaat voorop zodat haarlokken en schouders strak blijven."
+        },
+        {
+          "title": "Combineer Met Slagschaduw",
+          "desc": "Paar zachte achtergrondvervaging met natuurlijke slagschaduw voor studiodiepte."
+        }
       ],
       "longCopyHeading": "Creëer Natuurlijke Scherptediepte Zonder Zware Camera-Uitrusting",
       "longCopy": [
@@ -973,10 +1277,22 @@
         "Gebruik DSLR vervaging gratis tot 5 keer per dag in 100% originele HD zonder aanmelding."
       ],
       "faqs": [
-        { "q": "Kan ik de sterkte van de achtergrondvervaging zelf regelen?", "a": "Ja! In het tabblad Vervaging & Schaduw schuift u de regelaar DSLR Achtergrondvervaging soepel van 0px tot 20px." },
-        { "q": "Worden mijn gezicht of kleding per ongeluk ook onscherp?", "a": "Nee. Tveezal BG isoleert uw voorgrondonderwerp eerst zodat alleen de achterliggende laag vervaagt." },
-        { "q": "Werkt DSLR achtergrondvervaging ook goed voor producten en Etsy?", "a": "Ja. Makers gebruiken vaak 4px–8px om werktafels subtiel te verzachten terwijl het handwerk scherp blijft." },
-        { "q": "Wordt een vervaagde HD-export gecomprimeerd of voorzien van een watermerk?", "a": "Nooit. Tveezal BG exporteert 100% originele HD-foto's zonder watermerk." }
+        {
+          "q": "Kan ik de sterkte van de achtergrondvervaging zelf regelen?",
+          "a": "Ja! In het tabblad Vervaging & Schaduw schuift u de regelaar DSLR Achtergrondvervaging soepel van 0px tot 20px."
+        },
+        {
+          "q": "Worden mijn gezicht of kleding per ongeluk ook onscherp?",
+          "a": "Nee. Tveezal BG isoleert uw voorgrondonderwerp eerst zodat alleen de achterliggende laag vervaagt."
+        },
+        {
+          "q": "Werkt DSLR achtergrondvervaging ook goed voor producten en Etsy?",
+          "a": "Ja. Makers gebruiken vaak 4px–8px om werktafels subtiel te verzachten terwijl het handwerk scherp blijft."
+        },
+        {
+          "q": "Wordt een vervaagde HD-export gecomprimeerd of voorzien van een watermerk?",
+          "a": "Nooit. Tveezal BG exporteert 100% originele HD-foto's zonder watermerk."
+        }
       ],
       "ctaLabel": "Upload Foto om Achtergrond te Vervagen"
     },
@@ -986,9 +1302,18 @@
       "subtitle": "Maak strakke Zuiver Wit (#FFFFFF) catalogusfoto's en Transparante PNG lagen die voldoen aan webshopregels en verkopen stimuleren.",
       "imageAlt": "Parfumfles uitgesneden op zuiver wit canvas voor online marktplaatsen",
       "highlights": [
-        { "title": "Zuiver Wit #FFFFFF Conform", "desc": "Voldoe moeiteloos aan de hoofdbeeldregels van Amazon, Flipkart, bol en Meesho." },
-        { "title": "Natuurlijke Vloerschaduw", "desc": "Laat schoenen, tassen en apparaten ruimtelijk ogen in plaats van plat uitgeknipt." },
-        { "title": "Leesbare Verpakkingsteksten", "desc": "Kleine labels, metalen knoppen en foliedetails blijven scherp en helder." }
+        {
+          "title": "Zuiver Wit #FFFFFF Conform",
+          "desc": "Voldoe moeiteloos aan de hoofdbeeldregels van Amazon, Flipkart, bol en Meesho."
+        },
+        {
+          "title": "Natuurlijke Vloerschaduw",
+          "desc": "Laat schoenen, tassen en apparaten ruimtelijk ogen in plaats van plat uitgeknipt."
+        },
+        {
+          "title": "Leesbare Verpakkingsteksten",
+          "desc": "Kleine labels, metalen knoppen en foliedetails blijven scherp en helder."
+        }
       ],
       "longCopyHeading": "Zet Voorraadfoto's Om in Professionele Webshopvermeldingen Die Verkopen",
       "longCopy": [
@@ -999,10 +1324,22 @@
         "Met 5 dagelijkse gratis uitsneden in de browser en @TveezalBgBot op Telegram zet u sneller strakke productpagina's live."
       ],
       "faqs": [
-        { "q": "Voldoet Zuiver Wit (#FFFFFF) aan de hoofdfoto-regels van Amazon?", "a": "Ja! Zuiver Wit in Tveezal BG vult elke achtergrondpixel exact met #FFFFFF zonder vage grijze randen." },
-        { "q": "Worden glimmende glazen flessen en metalen horloges zuiver gescheiden?", "a": "Ja. Reflecterende oppervlakken, wijzerplaten en labels behouden strakke contouren en scherpe tekst." },
-        { "q": "Hoe geef ik witte-achtergrond schoenen of tassen een realistische schaduw?", "a": "Open het tabblad Vervaging & Schaduw en zet Realistische slagschaduw aan voor natuurlijk vloercontact." },
-        { "q": "Wat is de snelste manier om tientallen artikelnummers te bewerken?", "a": "Activeer een VIP-pas vanaf ₹69/maand voor 10-Foto Bulkverwerking en een snellere wachtrij." }
+        {
+          "q": "Voldoet Zuiver Wit (#FFFFFF) aan de hoofdfoto-regels van Amazon?",
+          "a": "Ja! Zuiver Wit in Tveezal BG vult elke achtergrondpixel exact met #FFFFFF zonder vage grijze randen."
+        },
+        {
+          "q": "Worden glimmende glazen flessen en metalen horloges zuiver gescheiden?",
+          "a": "Ja. Reflecterende oppervlakken, wijzerplaten en labels behouden strakke contouren en scherpe tekst."
+        },
+        {
+          "q": "Hoe geef ik witte-achtergrond schoenen of tassen een realistische schaduw?",
+          "a": "Open het tabblad Vervaging & Schaduw en zet Realistische slagschaduw aan voor natuurlijk vloercontact."
+        },
+        {
+          "q": "Wat is de snelste manier om tientallen artikelnummers te bewerken?",
+          "a": "Activeer een VIP-pas vanaf ₹69/maand voor 10-Foto Bulkverwerking en een snellere wachtrij."
+        }
       ],
       "ctaLabel": "Productfoto Nu Vrijstaand Maken"
     },
@@ -1012,9 +1349,18 @@
       "subtitle": "Haal bedrijfslogo's, gouden emblemen en stickers strak los naar verliesvrije Transparante PNG's met vloeiende randen.",
       "imageAlt": "Merkembleem vrijstaand geplaatst op transparante dambordlaag",
       "highlights": [
-        { "title": "Letteropeningen Meegepakt", "desc": "Maakt omsloten delen in letters zoals A, B, D, O, P en R automatisch transparant." },
-        { "title": "Geen Witte Randhalo's", "desc": "Zet logo's zonder zorgen op donkere websites, presentaties en bedrukte kleding." },
-        { "title": "Watermerkvrije PNG-Export", "desc": "Download scherpe transparante merktekens in seconden zonder registratie." }
+        {
+          "title": "Letteropeningen Meegepakt",
+          "desc": "Maakt omsloten delen in letters zoals A, B, D, O, P en R automatisch transparant."
+        },
+        {
+          "title": "Geen Witte Randhalo's",
+          "desc": "Zet logo's zonder zorgen op donkere websites, presentaties en bedrukte kleding."
+        },
+        {
+          "title": "Watermerkvrije PNG-Export",
+          "desc": "Download scherpe transparante merktekens in seconden zonder registratie."
+        }
       ],
       "longCopyHeading": "Haal Transparante Logo's Uit Platte Screenshots en JPEGs in Seconden",
       "longCopy": [
@@ -1025,10 +1371,22 @@
         "Begin direct zonder account met maximaal 5 gratis logo-extracties per dag en automatische verwijdering achteraf."
       ],
       "faqs": [
-        { "q": "Worden omsloten vakjes in letters zoals O, A en B ook transparant?", "a": "Ja! Gesloten ruimtes in letters en kieren tussen elementen worden automatisch mee transparant gemaakt." },
-        { "q": "Kan ik naast wit ook donkere of gekleurde blokken achter logo's weghalen?", "a": "Ja. Of uw logo op wit papier, zwart fluweel of een screenshot staat, de voorgrond komt zuiver los." },
-        { "q": "Blijft kleine subtekst onder het pictogram scherp leesbaar?", "a": "Ja. Door 100% originele pixelresolutie te bewaren blijven kleine lettercontouren scherp." },
-        { "q": "Hoe controleer ik de randkwaliteit van een logo vóór drukwerk?", "a": "Tik kort op Antracietzwart bij de Studio achtergronden om de randen te inspecteren voordat u op Doorzichtig downloadt." }
+        {
+          "q": "Worden omsloten vakjes in letters zoals O, A en B ook transparant?",
+          "a": "Ja! Gesloten ruimtes in letters en kieren tussen elementen worden automatisch mee transparant gemaakt."
+        },
+        {
+          "q": "Kan ik naast wit ook donkere of gekleurde blokken achter logo's weghalen?",
+          "a": "Ja. Of uw logo op wit papier, zwart fluweel of een screenshot staat, de voorgrond komt zuiver los."
+        },
+        {
+          "q": "Blijft kleine subtekst onder het pictogram scherp leesbaar?",
+          "a": "Ja. Door 100% originele pixelresolutie te bewaren blijven kleine lettercontouren scherp."
+        },
+        {
+          "q": "Hoe controleer ik de randkwaliteit van een logo vóór drukwerk?",
+          "a": "Tik kort op Antracietzwart bij de Studio achtergronden om de randen te inspecteren voordat u op Doorzichtig downloadt."
+        }
       ],
       "ctaLabel": "Logo Nu Transparant Maken"
     },
@@ -1038,9 +1396,18 @@
       "subtitle": "Isoleer personenauto's, SUV's en motoren van drukke dealerterreinen met behoud van metaalglans en glasdetails.",
       "imageAlt": "Rode SUV geïsoleerd op transparant canvas zonder storende omgeving",
       "highlights": [
-        { "title": "Wielen, Spaken & Kasten Intact", "desc": "Scheidt druk asfalt, lantaarnpalen en naastgelegen voertuigen zuiver af." },
-        { "title": "Metaalglans Blijft Levendig", "desc": "Behoudt realistische reflecties op motorkappen, chroom en koplampen." },
-        { "title": "Klaar voor 10-Auto Reeksen", "desc": "Verwerk volledige rondom-fotoseries samen met de VIP Bulkmodus." }
+        {
+          "title": "Wielen, Spaken & Kasten Intact",
+          "desc": "Scheidt druk asfalt, lantaarnpalen en naastgelegen voertuigen zuiver af."
+        },
+        {
+          "title": "Metaalglans Blijft Levendig",
+          "desc": "Behoudt realistische reflecties op motorkappen, chroom en koplampen."
+        },
+        {
+          "title": "Klaar voor 10-Auto Reeksen",
+          "desc": "Verwerk volledige rondom-fotoseries samen met de VIP Bulkmodus."
+        }
       ],
       "longCopyHeading": "Verander Drukke Parkeerfoto's in Consistente Showroompresentaties",
       "longCopy": [
@@ -1051,10 +1418,22 @@
         "Exporteer elke auto of motor razendsnel via browser of @TveezalBgBot zonder watermerken."
       ],
       "faqs": [
-        { "q": "Worden smalle spaken van lichtmetalen velgen en donkere banden netjes gescheiden?", "a": "Ja. Tveezal BG volgt wielkasten, banden, chroomlijsten en ruiten zuiver tegen buitentegels en asfalt." },
-        { "q": "Op welke resolutie worden dealerfoto's gedownload?", "a": "Elke download behoudt 100% originele cameramaat (Full HD en 4K) zodat inzoomen op occasions haarscherp blijft." },
-        { "q": "Kan ik een complete 10-foto rondgang van één voertuig tegelijk reinigen?", "a": "Ja! Kies een VIP-pakket vanaf ₹69/maand voor 10-Foto Bulkmodus." },
-        { "q": "Werkt achtergrondvervaging ook mooi bij buitenfoto's van auto's?", "a": "Ja. Gebruik de vervagingsschuif in de Studio Editor om drukke terreinen subtiel te verzachten." }
+        {
+          "q": "Worden smalle spaken van lichtmetalen velgen en donkere banden netjes gescheiden?",
+          "a": "Ja. Tveezal BG volgt wielkasten, banden, chroomlijsten en ruiten zuiver tegen buitentegels en asfalt."
+        },
+        {
+          "q": "Op welke resolutie worden dealerfoto's gedownload?",
+          "a": "Elke download behoudt 100% originele cameramaat (Full HD en 4K) zodat inzoomen op occasions haarscherp blijft."
+        },
+        {
+          "q": "Kan ik een complete 10-foto rondgang van één voertuig tegelijk reinigen?",
+          "a": "Ja! Kies een VIP-pakket vanaf ₹69/maand voor 10-Foto Bulkmodus."
+        },
+        {
+          "q": "Werkt achtergrondvervaging ook mooi bij buitenfoto's van auto's?",
+          "a": "Ja. Gebruik de vervagingsschuif in de Studio Editor om drukke terreinen subtiel te verzachten."
+        }
       ],
       "ctaLabel": "Voertuigfoto Nu Opschonen"
     },
@@ -1064,9 +1443,18 @@
       "subtitle": "Zet mobiele foto's van penhandtekeningen op gelinieerd of wit papier om in scherpe Transparante PNG's voor PDF's en facturen.",
       "imageAlt": "Uitgesneden penhandtekening klaar om op PDF-contracten te plaatsen",
       "highlights": [
-        { "title": "Wist Papierkleur & Lijntjes", "desc": "Verwijdert warme papiertinten, vouwen en schrijfregels achter de inkt." },
-        { "title": "Scherp Pen- & Vulpen-Inkt", "desc": "Natuurlijke lijndikte en pennendruk blijven precies behouden." },
-        { "title": "Strenge Privacy Zonder Opslag", "desc": "Handtekeningen worden direct na download automatisch verwijderd." }
+        {
+          "title": "Wist Papierkleur & Lijntjes",
+          "desc": "Verwijdert warme papiertinten, vouwen en schrijfregels achter de inkt."
+        },
+        {
+          "title": "Scherp Pen- & Vulpen-Inkt",
+          "desc": "Natuurlijke lijndikte en pennendruk blijven precies behouden."
+        },
+        {
+          "title": "Strenge Privacy Zonder Opslag",
+          "desc": "Handtekeningen worden direct na download automatisch verwijderd."
+        }
       ],
       "longCopyHeading": "Zet Telefoonfoto's van Papieren Handtekeningen Veilig Om in Transparante Inktoverlays",
       "longCopy": [
@@ -1077,10 +1465,22 @@
         "Geniet dagelijks van 5 gratis handtekening- of stempelextracties zonder aanmelden."
       ],
       "faqs": [
-        { "q": "Welke inktkleur werkt het beste bij het fotograferen van mijn handtekening?", "a": "Donkerzwarte of diepblauwe gel- of vulpeninkt op schoon wit papier geeft het scherpste contrast." },
-        { "q": "Kan ik schaduwen of gelige verlichting van een telefoonfoto weghalen?", "a": "Ja. Tveezal BG isoleert donkere inkt zuiver van beige schaduwen en wisselend kamerlicht." },
-        { "q": "Worden persoonlijke handtekeningen op servers van Tveezal BG bewaard?", "a": "Nee! Geüploade handtekeningen en uitsneden worden real time verwerkt en direct definitief gewist." },
-        { "q": "Welke programma's ondersteunen de gedownloade transparante handtekening?", "a": "Onze verliesvrije Transparante PNG werkt direct in PDF-editors, Google Docs, Word, Excel, Canva en factuursoftware." }
+        {
+          "q": "Welke inktkleur werkt het beste bij het fotograferen van mijn handtekening?",
+          "a": "Donkerzwarte of diepblauwe gel- of vulpeninkt op schoon wit papier geeft het scherpste contrast."
+        },
+        {
+          "q": "Kan ik schaduwen of gelige verlichting van een telefoonfoto weghalen?",
+          "a": "Ja. Tveezal BG isoleert donkere inkt zuiver van beige schaduwen en wisselend kamerlicht."
+        },
+        {
+          "q": "Worden persoonlijke handtekeningen op servers van Tveezal BG bewaard?",
+          "a": "Nee! Geüploade handtekeningen en uitsneden worden real time verwerkt en direct definitief gewist."
+        },
+        {
+          "q": "Welke programma's ondersteunen de gedownloade transparante handtekening?",
+          "a": "Onze verliesvrije Transparante PNG werkt direct in PDF-editors, Google Docs, Word, Excel, Canva en factuursoftware."
+        }
       ],
       "ctaLabel": "Handtekening Transparant Maken"
     }

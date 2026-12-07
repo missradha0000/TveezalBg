@@ -418,13 +418,20 @@ export default function App({
       el.href = href;
     };
 
+    const ogImageUrl = 'https://tveezalbg.vercel.app/tveezal-bg-features-hd-cutout.png';
+    const softwareAppId = 'https://tveezalbg.vercel.app/#software';
+
     upsertMeta('name', 'description', pageDesc);
     upsertMeta('property', 'og:title', pageTitle);
     upsertMeta('property', 'og:description', pageDesc);
     upsertMeta('property', 'og:url', canonicalUrl);
     upsertMeta('property', 'og:locale', langMeta.locale);
+    upsertMeta('property', 'og:image', ogImageUrl);
+    upsertMeta('property', 'og:image:width', '1200');
+    upsertMeta('property', 'og:image:height', '630');
     upsertMeta('name', 'twitter:title', pageTitle);
     upsertMeta('name', 'twitter:description', pageDesc);
+    upsertMeta('name', 'twitter:image', ogImageUrl);
 
     document.head
       .querySelectorAll('meta[property="og:locale:alternate"]')
@@ -463,21 +470,37 @@ export default function App({
       document.head.appendChild(s);
     };
 
-    appendJsonLd({
-      '@context': 'https://schema.org',
-      '@type': 'SoftwareApplication',
-      name: m.common.brandName,
-      operatingSystem: 'Web, Android, iOS, Windows, macOS',
-      applicationCategory: 'MultimediaApplication',
-      url: canonicalUrl,
-      inLanguage: langMeta.htmlLang,
-      description: pageDesc,
-      offers: {
-        '@type': 'Offer',
-        price: '0',
-        priceCurrency: 'INR',
-      },
-    });
+    if (currentView === 'home') {
+      appendJsonLd({
+        '@context': 'https://schema.org',
+        '@type': 'SoftwareApplication',
+        '@id': softwareAppId,
+        name: m.common.brandName,
+        operatingSystem: 'Web, Android, iOS, Windows, macOS',
+        applicationCategory: 'MultimediaApplication',
+        url: canonicalUrl,
+        image: ogImageUrl,
+        inLanguage: langMeta.htmlLang,
+        description: pageDesc,
+        offers: {
+          '@type': 'Offer',
+          price: '0',
+          priceCurrency: 'INR',
+        },
+      });
+    } else {
+      appendJsonLd({
+        '@context': 'https://schema.org',
+        '@type': 'WebPage',
+        url: canonicalUrl,
+        name: pageTitle,
+        description: pageDesc,
+        inLanguage: langMeta.htmlLang,
+        about: {
+          '@id': softwareAppId,
+        },
+      });
+    }
 
     const homeLabel = m.meta.home.breadcrumbLabel;
     const breadcrumbItems: Array<{ '@type': 'ListItem'; position: number; name: string; item: string }> = [
@@ -539,6 +562,20 @@ export default function App({
         '@type': 'FAQPage',
         inLanguage: langMeta.htmlLang,
         mainEntity: m.features.faqs.map((item) => ({
+          '@type': 'Question',
+          name: item.q.replace(/^\d+\.\s*/, ''),
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: item.a,
+          },
+        })),
+      });
+    } else if (currentView === 'pricing') {
+      appendJsonLd({
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        inLanguage: langMeta.htmlLang,
+        mainEntity: m.pricing.faqs.map((item) => ({
           '@type': 'Question',
           name: item.q.replace(/^\d+\.\s*/, ''),
           acceptedAnswer: {
@@ -2626,7 +2663,13 @@ export default function App({
             </div>
 
             {/* EXPANDED VISUAL SHOWCASE (3 Blocks) */}
-            <div className="space-y-16 pt-2 max-w-6xl mx-auto">
+            <div className="space-y-12 pt-2 max-w-6xl mx-auto">
+              <div className="text-center max-w-3xl mx-auto">
+                <h2 className="text-2xl sm:text-4xl font-extrabold text-[#18181B] tracking-tight">
+                  {fui.keyFeaturesHeading}
+                </h2>
+              </div>
+              <div className="space-y-16">
               {/* Block 1 */}
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center bg-white rounded-[32px] p-8 sm:p-12 shadow-xl border border-gray-100">
                 <div className="lg:col-span-6 flex justify-center">
@@ -2789,6 +2832,7 @@ export default function App({
                   </div>
                 </div>
               </div>
+              </div>
             </div>
 
             {/* FREE VS VIP COMPARISON TABLE */}
@@ -2803,17 +2847,21 @@ export default function App({
                 <table className="w-full text-start text-xs sm:text-sm">
                   <thead className="bg-[#FEFCE8] text-[#18181B] font-extrabold border-b border-amber-200">
                     <tr>
-                      <th className="px-5 py-4">{fui.comparisonCol1}</th>
-                      <th className="px-5 py-4">{fui.comparisonCol2}</th>
-                      <th className="px-5 py-4 text-[#7C3AED]">{fui.comparisonCol3}</th>
+                      <th className="px-4 sm:px-5 py-4">{fui.comparisonCol1}</th>
+                      <th className="px-4 sm:px-5 py-4">{fui.comparisonCol2}</th>
+                      <th className="px-4 sm:px-5 py-4 text-[#7C3AED]">{m.pricing.basicName}</th>
+                      <th className="px-4 sm:px-5 py-4 text-[#7C3AED]">{m.pricing.plusName}</th>
+                      <th className="px-4 sm:px-5 py-4 text-[#7C3AED]">{m.pricing.proName}</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-gray-100 font-medium text-gray-700">
                     {fui.comparisonRows.map((row) => (
                       <tr key={row.cap}>
-                        <td className="px-5 py-3.5 font-bold text-[#18181B]">{row.cap}</td>
-                        <td className="px-5 py-3.5">{row.free}</td>
-                        <td className="px-5 py-3.5 font-bold text-emerald-700">{row.vip}</td>
+                        <td className="px-4 sm:px-5 py-3.5 font-bold text-[#18181B]">{row.cap}</td>
+                        <td className="px-4 sm:px-5 py-3.5">{row.free}</td>
+                        <td className="px-4 sm:px-5 py-3.5 font-semibold text-gray-800">{row.basic}</td>
+                        <td className="px-4 sm:px-5 py-3.5 font-semibold text-gray-800">{row.plus}</td>
+                        <td className="px-4 sm:px-5 py-3.5 font-bold text-emerald-700">{row.pro}</td>
                       </tr>
                     ))}
                   </tbody>
@@ -2903,7 +2951,7 @@ export default function App({
                 </h2>
                 <p className="text-xs sm:text-sm text-gray-800 font-medium">{fui.marketplaceSub}</p>
               </div>
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
                 {fui.marketplacePresets.map((mp) => {
                   const mpSlug = mp.slug as ToolPageSlug;
                   return (
@@ -2998,8 +3046,19 @@ export default function App({
                     key={step.title}
                     className="bg-gray-50 rounded-3xl p-8 border border-gray-200 space-y-4 relative group hover:border-[#7C3AED] transition"
                   >
-                    <div className="w-12 h-12 rounded-2xl bg-[#7C3AED] text-white text-lg font-extrabold flex items-center justify-center shadow-lg">
-                      {formatLocaleNumber(lang, idx + 1)}
+                    <div className="flex items-center justify-between">
+                      <div className="w-12 h-12 rounded-2xl bg-[#7C3AED] text-white text-lg font-extrabold flex items-center justify-center shadow-lg">
+                        {formatLocaleNumber(lang, idx + 1)}
+                      </div>
+                      <div className="w-10 h-10 rounded-xl bg-white border border-amber-200 flex items-center justify-center text-[#7C3AED] shadow-xs">
+                        {idx === 0 ? (
+                          <Upload className="w-5 h-5" />
+                        ) : idx === 1 ? (
+                          <Sparkles className="w-5 h-5" />
+                        ) : (
+                          <Download className="w-5 h-5" />
+                        )}
+                      </div>
                     </div>
                     <h3 className="text-lg font-extrabold text-[#18181B]">{step.title}</h3>
                     <p className="text-xs text-gray-600 leading-relaxed font-medium">{step.p1}</p>
@@ -3020,19 +3079,34 @@ export default function App({
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                {fui.builtForCards.map((card, idx) => (
-                  <div
-                    key={card.title}
-                    className="bg-white rounded-[28px] p-8 shadow-xl border border-gray-100 space-y-4 hover:shadow-2xl transition"
-                  >
-                    <div className="w-12 h-12 rounded-2xl bg-[#FEFCE8] border border-[#FBBF24] flex items-center justify-center text-[#18181B]">
-                      {BUILT_FOR_ICONS[idx] || '✨'}
-                    </div>
-                    <h3 className="text-lg font-extrabold text-[#18181B]">{card.title}</h3>
-                    <p className="text-xs text-gray-600 leading-relaxed font-medium">{card.p1}</p>
-                    <p className="text-xs text-gray-600 leading-relaxed font-medium">{card.p2}</p>
-                  </div>
-                ))}
+                {fui.builtForCards.map((card, idx) => {
+                  const targetSlug = card.slug as ToolPageSlug;
+                  return (
+                    <a
+                      key={card.title}
+                      href={buildLocalizedPath(targetSlug, lang)}
+                      onClick={(e) => {
+                        e.preventDefault();
+                        navigateTo(targetSlug, lang);
+                      }}
+                      className="group bg-white rounded-[28px] p-8 shadow-xl border border-gray-100 hover:border-[#FBBF24] flex flex-col justify-between gap-4 hover:shadow-2xl transition"
+                    >
+                      <div className="space-y-4">
+                        <div className="w-12 h-12 rounded-2xl bg-[#FEFCE8] border border-[#FBBF24] flex items-center justify-center text-[#18181B]">
+                          {BUILT_FOR_ICONS[idx] || '✨'}
+                        </div>
+                        <h3 className="text-lg font-extrabold text-[#18181B] group-hover:text-[#7C3AED] transition">
+                          {card.title}
+                        </h3>
+                        <p className="text-xs text-gray-600 leading-relaxed font-medium">{card.p1}</p>
+                        <p className="text-xs text-gray-600 leading-relaxed font-medium">{card.p2}</p>
+                      </div>
+                      <span className="inline-flex items-center gap-1.5 text-xs font-extrabold text-[#7C3AED] pt-2">
+                        {card.cta} <ArrowRight className="w-3.5 h-3.5 rtl:rotate-180" />
+                      </span>
+                    </a>
+                  );
+                })}
               </div>
             </div>
 
