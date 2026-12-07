@@ -1,4 +1,4 @@
-export const SITE_ORIGIN = 'https://tveezal.bg';
+export const SITE_ORIGIN = 'https://tveezalbg.vercel.app';
 
 export const SUPPORTED_LANGS = [
   'en',

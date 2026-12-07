@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tveezal.bg/sitemap.xml
+Sitemap: https://tveezalbg.vercel.app/sitemap.xml

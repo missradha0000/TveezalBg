@@ -117,18 +117,6 @@ function buildJsonLdScripts(view, lang, msg) {
         priceCurrency: 'INR',
       },
     });
-  } else {
-    payloads.push({
-      '@context': 'https://schema.org',
-      '@type': 'WebPage',
-      url: canonicalUrl,
-      name: metaEntry.title,
-      description: metaEntry.metaDescription,
-      inLanguage: langMeta.htmlLang,
-      about: {
-        '@id': SOFTWARE_APP_ID,
-      },
-    });
   }
 
   const breadcrumbItems = [

@@ -488,18 +488,6 @@ export default function App({
           priceCurrency: 'INR',
         },
       });
-    } else {
-      appendJsonLd({
-        '@context': 'https://schema.org',
-        '@type': 'WebPage',
-        url: canonicalUrl,
-        name: pageTitle,
-        description: pageDesc,
-        inLanguage: langMeta.htmlLang,
-        about: {
-          '@id': softwareAppId,
-        },
-      });
     }
 
     const homeLabel = m.meta.home.breadcrumbLabel;
@@ -4206,12 +4194,12 @@ export default function App({
                   type="text"
                   dir="ltr"
                   readOnly
-                  value="https://tveezal.bg/?ref=user_demo_99"
+                  value="https://tveezalbg.vercel.app/?ref=user_demo_99"
                   className="w-full bg-gray-100 border border-gray-200 rounded-xl px-3 py-2 text-xs text-gray-700 outline-none"
                 />
                 <button
                   onClick={() => {
-                    navigator.clipboard.writeText('https://tveezal.bg/?ref=user_demo_99');
+                    navigator.clipboard.writeText('https://tveezalbg.vercel.app/?ref=user_demo_99');
                     showToast(m.toasts.inviteCopied);
                   }}
                   className="bg-[#18181B] hover:bg-black text-[#FEFCE8] text-xs font-bold px-4 py-2 rounded-xl transition shadow-md whitespace-nowrap flex items-center gap-1.5"
