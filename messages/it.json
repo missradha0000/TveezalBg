@@ -81,21 +81,6 @@
       "metaDescription": "Consulta i termini Tveezal BG su crediti HD gratuiti giornalieri, pass VIP una tantum senza addebito automatico, piena proprietà delle immagini e uso corretto.",
       "breadcrumbLabel": "Termini e Condizioni"
     },
-    "remove-white-background": {
-      "title": "Rimuovi Sfondo Bianco Online – Tveezal BG",
-      "metaDescription": "Elimina sfondi bianchi da loghi, firme e prodotti in pochi secondi. Scarica ritagli in PNG trasparente HD 100% originale gratis su Tveezal BG senza iscrizione.",
-      "breadcrumbLabel": "Rimuovi Sfondo Bianco"
-    },
-    "transparent-png-maker": {
-      "title": "Creatore PNG Trasparente HD – Tveezal BG",
-      "metaDescription": "Trasforma qualsiasi JPG o WEBP in un PNG trasparente pulito online senza registrazione. Mantieni dettagli di capelli e nitidezza Full HD gratis su Tveezal BG.",
-      "breadcrumbLabel": "Creatore PNG Trasparente"
-    },
-    "passport-photo-maker": {
-      "title": "Creatore Fototessera Online Gratis – Tveezal BG",
-      "metaDescription": "Prepara fototessere conformi per passaporti India, USA, UK e Schengen su Bianco Puro o Blu Passaporto in HD 100% originale gratis online su Tveezal BG.",
-      "breadcrumbLabel": "Creatore Fototessera"
-    },
     "passport-photo-blue": {
       "title": "Sfondo Blu Passaporto per Fototessere – Tveezal BG",
       "metaDescription": "Cambia lo sfondo dei ritratti in Blu Passaporto uniforme (#0066CC) o bianco neutro in secondi. Scarica fototessere nitide pronte per la stampa gratis su Tveezal BG.",
@@ -105,11 +90,6 @@
       "title": "Rimozione Sfondo Multipla (10 Foto) – Tveezal BG",
       "metaDescription": "Elabora fino a 10 foto di prodotti, auto o ritratti in un unico lotto a risoluzione HD 100% originale. Risparmia ore sul catalogo con la modalità VIP Tveezal BG.",
       "breadcrumbLabel": "Rimozione Sfondo in Lotto"
-    },
-    "blur-background": {
-      "title": "Sfoca Sfondo Foto Stile DSLR – Tveezal BG",
-      "metaDescription": "Ammorbidisci stanze disordinate e strade affollate mantenendo il soggetto nitido. Aggiungi sfocatura sfondo stile obiettivo DSLR online gratis con Tveezal BG.",
-      "breadcrumbLabel": "Sfoca Sfondo"
     },
     "ecommerce-background-remover": {
       "title": "Rimozione Sfondo Prodotti E-Commerce – Tveezal BG",
@@ -1028,147 +1008,6 @@
     "exploreMoreSub": "Consulta preset passaporto, specifiche marketplace, limiti di formato e il confronto Gratis vs VIP."
   },
   "tools": {
-    "remove-white-background": {
-      "badge": "Strumento Ritaglio Trasparente",
-      "h1": "Rimuovi lo Sfondo Bianco da Qualsiasi Immagine HD",
-      "subtitle": "Trasforma scatti in studio bianchi, loghi, icone e firme scansionate in puliti file PNG trasparente in pochi secondi mantenendo tutta la nitidezza.",
-      "imageAlt": "Marchio trasparente con sfondo bianco rimosso su Tveezal BG",
-      "highlights": [
-        {
-          "title": "Canali Alfa Puliti per Loghi e Icone",
-          "desc": "Elimina i riquadri bianchi attorno a stemmi, adesivi e grafiche senza pixel seghettati."
-        },
-        {
-          "title": "Pronto per Canva, Figma & Slide",
-          "desc": "Esporta un PNG nitido che si adatta perfettamente a temi scuri, banner e locandine."
-        },
-        {
-          "title": "Risoluzione Originale al 100%",
-          "desc": "Nessun ridimensionamento forzato sui download gratuiti: anche il testo fine resta perfetto."
-        }
-      ],
-      "longCopyHeading": "Perché Rimuovere Riquadri Bianchi Fa la Differenza nel Design e nelle Vendite",
-      "longCopy": [
-        "Un rettangolo bianco attorno al logo aziendale, a un'illustrazione, a una firma su carta o alla foto di un prodotto rovina immediatamente qualsiasi presentazione colorata, intestazione web scura o catalogo moderno. I vecchi strumenti bacchetta magica lasciano spesso bordi seghettati lungo le curve o cancellano dettagli chiari all'interno del soggetto.",
-        "Tveezal BG analizza le transizioni di luminosità, la levigatura dei contorni e gli spazi interni chiusi come gli occhielli delle lettere B, O, P e R o i manici di borse, occhiali e tazze in ceramica. Nel giro di tre-sei secondi nel browser, la carta bianca o lievemente ombreggiata diventa un vero canale alfa trasparente a 32 bit.",
-        "Al contrario dei flussi che impongono un account obbligatorio o riducono i download gratuiti a piccole anteprime sfocate, il nostro studio mantiene la risoluzione originale al 100% dal caricamento fino al salvataggio del file PNG trasparente. Posiziona loghi puliti su banner scuri, miniature video, fatture digitali e mockup senza aloni bianchi.",
-        "Per ottenere il risultato migliore ogni volta, scegli un file JPG, PNG o WEBP nitido fino a 15 MB, caricalo qui oppure premi Ctrl+V su desktop. Prima di cliccare Scarica HD, attiva brevemente Nero Carbone nell'Editor Studio per controllare eventuali micro-punti vicino ai caratteri sottili, poi torna su Trasparente ed esporta.",
-        "Che tu stia preparando pannelli loghi per investitori, pulendo schede prodotto di fornitori, stampando adesivi o trasformando foto di firme scritte a mano in timbri digitali, Tveezal BG elabora tutto in Chrome o Safari eliminando automaticamente i file subito dopo."
-      ],
-      "faqs": [
-        {
-          "q": "Rimuovendo lo sfondo bianco si cancellano i dettagli bianchi del prodotto?",
-          "a": "No. Tveezal BG distingue con precisione i bordi del soggetto dallo sfondo circostante lasciando intatti scarpe bianche, colletti, porcellane ed etichette."
-        },
-        {
-          "q": "Qual è il formato migliore dopo aver eliminato lo sfondo bianco?",
-          "a": "Il formato PNG trasparente senza perdita è predefinito per conservare la trasparenza alfa reale su banner colorati, documenti PDF e siti web."
-        },
-        {
-          "q": "Funziona bene anche su screenshot, icone e loghi testuali?",
-          "a": "Sì. Testi ad alto contrasto, stemmi curvi, adesivi e gli spazi interni chiusi delle lettere vengono isolati in modo uniforme senza scalettature."
-        },
-        {
-          "q": "L'esportazione gratuita è limitata a dimensioni miniatura?",
-          "a": "Mai. Ogni visitatore può scaricare fino a 5 ritagli gratuiti al giorno alla risoluzione originale al 100%, senza filigrane e senza registrazione."
-        }
-      ],
-      "ctaLabel": "Carica Immagine per Renderla Trasparente"
-    },
-    "transparent-png-maker": {
-      "badge": "Esportazione PNG Senza Perdita",
-      "h1": "Creatore PNG Trasparente Gratis in HD Originale",
-      "subtitle": "Isola persone, flaconi in vetro, animali e prodotti su una tela alfa trasparente con zero filigrane e nessuna iscrizione richiesta.",
-      "imageAlt": "Ritaglio flacone profumo in PNG trasparente su scacchiera",
-      "highlights": [
-        {
-          "title": "Zero Registrazione Richiesta",
-          "desc": "Inizia subito su Chrome, Safari o browser mobile con 5 ritagli HD gratuiti al giorno."
-        },
-        {
-          "title": "Precisione Vetro, Pelo & Capelli",
-          "desc": "La separazione automatica dei bordi conserva trasparenze del vetro e ciocche sottili."
-        },
-        {
-          "title": "Full HD & 4K Non Compressi",
-          "desc": "Mantieni la risoluzione completa su ogni esportazione gratuita per poster, miniature e negozi."
-        }
-      ],
-      "longCopyHeading": "Crea Asset in PNG Trasparente Riutilizzabili Senza Programmi Complessi",
-      "longCopy": [
-        "Ogni creator, piccolo negozio e team marketing ha bisogno di asset in PNG trasparente pronti da inserire in locandine, presentazioni, annunci digitali e grafiche di imballaggio. I programmi professionali desktop richiedono abbonamenti costosi e lunghi tracciamenti manuali, mentre molti siti gratuiti bloccano il download in alta definizione.",
-        "Con Tveezal BG, trasformare un ritratto complesso, un flacone cosmetico, la foto di un cane o un dispositivo elettronico in un PNG trasparente nitido avviene interamente nel browser in tre-sei secondi. Clicca Carica immagine, trascina un file oppure incolla dagli appunti con Ctrl+V.",
-        "Il nostro Editor Studio gestisce con sicurezza riccioli sottili, tappi semitrasparenti, orologi in metallo, vasi di fiori e angoli in ombra, salvando un file PNG trasparente con le esatte dimensioni in pixel dello scatto originale. Puoi tenere premuto Confronta in ogni momento per verificare il contorno prima di salvare.",
-        "Ti serve rifinire ulteriormente l'immagine? Dentro lo stesso spazio di lavoro puoi testare una ombra esterna realistica per dare profondità ai prodotti sulle pagine web, regolare la sfocatura sfondo DSLR o sincronizzare crediti extra su Telegram tramite @TveezalBgBot.",
-        "Dalle miniature ad alto impatto per video e mockup di merchandising ai ritratti coordinati del team e locandine promozionali, ogni file PNG trasparente viene scaricato privo di filigrane e pronto per stampa e web."
-      ],
-      "faqs": [
-        {
-          "q": "Il Creatore PNG Trasparente mantiene l'esatta risoluzione originale della foto?",
-          "a": "Sì. Sia gli scatti Full HD che 4K vengono esportati al 100% delle dimensioni originali in pixel quando scaricati da Tveezal BG."
-        },
-        {
-          "q": "Perché il ritaglio mostra una scacchiera grigia e bianca nello schermo?",
-          "a": "La scacchiera indica visivamente la reale trasparenza alfa e non viene mai inclusa all'interno del file PNG scaricato."
-        },
-        {
-          "q": "Posso convertire immagini JPG o WEBP in PNG trasparenti?",
-          "a": "Sì. Carica file JPG, JPEG, WEBP o PNG fino a 15 MB ed esporta automaticamente un vero PNG trasparente con canale alfa."
-        },
-        {
-          "q": "I PNG scaricati contengono qualche filigrana Tveezal BG?",
-          "a": "No. Anche i download gratuiti giornalieri vengono forniti totalmente privi di loghi o timbri agli angoli."
-        }
-      ],
-      "ctaLabel": "Crea PNG Trasparente Gratis"
-    },
-    "passport-photo-maker": {
-      "badge": "India • USA • UK • Schengen",
-      "h1": "Creatore Sfondo Fototessera Online Gratis in HD",
-      "subtitle": "Trasforma ritratti casalinghi in fototessere ufficiali per passaporto, visto e documenti su Bianco Puro o Blu Passaporto uniforme in pochi secondi.",
-      "imageAlt": "Ritratto da studio pronto per fototessera con sfondo Bianco Puro o Blu Passaporto",
-      "highlights": [
-        {
-          "title": "Preset Formati Ufficiali",
-          "desc": "Pronto per standard India 35×45 mm, USA 2×2 in, UK 35×45 mm e domande visto Schengen."
-        },
-        {
-          "title": "Bordi Puliti Occhiali & Colletti",
-          "desc": "Preserva tonalità naturali del viso, montature, orecchie visibili e attaccatura dei capelli."
-        },
-        {
-          "title": "Alta Definizione per Stampa",
-          "desc": "Scarica file HD non compressi ideali per portali governativi online e stampa fotografica."
-        }
-      ],
-      "longCopyHeading": "Prepara Fototessere Conformi per Passaporto e Visti da Casa o in Studio",
-      "longCopy": [
-        "La maggior parte dei portali per passaporti, visti, patenti, tessere sanitarie e bandi universitari scarta immediatamente le foto scattate in casa se la parete mostra ombre irregolari, carta da parati, lampadine gialle o riflessi colorati. Tornare spesso dal fotografo solo per cambiare colore di sfondo fa perdere tempo prezioso.",
-        "Tveezal BG semplifica la preparazione della fototessera rimuovendo in pochi secondi camere da letto, mattoni o tende dietro testa, spalle, orecchie e occhiali. Grazie all'isolamento preciso delle ciocche fini, il passaggio a Bianco Puro (#FFFFFF) o Blu Passaporto (#0066CC) risulta uniforme come in sala posa.",
-        "Parti sempre da un ritratto frontale ben illuminato davanti a una finestra, caricalo qui e seleziona Blu Passaporto o Bianco Puro nell'Editor Studio. Verifica con cura i bordi attorno a colletti e occhiali tenendo premuto Confronta prima di scaricare in HD 100% originale.",
-        "Ogni ente richiede sfondi precisi: i portali passaporto indiani, i moduli USA DS-160 2×2 pollici e molti documenti europei richiedono Bianco Puro #FFFFFF o avorio chiarissimo, mentre patenti regionali, badge aziendali e tessere scolastiche spesso richiedono Blu Passaporto #0066CC.",
-        "Sia che tu gestisca un centro servizi con decine di clienti al giorno oppure stia rinnovando i documenti di famiglia da casa sul telefono, Tveezal BG elimina automaticamente ogni foto dopo l'elaborazione proteggendo la tua riservatezza."
-      ],
-      "faqs": [
-        {
-          "q": "Quali Paesi coprono i preset di sfondo per passaporto?",
-          "a": "Passa facilmente tra Bianco Puro (#FFFFFF) per India 35×45 mm, USA 2×2 in, UK e Schengen, oppure Blu Passaporto (#0066CC) per tessere e patenti."
-        },
-        {
-          "q": "La rimozione sfondo rovina orecchini, occhiali o capelli ricci?",
-          "a": "No. Tveezal BG conserva con accuratezza i contorni sottili attorno alle lenti, ai riccioli naturali e ai colletti delle camicie."
-        },
-        {
-          "q": "La risoluzione scaricata è adeguata per stampa fotografica a 300 DPI?",
-          "a": "Sì. Poiché Tveezal BG conserva il 100% dei pixel originali della fotocamera senza compressione, i ritratti stampano in maniera nitida."
-        },
-        {
-          "q": "Le fototessere personali vengono salvate sui vostri server?",
-          "a": "No. Ogni foto transita su canale cifrato ed viene eliminata automaticamente subito dopo l'elaborazione."
-        }
-      ],
-      "ctaLabel": "Crea Fototessera Ora"
-    },
     "passport-photo-blue": {
       "badge": "Blu Passaporto (#0066CC)",
       "h1": "Sfondo Fototessera Blu Passaporto (#0066CC) Istantaneo",
@@ -1262,53 +1101,6 @@
         }
       ],
       "ctaLabel": "Avvia Lotto 10 Immagini (VIP)"
-    },
-    "blur-background": {
-      "badge": "Studio Profondità DSLR",
-      "h1": "Sfoca lo Sfondo Foto Online Come un Obiettivo DSLR",
-      "subtitle": "Attenua stanze disordinate, folla e uffici dietro il tuo ritratto o prodotto mantenendo il soggetto nitido, vivido e perfettamente messo a fuoco.",
-      "imageAlt": "Ritratto con sfocatura sfondo stile obiettivo DSLR applicata su Tveezal BG",
-      "highlights": [
-        {
-          "title": "Cursore Profondità Regolabile",
-          "desc": "Regola con precisione la morbidezza bokeh da 0px a 20px nell'Editor Studio."
-        },
-        {
-          "title": "Zero Aloni Intorno ai Capelli",
-          "desc": "Il soggetto viene isolato prima, mantenendo nitidi capelli, occhiali e colletti."
-        },
-        {
-          "title": "Abbina Ombre Esterne Morbide",
-          "desc": "Combina sfocatura sfondo delicata e ombra esterna realistica da studio."
-        }
-      ],
-      "longCopyHeading": "Ottieni un Effetto Bokeh Naturale Senza Corpi Macchina o Lenti Costose",
-      "longCopy": [
-        "Gli scatti da smartphone lasciano spesso visibili tavoli pieni, cavi dietro la scrivania, passanti o scaffali disordinati esattamente dietro al viso o al prodotto. Le app di sfocatura radiale tradizionali finiscono per impastare anche orecchie e ciocche perché non separano prima il soggetto.",
-        "Tveezal BG evita qualunque sbavatura isolando prima il primo piano in pieno HD e applicando poi una sfocatura sfondo DSLR morbida tra 0px e 20px esclusivamente sullo sfondo reale dietro di esso. Ciocche ribelli, montature, orecchini e giacche restano incisivi mentre il disordine si fonde in un bokeh cinematografico.",
-        "Apri la scheda Sfocatura & Ombra subito dopo aver caricato un ritratto, una foto curriculum, un oggetto artigianale o uno scatto esterno. Prova una sfocatura lieve a 4px per naturalezza d'interni, oppure spingi oltre i 16px per forte stacco su profili LinkedIn e copertine.",
-        "A differenza delle sostituzioni artificiali che rischiano luci incoerenti, sfocare dolcemente l'ambiente reale conserva riflessi cutanei autentici e calore naturale elevando lo scatto alla resa di un obiettivo fisso luminoso.",
-        "Combina la sfocatura sfondo DSLR con download in HD 100% originale gratis fino a 5 volte al giorno senza iscrizione e con eliminazione automatica immediata."
-      ],
-      "faqs": [
-        {
-          "q": "Posso regolare l'intensità della sfocatura sullo sfondo?",
-          "a": "Sì! Nella scheda Sfocatura & Ombra dell'Editor Studio sposti il cursore Sfocatura sfondo DSLR da 0px fino a 20px con anteprima immediata."
-        },
-        {
-          "q": "La sfocatura rischia di rendere sfuocati il mio viso o i vestiti?",
-          "a": "No. Tveezal BG isola prima il soggetto principale in modo che la sfocatura intervenga solo sullo sfondo."
-        },
-        {
-          "q": "La sfocatura sfondo DSLR funziona bene anche su prodotti ed Etsy?",
-          "a": "Sì. Artigiani e negozi creativi usano spesso una sfocatura leggera da 4px–8px per valorizzare il laboratorio attenuando il disordine."
-        },
-        {
-          "q": "L'immagine HD sfocata viene compressa o marcata con filigrana?",
-          "a": "Mai. Tveezal BG esporta foto in HD 100% originale completamente prive di filigrane."
-        }
-      ],
-      "ctaLabel": "Carica Foto per Sfocare Sfondo"
     },
     "ecommerce-background-remover": {
       "badge": "Amazon • Flipkart • Shopify",

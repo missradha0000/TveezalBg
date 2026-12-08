@@ -50,12 +50,8 @@ export type StaticPageKey =
   | 'terms';
 
 export type ToolPageSlug =
-  | 'remove-white-background'
-  | 'transparent-png-maker'
-  | 'passport-photo-maker'
   | 'passport-photo-blue'
   | 'bulk-background-remover'
-  | 'blur-background'
   | 'ecommerce-background-remover'
   | 'logo-background-remover'
   | 'car-background-remover'

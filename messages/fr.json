@@ -81,21 +81,6 @@
       "metaDescription": "Consultez les conditions Tveezal BG : crédits HD gratuits quotidiens, pass VIP uniques sans prélèvement automatique, droits d'auteur complets et usage loyal.",
       "breadcrumbLabel": "Conditions"
     },
-    "remove-white-background": {
-      "title": "Supprimer un Fond Blanc en Ligne HD – Tveezal BG",
-      "metaDescription": "Supprimez les fonds blancs unis de logos, signatures et produits en quelques secondes. Téléchargez des PNG transparent 100% HD original gratuitement.",
-      "breadcrumbLabel": "Supprimer Fond Blanc"
-    },
-    "transparent-png-maker": {
-      "title": "Créateur de PNG Transparent Full HD – Tveezal BG",
-      "metaDescription": "Transformez toute photo JPG ou WEBP en PNG transparent net en ligne sans inscription. Préservez cheveux fins et netteté HD originale gratuitement ici.",
-      "breadcrumbLabel": "Créer PNG Transparent"
-    },
-    "passport-photo-maker": {
-      "title": "Créateur de Photo d'Identité en Ligne – Tveezal BG",
-      "metaDescription": "Préparez des photos d'identité conformes Inde 35x45mm, USA 2x2in, UK et Schengen sur fond Blanc Pur ou Bleu Passeport en 100% HD original gratuitement.",
-      "breadcrumbLabel": "Photo d'Identité"
-    },
     "passport-photo-blue": {
       "title": "Outil Photo d'Identité Fond Bleu – Tveezal BG",
       "metaDescription": "Passez vos portraits sur fond Bleu Passeport (#0066CC) ou blanc doux en secondes. Téléchargez vos clichés d'identité nets prêts à imprimer gratuitement.",
@@ -105,11 +90,6 @@
       "title": "Suppresseur d'Arrière-Plan en Masse (10) – Tveezal BG",
       "metaDescription": "Traitez jusqu'à 10 photos produit, véhicule ou portrait en un seul lot à 100% de résolution HD originale. Gagnez du temps avec le Mode Lot VIP Tveezal BG.",
       "breadcrumbLabel": "Traitement en Masse"
-    },
-    "blur-background": {
-      "title": "Flouter l'Arrière-Plan Façon DSLR – Tveezal BG",
-      "metaDescription": "Adoucissez pièces chargées ou rues animées tout en gardant vos portraits ultra nets. Ajoutez un flou d'arrière-plan DSLR réaliste gratuitement en ligne.",
-      "breadcrumbLabel": "Flouter Arrière-Plan"
     },
     "ecommerce-background-remover": {
       "title": "Détourage Produits E-Commerce HD – Tveezal BG",
@@ -1028,147 +1008,6 @@
     "exploreMoreSub": "Consultez formats passeport, fiches e-commerce, limites de fichiers et tableau Gratuit vs VIP."
   },
   "tools": {
-    "remove-white-background": {
-      "badge": "Outil Détourage Transparent",
-      "h1": "Supprimer le Fond Blanc de Toute Image en HD",
-      "subtitle": "Transformez clichés studio blancs, logos, icônes et signatures numérisées en calques PNG transparent nets en secondes en gardant toute la finesse d'origine.",
-      "imageAlt": "Emblème transparent sans fond blanc créé avec Tveezal BG",
-      "highlights": [
-        {
-          "title": "Canaux alpha propres pour logos & icônes",
-          "desc": "Retirez les cadres blancs autour des emblèmes et autocollants sans pixels crénelés."
-        },
-        {
-          "title": "Prêt pour Canva, Figma & diaporamas",
-          "desc": "Exportez un PNG net qui se pose proprement sur thèmes sombres, bannières et affiches."
-        },
-        {
-          "title": "100% Définition d'Origine",
-          "desc": "Aucune réduction imposée sur les téléchargements gratuits : les textes fins restent nets."
-        }
-      ],
-      "longCopyHeading": "Pourquoi supprimer les cadres blancs améliore vos visuels et fiches produit",
-      "longCopy": [
-        "Un carré blanc figé autour d'un logo de marque, d'un sticker illustré, d'une signature scannée ou d'un produit jure aussitôt posé sur une diapositive colorée, un flyer texturé ou un en-tête de site sombre. Les anciennes baguettes magiques laissent souvent des bords dentelés sur les diagonales ou effacent par erreur les reflets clairs du sujet.",
-        "Tveezal BG analyse les transitions de luminance, l'anticrénelage et les vides intérieurs fermés comme l'intérieur des lettres B, O, P et R, ou les anses de sacs, lunettes et mugs. En trois à six secondes dans votre navigateur, le fond blanc uni devient une vraie transparence alpha 32 bits préservant chaque pixel.",
-        "À la différence des outils obligeant à s'inscrire ou bridant les exports gratuits en miniatures floues, notre atelier conserve 100% de la résolution initiale jusqu'au téléchargement PNG. Posez un logo propre sur bannières anthracite, vignettes vidéo, factures numériques ou textiles sans liseré blanc.",
-        "Comment obtenir un rendu impeccable à chaque fois : choisissez une image JPG, PNG ou WEBP contrastée jusqu'à 15 Mo, importez-la ou faites Ctrl+V sur ordinateur. Avant de cliquer sur Télécharger HD, passez brièvement sur Noir Charbon dans l'onglet Arrière-plan pour repérer d'éventuelles poussières puis revenez sur Transparent.",
-        "Que vous composiez des murs de logos partenaires, nettoyiez des clichés fournisseurs, prépariez des stickers vinyle ou numérisiez une signature manuscrite, Tveezal BG accomplit le travail sur Chrome, Safari ou mobile avec effacement automatique après traitement."
-      ],
-      "faqs": [
-        {
-          "q": "Supprimer un fond blanc effacera-t-il les zones blanches de mon produit ?",
-          "a": "Non. Tveezal BG distingue les contours du sujet face à l'arrière-plan afin que baskets blanches, cols de chemise, porcelaine et étiquettes restent intacts."
-        },
-        {
-          "q": "Quel format de fichier choisir après avoir retiré un fond blanc ?",
-          "a": "Le PNG sans perte est activé par défaut afin de conserver une transparence alpha véritable sur bannières colorées, documents ou sites web."
-        },
-        {
-          "q": "Est-ce efficace sur captures d'écran, icônes et logos typographiques ?",
-          "a": "Oui. Typographies contrastées, blasons courbes, stickers et contreformes fermées se détourent proprement sans halos blancs."
-        },
-        {
-          "q": "L'export transparent gratuit est-il limité à de petites miniatures ?",
-          "a": "Jamais. Chaque visiteur exporte jusqu'à 5 détourages gratuits par jour en pleine résolution d'origine sans filigrane ni inscription."
-        }
-      ],
-      "ctaLabel": "Importer une image à rendre transparente"
-    },
-    "transparent-png-maker": {
-      "badge": "Export PNG Sans Perte",
-      "h1": "Créateur de PNG Transparent Gratuit en 100% HD",
-      "subtitle": "Isolez personnes, flacons en verre, animaux et articles sur un canevas alpha propre sans filigrane et sans inscription.",
-      "imageAlt": "Détourage PNG transparent de flacon de parfum sur damier",
-      "highlights": [
-        {
-          "title": "Zéro inscription requise",
-          "desc": "Démarrez immédiatement sous Chrome, Safari ou mobile avec 5 détourages HD offerts chaque jour."
-        },
-        {
-          "title": "Précision verre, pelage & cheveux",
-          "desc": "La séparation automatique préserve verrerie translucide et mèches aériennes avec finesse."
-        },
-        {
-          "title": "Full-HD & 4K 100% non compressé",
-          "desc": "Gardez la pleine définition sur chaque export gratuit pour affiches, miniatures et boutiques."
-        }
-      ],
-      "longCopyHeading": "Créez des PNG transparent réutilisables sans logiciel lourd sur ordinateur",
-      "longCopy": [
-        "Chaque créateur, commerçant ou équipe marketing a besoin de fichiers PNG transparent fiables prêts à poser sur affiches, présentations, publicités et packagings. Les logiciels lourds coûtent cher chaque mois et réclament de longs détourages à la plume, tandis que de nombreux utilitaires limitent les exports gratuits.",
-        "Avec Tveezal BG, transformer un portrait en intérieur, un flacon produit, un animal ou un gadget en PNG transparent net s'effectue entièrement dans votre navigateur en trois à six secondes. Cliquez sur Importer une image, glissez le fichier ou collez via Ctrl+V.",
-        "Notre Éditeur Studio gère cheveux bouclés, bouchons translucides, montres métalliques, vases en verre et recoins ombrés avec propreté, enregistrant un véritable PNG transparent aux dimensions exactes en pixels de votre appareil. Maintenez Comparer pour contrôler les contours avant sauvegarde.",
-        "Besoin d'aller plus loin ensuite ? Sans quitter l'atelier, testez l'ombre portée réaliste pour détacher vos articles sur fond clair, réglez le flou d'arrière-plan DSLR ou synchronisez vos crédits quotidiens sur Telegram via @TveezalBgBot.",
-        "De la création de miniatures percutantes et maquettes produits aux trombinoscopes d'équipe et cartes de restaurant, chaque fichier PNG exporté sort sans filigrane et prêt pour un usage commercial."
-      ],
-      "faqs": [
-        {
-          "q": "Le créateur PNG transparent conserve-t-il la résolution exacte de ma photo ?",
-          "a": "Oui. Les visuels Full-HD et 4K conservent 100% de leurs dimensions d'origine en pixels lors de l'enregistrement sur Tveezal BG."
-        },
-        {
-          "q": "Pourquoi un damier gris et blanc apparaît-il derrière mon sujet à l'écran ?",
-          "a": "Le discret damier indique à l'écran la zone alpha transparente réelle et n'est jamais enregistré dans votre fichier PNG téléchargé."
-        },
-        {
-          "q": "Puis-je convertir des images JPG ou WEBP en PNG transparent ?",
-          "a": "Oui. Importez des clichés JPG, JPEG, WEBP ou PNG aplatis jusqu'à 15 Mo pour obtenir automatiquement un véritable PNG à canal alpha."
-        },
-        {
-          "q": "Les PNG téléchargés comportent-ils un filigrane Tveezal BG ?",
-          "a": "Non. Même les téléchargements gratuits quotidiens sont entièrement dépourvus de filigrane ou tampon."
-        }
-      ],
-      "ctaLabel": "Créer un PNG transparent gratuit"
-    },
-    "passport-photo-maker": {
-      "badge": "Inde • USA • UK • Schengen",
-      "h1": "Créateur de Photo d'Identité Gratuit en Ligne HD",
-      "subtitle": "Transformez portraits maison ou smartphone en photos officielles passeport, visa et carte d'identité sur fond Blanc Pur ou Bleu Passeport uniforme en secondes.",
-      "imageAlt": "Portrait studio prêt pour photo d'identité sur fond Blanc Pur et Bleu Passeport",
-      "highlights": [
-        {
-          "title": "Formats officiels prévus",
-          "desc": "Adapté aux dossiers Inde 35×45 mm, USA 2×2 in, Royaume-Uni 35×45 mm et visa Schengen."
-        },
-        {
-          "title": "Contours nets lunettes & col",
-          "desc": "Préserve carnation naturelle, montures de lunettes, oreilles dégagées et implantation capillaire."
-        },
-        {
-          "title": "Définition d'origine imprimable",
-          "desc": "Téléchargez des fichiers HD non compressés parfaits pour portails publics et tirages."
-        }
-      ],
-      "longCopyHeading": "Préparer des photos d'identité et visa conformes depuis chez soi ou en studio",
-      "longCopy": [
-        "La plupart des portails passeport, visa, permis de conduire, carte d'impôt et concours universitaires rejettent vite les photos prises chez soi dès que le mur affiche ombres marquées, papier peint ou éclairage jaunâtre. Retourner en boutique à chaque changement de format fait perdre un temps précieux.",
-        "Tveezal BG simplifie la mise aux normes en retirant proprement chambres, murs de briques et rideaux derrière tête, épaules, oreilles et lunettes en quelques secondes. Le moteur respecte les mèches fines sans coupes franches afin que Blanc Pur (#FFFFFF) ou Bleu Passeport (#0066CC) rivalise avec un écran studio.",
-        "Commencez toujours avec un portrait de face bien éclairé à hauteur des yeux devant une fenêtre diffuse, importez ou collez votre photo ici, puis sélectionnez Bleu Passeport ou Blanc Pur dans l'Éditeur Studio avant de télécharger en 100% HD original.",
-        "Chaque pays fixe ses nuances : les portails indiens et formulaires américains DS-160 2×2 pouces réclament un Blanc Pur #FFFFFF lumineux, tandis que maints permis, cartes scolaires et visas régionaux exigent un Bleu Passeport #0066CC ou gris neutre.",
-        "Que vous teniez un point photo traitant des dizaines de clients par jour ou prépariez vos propres papiers sur téléphone, Tveezal BG efface automatiquement votre portrait après traitement afin qu'aucune pièce d'identité ne reste stockée en ligne."
-      ],
-      "faqs": [
-        {
-          "q": "Quels pays sont couverts par les préréglages de fond d'identité ?",
-          "a": "Alternez aisément entre Blanc Pur (#FFFFFF) pour Inde 35×45mm, USA 2×2in, UK et Schengen, ou Bleu Passeport (#0066CC) pour cartes et permis."
-        },
-        {
-          "q": "La suppression du fond abîmera-t-elle boucles d'oreilles, lunettes ou cheveux bouclés ?",
-          "a": "Non. Tveezal BG préserve avec délicatesse montures de lunettes, texture naturelle des boucles et cols de chemise."
-        },
-        {
-          "q": "La résolution téléchargée convient-elle à un tirage studio à 300 DPI ?",
-          "a": "Oui. Comme Tveezal BG garde 100% des pixels d'origine du capteur sans compression, vos portraits s'impriment avec grande netteté."
-        },
-        {
-          "q": "Les portraits privés d'identité et de visa sont-ils conservés sur vos serveurs ?",
-          "a": "Non. Chaque cliché transite de façon sécurisée et se trouve automatiquement purgé dès la fin du traitement."
-        }
-      ],
-      "ctaLabel": "Créer une photo d'identité"
-    },
     "passport-photo-blue": {
       "badge": "Bleu Passeport (#0066CC)",
       "h1": "Arrière-Plan Photo Bleu Passeport (#0066CC) Instantané",
@@ -1262,53 +1101,6 @@
         }
       ],
       "ctaLabel": "Lancer un lot de 10 photos (VIP)"
-    },
-    "blur-background": {
-      "badge": "Studio Profondeur DSLR",
-      "h1": "Flouter l'Arrière-Plan Photo en Ligne Façon DSLR",
-      "subtitle": "Adoucissez intérieurs chargés, passants et bureaux derrière votre portrait ou produit tout en laissant le sujet net et éclatant.",
-      "imageAlt": "Portrait avec flou d'arrière-plan DSLR progressif appliqué sur Tveezal BG",
-      "highlights": [
-        {
-          "title": "Curseur de profondeur précis",
-          "desc": "Dosez la douceur bokeh exacte de 0px à 20px dans l'Éditeur Studio."
-        },
-        {
-          "title": "Zéro halo baveux",
-          "desc": "Le sujet est séparé d'abord pour garder cheveux, épaules et cols très nets."
-        },
-        {
-          "title": "Ombre portée subtile incluse",
-          "desc": "Associez un doux flou d'arrière-plan à une ombre portée réaliste de studio."
-        }
-      ],
-      "longCopyHeading": "Obtenez un bokeh naturel à faible profondeur de champ sans boîtier lourd",
-      "longCopy": [
-        "Les clichés pris au smartphone capturent souvent tables de café, câbles encombrés, passants ou étagères parfaitement nets juste derrière votre visage ou article. Les applis simples à flou radial bavent sur mèches et oreilles faute de distinguer nettement sujet et décor.",
-        "Tveezal BG évite ces artefacts en isolant d'abord le sujet en Full HD avant d'appliquer entre 0px et 20px de flou d'arrière-plan type optique DSLR uniquement sur le vrai décor derrière. Boucles, lunettes, boucles d'oreilles et revers restent piqués pendant que l'arrière-plan fond en bokeh doux.",
-        "Ouvrez l'onglet Flou & Ombre juste après avoir importé un portrait, une photo CV, une création artisanale ou un instantané extérieur. Essayez 4px discrets pour garder du naturel ou montez vers 16px+ pour un détachement marqué digne des profils LinkedIn.",
-        "À la différence de faux fonds dont la lumière diverge, flouter légèrement votre vrai décor préserve reflets cutanés réalistes, chaleur ambiante et vraies ombres au niveau d'un objectif lumineux.",
-        "Combinez ce flou DSLR avec jusqu'à 5 téléchargements HD gratuits par jour sans inscription et effacement automatique juste après sauvegarde."
-      ],
-      "faqs": [
-        {
-          "q": "Puis-je doser l'intensité du flou d'arrière-plan ?",
-          "a": "Oui ! Dans l'onglet Flou & Ombre de l'Éditeur Studio, glissez le curseur DSLR de 0px à 20px pour un rendu léger ou cinématographique."
-        },
-        {
-          "q": "Flouter l'arrière-plan risque-t-il d'adoucir mon visage ou mes vêtements ?",
-          "a": "Non. Tveezal BG isole d'abord le sujet principal afin que le flou s'applique uniquement au décor en gardant le sujet ultra net."
-        },
-        {
-          "q": "Le flou d'arrière-plan DSLR convient-il aux articles et créations Etsy ?",
-          "a": "Oui. Créateurs et boutiques vintage apprécient un flou doux de 4px–8px pour estomper l'établi sans trahir l'atmosphère artisanale."
-        },
-        {
-          "q": "L'export HD flouté subit-il compression ou filigrane ?",
-          "a": "Jamais. Tveezal BG exporte vos photos en 100% HD original sans aucun filigrane."
-        }
-      ],
-      "ctaLabel": "Importer pour flouter le fond"
     },
     "ecommerce-background-remover": {
       "badge": "Amazon • Flipkart • Shopify",

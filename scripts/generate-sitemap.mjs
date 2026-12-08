@@ -26,12 +26,8 @@ function getPriority(view, lang) {
   if (view === 'features' || view === 'pricing') return '0.9';
   if (
     [
-      'remove-white-background',
-      'transparent-png-maker',
-      'passport-photo-maker',
       'passport-photo-blue',
       'bulk-background-remover',
-      'blur-background',
     ].includes(view)
   ) {
     return '0.85';

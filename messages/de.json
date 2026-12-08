@@ -81,21 +81,6 @@
       "metaDescription": "Lesen Sie die Bedingungen von Tveezal BG zu täglichem Gratis-HD-Guthaben, einmaligen VIP-Pässen ohne Abofalle, vollem Bildurheberrecht und fairer Nutzung.",
       "breadcrumbLabel": "AGB"
     },
-    "remove-white-background": {
-      "title": "Weißen Hintergrund Entfernen Online – Tveezal BG",
-      "metaDescription": "Entfernen Sie reinweiße Hintergründe von Logos, Unterschriften und Produkten in Sekunden. Laden Sie Transparenter PNG Freisteller in 100% Original-HD gratis.",
-      "breadcrumbLabel": "Weiß Entfernen"
-    },
-    "transparent-png-maker": {
-      "title": "Transparenter PNG Ersteller in HD – Tveezal BG",
-      "metaDescription": "Wandeln Sie JPG oder WEBP Fotos ohne Anmeldung online in saubere Transparenter PNG um. Feine Haarkanten und volle HD-Schärfe bleiben bei Tveezal BG erhalten.",
-      "breadcrumbLabel": "Transparenter PNG"
-    },
-    "passport-photo-maker": {
-      "title": "Kostenloser Online Passfoto Ersteller – Tveezal BG",
-      "metaDescription": "Erstellen Sie konforme Indien 35x45mm, US 2x2in, UK & Schengen Passfotos mit Reinweiß oder Pass-Blau Hintergrund in 100% Original-HD kostenlos im Browser.",
-      "breadcrumbLabel": "Passfoto Ersteller"
-    },
     "passport-photo-blue": {
       "title": "Passfoto mit Pass-Blau Hintergrund – Tveezal BG",
       "metaDescription": "Ändern Sie Porträthintergründe in Sekunden zu studioechtem Pass-Blau (#0066CC) oder Off-White. Laden Sie druckscharfe Ausweis-Freisteller kostenlos herunter.",
@@ -105,11 +90,6 @@
       "title": "Stapel Hintergrund-Entferner (10 Fotos) – Tveezal BG",
       "metaDescription": "Verarbeiten Sie bis zu 10 Produkt-, Fahrzeug- oder Modellfotos gleichzeitig in 100% Original-HD. Sparen Sie Katalogzeit mit dem Tveezal BG VIP-Stapelmodus.",
       "breadcrumbLabel": "Massenupload"
-    },
-    "blur-background": {
-      "title": "Hintergrund Weichzeichnen Wie DSLR – Tveezal BG",
-      "metaDescription": "Weichen Sie unruhige Räume oder Straßen auf, während Porträts gestochen scharf bleiben. Fügen Sie realistische DSLR Hintergrundunschärfe gratis online hinzu.",
-      "breadcrumbLabel": "Hintergrundunschärfe"
     },
     "ecommerce-background-remover": {
       "title": "E-Commerce Produkt Hintergrund-Entferner – Tveezal",
@@ -1028,147 +1008,6 @@
     "exploreMoreSub": "Prüfen Sie Passfoto-Vorgaben, Marktplatz-Standards, Formatlimits und den Gratis- vs. VIP-Vergleich."
   },
   "tools": {
-    "remove-white-background": {
-      "badge": "Transparenter Freisteller-Tool",
-      "h1": "Weißen Hintergrund aus jedem Bild in HD entfernen",
-      "subtitle": "Verwandeln Sie reinweiße Studioaufnahmen, Logos, Icons und gescannte Unterschriften in Sekunden bei voller Originalschärfe in saubere Transparenter PNG Overlays.",
-      "imageAlt": "Transparentes Markenlogo ohne weißen Hintergrund auf Tveezal BG",
-      "highlights": [
-        {
-          "title": "Saubere Alphakanäle für Logos & Icons",
-          "desc": "Entfernen Sie weiße Kästen um Embleme, Sticker und Grafiken ohne Treppenpixel."
-        },
-        {
-          "title": "Bereit für Canva, Figma & Präsentationen",
-          "desc": "Exportieren Sie scharfe PNG-Dateien, die sauber auf dunklen Layouts und Bannern sitzen."
-        },
-        {
-          "title": "100% Originalauflösung",
-          "desc": "Kein erzwungenes Verkleinern bei Gratis-Downloads – selbst feine Schrift bleibt scharf."
-        }
-      ],
-      "longCopyHeading": "Warum das Entfernen weißer Kästen für modernes Design und Listings zählt",
-      "longCopy": [
-        "Ein weißer Kasten um ein Firmenlogo, eine Sticker-Grafik, eine eingescannte Unterschrift oder ein Produktfoto fällt sofort störend auf, sobald das Motiv auf einer farbigen Folie, einem dunklen Website-Header oder einer Verpackung platziert wird. Klassische Zauberstab-Auswahlen hinterlassen häufig ausgefranste Stufenkanten oder löschen versehentlich helle Reflexe im Motiv.",
-        "Tveezal BG analysiert Helligkeitsübergänge, Kantenglättung sowie geschlossene Innenräume etwa innerhalb von Buchstaben wie B, O, P und R oder Griffen von Taschen, Sonnenbrillen und Tassen. Innerhalb von drei bis sechs Sekunden wird solides Weiß im Browser zu einem echten 32-Bit-Alphakanal umgewandelt.",
-        "Anders als Werkzeuge mit Kontozwang oder unscharfer Gratis-Vorschau bewahrt unser Online-Studio vom Upload bis zum PNG-Download 100% der ursprünglichen Auflösung. Setzen Sie saubere Logos auf anthrazitfarbene Banner, Video-Thumbnails, PDF-Rechnungen oder Merch-Mockups ohne weiße Ränder.",
-        "So gelingt jedes Mal der sauberste Schnitt: Wählen Sie eine kontraststarke JPG-, PNG- oder WEBP-Datei bis 15 MB, laden Sie sie hoch oder drücken Sie Strg+V am Desktop. Schalten Sie vor dem HD-Download kurz auf Anthrazitschwarz im Hintergrund-Tab, um winzige Reste rund um feine Serifen auszuschließen, und wechseln Sie zurück auf Transparent.",
-        "Ob Partnerlogo-Wände für Pitch-Decks, saubere Händlerkataloge, druckfertige Vinyl-Sticker oder digitale Unterschriften aus Handyfotos – Tveezal BG erledigt alles sicher mit automatischer Löschung."
-      ],
-      "faqs": [
-        {
-          "q": "Löscht das Entfernen eines weißen Hintergrunds auch weiße Produktdetails?",
-          "a": "Nein. Tveezal BG unterscheidet Motivkanten zuverlässig von der Umgebung, sodass weiße Sneaker, Hemdkragen, Porzellan und Etiketten erhalten bleiben."
-        },
-        {
-          "q": "Welches Dateiformat ist nach dem Entfernen eines weißen Hintergrunds ideal?",
-          "a": "Verlustfreies PNG ist standardmäßig gewählt, damit echte Alpha-Transparenz auf bunten Bannern, Dokumenten und Websites voll erhalten bleibt."
-        },
-        {
-          "q": "Funktioniert es sauber bei Screenshots, Icons und Textlogos?",
-          "a": "Ja. Kontraststarke Typografie, gebogene Embleme, Sticker und geschlossene Buchstaben-Innenräume werden ohne weiße Stufensäume getrennt."
-        },
-        {
-          "q": "Ist der kostenlose transparente Export auf kleine Vorschaumaße beschränkt?",
-          "a": "Niemals. Besucher exportieren täglich bis zu 5 kostenlose Freisteller in voller Originalauflösung ohne Wasserzeichen und ohne Anmeldung."
-        }
-      ],
-      "ctaLabel": "Bild hochladen & transparent machen"
-    },
-    "transparent-png-maker": {
-      "badge": "Verlustfreier PNG-Export",
-      "h1": "Gratis Transparenter PNG Ersteller in 100% HD",
-      "subtitle": "Isolieren Sie Personen, Glasflaschen, Haustiere und Produkte auf eine saubere Alpha-Fläche ganz ohne Wasserzeichen und Anmeldung.",
-      "imageAlt": "Transparenter PNG Parfümflakon Freisteller auf Schachbretthintergrund",
-      "highlights": [
-        {
-          "title": "Ohne Anmeldung nutzbar",
-          "desc": "Starten Sie sofort in Chrome, Safari oder mobil mit täglich 5 kostenlosen HD-Freistellern."
-        },
-        {
-          "title": "Glas-, Fell- & Haarpräzision",
-          "desc": "Automatische Kantentrennung bewahrt durchscheinendes Glas und feine Strähnen sauber."
-        },
-        {
-          "title": "100% unkomprimiertes Full-HD & 4K",
-          "desc": "Volle Auflösung bei jedem Gratis-Download für Plakate, Thumbnails und Onlineshops."
-        }
-      ],
-      "longCopyHeading": "Wiederverwendbare Transparenter PNG Assets ohne schwere Desktop-Software bauen",
-      "longCopy": [
-        "Jeder Content Creator, Shopbetreiber und jedes Marketing-Team benötigt verlässliche Transparenter PNG Dateien für Poster, Folien, Online-Anzeigen und Verpackungsdesigns. Schwere Desktop-Programme kosten teure Abos und verlangen mühsame Pfadarbeit, während einfache Browser-Tools Gratis-Exporte stark verkleinern.",
-        "Mit Tveezal BG verwandeln Sie unruhige Innenraum-Porträts, Produktflaschen, Haustierfotos oder Technik-Aufnahmen in drei bis sechs Sekunden komplett im Browser in scharfe Transparenter PNG. Einfach auf Bild hochladen klicken, Datei hineinziehen oder per Strg+V einfügen.",
-        "Unser Studio-Editor meistert lockiges Haar, lichtdurchlässige Flakondeckel, Metalluhren, Glasvasen und Schattenbereiche mühelos und speichert ein echtes Transparenter PNG exakt in der Originalbreite und -höhe Ihrer Kamera. Halten Sie Vergleichen gedrückt, um jedes Detail vor dem Export zu kontrollieren.",
-        "Brauchen Sie später mehr als reine Transparenz? Testen Sie direkt im selben Editor realistischen Schlagschatten für räumliche Tiefe auf hellen Seiten, regulieren Sie DSLR Hintergrundunschärfe oder gleichen Sie Tagesguthaben über @TveezalBgBot in Telegram ab.",
-        "Von starken Social-Thumbnails und Merch-Mockups über Teamporträts bis hin zu Speisekarten – jede exportierte PNG-Datei landet ohne Wasserzeichen und bereit für kommerzielle Projekte bei Ihnen."
-      ],
-      "faqs": [
-        {
-          "q": "Behält der Transparenter PNG Ersteller die exakte Originalauflösung?",
-          "a": "Ja. Sowohl Full-HD- als auch 4K-Aufnahmen verbleiben beim Speichern über Tveezal BG in 100% ihrer ursprünglichen Pixelmaße."
-        },
-        {
-          "q": "Warum sehe ich auf dem Bildschirm ein grau-weißes Schachbrett hinter meinem Motiv?",
-          "a": "Das dezente Schachbrett zeigt auf dem Bildschirm echte Alpha-Transparenz an und wird niemals mit in Ihre heruntergeladene PNG-Datei gespeichert."
-        },
-        {
-          "q": "Kann ich JPG- oder WEBP-Bilder in Transparenter PNG umwandeln?",
-          "a": "Ja. Laden Sie JPG, JPEG, WEBP oder flache PNG bis 15 MB hoch und exportieren Sie automatisch ein echtes Alpha-Transparenter PNG."
-        },
-        {
-          "q": "Tragen heruntergeladene PNGs irgendein Tveezal BG Wasserzeichen?",
-          "a": "Nein. Selbst kostenlose tägliche Downloads sind komplett frei von Wasserzeichen oder Eck-Logos."
-        }
-      ],
-      "ctaLabel": "Transparenter PNG gratis erstellen"
-    },
-    "passport-photo-maker": {
-      "badge": "Indien • USA • UK • Schengen",
-      "h1": "Kostenloser Online Passfoto Hintergrund-Ersteller HD",
-      "subtitle": "Verwandeln Sie Heim- oder Handyporträts in Sekunden in konforme Pass-, Visum- und Ausweisfotos auf Reinweiß oder Pass-Blau.",
-      "imageAlt": "Studioporträt vorbereitet für Passfoto mit Reinweiß und Pass-Blau Rahmen",
-      "highlights": [
-        {
-          "title": "Offizielle Größenvorgaben",
-          "desc": "Abgestimmt auf Indien 35×45 mm, USA 2×2 in, UK 35×45 mm und Schengen-Visumanträge."
-        },
-        {
-          "title": "Saubere Brillen- & Kragenkanten",
-          "desc": "Bewahrt natürliche Hauttöne, Brillenrahmen, Ohrensichtbarkeit und Haaransätze exakt."
-        },
-        {
-          "title": "Druckscharfe Originalauflösung",
-          "desc": "Laden Sie unkomprimierte HD-Dateien ideal für Behördenportale und Fotodrucke."
-        }
-      ],
-      "longCopyHeading": "Konforme Pass-, Visum- und Bewerbungsfotos zu Hause oder im Studio erstellen",
-      "longCopy": [
-        "Die meisten Pass-, Visum-, Führerschein- und Prüfungsportale lehnen Heimaufnahmen binnen Sekunden ab, sobald die Wand dahinter unruhige Schatten, Tapetenmuster oder warmes Kunstlicht zeigt. Wiederholte Gänge zum Fotogeschäft bei wechselnden Ländervorgaben kosten unnötig Zeit.",
-        "Tveezal BG vereinfacht die Ausweisfoto-Erstellung, indem Schlafzimmer, Backsteinwände oder Vorhänge hinter Kopf, Schultern, Ohren und Brille sauber entfernt werden. Weil unsere Kantentrennung feine Härchen ohne harte Schnitte bewahrt, wirkt Reinweiß (#FFFFFF) oder Pass-Blau (#0066CC) wie im professionellen Fotostudio.",
-        "Beginnen Sie mit einem frontal ausgeleuchteten Porträt auf Augenhöhe bei ruhigem Tageslicht am Fenster, laden Sie es hier hoch und wählen Sie direkt Pass-Blau oder Reinweiß im Studio-Editor. Prüfen Sie Kragen und Brillenbügel vor dem Download über Vergleichen.",
-        "Verschiedene Konsulate fordern exakte Töne: indische Portale und US 2×2 in DS-160 Formulare verlangen Reinweiß #FFFFFF, während viele Führerscheine, Schülerausweise und regionale Visa klares Pass-Blau #0066CC oder kühles Grau vorgeben.",
-        "Ob vielbeschäftigter Service-Kiosk oder eigene Reisevorbereitung per Smartphone – Tveezal BG löscht Ihr persönliches Porträt automatisch direkt nach der Verarbeitung."
-      ],
-      "faqs": [
-        {
-          "q": "Welche Länder decken die Passfoto-Hintergrundvorgaben ab?",
-          "a": "Wechseln Sie mühelos zwischen Reinweiß (#FFFFFF) für Indien 35×45mm, USA 2×2in, UK & Schengen oder Pass-Blau (#0066CC) für Ausweise."
-        },
-        {
-          "q": "Verzerrt das Freistellen Ohrringe, Brillen oder lockiges Haar?",
-          "a": "Nein. Tveezal BG erhält feine Konturen rund um Brillenfassungen, natürliche Lockenstruktur und Hemdkragen exakt."
-        },
-        {
-          "q": "Reicht die heruntergeladene Auflösung für 300 DPI Studioabzüge?",
-          "a": "Ja. Da Tveezal BG 100% der ursprünglichen Kamerapixel ohne Kompression erhält, drucken Porträts gestochen scharf."
-        },
-        {
-          "q": "Werden persönliche Ausweis- und Visafotos auf Ihren Servern gespeichert?",
-          "a": "Nein. Jedes Bild überträgt sicher verschlüsselt und wird sofort nach der Verarbeitung automatisch entfernt."
-        }
-      ],
-      "ctaLabel": "Passfoto jetzt erstellen"
-    },
     "passport-photo-blue": {
       "badge": "Pass-Blau (#0066CC)",
       "h1": "Sofortiger Pass-Blau (#0066CC) Fotohintergrund",
@@ -1262,53 +1101,6 @@
         }
       ],
       "ctaLabel": "10-Bilder Stapel starten (VIP)"
-    },
-    "blur-background": {
-      "badge": "DSLR Tiefen-Studio",
-      "h1": "Fotohintergrund online weichzeichnen wie eine DSLR",
-      "subtitle": "Dämpfen Sie unruhige Räume, Passanten und Büros hinter Porträt oder Produkt sanft ab, während Ihr Motiv gestochen scharf bleibt.",
-      "imageAlt": "Porträt mit sanfter DSLR Hintergrundunschärfe angewendet in Tveezal BG",
-      "highlights": [
-        {
-          "title": "Stufenloser Tiefenregler",
-          "desc": "Stellen Sie Bokeh-Weichheit exakt von 0px bis 20px im Studio-Editor ein."
-        },
-        {
-          "title": "Keine verwaschenen Ränder",
-          "desc": "Das Motiv wird vorab getrennt, damit Haare, Schultern und Kragen scharf bleiben."
-        },
-        {
-          "title": "Mit dezentem Schlagschatten",
-          "desc": "Kombinieren Sie weiche Hintergrundunschärfe mit bodenständigen Schlagschatten."
-        }
-      ],
-      "longCopyHeading": "Natürliches Bokeh mit geringer Schärfentiefe ganz ohne schwere Kameraausrüstung",
-      "longCopy": [
-        "Normale Smartphone-Fotos zeigen oft unordentliche Cafétische, Schreibtischkabel, Menschenmengen oder Bücherregale scharf direkt hinter Gesicht oder Produkt. Einfache Radial-Weichzeichner schmieren dabei über Haarspitzen und Ohren, da eine exakte Motivtrennung fehlt.",
-        "Tveezal BG verhindert Randsäume, indem zuerst das Vordergrundmotiv in vollem HD getrennt wird und danach zwischen 0px und 20px weiche DSLR Hintergrundunschärfe gezielt auf dem echten Hintergrund dahinter liegt. Locken, Brillen, Ohrringe und Revers bleiben messerscharf im Fokus.",
-        "Öffnen Sie direkt nach dem Upload den Tab Unschärfe & Schatten. Testen Sie dezente 4px für natürliche Innenräume oder schieben Sie auf 16px+ für eindrucksvolle Freistellung bei LinkedIn-Porträts und Bannern.",
-        "Anders als künstliche Hintergrundwechsel mit unpassendem Licht bewahrt sanftes Weichzeichnen Ihres echten Umfelds natürliche Hautreflexe, Farbtemperatur und Schatten – auf Niveau lichtstarker Festbrennweiten.",
-        "Kombinieren Sie DSLR-Unschärfe bis zu 5-mal täglich kostenlos ohne Anmeldung mit 100% HD-Downloads und automatischer Löschung nach dem Speichern."
-      ],
-      "faqs": [
-        {
-          "q": "Kann ich die Stärke der Hintergrundunschärfe fein regulieren?",
-          "a": "Ja! Ziehen Sie im Studio-Editor unter Unschärfe & Schatten den Regler für DSLR Hintergrundunschärfe stufenlos von 0px bis 20px."
-        },
-        {
-          "q": "Macht das Weichzeichnen versehentlich mein Gesicht oder meine Kleidung unscharf?",
-          "a": "Nein. Tveezal BG isoliert zuerst das Hauptmotiv, sodass Unschärfe ausschließlich auf die Hintergrundebene wirkt."
-        },
-        {
-          "q": "Eignet sich DSLR Hintergrundunschärfe auch für Etsy-Produkte und Kunsthandwerk?",
-          "a": "Ja. Manufakturen nutzen oft sanfte 4px–8px Unschärfe, damit Werkstatthintergründe warm wirken, aber volle Aufmerksamkeit beim Produkt liegt."
-        },
-        {
-          "q": "Wird der weichgezeichnete HD-Export komprimiert oder mit Wasserzeichen versehen?",
-          "a": "Niemals. Tveezal BG exportiert Fotos in 100% Original-HD frei von Wasserzeichen."
-        }
-      ],
-      "ctaLabel": "Foto für Hintergrundunschärfe laden"
     },
     "ecommerce-background-remover": {
       "badge": "Amazon • Flipkart • Shopify",

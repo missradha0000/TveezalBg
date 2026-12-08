@@ -81,21 +81,6 @@
       "metaDescription": "Günlük ücretsiz HD krediler, otomatik yenilenmeyen tek seferlik VIP paketleri, tam kullanıcı görsel telif sahipliği ve adil kullanım kurallarını inceleyin.",
       "breadcrumbLabel": "Kullanım Koşulları"
     },
-    "remove-white-background": {
-      "title": "Çevrimiçi Beyaz Arka Plan Kaldırma – Tveezal BG",
-      "metaDescription": "Logolardan, imzalardan ve ürünlerden düz beyaz arka planları saniyeler içinde temizleyin. %100 Orijinal HD net Şeffaf PNG çıktılarını ücretsiz indirin.",
-      "breadcrumbLabel": "Beyaz Arka Plan Kaldırma"
-    },
-    "transparent-png-maker": {
-      "title": "Full HD Şeffaf PNG Oluşturucu – Tveezal BG",
-      "metaDescription": "Herhangi bir JPG veya WEBP görseli kayıt olmadan tertemiz Şeffaf PNG'ye dönüştürün. İnce saç tellerini ve orijinal Full-HD netliğini ücretsiz koruyun.",
-      "breadcrumbLabel": "Şeffaf PNG Yapıcı"
-    },
-    "passport-photo-maker": {
-      "title": "Ücretsiz Çevrimiçi Vesikalık Fotoğraf Aracı – Tveezal BG",
-      "metaDescription": "Saf Beyaz veya Pasaport Mavisi arka planlarla Hindistan 35x45mm, ABD 2x2in, İngiltere ve Schengen uyumlu vesikalık fotoğrafları %100 Orijinal HD ücretsiz yapın.",
-      "breadcrumbLabel": "Vesikalık Fotoğraf Yapıcı"
-    },
     "passport-photo-blue": {
       "title": "Vesikalık Mavi Arka Plan Aracı – Tveezal BG",
       "metaDescription": "Portre arka planlarını saniyeler içinde stüdyo Pasaport Mavisi (#0066CC) veya nötr beyaza çevirin. Baskıya hazır keskin kimlik çıktılarını ücretsiz indirin.",
@@ -105,11 +90,6 @@
       "title": "Toplu Arka Plan Kaldırma (10 Fotoğraf) – Tveezal BG",
       "metaDescription": "Tek grupta 10 adede kadar ürün, araç veya portre fotoğrafını %100 Orijinal HD çözünürlükte işleyin. Tveezal BG VIP Grup Modu ile katalog sürenizi kısaltın.",
       "breadcrumbLabel": "Toplu Arka Plan Kaldırma"
-    },
-    "blur-background": {
-      "title": "DSLR Gibi Fotoğraf Arka Planı Bulanıklaştırma – Tveezal BG",
-      "metaDescription": "Portrenizi kristal netliğinde tutarken dağınık odaları ve kalabalık sokakları yumuşatın. Tveezal BG ile saniyeler içinde ücretsiz DSLR lens bulanıklığı ekleyin.",
-      "breadcrumbLabel": "Arka Plan Bulanıklaştırma"
     },
     "ecommerce-background-remover": {
       "title": "E-Ticaret Ürün Arka Plan Kaldırıcı – Tveezal BG",
@@ -1028,147 +1008,6 @@
     "exploreMoreSub": "Vesikalık ölçülerini, pazar yeri standartlarını, format sınırlarını ve Ücretsiz vs VIP karşılaştırmasını inceleyin."
   },
   "tools": {
-    "remove-white-background": {
-      "badge": "Şeffaf Dekupe Aracı",
-      "h1": "Herhangi Bir Görselden Beyaz Arka Planı HD Kaldırın",
-      "subtitle": "Düz beyaz stüdyo çekimlerini, logoları, simgeleri ve taranmış imzaları orijinal keskinliğini koruyarak saniyeler içinde temiz Şeffaf PNG katmanlarına çevirin.",
-      "imageAlt": "Tveezal BG üzerinde beyaz arka planı kaldırılmış şeffaf marka logosu",
-      "highlights": [
-        {
-          "title": "Logolar için Temiz Alfa Kanalları",
-          "desc": "Amblemler, çıkartmalar ve grafikler etrafındaki kireç beyazı kutuları tırtıksız temizleyin."
-        },
-        {
-          "title": "Canva, Figma & Sunumlara Hazır",
-          "desc": "Koyu temaların, ana banner'ların ve afişlerin üzerine tam oturan net PNG dosyaları alın."
-        },
-        {
-          "title": "%100 Orijinal Çözünürlük",
-          "desc": "Ücretsiz indirmelerde zorunlu küçültme yok — ince yazılar bile jilet gibi keskin kalır."
-        }
-      ],
-      "longCopyHeading": "Modern Tasarım ve Mağazalar İçin Beyaz Kutuları Kaldırmak Neden Önemlidir?",
-      "longCopy": [
-        "Marka amblemi, çıkartma illüstrasyonu, taranmış imza veya ürün fotoğrafı etrafındaki düz beyaz kutu; renkli slaytlara, koyu web başlıklarına veya ambalaj maketlerine yerleştirildiğinde göze batar. Eski sihirli değnek araçları ise eğri kenarlarda tırtık bırakır ya da ürünün kendi açık tonlarını siler.",
-        "Tveezal BG parlaklık geçişlerini, kenar yumuşatmayı ve B, O, P, R harflerinin iç boşlukları ile çanta sapları ve kupa kulplarındaki kapalı alanları analiz eder. Tarayıcınızda üç ila altı saniye içinde düz beyaz kağıt gerçek 32-bit şeffaf alfa kanalına dönüştürülür.",
-        "Hesap açmaya zorlayan veya ücretsiz indirmeleri bulanıklaştıran araçların aksine çevrimiçi stüdyomuz yüklemeden Şeffaf PNG indirmesine dek %100 orijinal çözünürlüğü korur. Temiz marka logolarını koyu banner'lara ve faturalara beyaz hale olmadan yerleştirin.",
-        "Her seferinde en temiz sonucu almak için 15 MB'a kadar yüksek kontrastlı JPG, PNG veya WEBP seçip buraya yükleyin ya da Ctrl+V ile yapıştırın. HD İndir'e basmadan önce Stüdyo Düzenleyicide Kömür Siyahı rengine geçerek ince çıkıntıları kontrol edin ve ardından Şeffaf seçeneğine dönün.",
-        "İster yatırımcı sunumu için iş ortağı logo duvarı hazırlayın ister tedarikçi kataloğunu temizleyin ya da kağıttaki imzaları dijitalleştirin, Tveezal BG tüm işi Chrome veya Safari'de tamamlar ve dosyaları otomatik olarak siler."
-      ],
-      "faqs": [
-        {
-          "q": "Beyaz arka planı kaldırmak ürünümdeki parlak beyaz detayları siler mi?",
-          "a": "Hayır. Tveezal BG ön plan kenarlarını çevredeki tuvalden ayırır; beyaz spor ayakkabılar, gömlek yakaları ve etiketler tamamen korunur."
-        },
-        {
-          "q": "Beyaz arka planı kaldırdıktan sonra en iyi dosya biçimi hangisidir?",
-          "a": "Renkli banner'lara, belgelere veya sitelere eklerken gerçek alfa şeffaflığının korunması için kayıpsız Şeffaf PNG varsayılan olarak seçilir."
-        },
-        {
-          "q": "Ekran görüntüleri, simgeler ve yazılı logolarda temiz çalışır mı?",
-          "a": "Evet. Yüksek kontrastlı tipografi, kavisli amblemler, çıkartmalar ve harf iç boşlukları beyaz merdiven izleri olmadan pürüzsüzce ayrılır."
-        },
-        {
-          "q": "Ücretsiz şeffaf dışa aktarım küçük boyutlarla mı sınırlıdır?",
-          "a": "Asla. Ziyaretçiler kayıt olmadan ve filigransız şekilde günde 5 ücretsiz dekupeyi %100 orijinal kaynak çözünürlüğünde indirebilir."
-        }
-      ],
-      "ctaLabel": "Şeffaf Yapmak İçin Görsel Yükle"
-    },
-    "transparent-png-maker": {
-      "badge": "Kayıpsız PNG Dışa Aktarma",
-      "h1": "Ücretsiz %100 Orijinal HD Şeffaf PNG Yapıcı",
-      "subtitle": "İnsanları, cam şişeleri, evcil hayvanları ve ürünleri sıfır filigran ve sıfır kayıtla temiz bir alfa tuvaline ayırın.",
-      "imageAlt": "Dama tahtası zemin üzerinde Şeffaf PNG parfüm şişesi dekupesi",
-      "highlights": [
-        {
-          "title": "Üyelik Gerektirmez",
-          "desc": "Chrome, Safari veya mobil tarayıcıda günde 5 ücretsiz HD dekupe ile hemen başlayın."
-        },
-        {
-          "title": "Cam, Tüy & Saç Hassasiyeti",
-          "desc": "Otomatik kenar ayrımı yarı şeffaf cam eşyaları ve ince saç tellerini net korur."
-        },
-        {
-          "title": "Sıkıştırmasız Full-HD & 4K",
-          "desc": "Afişler, video kapakları ve mağazalar için her ücretsiz çıktıda tam çözünürlük."
-        }
-      ],
-      "longCopyHeading": "Karmaşık Masaüstü Programları Olmadan Yeniden Kullanılabilir Şeffaf PNG Üretin",
-      "longCopy": [
-        "Her içerik üreticisi, küçük işletme ve pazarlama ekibi afişlerde, sunumlarda ve reklamlarda kullanılacak güvenilir Şeffaf PNG öğelerine ihtiyaç duyar. Ağır masaüstü yazılımlar yüksek aylık ücretler ve yavaş kalem aracıyla çizim ister.",
-        "Tveezal BG ile kalabalık bir portreyi, parfüm şişesini, sevimli dostunuzu veya teknolojik cihazı net bir Şeffaf PNG'ye dönüştürmek tamamen tarayıcınızda üç ila altı saniyede gerçekleşir. Görsel yükle düğmesine basın ya da Ctrl+V ile yapıştırın.",
-        "Stüdyo Düzenleyicimiz kıvırcık saçları, şeffaf şişe kapaklarını, metal saatleri ve gölgeli köşeleri temizce işler, Şeffaf PNG dosyasını orijinal kamera boyutlarında kaydeder. Kaydetmeden önce Karşılaştır düğmesini basılı tutarak kenarları inceleyebilirsiniz.",
-        "Daha fazla dokunuş mu lazım? Aynı çalışma alanında gerçekçi alt gölge deneyebilir, DSLR arka plan bulanıklaştırma ayarlayabilir veya @TveezalBgBot üzerinden ek günlük kredileri eşitleyebilirsiniz.",
-        "Parlak video kapaklarından ürün maketlerine, ekip portrelerinden kafe menülerine kadar indirilen her PNG dosyası filigransızdır ve ticari kullanıma hazırdır."
-      ],
-      "faqs": [
-        {
-          "q": "Şeffaf PNG Yapıcı fotoğrafımın tam orijinal çözünürlüğünü korur mu?",
-          "a": "Evet. Tveezal BG'den kaydederken hem Full-HD hem 4K görseller %100 orijinal piksel boyutlarında kalır."
-        },
-        {
-          "q": "Dekupe işlemimde ekranda neden gri-beyaz dama tahtası görünüyor?",
-          "a": "İnce dama tahtası önizlemede gerçek şeffaf alfa alanını gösterir ve indirilen PNG dosyanızın içine asla kaydedilmez."
-        },
-        {
-          "q": "JPG veya WEBP görselleri şeffaf PNG'ye çevirebilir miyim?",
-          "a": "Evet. 15 MB'a kadar JPG, JPEG, WEBP veya düz PNG yükleyip otomatik olarak gerçek alfa kanallı Şeffaf PNG alın."
-        },
-        {
-          "q": "İndirilen PNG dosyalarında Tveezal BG filigranı olur mu?",
-          "a": "Hayır. Ücretsiz günlük indirmelerde bile hiçbir marka logosu veya köşe damgası bulunmaz."
-        }
-      ],
-      "ctaLabel": "Ücretsiz Şeffaf PNG Oluştur"
-    },
-    "passport-photo-maker": {
-      "badge": "Hindistan • ABD • UK • Schengen",
-      "h1": "HD Kalitede Ücretsiz Çevrimiçi Vesikalık Yapıcı",
-      "subtitle": "Ev veya telefon portrelerini saniyeler içinde düzenli Saf Beyaz ya da Pasaport Mavisi fonlu resmi pasaport, vize ve kimlik fotoğraflarına çevirin.",
-      "imageAlt": "Saf Beyaz ve Pasaport Mavisi fonla vesikalık kadraja hazır stüdyo portresi",
-      "highlights": [
-        {
-          "title": "Resmi Ölçü Hazır Ayarları",
-          "desc": "Hindistan 35×45 mm, ABD 2×2 in, İngiltere 35×45 mm ve Schengen vizesi için uygundur."
-        },
-        {
-          "title": "Temiz Gözlük & Yaka Kenarları",
-          "desc": "Doğal ten tonunu, gözlük çerçevelerini, kulak görünümünü ve saç çizgisini korur."
-        },
-        {
-          "title": "Baskıya Uygun Orijinal Netlik",
-          "desc": "Resmi devlet portalları ve stüdyo baskıları için sıkıştırmasız HD dosyalar indirin."
-        }
-      ],
-      "longCopyHeading": "Evde veya Stüdyoda Standartlara Uygun Pasaport ve Vize Fotoğrafı Hazırlama",
-      "longCopy": [
-        "Pasaport, vize, ehliyet ve sınav başvuru portalları arkanızdaki duvarda dengesiz gölge, duvar kağıdı deseni veya sarı ampul tonu varsa ev fotoğraflarını saniyeler içinde reddeder.",
-        "Tveezal BG, başınızın, omuzlarınızın ve gözlüklerinizin arkasındaki oda duvarlarını ya da perdeleri temizce silerek kimlik fotoğrafı hazırlığını kolaylaştırır. Saç tellerinin net ayrılması sayesinde Saf Beyaz (#FFFFFF) veya Pasaport Mavisi (#0066CC) stüdyo perdesi gibi görünür.",
-        "Dengeli pencere ışığında göz hizasında çekilmiş cepheden bir portre ile başlayın, buraya yükleyin ve Stüdyo Düzenleyicide Pasaport Mavisi veya Saf Beyaz seçin. İndirmeden önce Karşılaştır ile yakaları kontrol edin.",
-        "Farklı kurumlar belirli fonlar ister: Hindistan pasaportu ve ABD 2×2 in DS-160 formları Saf Beyaz #FFFFFF isterken birçok ehliyet, öğrenci kartı ve bölgesel vize Pasaport Mavisi #0066CC gerektirir.",
-        "İster günde onlarca müşteri ağırlayan bir fotoğraf noktası işletin ister evden telefonla başvurunuzu güncelleyin, Tveezal BG kişisel portrenizi işlemden hemen sonra otomatik silerek gizliliğinizi korur."
-      ],
-      "faqs": [
-        {
-          "q": "Vesikalık arka plan ayarları hangi ülkeleri kapsar?",
-          "a": "Hindistan 35×45mm, ABD 2×2in, İngiltere ve Schengen için Saf Beyaz (#FFFFFF) veya kimlik kartları için Pasaport Mavisi (#0066CC) arasında geçiş yapın."
-        },
-        {
-          "q": "Arka plan kaldırma işlemi küpeleri, gözlüğü veya kıvırcık saçları bozar mı?",
-          "a": "Hayır. Tveezal BG gözlük çerçeveleri, doğal bukleler ve gömlek yakaları etrafındaki ince hatları korur."
-        },
-        {
-          "q": "İndirilen çözünürlük 300 DPI stüdyo baskısı için yeterince net mi?",
-          "a": "Evet. Tveezal BG orijinal kamera piksellerinin %100'ünü sıkıştırmadan koruduğu için portreler çok net basılır."
-        },
-        {
-          "q": "Kişisel kimlik ve vize portreleri sunucularınızda saklanır mı?",
-          "a": "Hayır. Her fotoğraf şifreli aktarılır ve işlemden hemen sonra otomatik olarak temizlenir."
-        }
-      ],
-      "ctaLabel": "Şimdi Vesikalık Oluştur"
-    },
     "passport-photo-blue": {
       "badge": "Pasaport Mavisi (#0066CC)",
       "h1": "Anında Pasaport Mavisi (#0066CC) Fotoğraf Arka Planı",
@@ -1262,53 +1101,6 @@
         }
       ],
       "ctaLabel": "10 Görsellik Grubu Başlat (VIP)"
-    },
-    "blur-background": {
-      "badge": "DSLR Derinlik Stüdyosu",
-      "h1": "Profesyonel DSLR Lens Gibi Arka Planı Bulanıklaştırın",
-      "subtitle": "Öznenizi net ve canlı tutarken portrenizin veya ürününüzün arkasındaki dağınık odaları, kalabalığı ve ofis ortamını temizce yumuşatın.",
-      "imageAlt": "Tveezal BG içinde pürüzsüz DSLR lens arka plan bulanıklığı uygulanmış portre",
-      "highlights": [
-        {
-          "title": "Ayarlanabilir Derinlik Kaydırıcısı",
-          "desc": "Stüdyo Düzenleyicide 0px ile 20px arası bokeh yumuşaklığını hassasça ayarlayın."
-        },
-        {
-          "title": "Saç Kenarlarında Çamurlanma Yok",
-          "desc": "Özne önce ayrıldığı için saç, omuz ve yakalar jilet gibi keskin kalır."
-        },
-        {
-          "title": "Hafif Alt Gölge ile Birleştirin",
-          "desc": "Stüdyo kalitesi için yumuşak arka plan bulanıklığını doğal alt gölgeyle eşleştirin."
-        }
-      ],
-      "longCopyHeading": "Ağır Kamera Ekipmanı Olmadan Doğal Alan Derinliği Bokeh Etkisi",
-      "longCopy": [
-        "Standart akıllı telefon çekimleri yüzünüzün veya ürününüzün hemen arkasındaki dağınık masaları, kabloları ya da kitaplıkları keskin biçimde gösterir. Basit dairesel bulanıklaştırma uygulamaları önce özneyi ayırmadığı için saç ve kulakları da bulandırır.",
-        "Tveezal BG, ön plan katmanını önce tam HD olarak netleştirip ardından yalnızca gerçek arka plan üzerinde 0px–20px arası pürüzsüz DSLR bulanıklığı uygulayarak hale hatalarını önler.",
-        "Bir portre, CV fotoğrafı veya el sanatı ürünü yükledikten hemen sonra Bulanıklık & Gölge sekmesini açın. Doğal iç mekan için hafif 4px deneyin ya da LinkedIn profilleri için 16px+ ile güçlü odak yaratın.",
-        "Işık yönünün uyumsuz kalabildiği yapay arka plan değiştirmelerin aksine, kendi ortamınızı hafifçe bulanıklaştırmak gerçek ten yansımalarını ve doğal sıcaklığı korur.",
-        "DSLR bulanıklığı kayıt olmadan günde 5 ücretsiz %100 Orijinal HD indirme ile bir arada kullanabilirsiniz."
-      ],
-      "faqs": [
-        {
-          "q": "Arka plan bulanıklığının yoğunluğunu kontrol edebilir miyim?",
-          "a": "Evet! Bulanıklık & Gölge sekmesinde DSLR Arka Plan Bulanıklığı kaydırıcısını 0px'den 20px'e kadar rahatça ayarlayabilirsiniz."
-        },
-        {
-          "q": "Arka planı bulanıklaştırmak yanlışlıkla yüzümü veya kıyafetimi yumuşatır mı?",
-          "a": "Hayır. Tveezal BG ön plan öznenizi önce temizce ayırdığı için bulanıklık yalnızca arka katmana uygulanır."
-        },
-        {
-          "q": "DSLR Arka Plan Bulanıklığı ürünlerde ve Etsy el işlerinde de çalışır mı?",
-          "a": "Evet. Üreticiler ve butikler atölye dokusunu sıcak tutarken masa dağınıklığını yumuşatmak için sıklıkla 4px–8px kullanır."
-        },
-        {
-          "q": "Bulanıklaştırılmış HD çıktı sıkıştırılır mı veya filigran eklenir mi?",
-          "a": "Asla. Tveezal BG filigransız %100 Orijinal HD fotoğraflar dışa aktarır."
-        }
-      ],
-      "ctaLabel": "Arka Planı Bulanıklaştırmak İçin Yükle"
     },
     "ecommerce-background-remover": {
       "badge": "Amazon • Flipkart • Shopify",

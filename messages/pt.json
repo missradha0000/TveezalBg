@@ -81,21 +81,6 @@
       "metaDescription": "Confira os termos do Tveezal BG sobre créditos diários grátis, passes VIP avulsos sem débito automático, direitos autorais totais do usuário e uso justo.",
       "breadcrumbLabel": "Termos e Condições"
     },
-    "remove-white-background": {
-      "title": "Remover Fundo Branco Online HD – Tveezal BG",
-      "metaDescription": "Tire fundos brancos lisos de logotipos, assinaturas e produtos em segundos. Baixe recortes PNG transparente nítidos em 100% HD original grátis online.",
-      "breadcrumbLabel": "Remover Fundo Branco"
-    },
-    "transparent-png-maker": {
-      "title": "Criador de PNG Transparente Full HD – Tveezal BG",
-      "metaDescription": "Converta qualquer foto JPG ou WEBP em um PNG transparente limpo online sem cadastro. Preserve fios nítidos de cabelo e nitidez Full HD grátis no site.",
-      "breadcrumbLabel": "PNG Transparente"
-    },
-    "passport-photo-maker": {
-      "title": "Criador de Foto para Passaporte HD – Tveezal BG",
-      "metaDescription": "Crie fotos para passaporte Índia 35x45mm, EUA 2x2in, Reino Unido e Schengen com fundo Branco Puro ou Azul Passaporte em 100% HD original grátis online.",
-      "breadcrumbLabel": "Foto Passaporte"
-    },
     "passport-photo-blue": {
       "title": "Foto com Fundo Azul Passaporte Online – Tveezal BG",
       "metaDescription": "Troque fundos de retratos para Azul Passaporte (#0066CC) ou branco suave em segundos. Baixe recortes de documento nítidos grátis no Tveezal BG online.",
@@ -105,11 +90,6 @@
       "title": "Removedor de Fundo em Lote (10 Fotos) – Tveezal BG",
       "metaDescription": "Processe até 10 fotos de produtos, veículos ou retratos em um único lote a resolução 100% HD original. Economize horas com o Modo Lote VIP Tveezal BG.",
       "breadcrumbLabel": "Remoção em Lote"
-    },
-    "blur-background": {
-      "title": "Desfocar Fundo Estilo Lente DSLR – Tveezal BG",
-      "metaDescription": "Suavize ambientes movimentados mantendo retratos bem nítidos. Aplique desfoque de fundo realista de lente DSLR grátis em segundos com Tveezal BG.",
-      "breadcrumbLabel": "Desfocar Fundo"
     },
     "ecommerce-background-remover": {
       "title": "Removedor de Fundo para E-Commerce – Tveezal BG",
@@ -1028,147 +1008,6 @@
     "exploreMoreSub": "Veja presets de passaporte, padrões de marketplace, limites de formato e comparativo Grátis vs VIP."
   },
   "tools": {
-    "remove-white-background": {
-      "badge": "Ferramenta de Recorte Transparente",
-      "h1": "Remover Fundo Branco de Qualquer Imagem em HD",
-      "subtitle": "Transforme fotos brancas de estúdio, logotipos, ícones e assinaturas escaneadas em camadas PNG transparente nítidas em segundos mantendo a definição original.",
-      "imageAlt": "Marca transparente com fundo branco removido no Tveezal BG",
-      "highlights": [
-        {
-          "title": "Canais alfa limpos para logos e ícones",
-          "desc": "Remova caixas brancas ao redor de emblemas, adesivos e gráficos sem serrilhados."
-        },
-        {
-          "title": "Pronto para Canva, Figma e apresentações",
-          "desc": "Exporte um PNG nítido que encaixa perfeito sobre temas escuros, banners e cartazes."
-        },
-        {
-          "title": "100% Resolução Original",
-          "desc": "Sem redução forçada nos downloads grátis — até textos finos ficam bem nítidos."
-        }
-      ],
-      "longCopyHeading": "Por que remover caixas brancas sólidas importa para designs e anúncios atuais",
-      "longCopy": [
-        "Um retângulo branco preso ao redor de um logotipo, adesivo ilustrado, assinatura escaneada ou foto de produto destoa imediatamente ao ser aplicado sobre um slide colorido, panfleto estampado, cabeçalho escuro de site ou embalagem. Seleções antigas de varinha mágica deixam bordas degrau em linhas diagonais ou apagam brilhos metálicos e tecidos claros dentro do assunto.",
-        "O Tveezal BG analisa transições de luminância, suavização de bordas e espaços internos fechados como o interior das letras B, O, P e R, ou alças de bolsas, óculos e canecas. Em três a seis segundos no navegador, fundos brancos ou papel levemente sombreado viram transparência alfa real de 32 bits preservando cada pixel da arte.",
-        "Diferente de ferramentas que exigem cadastro prévio ou encolhem downloads gratuitos para miniaturas borradas, nosso estúdio online preserva 100% da resolução original do envio até o PNG final. Aplique marcas transparentes sobre cabeçalhos escuros, miniaturas de vídeo, notas fiscais ou estampas sem halos brancos.",
-        "Como conseguir o resultado mais limpo sempre: escolha um arquivo JPG, PNG ou WEBP nítido de até 15 MB, envie aqui ou pressione Ctrl+V no computador para colar da área de transferência. Antes de baixar em HD, teste rapidamente o fundo Preto Carvão na aba Fundo para checar micro-resíduos ao redor de letras e volte para Transparente.",
-        "Seja montando painéis de parceiros para apresentações, padronizando catálogos de distribuidores, preparando adesivos vinílicos ou digitalizando assinaturas no papel, o Tveezal BG conclui tudo no Chrome, Safari ou celular com exclusão automática pós-processamento."
-      ],
-      "faqs": [
-        {
-          "q": "Remover o fundo branco vai apagar partes brancas do meu produto?",
-          "a": "Não. O Tveezal BG distingue bordas do assunto frente ao fundo externo para que tênis brancos, golas, louças e rótulos fiquem intactos."
-        },
-        {
-          "q": "Qual formato de arquivo é melhor após remover um fundo branco?",
-          "a": "O PNG sem perdas vem selecionado por padrão para preservar a transparência alfa real em banners coloridos, documentos e sites."
-        },
-        {
-          "q": "Funciona bem em capturas de tela, ícones e logotipos com texto?",
-          "a": "Sim. Tipografia de alto contraste, escudos curvos, adesivos e vãos internos fechados são isolados sem halos brancos serrilhados."
-        },
-        {
-          "q": "A exportação transparente grátis é limitada a miniaturas pequenas?",
-          "a": "Nunca. Visitantes baixam até 5 recortes grátis por dia na resolução original 100% sem marcas d'água e sem cadastro."
-        }
-      ],
-      "ctaLabel": "Enviar imagem para deixar transparente"
-    },
-    "transparent-png-maker": {
-      "badge": "Exportação PNG Sem Perdas",
-      "h1": "Criador de PNG Transparente Grátis em 100% HD",
-      "subtitle": "Isole pessoas, frascos de vidro, animais e produtos sobre tela alfa limpa com zero marcas d'água e zero cadastro.",
-      "imageAlt": "Recorte de frasco de perfume em PNG transparente sobre grade quadriculada",
-      "highlights": [
-        {
-          "title": "Sem cadastro obrigatório",
-          "desc": "Comece na hora pelo Chrome, Safari ou celular com 5 recortes HD grátis diários."
-        },
-        {
-          "title": "Precisão em vidro, pelos e cabelo",
-          "desc": "Separação automática preserva frascos translúcidos e fios finos com limpeza."
-        },
-        {
-          "title": "Full-HD e 4K 100% sem compressão",
-          "desc": "Mantenha resolução total em todo download grátis para cartazes e lojas."
-        }
-      ],
-      "longCopyHeading": "Crie ativos PNG transparente reutilizáveis sem softwares pesados de desktop",
-      "longCopy": [
-        "Todo criador de conteúdo, lojista e equipe de marketing precisa de arquivos PNG transparente confiáveis prontos para cartazes, apresentações, anúncios digitais e embalagens. Editores pesados de desktop cobram caro por mês e exigem traçados lentos à caneta, enquanto utilitários simples limitam downloads grátis a prévias pequenas.",
-        "Com o Tveezal BG, transformar retratos internos, frascos, fotos de pets ou eletrônicos em PNG transparente nítido acontece totalmente no navegador em três a seis segundos. Clique em Enviar imagem, arraste o arquivo ou cole com Ctrl+V.",
-        "Nosso Editor de Estúdio trata cachos, tampas translúcidas de perfume, relógios metálicos, vasos de vidro e cantos sombreados com limpeza, salvando um PNG transparente real exatamente na largura e altura originais da câmera. Você também pode segurar Comparar para inspecionar contornos antes de salvar.",
-        "Precisa ir além da transparência depois? Sem sair do editor, teste a sombra projetada realista para dar destaque a produtos em fundos claros, ajuste o desfoque de fundo DSLR ou sincronize créditos diários extras no Telegram via @TveezalBgBot.",
-        "De miniaturas vibrantes e mockups de produtos a retratos corporativos, folhetos festivos e cardápios digitais, cada PNG exportado sai livre de marcas d'água e pronto para uso comercial."
-      ],
-      "faqs": [
-        {
-          "q": "O Criador de PNG Transparente mantém a resolução exata da foto?",
-          "a": "Sim. Imagens Full-HD e 4K permanecem em 100% das dimensões originais em pixels ao salvar pelo Tveezal BG."
-        },
-        {
-          "q": "Por que aparece um xadrez cinza e branco atrás do meu recorte na tela?",
-          "a": "O quadriculado sutil indica transparência alfa real na visualização e nunca aparece no arquivo PNG baixado."
-        },
-        {
-          "q": "Posso converter fotos JPG ou WEBP em PNG transparente?",
-          "a": "Sim. Envie fotos JPG, JPEG, WEBP ou PNG achatados de até 15 MB e exporte automaticamente um PNG com canal alfa real."
-        },
-        {
-          "q": "Os PNGs baixados trazem alguma marca d'água do Tveezal BG?",
-          "a": "Não. Mesmo os downloads diários gratuitos saem totalmente limpos sem marcas d'água ou carimbos."
-        }
-      ],
-      "ctaLabel": "Criar PNG transparente grátis"
-    },
-    "passport-photo-maker": {
-      "badge": "Índia • EUA • Reino Unido • Schengen",
-      "h1": "Criador de Foto para Passaporte Online Grátis em HD",
-      "subtitle": "Transforme retratos de casa ou celular em fotos oficiais para passaporte, visto e documentos com fundo Branco Puro ou Azul Passaporte uniforme em segundos.",
-      "imageAlt": "Retrato de estúdio pronto para foto para passaporte em Branco Puro e Azul Passaporte",
-      "highlights": [
-        {
-          "title": "Predefinições de tamanho oficial",
-          "desc": "Preparado para Índia 35×45 mm, EUA 2×2 in, Reino Unido 35×45 mm e visto Schengen."
-        },
-        {
-          "title": "Bordas nítidas em óculos e golas",
-          "desc": "Preserva tons naturais de pele, óculos, orelhas visíveis e linha do cabelo."
-        },
-        {
-          "title": "Resolução original para impressão",
-          "desc": "Baixe arquivos HD sem compressão ideais para portais governamentais e gráficas."
-        }
-      ],
-      "longCopyHeading": "Preparando fotos compatíveis para passaporte, visto e formulários em casa ou estúdio",
-      "longCopy": [
-        "Portais de passaporte, visto, habilitação, documentos fiscais e vestibulares rejeitam fotos caseiras em segundos quando a parede atrás mostra sombras fortes, textura de papel ou luz amarelada. Ir repetidamente a estúdios locais consome tempo sempre que mudam formatos ou cores exigidas.",
-        "O Tveezal BG facilita a preparação removendo quartos, muros de tijolo e cortinas atrás da cabeça, ombros, orelhas e óculos em segundos. Como o motor preserva fios finos sem cortes duros, trocar para Branco Puro (#FFFFFF) ou Azul Passaporte (#0066CC) fica indistinguível de estúdio.",
-        "Comece com um retrato frontal bem iluminado na altura dos olhos perto de janela uniforme, envie ou cole aqui e selecione Azul Passaporte ou Branco Puro no Editor de Estúdio. Confira os contornos com Comparar antes de baixar em 100% HD original.",
-        "Cada embaixada exige um tom específico: portais indianos e formulários DS-160 de 2×2 polegadas pedem Branco Puro #FFFFFF limpo, enquanto carteiras de motorista, crachás escolares e vistos regionais especificam Azul Passaporte #0066CC ou cinza frio.",
-        "Seja em quiosques digitais com alto movimento presencial ou atualizando seus próprios documentos pelo celular, o Tveezal BG apaga o retrato automaticamente após processar para que fotos de documento nunca fiquem salvas online."
-      ],
-      "faqs": [
-        {
-          "q": "Quais países são atendidos pelas predefinições de passaporte?",
-          "a": "Alterne fácil entre Branco Puro (#FFFFFF) para Índia 35×45mm, EUA 2×2in, Reino Unido e Schengen, ou Azul Passaporte (#0066CC) para documentos."
-        },
-        {
-          "q": "A remoção de fundo distorce brincos, óculos ou cabelos cacheados?",
-          "a": "Não. O Tveezal BG preserva contornos delicados ao redor de armações de óculos, cachos naturais e golas de camisa."
-        },
-        {
-          "q": "A resolução baixada é nítida o bastante para impressão em estúdio a 300 DPI?",
-          "a": "Sim. Como o Tveezal BG mantém 100% dos pixels originais da câmera sem compressão, os retratos imprimem com nitidez."
-        },
-        {
-          "q": "Retratos pessoais de visto e identidade ficam salvos nos servidores?",
-          "a": "Não. Toda foto trafega com segurança e é apagada automaticamente imediatamente após o processamento."
-        }
-      ],
-      "ctaLabel": "Criar foto para passaporte agora"
-    },
     "passport-photo-blue": {
       "badge": "Azul Passaporte (#0066CC)",
       "h1": "Fundo Azul Passaporte (#0066CC) Instantâneo",
@@ -1262,53 +1101,6 @@
         }
       ],
       "ctaLabel": "Iniciar lote de 10 fotos (VIP)"
-    },
-    "blur-background": {
-      "badge": "Estúdio de Profundidade DSLR",
-      "h1": "Desfocar Fundo de Foto Online Como Lente DSLR",
-      "subtitle": "Suavize ambientes bagunçados, multidões e escritórios atrás do retrato ou produto mantendo o assunto principal nítido e vibrante.",
-      "imageAlt": "Retrato com desfoque de fundo DSLR suave aplicado no Tveezal BG",
-      "highlights": [
-        {
-          "title": "Controle de profundidade ajustável",
-          "desc": "Regule a suavidade bokeh de 0px a 20px dentro do Editor de Estúdio."
-        },
-        {
-          "title": "Zero halos borrados",
-          "desc": "O sujeito é separado antes para que cabelos, ombros e golas continuem nítidos."
-        },
-        {
-          "title": "Sombra projetada sutil",
-          "desc": "Combine desfoque de fundo suave com sombra projetada realista de estúdio."
-        }
-      ],
-      "longCopyHeading": "Alcance efeito bokeh natural sem equipamentos fotográficos pesados",
-      "longCopy": [
-        "Fotos comuns de celular deixam mesas de café, cabos no escritório, transeuntes ou estantes em foco bem atrás do rosto ou produto. Aplicativos simples de desfoque radial borram cabelos e orelhas por não separarem primeiro sujeito e fundo.",
-        "O Tveezal BG evita halos isolando antes a camada principal em Full HD e permitindo dosar o desfoque de fundo DSLR entre 0px e 20px somente atrás do sujeito. Cachos, óculos, brincos e lapelas seguem nítidos enquanto o fundo vira um bokeh cinematográfico.",
-        "Abra a aba Desfoque e sombra logo após enviar qualquer retrato, foto de currículo, artesanato ou cena externa. Teste 4px sutis para naturalidade interna ou suba para 16px+ visando separação marcante em perfis do LinkedIn e capas.",
-        "Diferente de fundos artificiais com direção de luz estranha, desfocar levemente o ambiente real preserva reflexos autênticos de pele, tons quentes e sombras verdadeiras elevando a foto ao padrão de lente prime.",
-        "Combine desfoque DSLR com downloads HD completos gratuitos até 5 vezes ao dia sem cadastro, com exclusão automática logo após salvar."
-      ],
-      "faqs": [
-        {
-          "q": "Posso controlar a intensidade do desfoque de fundo?",
-          "a": "Sim! Na aba Desfoque e sombra do Editor de Estúdio arraste o controle DSLR suavemente de 0px até 20px para mais ou menos profundidade."
-        },
-        {
-          "q": "Desfocar o fundo vai embaçar meu rosto ou minha roupa?",
-          "a": "Não. O Tveezal BG isola primeiro o assunto principal para aplicar desfoque apenas na camada do fundo mantendo você nítido."
-        },
-        {
-          "q": "O Desfoque DSLR funciona bem para produtos e artesanato da Etsy?",
-          "a": "Sim. Lojas artesanais costumam aplicar 4px–8px suaves para suavizar bancadas sem tirar o aconchego do ateliê."
-        },
-        {
-          "q": "A exportação HD com desfoque sofre compressão ou ganha marca d'água?",
-          "a": "Nunca. O Tveezal BG exporta fotos em 100% HD original sem marcas d'água."
-        }
-      ],
-      "ctaLabel": "Enviar foto para desfocar fundo"
     },
     "ecommerce-background-remover": {
       "badge": "Amazon • Flipkart • Shopify",

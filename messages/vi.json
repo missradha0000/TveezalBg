@@ -81,21 +81,6 @@
       "metaDescription": "Xem Điều khoản Tveezal BG về lượt HD miễn phí mỗi ngày, gói VIP mua một lần không tự gia hạn, toàn quyền sở hữu bản quyền ảnh của người dùng và sử dụng hợp lý.",
       "breadcrumbLabel": "Điều khoản Dịch vụ"
     },
-    "remove-white-background": {
-      "title": "Xóa Nền Trắng Trực Tuyến Chuẩn HD – Tveezal BG",
-      "metaDescription": "Tách sạch nền trắng quanh logo, chữ ký viết tay và ảnh sản phẩm trong vài giây. Tải miễn phí ảnh tách nền PNG trong suốt 100% HD Gốc sắc nét trên Tveezal BG.",
-      "breadcrumbLabel": "Xóa Nền Trắng"
-    },
-    "transparent-png-maker": {
-      "title": "Công Cụ Tạo PNG Trong Suốt Full HD – Tveezal BG",
-      "metaDescription": "Chuyển mọi ảnh JPG hoặc WEBP thành file PNG trong suốt sắc nét mà không cần đăng ký. Giữ nguyên chi tiết tóc mảnh và độ phân giải Full HD trên Tveezal BG.",
-      "breadcrumbLabel": "Tạo PNG Trong Suốt"
-    },
-    "passport-photo-maker": {
-      "title": "Tạo Nền Ảnh Hộ Chiếu Online Miễn Phí – Tveezal BG",
-      "metaDescription": "Tạo ảnh hộ chiếu Ấn Độ 35x45mm, Mỹ 2x2in, Anh và Schengen với nền Trắng Tinh Khiết hoặc Xanh Hộ Chiếu chuẩn 100% HD Gốc hoàn toàn miễn phí trên Tveezal BG.",
-      "breadcrumbLabel": "Tạo Ảnh Hộ Chiếu"
-    },
     "passport-photo-blue": {
       "title": "Đổi Nền Xanh Ảnh Hộ Chiếu Online – Tveezal BG",
       "metaDescription": "Chuyển nền ảnh chân dung sang Xanh Hộ Chiếu (#0066CC) chuẩn studio hoặc trắng ngà chỉ trong vài giây. Tải miễn phí ảnh thẻ sắc nét sẵn sàng in ấn trên Tveezal BG.",
@@ -105,11 +90,6 @@
       "title": "Xóa Phông Nền Hàng Loạt (10 Ảnh) – Tveezal BG",
       "metaDescription": "Xử lý cùng lúc tới 10 ảnh sản phẩm, xe cộ hoặc chân dung trong một lô giữ nguyên 100% HD Gốc. Tiết kiệm hàng giờ dựng danh mục với chế độ VIP trên Tveezal BG.",
       "breadcrumbLabel": "Xóa Nền Hàng Loạt"
-    },
-    "blur-background": {
-      "title": "Làm Mờ Phông Nền Ảnh Như Máy DSLR – Tveezal BG",
-      "metaDescription": "Làm mềm hậu cảnh phòng bừa bộn và phố đông người trong khi vẫn giữ chủ thể sắc nét tuyệt đối. Thêm hiệu ứng xóa phông ống kính DSLR miễn phí với Tveezal BG.",
-      "breadcrumbLabel": "Làm Mờ Phông Nền"
     },
     "ecommerce-background-remover": {
       "title": "Xóa Phông Ảnh Sản Phẩm Sàn TMĐT – Tveezal BG",
@@ -1028,147 +1008,6 @@
     "exploreMoreSub": "Xem nhanh thông số ảnh hộ chiếu, yêu cầu sàn thương mại điện tử, giới hạn định dạng và so sánh Miễn phí vs VIP."
   },
   "tools": {
-    "remove-white-background": {
-      "badge": "Công cụ Tách nền Trong suốt",
-      "h1": "Xóa Nền Trắng Khỏi Mọi Hình Ảnh Chuẩn HD",
-      "subtitle": "Biến ảnh nền trắng tinh, logo, biểu tượng và chữ ký scan thành lớp phủ PNG trong suốt sạch sẽ chỉ trong vài giây — giữ trọn độ nét nguyên bản.",
-      "imageAlt": "Biểu trưng thương hiệu trong suốt đã xóa nền trắng trên Tveezal BG",
-      "highlights": [
-        {
-          "title": "Kênh Alpha Sạch Cho Logo & Biểu Tượng",
-          "desc": "Gỡ bỏ hoàn toàn khung trắng quanh huy hiệu, nhãn dán và đồ họa mà không bị răng cưa."
-        },
-        {
-          "title": "Sẵn Sàng Cho Canva, Figma & Trang Chiếu",
-          "desc": "Xuất tệp PNG sắc nét đặt mượt mà lên nền tối, ảnh bìa banner và áp phích."
-        },
-        {
-          "title": "100% Độ Phân Giải Gốc",
-          "desc": "Không giảm kích thước trên bản miễn phí — ngay cả chữ nhỏ tinh xảo vẫn sắc lẹm."
-        }
-      ],
-      "longCopyHeading": "Vì Sao Loại Bỏ Khung Nền Trắng Lại Quan Trọng Cho Thiết Kế & Gian Hàng Hiện Đại",
-      "longCopy": [
-        "Một ô vuông trắng cứng nhắc kẹt quanh biểu tượng thương hiệu, hình minh họa sticker, chữ ký bút mực hay ảnh chụp sản phẩm sẽ lập tức trở nên lạc lõng khi bạn đặt tài sản đó lên slide màu, tờ rơi hoa văn, tiêu đề website nền tối hoặc mockup bao bì. Những công cụ đũa phép thế hệ cũ thường để lại răng cưa nham nhở dọc đường chéo hoặc lỡ tay xóa mất điểm nhấn kim loại sáng và chữ nhãn màu nhạt ngay bên trong vật thể.",
-        "Tveezal BG phân tích ranh giới chuyển sáng, xử lý khử răng cưa và nhận diện cả các khoảng trống khép kín bên trong chữ cái như B, O, P, R hay phần quai túi xách, gọng kính râm và tay cầm ly sứ. Chỉ trong ba đến sáu giây ngay trên trình duyệt, nền trắng đặc hoặc nền giấy hơi ám bóng được chuyển thành kênh trong suốt alpha 32-bit thực thụ mà vẫn giữ nguyên vẹn từng điểm ảnh đồ họa.",
-        "Không giống những quy trình ép nhà thiết kế đăng ký tài khoản hoặc thu nhỏ file xuất miễn phí thành ảnh xem trước mờ nhòe, studio trực tuyến của chúng tôi duy trì 100% độ phân giải gốc từ lúc tải lên đến khi tải PNG. Đặt logo trong suốt lên nền đen than chì, ảnh bìa video, hóa đơn PDF hay mockup áo thun mà không bao giờ gặp quầng trắng lởm chởm quanh nét cong.",
-        "Mẹo để lần nào cũng có kết quả trong suốt hoàn hảo: chọn tệp JPG, PNG hoặc WEBP độ tương phản tốt tối đa 15 MB, tải lên tại đây hoặc nhấn Ctrl+V trên máy tính để dán thẳng ảnh chụp màn hình và chờ vài giây tách tự động. Trước khi bấm Tải HD, hãy thử bấm sang ô Đen Than Chì trong thẻ Phông nền của Studio Editor để kiểm tra chấm thừa quanh chữ nhỏ, rồi chuyển lại ô Trong suốt trước khi lưu.",
-        "Dù bạn đang dựng trang đối tác cho hồ sơ gọi vốn, chuẩn hóa ảnh danh mục nhà phân phối lên banner cửa hàng, chuẩn bị sticker in decal hay biến ảnh chụp tờ ký duyệt thành chữ ký số sạch đẹp, Tveezal BG hoàn tất toàn bộ trên Chrome, Safari hay trình duyệt di động cùng cơ chế tự động xóa tệp sau xử lý để bảo vệ quyền riêng tư."
-      ],
-      "faqs": [
-        {
-          "q": "Xóa nền trắng có vô tình làm mất các chi tiết màu trắng sáng bên trong sản phẩm không?",
-          "a": "Không. Tveezal BG phân biệt rõ cạnh của chủ thể tiền cảnh với nền xung quanh nên giày sneaker trắng, cổ áo sơ mi, bát sứ trắng và nhãn sản phẩm đều nguyên vẹn."
-        },
-        {
-          "q": "Sau khi xóa nền trắng thì nên lưu ở định dạng tệp nào tốt nhất?",
-          "a": "PNG không suy hao được chọn làm mặc định để bảo toàn hoàn hảo độ trong suốt alpha khi bạn ghép ảnh lên banner màu, tài liệu hoặc website."
-        },
-        {
-          "q": "Công cụ có xử lý sạch ảnh chụp màn hình, icon và logo dạng chữ không?",
-          "a": "Có. Chữ viết tương phản cao, huy hiệu bo cong, nhãn dán và các khe kín bên trong chữ đều được tách mượt mà không để lại viền trắng bậc thang."
-        },
-        {
-          "q": "Lượt xuất ảnh trong suốt miễn phí có bị giới hạn kích thước nhỏ không?",
-          "a": "Không bao giờ. Khách dùng miễn phí xuất tới 5 ảnh mỗi ngày ở trọn 100% độ phân giải nguồn gốc, không logo chìm và không cần đăng ký."
-        }
-      ],
-      "ctaLabel": "Tải Ảnh Lên Để Làm Trong Suốt"
-    },
-    "transparent-png-maker": {
-      "badge": "Xuất PNG Không Suy Hao",
-      "h1": "Công Cụ Tạo PNG Trong Suốt Miễn Phí 100% HD Gốc",
-      "subtitle": "Cô lập người, chai thủy tinh, thú cưng và sản phẩm lên nền trong suốt sạch sẽ hoàn toàn không logo chìm và không cần đăng ký.",
-      "imageAlt": "Ảnh tách nền PNG trong suốt chai nước hoa trên nền ca-rô",
-      "highlights": [
-        {
-          "title": "Không Cần Đăng Ký Tài Khoản",
-          "desc": "Bắt đầu ngay trên Chrome, Safari hoặc trình duyệt điện thoại với 5 lượt HD miễn phí mỗi ngày."
-        },
-        {
-          "title": "Chuẩn Xác Từng Sợi Tóc, Lông & Thủy Tinh",
-          "desc": "Kỹ thuật tách biên tự động giữ trọn độ trong của đồ thủy tinh và từng lọn tóc mảnh."
-        },
-        {
-          "title": "100% Full-HD & 4K Không Nén",
-          "desc": "Giữ đủ độ phân giải gốc cho mọi lượt tải miễn phí dùng cho poster, thumbnail và gian hàng."
-        }
-      ],
-      "longCopyHeading": "Tạo Tài Nguyên PNG Trong Suốt Tái Sử Dụng Mà Không Cần Phần Mềm Nặng",
-      "longCopy": [
-        "Mọi nhà sáng tạo nội dung số, chủ doanh nghiệp nhỏ và đội ngũ marketing đều cần kho ảnh PNG trong suốt đáng tin cậy sẵn sàng ghép vào poster, bài thuyết trình, quảng cáo số và thiết kế bao bì. Các phần mềm đồ họa máy tính cồng kềnh đòi hỏi cước thuê bao đắt đỏ và thao tác pen-tool chậm chạp, trong khi công cụ web thông thường hay bắt đăng nhập hoặc hạ chất lượng ảnh miễn phí.",
-        "Với Tveezal BG, biến mọi bức chân dung trong phòng bừa bộn, chai mỹ phẩm, ảnh cún cưng hay phụ kiện công nghệ thành tệp PNG trong suốt sắc nét diễn ra hoàn toàn trong trình duyệt chỉ mất 3 đến 6 giây. Chỉ việc nhấp Tải Ảnh Lên, kéo thả tệp hoặc nhấn Ctrl+V dán ảnh từ khay nhớ tạm.",
-        "Studio Editor của chúng tôi xử lý mượt mà lọn tóc xoăn, nắp chai nước hoa xuyên sáng, đồng hồ kim loại, bình hoa thủy tinh và các góc khuất tối, xuất tệp PNG trong suốt giữ đúng kích thước pixel gốc của máy ảnh. Bạn cũng có thể giữ nút So sánh để đối chiếu viền chủ thể với ảnh gốc trước khi lưu.",
-        "Cần nhiều hơn một nền trong suốt đơn thuần? Ngay trong cùng không gian chỉnh sửa đó, hãy thử hiệu ứng Bóng Đổ Chân Thực giúp sản phẩm nổi khối trên trang web sáng màu, điều chỉnh làm mờ phông nền DSLR hoặc kết nối thêm lượt dùng hằng ngày qua Telegram @TveezalBgBot để luồng thiết kế không bao giờ bị gián đoạn.",
-        "Từ việc dựng ảnh thu nhỏ video bắt mắt và mockup sản phẩm quà tặng tới làm ảnh hồ sơ nhân sự, tờ rơi lễ hội và thực đơn quán cà phê, mọi tệp PNG tải về đều sạch bóng logo chìm và sẵn sàng cho cả ấn phẩm in lẫn hiển thị web."
-      ],
-      "faqs": [
-        {
-          "q": "Công cụ Tạo PNG Trong Suốt có giữ đúng độ phân giải ảnh ban đầu của tôi không?",
-          "a": "Có. Cả ảnh Full-HD lẫn 4K đều giữ trọn vẹn 100% kích thước điểm ảnh gốc khi lưu từ Tveezal BG."
-        },
-        {
-          "q": "Vì sao ảnh tách nền hiện ô bàn cờ ca-rô phía sau trên màn hình?",
-          "a": "Lưới ô ca-rô xám-trắng nhạt là quy ước hiển thị vùng không gian alpha trong suốt thực thụ và hoàn toàn không lưu vào bên trong tệp PNG tải về của bạn."
-        },
-        {
-          "q": "Tôi có thể chuyển ảnh JPG hoặc WEBP sang PNG trong suốt được không?",
-          "a": "Có. Tải lên tệp JPG, JPEG, WEBP hoặc PNG nền đặc tối đa 15 MB để nhận về file PNG có kênh alpha trong suốt tự động."
-        },
-        {
-          "q": "Các tệp PNG tải về có dính logo chìm Tveezal BG nào không?",
-          "a": "Không. Ngay cả lượt tải miễn phí mỗi ngày cũng hoàn toàn không có logo chìm hay dấu đóng góc."
-        }
-      ],
-      "ctaLabel": "Tạo PNG Trong Suốt Miễn Phí"
-    },
-    "passport-photo-maker": {
-      "badge": "Ấn Độ • Mỹ • Anh • Schengen",
-      "h1": "Tạo Nền Ảnh Hộ Chiếu Trực Tuyến Chuẩn HD Miễn Phí",
-      "subtitle": "Chuyển ảnh chân dung chụp tại nhà hay bằng điện thoại thành ảnh hộ chiếu, visa, thẻ PAN và thẻ căn cước với nền Trắng Tinh Khiết hoặc Xanh Hộ Chiếu chỉ trong vài giây.",
-      "imageAlt": "Ảnh chân dung chuẩn chỉnh sẵn sàng cho khung nền Trắng Tinh Khiết và Xanh Hộ Chiếu",
-      "highlights": [
-        {
-          "title": "Mẫu Kích Thước Chính Thức",
-          "desc": "Thiết kế cho chuẩn hộ chiếu Ấn Độ 35×45 mm, Mỹ 2×2 in, Anh 35×45 mm và visa Schengen."
-        },
-        {
-          "title": "Giữ Nét Kính & Cổ Áo Tự Nhiên",
-          "desc": "Bảo toàn tông da trung thực, gọng kính mắt, phần tai lộ rõ và đường chân tóc."
-        },
-        {
-          "title": "Độ Phân Giải Gốc Sắc Nét Để In",
-          "desc": "Tải tệp HD không nén lý tưởng cho cổng dịch vụ công trực tuyến và in tiệm ảnh."
-        }
-      ],
-      "longCopyHeading": "Chuẩn Bị Ảnh Hộ Chiếu, Visa Và Hồ Sơ Đạt Chuẩn Ngay Tại Nhà Hoặc Studio",
-      "longCopy": [
-        "Hầu hết cổng nộp hộ chiếu, thị thực, bằng lái xe, thẻ PAN và hồ sơ thi đại học đều từ chối ảnh tự chụp tại nhà chỉ trong vài giây nếu bức tường phía sau lộ bóng đổ loang lổ, hoa văn giấy dán tường, ánh đèn vàng hoặc lệch màu. Chạy ra tiệm ảnh nhiều lần mỗi khi cần kích thước hay màu nền theo quốc gia khác nhau vừa tốn thời gian vừa bất tiện.",
-        "Tveezal BG đơn giản hóa khâu chuẩn bị ảnh thẻ chính thức bằng cách bóc tách sạch sẽ tường phòng ngủ, tường gạch hoặc rèm cửa phía sau đầu, vai, tai và kính mắt chỉ trong vài giây. Nhờ bộ máy tách cạnh xử lý gọn sợi tóc mảnh mà không cắt cụt, việc đổi sang nền Trắng Tinh Khiết (#FFFFFF) hoặc Xanh Hộ Chiếu (#0066CC) trông chuẩn mực như chụp trong phòng studio.",
-        "Hãy bắt đầu với một bức chân dung chụp chính diện ngang tầm mắt dưới ánh sáng cửa sổ đều, tải lên hoặc dán vào đây rồi chọn Xanh Hộ Chiếu hoặc Trắng Tinh Khiết ngay trong Studio Editor. Kiểm tra kỹ đường tách quanh cổ áo sơ mi và gọng kính bằng nút Giữ để So sánh trước khi nhấn Tải Xuống 100% HD Gốc.",
-        "Mỗi đại sứ quán quy định sắc độ nền riêng: hồ sơ hộ chiếu Ấn Độ, cập nhật Aadhaar và mẫu DS-160 2×2 in của Mỹ yêu cầu nền trắng sáng hoặc Trắng Tinh Khiết #FFFFFF, trong khi nhiều bằng lái xe, thẻ sinh viên và visa khu vực chỉ định sắc Xanh Hộ Chiếu #0066CC hoặc xám mát trung tính.",
-        "Dù bạn đang vận hành điểm chụp ảnh dịch vụ công phục vụ hàng chục khách mỗi chiều hay tự cập nhật giấy tờ xuất cảnh ngay trên điện thoại tại nhà, Tveezal BG luôn tự động xóa ảnh chân dung cá nhân ngay sau khi xử lý để dữ liệu nhạy cảm không bao giờ tồn lưu trên mạng."
-      ],
-      "faqs": [
-        {
-          "q": "Các mẫu phông nền ảnh hộ chiếu đáp ứng tiêu chuẩn quốc gia nào?",
-          "a": "Dễ dàng chuyển giữa Trắng Tinh Khiết (#FFFFFF) cho chuẩn Ấn Độ 35×45mm, Mỹ 2×2in, Anh và Schengen, hoặc Xanh Hộ Chiếu (#0066CC) cho giấy tờ và bằng lái."
-        },
-        {
-          "q": "Việc xóa nền có làm méo khuyên tai, mắt kính hay tóc xoăn không?",
-          "a": "Không. Tveezal BG giữ nguyên đường nét tinh tế quanh gọng kính, kết cấu tóc tự nhiên và cổ áo sơ mi."
-        },
-        {
-          "q": "Độ phân giải tải về có đủ rõ để in ảnh 300 DPI ngoài tiệm không?",
-          "a": "Có. Vì Tveezal BG giữ lại 100% điểm ảnh gốc từ máy ảnh mà không nén giảm, ảnh thẻ in ra giấy rất sắc nét."
-        },
-        {
-          "q": "Ảnh chứng minh và visa cá nhân có bị lưu lại trên máy chủ không?",
-          "a": "Không. Mọi ảnh được truyền bảo mật và tự động xóa vĩnh viễn ngay sau khi quá trình xử lý kết thúc."
-        }
-      ],
-      "ctaLabel": "Tạo Ảnh Hộ Chiếu Ngay"
-    },
     "passport-photo-blue": {
       "badge": "Xanh Hộ Chiếu (#0066CC)",
       "h1": "Đổi Nền Ảnh Hộ Chiếu Sang Xanh Hộ Chiếu (#0066CC) Tức Thì",
@@ -1262,53 +1101,6 @@
         }
       ],
       "ctaLabel": "Bắt Đầu Xử Lý Lô 10 Ảnh (VIP)"
-    },
-    "blur-background": {
-      "badge": "Studio Xóa Phông DSLR",
-      "h1": "Làm Mờ Phông Nền Ảnh Online Như Ống Kính DSLR Chuyên Nghiệp",
-      "subtitle": "Làm dịu khung cảnh phòng ốc lộn xộn, đám đông và bàn làm việc phía sau ảnh chân dung hay sản phẩm trong khi giữ chủ thể sắc nét sống động.",
-      "imageAlt": "Ảnh chân dung được áp dụng hiệu ứng làm mờ phông nền DSLR mượt mà trong Tveezal BG",
-      "highlights": [
-        {
-          "title": "Thanh Trượt Độ Sâu Tùy Chỉnh",
-          "desc": "Tinh chỉnh độ mịn bokeh từ 0px đến 20px ngay trong Studio Editor."
-        },
-        {
-          "title": "Không Lem Viền Đục Quanh Tóc",
-          "desc": "Chủ thể được tách trước nên tóc, vai và cổ áo luôn sắc nét tuyệt đối."
-        },
-        {
-          "title": "Kết Hợp Thêm Bóng Đổ Nhẹ",
-          "desc": "Phối hợp làm mờ phông nền cùng bóng đổ tự nhiên mang lại nét hoàn thiện chuẩn studio."
-        }
-      ],
-      "longCopyHeading": "Đạt Hiệu Ứng Xóa Phông Độ Sâu Trường Ảnh Tự Nhiên Không Cần Máy Ảnh Nặng",
-      "longCopy": [
-        "Ảnh chụp nhanh từ điện thoại thường khiến mặt bàn quán cà phê ngổn ngang, dây cáp rối, người qua đường hay giá sách chật chội hiện lên rõ mồn một ngay sau gương mặt hoặc sản phẩm của bạn. Các app làm mờ tỏa tròn thông thường lại bôi nhòe cả lọn tóc và vành tai vì không tách được lớp chủ thể khỏi hậu cảnh.",
-        "Tveezal BG ngăn chặn lỗi nhòe viền bằng cách cô lập lớp chủ thể tiền cảnh ở độ nét Full HD trước, rồi mới cho phép bạn kéo độ mờ ống kính DSLR từ 0px đến 20px riêng lên phần hậu cảnh thật phía sau. Nhờ vậy, lọn tóc xoăn, gọng kính, khuyên tai và ve áo giữ độ nét căng trong khi cảnh vật gây xao nhãng tan dần thành bokeh điện ảnh.",
-        "Mở thẻ Làm mờ & Bóng ngay sau khi tải lên bất kỳ ảnh chân dung, ảnh CV, sản phẩm thủ công hay ảnh dạo phố nào. Thoải mái thử mức mờ nhẹ 4px cho cảm giác không gian chân thực, hoặc tăng lên từ 16px trở lên để tách biệt nổi bật cho ảnh đại diện LinkedIn và ảnh giới thiệu video.",
-        "Khác với việc ghép thay nền nhân tạo dễ lộ sự chênh lệch hướng sáng, việc làm mờ nhẹ chính không gian thật của bạn giữ trọn phản chiếu da trung thực, độ ấm màu tự nhiên và bóng sáng hài hòa như chụp bằng ống kính khẩu lớn.",
-        "Bạn có thể kết hợp làm mờ phông nền DSLR cùng lượt tải HD nguyên nét miễn phí tới 5 lần mỗi ngày không cần đăng ký, và ảnh riêng tư luôn tự động xóa ngay sau khi lưu."
-      ],
-      "faqs": [
-        {
-          "q": "Tôi có thể kiểm soát mức độ mạnh nhẹ của hiệu ứng làm mờ phông nền không?",
-          "a": "Có! Trong thẻ Làm mờ & Bóng của Studio Editor, kéo thanh trượt Làm Mờ Phông Nền DSLR mượt mà từ 0px đến 20px để chọn độ nông sâu tùy thích."
-        },
-        {
-          "q": "Khi làm mờ hậu cảnh thì khuôn mặt hoặc trang phục có bị mờ theo không?",
-          "a": "Không. Tveezal BG tách riêng chủ thể tiền cảnh trước nên hiệu ứng làm mờ chỉ áp dụng lên lớp nền trong khi chủ thể vẫn sắc nét."
-        },
-        {
-          "q": "Tính năng làm mờ DSLR có dùng tốt cho sản phẩm và đồ thủ công Etsy không?",
-          "a": "Có. Các cửa hàng thủ công và đồ vintage thường dùng mức mờ nhẹ 4px–8px để giữ nét ấm áp của xưởng làm việc mà che bớt đồ đạc bừa bộn."
-        },
-        {
-          "q": "Ảnh HD sau khi làm mờ nền có bị nén hay đóng logo chìm không?",
-          "a": "Không bao giờ. Tveezal BG xuất ảnh 100% HD Gốc hoàn toàn không logo chìm."
-        }
-      ],
-      "ctaLabel": "Tải Ảnh Để Làm Mờ Phông Nền"
     },
     "ecommerce-background-remover": {
       "badge": "Amazon • Flipkart • Shopify",

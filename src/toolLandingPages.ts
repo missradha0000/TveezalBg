@@ -10,22 +10,6 @@ export interface ToolMediaConfig {
 }
 
 export const TOOL_MEDIA_CONFIG: Record<ToolPageSlug, ToolMediaConfig> = {
-  'remove-white-background': {
-    image: '/assets/media/tveezal-bg-brand-logo.webp',
-    imageWidth: 1600,
-    imageHeight: 1600,
-  },
-  'transparent-png-maker': {
-    image: '/assets/media/tveezal-bg-product-ecommerce-cutout.webp',
-    imageWidth: 1920,
-    imageHeight: 1280,
-  },
-  'passport-photo-maker': {
-    image: '/assets/media/tveezal-bg-portrait-hair-cutout.webp',
-    imageWidth: 1264,
-    imageHeight: 1632,
-    presetBg: '#FFFFFF',
-  },
   'passport-photo-blue': {
     image: '/assets/media/tveezal-bg-portrait-hair-cutout.webp',
     imageWidth: 1264,
@@ -37,11 +21,6 @@ export const TOOL_MEDIA_CONFIG: Record<ToolPageSlug, ToolMediaConfig> = {
     imageWidth: 1376,
     imageHeight: 768,
     isVipBatch: true,
-  },
-  'blur-background': {
-    image: '/assets/media/tveezal-bg-hero-before-after.webp',
-    imageWidth: 1920,
-    imageHeight: 1280,
   },
   'ecommerce-background-remover': {
     image: '/assets/media/tveezal-bg-product-ecommerce-cutout.webp',

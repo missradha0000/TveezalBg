@@ -81,21 +81,6 @@
       "metaDescription": "Tinjau ketentuan Tveezal BG mengenai kredit HD harian gratis, paket VIP sekali bayar tanpa auto-debit, hak cipta gambar penuh milik pengguna, dan aturan pakai.",
       "breadcrumbLabel": "Syarat & Ketentuan"
     },
-    "remove-white-background": {
-      "title": "Hapus Latar Belakang Putih Online – Tveezal BG",
-      "metaDescription": "Singkirkan latar putih polos dari logo, tanda tangan, dan produk dalam hitungan detik. Unduh potongan PNG Transparan 100% HD asli secara gratis di situs.",
-      "breadcrumbLabel": "Hapus Latar Putih"
-    },
-    "transparent-png-maker": {
-      "title": "Pembuat PNG Transparan Full HD – Tveezal BG",
-      "metaDescription": "Ubah foto JPG atau WEBP apa pun menjadi PNG Transparan bersih online tanpa daftar. Pertahankan tepi rambut tajam dan kejernihan Full HD asli gratis.",
-      "breadcrumbLabel": "Pembuat PNG Transparan"
-    },
-    "passport-photo-maker": {
-      "title": "Pembuat Pasfoto Online Gratis HD – Tveezal BG",
-      "metaDescription": "Buat pasfoto resmi India 35x45mm, AS 2x2in, Inggris, dan Schengen dengan latar Putih Murni atau Biru Paspor dalam 100% HD asli secara gratis online.",
-      "breadcrumbLabel": "Pembuat Pasfoto"
-    },
     "passport-photo-blue": {
       "title": "Alat Pasfoto Latar Biru Paspor – Tveezal BG",
       "metaDescription": "Ubah latar potret menjadi Biru Paspor (#0066CC) atau putih studio yang rapi dalam hitungan detik. Unduh potongan foto ID siap cetak gratis di Tveezal BG.",
@@ -105,11 +90,6 @@
       "title": "Hapus Latar Belakang Massal (10 Foto) – Tveezal BG",
       "metaDescription": "Proses hingga 10 foto produk, kendaraan, atau potret model sekaligus pada resolusi 100% HD asli. Hemat waktu katalog dengan Mode Kelompok VIP Tveezal BG.",
       "breadcrumbLabel": "Penghapus Massal"
-    },
-    "blur-background": {
-      "title": "Blur Latar Belakang Seperti DSLR – Tveezal BG",
-      "metaDescription": "Haluskan ruangan atau jalanan ramai sambil menjaga potret tetap sangat tajam. Tambahkan blur latar belakang lensa DSLR realistis gratis dalam detik online.",
-      "breadcrumbLabel": "Blur Latar Belakang"
     },
     "ecommerce-background-remover": {
       "title": "Penghapus Latar Produk E-Commerce – Tveezal BG",
@@ -1028,147 +1008,6 @@
     "exploreMoreSub": "Tinjau preset paspor, spesifikasi marketplace, batas format, serta perbandingan Gratis vs VIP."
   },
   "tools": {
-    "remove-white-background": {
-      "badge": "Alat Potongan Transparan",
-      "h1": "Hapus Latar Belakang Putih Gambar Apa Pun dalam HD",
-      "subtitle": "Ubah foto studio putih solid, logo, ikon, dan pindaian tanda tangan menjadi lapisan PNG Transparan bersih dalam detik—menjaga ketajaman penuh.",
-      "imageAlt": "Logo merek transparan dengan latar putih terhapus di Tveezal BG",
-      "highlights": [
-        {
-          "title": "Kanal Alfa Logo & Ikon Bersih",
-          "desc": "Singkirkan kotak putih di sekitar lambang, stiker, dan grafis tanpa piksel bergerigi."
-        },
-        {
-          "title": "Siap untuk Canva, Figma & Slide",
-          "desc": "Ekspor file PNG tajam yang menempel rapi di atas tema gelap, spanduk, dan poster."
-        },
-        {
-          "title": "100% Resolusi Asli",
-          "desc": "Tanpa pengecilan paksa pada unduhan gratis—bahkan teks kecil tetap tajam."
-        }
-      ],
-      "longCopyHeading": "Mengapa Menghapus Kotak Putih Polos Penting untuk Desain & Katalog Modern",
-      "longCopy": [
-        "Kotak putih polos yang menempel di sekitar logo merek, ilustrasi stiker, tanda tangan tinta, atau foto produk langsung terlihat janggal saat dipasang di atas slide berwarna, selebaran bermotif, tajuk situs mode gelap, maupun mockup kemasan. Alat seleksi tongkat ajaib lama sering menyisakan tepi bergerigi atau tidak sengaja menghapus kilau logam dan kain terang.",
-        "Tveezal BG mengevaluasi peralihan pencahayaan, penghalusan tepi, serta ruang tertutup di dalam huruf seperti B, O, P, dan R, maupun pegangan tas, kacamata hitam, dan cangkir keramik. Dalam tiga hingga enam detik di peramban, kertas putih atau sedikit berbayang langsung berubah menjadi kanal transparansi alfa 32-bit sejati sambil mempertahankan setiap piksel.",
-        "Berbeda dari layanan yang mewajibkan daftar akun lebih dulu atau menyusutkan unduhan gratis menjadi pratinjau buram, studio online kami menjaga 100% resolusi asli dari unggah hingga unduh PNG. Tempelkan logo transparan bersih di atas header gelap, thumbnail video, faktur digital, atau kaos tanpa tepi putih kapur.",
-        "Cara memperoleh hasil transparan terbersih setiap saat: pilih file JPG, PNG, atau WEBP kontras tinggi hingga 15 MB, unggah atau tekan Ctrl+V di desktop. Sebelum mengeklik Unduh HD, alihkan sebentar ke Hitam Arang di tab Latar Belakang untuk memeriksa sisa noda halus lalu kembali ke Transparan sebelum menyimpan.",
-        "Baik saat menyusun dinding logo mitra untuk presentasi, merapikan katalog distributor menjadi spanduk seragam, membuat stiker vinil cetak, atau mendigitalkan tanda tangan persetujuan kertas, Tveezal BG menuntaskan semuanya dengan penghapusan otomatis demi privasi."
-      ],
-      "faqs": [
-        {
-          "q": "Apakah menghapus latar putih akan menghapus detail putih terang pada produk saya?",
-          "a": "Tidak. Tveezal BG membedakan tepi subjek dari kanvas luar sehingga sepatu putih, kerah kemeja, mangkuk porselen, dan label produk tetap utuh."
-        },
-        {
-          "q": "Format file apa yang terbaik setelah menghapus latar belakang putih?",
-          "a": "PNG tanpa hilang dipilih secara baku agar transparansi alfa sejati terjaga saat Anda meletakkan potongan objek di atas spanduk berwarna atau dokumen."
-        },
-        {
-          "q": "Apakah berfungsi rapi pada tangkapan layar, ikon, dan logo teks?",
-          "a": "Ya. Tipografi kontras tinggi, lambang melengkung, stiker, dan celah huruf tertutup terisolasi mulus tanpa pinggiran putih kasar."
-        },
-        {
-          "q": "Apakah ekspor transparan gratis dibatasi pada dimensi mini saja?",
-          "a": "Tidak pernah. Pengunjung dapat mengekspor hingga 5 potongan gratis per hari pada resolusi sumber 100% asli tanpa tanda air."
-        }
-      ],
-      "ctaLabel": "Unggah Gambar untuk Jadi Transparan"
-    },
-    "transparent-png-maker": {
-      "badge": "Ekspor PNG Tanpa Hilang Kualitas",
-      "h1": "Pembuat PNG Transparan Gratis dalam 100% HD Asli",
-      "subtitle": "Isolasi orang, botol kaca, hewan peliharaan, dan produk ke atas kanvas alfa bersih tanpa tanda air dan tanpa perlu mendaftar.",
-      "imageAlt": "Potongan botol parfum PNG Transparan di atas latar kotak transparan",
-      "highlights": [
-        {
-          "title": "Tanpa Perlu Daftar",
-          "desc": "Mulai seketika di Chrome, Safari, atau peramban seluler dengan 5 potongan HD gratis setiap hari."
-        },
-        {
-          "title": "Presisi Kaca, Bulu & Rambut",
-          "desc": "Pemisahan tepi otomatis mempertahankan kaca bening dan helai halus secara bersih."
-        },
-        {
-          "title": "Full-HD & 4K 100% Tanpa Kompresi",
-          "desc": "Pertahankan resolusi penuh pada setiap unduhan gratis untuk poster dan toko online."
-        }
-      ],
-      "longCopyHeading": "Bangun Aset PNG Transparan Siap Pakai Tanpa Software Desktop Berat",
-      "longCopy": [
-        "Setiap kreator konten, pemilik usaha kecil, dan tim pemasaran memerlukan file PNG Transparan andal yang siap ditempel ke poster, presentasi, iklan digital, maupun desain kemasan. Editor desktop berat menuntut biaya bulanan mahal dan penelusuran manual lambat, sedangkan alat biasa membatasi unduhan gratis.",
-        "Dengan Tveezal BG, mengubah potret dalam ruangan ramai, botol produk, foto hewan peliharaan, atau gawai menjadi PNG Transparan tajam berlangsung penuh di peramban dalam tiga hingga enam detik. Cukup klik Unggah gambar, seret file, atau tempel lewat Ctrl+V.",
-        "Studio Editor kami menangani rambut keriting, tutup parfum bening, jam logam, vas kaca, dan sudut berbayang dengan rapi, menyimpan file PNG Transparan sejati persis pada lebar serta tinggi piksel kamera asli. Tahan tombol Bandingkan untuk memeriksa garis luar sebelum menyimpan.",
-        "Butuh lebih dari sekadar transparan nanti? Di ruang edit yang sama, uji bayangan jatuh realistis agar produk tampak menonjol di halaman terang, sesuaikan blur latar belakang DSLR, atau sinkronkan kredit harian ekstra lewat Telegram @TveezalBgBot.",
-        "Dari menyiapkan thumbnail menarik dan mockup suvenir hingga foto tim, brosur acara, dan papan menu kafe, setiap file PNG keluar bersih tanpa tanda air dan siap pakai secara komersial."
-      ],
-      "faqs": [
-        {
-          "q": "Apakah Pembuat PNG Transparan menjaga resolusi asli foto saya?",
-          "a": "Ya. Gambar Full-HD maupun 4K tetap berada pada 100% dimensi piksel asli saat disimpan dari Tveezal BG."
-        },
-        {
-          "q": "Mengapa potongan saya menampilkan latar kotak abu-putih di layar?",
-          "a": "Pola papan catur halus tersebut menandakan ruang alfa transparan sejati di layar dan tidak pernah ikut tersimpan ke dalam file PNG unduhan."
-        },
-        {
-          "q": "Bisakah saya mengubah gambar JPG atau WEBP menjadi PNG Transparan?",
-          "a": "Ya. Unggah foto JPG, JPEG, WEBP, atau PNG datar hingga 15 MB untuk otomatis diekspor menjadi PNG Transparan kanal alfa."
-        },
-        {
-          "q": "Apakah hasil unduhan PNG membawa tanda air Tveezal BG?",
-          "a": "Tidak. Unduhan gratis harian sekalipun sepenuhnya bebas dari tanda air atau cap sudut."
-        }
-      ],
-      "ctaLabel": "Buat PNG Transparan Gratis"
-    },
-    "passport-photo-maker": {
-      "badge": "India • AS • Inggris • Schengen",
-      "h1": "Pembuat Latar Pasfoto Online Gratis dalam HD",
-      "subtitle": "Ubah potret rumah atau ponsel menjadi pasfoto resmi, foto visa, dan kartu ID berlatar Putih Murni atau Biru Paspor seragam dalam detik.",
-      "imageAlt": "Potret studio siap untuk bingkai pasfoto latar Putih Murni dan Biru Paspor",
-      "highlights": [
-        {
-          "title": "Preset Ukuran Resmi",
-          "desc": "Dibuat untuk paspor India 35×45 mm, AS 2×2 in, Inggris 35×45 mm, serta aplikasi visa Schengen."
-        },
-        {
-          "title": "Tepi Kacamata & Kerah Rapi",
-          "desc": "Mempertahankan rona kulit alami, kacamata, kejelasan telinga, dan garis rambut akurat."
-        },
-        {
-          "title": "Resolusi Asli Siap Cetak",
-          "desc": "Unduh file HD tanpa kompresi yang ideal untuk portal pemerintah dan cetakan studio."
-        }
-      ],
-      "longCopyHeading": "Menyiapkan Foto Paspor, Visa, dan Formulir Resmi dari Rumah atau Studio",
-      "longCopy": [
-        "Sebagian besar portal paspor, visa, SIM, kartu pajak, dan ujian masuk universitas langsung menolak foto rumah dalam hitungan detik bila dinding belakang memperlihatkan bayangan miring, motif dinding, atau cahaya lampu kuning. Bolak-balik ke studio lokal hanya membuang waktu saat ukuran dan warna latar berubah-ubah.",
-        "Tveezal BG mempermudah persiapan foto ID resmi dengan mengangkat dinding kamar, bata, dan tirai di belakang kepala, bahu, telinga, dan kacamata dalam detik. Karena mesin tepi memisahkan helai rambut halus tanpa potongan kasar, Putih Murni (#FFFFFF) atau Biru Paspor (#0066CC) tampak seperti layar studio profesional.",
-        "Selalu mulai dengan potret menghadap depan yang cukup terang sejajar mata di dekat jendela berimbang, unggah atau tempel di sini, lalu pilih Biru Paspor atau Putih Murni langsung di Studio Editor sebelum mengunduh 100% HD asli.",
-        "Berbagai kedutaan menetapkan warna khusus: portal paspor India dan formulir AS DS-160 2×2 inci mewajibkan Putih Murni #FFFFFF cerah, sedangkan banyak SIM, kartu pelajar, dan visa regional menentukan Biru Paspor #0066CC atau abu-abu netral.",
-        "Baik Anda mengelola kios layanan digital maupun memperbarui berkas perjalanan sendiri di rumah lewat ponsel, Tveezal BG otomatis menghapus foto pribadi segera setelah diproses agar foto identitas sensitif tak pernah tersimpan online."
-      ],
-      "faqs": [
-        {
-          "q": "Negara mana saja yang dicakup oleh preset latar pasfoto?",
-          "a": "Beralih mulus antara Putih Murni (#FFFFFF) untuk India 35×45mm, AS 2×2in, Inggris, dan Schengen, atau Biru Paspor (#0066CC) resmi."
-        },
-        {
-          "q": "Apakah penghapusan latar akan merusak anting, kacamata, atau rambut keriting?",
-          "a": "Tidak. Tveezal BG menjaga kontur halus di sekitar bingkai kacamata, tekstur rambut keriting alami, dan kerah kemeja."
-        },
-        {
-          "q": "Apakah resolusi unduhan cukup tajam untuk cetak studio 300 DPI?",
-          "a": "Ya. Karena Tveezal BG menjaga 100% piksel kamera asli tanpa kompresi, file potret tercetak sangat tajam."
-        },
-        {
-          "q": "Apakah foto pasfoto dan visa pribadi disimpan di server Anda?",
-          "a": "Tidak. Setiap foto dikirim aman dan otomatis langsung dibersihkan segera setelah proses selesai."
-        }
-      ],
-      "ctaLabel": "Buat Pasfoto Sekarang"
-    },
     "passport-photo-blue": {
       "badge": "Biru Paspor (#0066CC)",
       "h1": "Latar Foto Biru Paspor (#0066CC) Instan",
@@ -1262,53 +1101,6 @@
         }
       ],
       "ctaLabel": "Mulai Kelompok 10 Foto (VIP)"
-    },
-    "blur-background": {
-      "badge": "Studio Kedalaman DSLR",
-      "h1": "Blur Latar Belakang Foto Online Seperti Lensa DSLR",
-      "subtitle": "Lembutkan kekacauan ruangan, kerumunan, dan ruang kantor di belakang potret atau produk sambil menjaga subjek tetap tajam dan cerah.",
-      "imageAlt": "Potret dengan blur latar belakang lensa DSLR halus diterapkan di Tveezal BG",
-      "highlights": [
-        {
-          "title": "Penggeser Kedalaman Dapat Diatur",
-          "desc": "Atur kelembutan bokeh tepat dari 0px hingga 20px di dalam Studio Editor."
-        },
-        {
-          "title": "Nol Tepi Lingkaran Keruh",
-          "desc": "Pemisahan subjek dilakukan lebih dulu agar rambut, bahu, dan kerah tetap sangat tajam."
-        },
-        {
-          "title": "Tambahkan Bayangan Jatuh Halus",
-          "desc": "Padukan blur latar belakang lembut dengan bayangan jatuh natural berkelas studio."
-        }
-      ],
-      "longCopyHeading": "Wujudkan Efek Bokeh Alami Tanpa Peralatan Kamera Berat",
-      "longCopy": [
-        "Jepretan ponsel biasa sering membiarkan meja kedai kopi, kabel meja kusut, pejalan kaki, atau rak buku ikut fokus tajam tepat di belakang wajah atau produk. Aplikasi blur melingkar biasa kerap memburamkan ujung rambut dan telinga karena tidak memisahkan objek lebih dulu.",
-        "Tveezal BG mencegah bias pinggiran dengan memisahkan lapisan subjek pada Full HD terlebih dahulu, lalu mengizinkan Anda mengatur blur latar belakang lensa DSLR antara 0px dan 20px khusus pada latar belakang asli di belakangnya. Rambut keriting, kacamata, dan kerah tetap tajam sementara latar mencair menjadi bokeh sinematik.",
-        "Buka tab Blur & Bayangan segera setelah mengunggah potret wajah, foto lamaran kerja, kerajinan tangan, atau foto luar ruang. Coba 4px lembut agar suasana tetap alami atau geser ke 16px+ untuk pemisahan dramatis pada profil LinkedIn dan spanduk kreator.",
-        "Tidak seperti penggantian latar buatan yang berisiko arah cahayanya janggal, memburamkan latar asli Anda secara lembut menjaga pantulan kulit asli, kehangatan warna, dan bayangan alami setara lensa prima.",
-        "Padukan blur DSLR dengan unduhan HD penuh gratis hingga 5 kali sehari tanpa daftar, sementara foto pribadi Anda otomatis dihapus tepat setelah disimpan."
-      ],
-      "faqs": [
-        {
-          "q": "Bisakah saya mengatur tingkat kekuatan blur latar belakang?",
-          "a": "Ya! Di dalam tab Blur & Bayangan di Studio Editor, geser pengatur Blur Latar Belakang DSLR mulus dari 0px hingga 20px sesuai selera."
-        },
-        {
-          "q": "Apakah memburamkan latar akan ikut mengaburkan wajah atau pakaian saya?",
-          "a": "Tidak. Tveezal BG memisahkan subjek utama lebih dahulu sehingga blur hanya mengenai lapisan latar sambil menjaga Anda tetap tajam."
-        },
-        {
-          "q": "Apakah Blur Latar Belakang DSLR cocok untuk produk dan kerajinan Etsy juga?",
-          "a": "Ya. Pengrajin dan toko barang antik sering memakai 4px–8px ringan agar suasana bengkel hangat tanpa meja berantakan yang mengganggu."
-        },
-        {
-          "q": "Apakah hasil ekspor HD dengan blur dikompres atau diberi tanda air?",
-          "a": "Tidak pernah. Tveezal BG mengekspor foto 100% HD asli bebas tanda air."
-        }
-      ],
-      "ctaLabel": "Unggah Foto untuk Blur Latar"
     },
     "ecommerce-background-remover": {
       "badge": "Amazon • Flipkart • Shopify",

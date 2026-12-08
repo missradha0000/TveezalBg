@@ -7,7 +7,6 @@ import {
   LANG_LABELS,
   ALL_VIEWS,
   TOOL_SLUGS,
-  CORE_FEATURE_TOOL_SLUGS,
   ROUTE_SLUGS,
   buildLocalizedPath,
   buildAbsoluteUrl,
@@ -222,21 +221,13 @@ function buildJsonLdScripts(view, lang, msg) {
     .join('\n    ');
 }
 
+function resolveActiveView(slug) {
+  return ALL_VIEWS.includes(slug) ? slug : 'home';
+}
+
 function buildFeaturesMainHtml(lang, msg) {
   const f = msg.features;
   const p = msg.pricing;
-
-  const toolDirectoryHtml = CORE_FEATURE_TOOL_SLUGS.map((slug) => {
-    const toolItem = msg.tools[slug];
-    const localizedTitle = msg.meta[slug]?.breadcrumbLabel || toolItem.h1;
-    const href = buildLocalizedPath(slug, lang);
-    return `<article>
-          <span>${escapeHtml(toolItem.badge)}</span>
-          <h3><a href="${escapeHtml(href)}">${escapeHtml(localizedTitle)}</a></h3>
-          <p>${escapeHtml(toolItem.subtitle)}</p>
-          <a href="${escapeHtml(href)}">${escapeHtml(f.openPageLabel)}</a>
-        </article>`;
-  }).join('\n        ');
 
   const comparisonRowsHtml = f.comparisonRows
     .map(
@@ -267,7 +258,7 @@ function buildFeaturesMainHtml(lang, msg) {
           <h3>${escapeHtml(preset.country)}</h3>
           <p>${escapeHtml(preset.bg)}</p>
           <p>${escapeHtml(preset.note)}</p>
-          <a href="${escapeHtml(buildLocalizedPath('passport-photo-maker', lang))}">${escapeHtml(f.passportUseCta)}</a>
+          <a href="${escapeHtml(buildLocalizedPath('home', lang))}">${escapeHtml(f.passportUseCta)}</a>
         </article>`
     )
     .join('\n        ');
@@ -278,7 +269,7 @@ function buildFeaturesMainHtml(lang, msg) {
           <span>${escapeHtml(mp.spec)}</span>
           <h3>${escapeHtml(mp.platform)}</h3>
           <p>${escapeHtml(mp.desc)}</p>
-          <a href="${escapeHtml(buildLocalizedPath(mp.slug, lang))}">${escapeHtml(mp.cta)}</a>
+          <a href="${escapeHtml(buildLocalizedPath(resolveActiveView(mp.slug), lang))}">${escapeHtml(mp.cta)}</a>
         </article>`
     )
     .join('\n        ');
@@ -307,7 +298,7 @@ function buildFeaturesMainHtml(lang, msg) {
 
   const builtForHtml = f.builtForCards
     .map((card) => {
-      const href = buildLocalizedPath(card.slug, lang);
+      const href = buildLocalizedPath(resolveActiveView(card.slug), lang);
       return `<article>
           <h3><a href="${escapeHtml(href)}">${escapeHtml(card.title)}</a></h3>
           <p>${escapeHtml(card.p1)}</p>
@@ -341,12 +332,6 @@ function buildFeaturesMainHtml(lang, msg) {
           <p>${escapeHtml(f.description)}</p>
         </section>
 
-        <section aria-label="${escapeHtml(f.toolsDirectoryHeading)}">
-          <h2>${escapeHtml(f.toolsDirectoryHeading)}</h2>
-          <p>${escapeHtml(f.toolsDirectorySub)}</p>
-          ${toolDirectoryHtml}
-        </section>
-
         <section aria-label="${escapeHtml(f.keyFeaturesHeading)}">
           <h2>${escapeHtml(f.keyFeaturesHeading)}</h2>
 
@@ -359,8 +344,7 @@ function buildFeaturesMainHtml(lang, msg) {
             <ul>
               ${f.block1Bullets.map((b) => `<li>${escapeHtml(b)}</li>`).join('\n              ')}
             </ul>
-            <a href="${escapeHtml(buildLocalizedPath('transparent-png-maker', lang))}">${escapeHtml(f.block1CtaPrimary)}</a>
-            <a href="${escapeHtml(buildLocalizedPath('remove-white-background', lang))}">${escapeHtml(f.block1CtaSecondary)}</a>
+            <a href="${escapeHtml(buildLocalizedPath('home', lang))}">${escapeHtml(f.block1CtaPrimary)}</a>
           </article>
 
           <article>
@@ -372,8 +356,7 @@ function buildFeaturesMainHtml(lang, msg) {
             <ul>
               ${f.block2Bullets.map((b) => `<li>${escapeHtml(b)}</li>`).join('\n              ')}
             </ul>
-            <a href="${escapeHtml(buildLocalizedPath('passport-photo-maker', lang))}">${escapeHtml(f.block2CtaPrimary)}</a>
-            <a href="${escapeHtml(buildLocalizedPath('blur-background', lang))}">${escapeHtml(f.block2CtaSecondary)}</a>
+            <a href="${escapeHtml(buildLocalizedPath('home', lang))}">${escapeHtml(f.block2CtaPrimary)}</a>
           </article>
 
           <article>

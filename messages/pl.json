@@ -81,21 +81,6 @@
       "metaDescription": "Zapoznaj się z regulaminem Tveezal BG dotyczącym darmowych dziennych kredytów HD, jednorazowych pakietów VIP bez subskrypcji oraz pełnych praw autorskich.",
       "breadcrumbLabel": "Regulamin"
     },
-    "remove-white-background": {
-      "title": "Usuń białe tło ze zdjęcia online – Tveezal BG",
-      "metaDescription": "Usuń jednolite białe tło z logo, podpisów i produktów w kilka sekund. Pobieraj ostre wycięcia Przezroczysty PNG w 100% oryginalnym HD bez rejestracji.",
-      "breadcrumbLabel": "Usuń białe tło"
-    },
-    "transparent-png-maker": {
-      "title": "Kreator Przezroczysty PNG w Full HD – Tveezal BG",
-      "metaDescription": "Zamień dowolny plik JPG lub WEBP w czysty Przezroczysty PNG online bez logowania. Zachowaj pojedyncze włosy oraz pełną ostrość Full-HD całkowicie za darmo.",
-      "breadcrumbLabel": "Kreator Przezroczysty PNG"
-    },
-    "passport-photo-maker": {
-      "title": "Kreator zdjęć paszportowych online HD – Tveezal BG",
-      "metaDescription": "Przygotuj poprawne zdjęcia do paszportu i wizy (Indie 35x45mm, USA 2x2in, UK, Schengen) z tłem Czysta Biel lub Paszportowy Błękit w 100% oryginalnym HD.",
-      "breadcrumbLabel": "Kreator zdjęcia paszportowego"
-    },
     "passport-photo-blue": {
       "title": "Niebieskie tło do zdjęcia paszportowego – Tveezal BG",
       "metaDescription": "Zmień tło portretu na równe tło Paszportowy Błękit (#0066CC) lub jasny odcień w sekundy. Pobieraj ostre wycięcia do dokumentów za darmo online na Tveezal BG.",
@@ -105,11 +90,6 @@
       "title": "Masowe usuwanie tła (10 zdjęć) – Tveezal BG",
       "metaDescription": "Przetwarzaj do 10 zdjęć produktów, aut lub portretów w jednej partii w 100% oryginalnym HD. Oszczędzaj godziny pracy nad katalogiem dzięki trybowi VIP Tveezal BG.",
       "breadcrumbLabel": "Masowe usuwanie tła"
-    },
-    "blur-background": {
-      "title": "Rozmycie tła zdjęcia jak z lustrzanki – Tveezal BG",
-      "metaDescription": "Rozmyj rozpraszające pokoje i zatłoczone ulice, pozostawiając obiekt idealnie ostry. Dodaj realistyczne rozmycie tła jak z obiektywu DSLR za darmo na Tveezal BG.",
-      "breadcrumbLabel": "Rozmycie tła"
     },
     "ecommerce-background-remover": {
       "title": "Usuwanie tła produktów E-Commerce – Tveezal BG",
@@ -1028,147 +1008,6 @@
     "exploreMoreSub": "Sprawdź wymiary paszportowe, wymogi platform sprzedażowych, limity formatów oraz porównanie Darmowego dostępu i VIP."
   },
   "tools": {
-    "remove-white-background": {
-      "badge": "Narzędzie przezroczystego wycięcia",
-      "h1": "Usuń białe tło z dowolnego obrazu w HD",
-      "subtitle": "Zamień białe ujęcia studyjne, logo, ikony i skanowane podpisy w czyste warstwy Przezroczysty PNG w sekundy bez utraty ostrości.",
-      "imageAlt": "Przezroczysty znak firmowy z usuniętym białym tłem w Tveezal BG",
-      "highlights": [
-        {
-          "title": "Czyste kanały alfa dla logo i ikon",
-          "desc": "Usuń białe prostokąty wokół emblematów, naklejek i grafik bez poszarpanych krawędzi."
-        },
-        {
-          "title": "Gotowe dla Canva, Figma i prezentacji",
-          "desc": "Pobierz ostry plik PNG pasujący idealnie na ciemne motywy, banery i plakaty."
-        },
-        {
-          "title": "100% oryginalna rozdzielczość",
-          "desc": "Brak zmniejszania przy darmowym pobieraniu — nawet drobny tekst jest ostry jak brzytwa."
-        }
-      ],
-      "longCopyHeading": "Dlaczego usunięcie białego prostokąta ma znaczenie w projektach i ofertach",
-      "longCopy": [
-        "Biały prostokąt otaczający znak firmy, ilustrację naklejki, podpis z kartki czy zdjęcie produktu natychmiast psuje wygląd kolorowego slajdu, ciemnego nagłówka strony lub makiety opakowania. Przestarzałe zaznaczanie różdżką często zostawia postrzępione ząbki na łukach albo przypadkiem kasuje jasne akcenty wewnątrz motywu.",
-        "Tveezal BG ocenia przejścia jasności, wygładzanie konturów i zamknięte prześwity w środku liter takich jak B, O, P i R lub uchwytach torebek, okularów i kubków. W trzy do sześciu sekund w przeglądarce jednolicie biały papier zmienia się w prawdziwy 32-bitowy kanał alfa.",
-        "W odróżnieniu od narzędzi wymagających rejestracji lub obniżających jakość darmowych plików, nasze studio zachowuje 100% oryginalnej rozdzielczości aż do zapisu Przezroczysty PNG. Umieszczaj logo na ciemnych sekcjach hero, miniaturach i fakturach bez kredowej obwódki.",
-        "Aby uzyskać najczystszy efekt za każdym razem, wybierz kontrastowy plik JPG, PNG lub WEBP do 15 MB, prześlij go tutaj lub wklej ze schowka przez Ctrl+V. Przed kliknięciem Pobierz HD przełącz tło w Edytorze Studyjnym na chwilę na Grafitową Czerń, aby wychwycić drobne pyłki przy szeryfach, po czym wróć do Przezroczystego.",
-        "Bez względu na to, czy przygotowujesz ścianę logotypów partnerów, porządkujesz zdjęcia dostawcy, drukujesz naklejki winylowe czy przenosisz odręczny podpis z kartki na PDF, Tveezal BG działa bezpośrednio w przeglądarce z automatycznym kasowaniem plików."
-      ],
-      "faqs": [
-        {
-          "q": "Czy usunięcie białego tła skasuje też jasne białe detale produktu?",
-          "a": "Nie. Tveezal BG odróżnia krawędzie właściwego obiektu od otaczającej kartki, pozostawiając białe buty, kołnierzyki, porcelanę i etykiety nietknięte."
-        },
-        {
-          "q": "Jaki format pliku jest najlepszy po usunięciu białego tła?",
-          "a": "Bezstratny Przezroczysty PNG jest wybierany domyślnie, aby zachować pełną przezroczystość alfa na kolorowych banerach, dokumentach i stronach."
-        },
-        {
-          "q": "Czy narzędzie dobrze radzi sobie ze zrzutami ekranu, ikonami i napisami?",
-          "a": "Tak. Kontrastowa typografia, zakrzywione znaki, naklejki oraz wewnętrzne oczka liter oddzielane są płynnie bez schodkowej otoczki."
-        },
-        {
-          "q": "Czy darmowy eksport z przezroczystością jest ograniczony do małych rozmiarów?",
-          "a": "Nigdy. Goście mogą pobrać do 5 darmowych wycięć dziennie w 100% oryginalnej rozdzielczości źródłowej bez znaków wodnych i logowania."
-        }
-      ],
-      "ctaLabel": "Wgraj obraz, by usunąć biel"
-    },
-    "transparent-png-maker": {
-      "badge": "Bezstratny zapis PNG",
-      "h1": "Darmowy kreator Przezroczysty PNG w 100% HD",
-      "subtitle": "Oddzielaj osoby, szklane butelki, zwierzęta i produkty na czyste płótno alfa bez znaków wodnych i bez konieczności zakładania konta.",
-      "imageAlt": "Wycięcie flakonu perfum jako Przezroczysty PNG na szachownicy",
-      "highlights": [
-        {
-          "title": "Zero rejestracji konta",
-          "desc": "Zacznij od razu w Chrome, Safari lub telefonie z 5 darmowymi wycięciami HD dziennie."
-        },
-        {
-          "title": "Precyzja szkła, sierści i włosów",
-          "desc": "Automatyczne oddzielanie brzegów chroni prześwitujące szkło i cienkie pasemka."
-        },
-        {
-          "title": "Pełne Full-HD i 4K bez strat",
-          "desc": "Zachowaj pełną rozdzielczość przy każdym darmowym pobraniu do druku i sieci."
-        }
-      ],
-      "longCopyHeading": "Twórz wielokrotnego użytku pliki Przezroczysty PNG bez ciężkich programów",
-      "longCopy": [
-        "Twórcy internetowi, małe sklepy i zespoły marketingowe potrzebują niezawodnych plików Przezroczysty PNG gotowych do wklejenia na plakaty, prezentacje, reklamy i opakowania. Rozbudowane programy graficzne wymagają wysokich abonamentów i żmudnego ręcznego obrysowywania ścieżkami.",
-        "Dzięki Tveezal BG zamiana domowego portretu, butelki kosmetyku, zwierzaka czy sprzętu elektronicznego w czysty Przezroczysty PNG odbywa się w przeglądarce w trzy do sześciu sekund. Kliknij Prześlij obraz, upuść plik lub naciśnij Ctrl+V.",
-        "Edytor Studyjny gładko radzi sobie z lokami, przezroczystymi nakrętkami, zegarkami, wazonami oraz cieniami w rogach, zapisując plik dokładnie w pikselowych wymiarach oryginału. W dowolnej chwili przytrzymaj Porównaj, aby sprawdzić linię cięcia.",
-        "Potrzebujesz dodatkowego szlifu? W tym samym oknie sprawdź realistyczny cień obiektu unoszący produkt nad stroną, ustaw rozmycie tła DSLR lub zsynchronizuj dodatkowe kredyty przez @TveezalBgBot na Telegramie.",
-        "Od przyciągających wzrok miniatur i makiet gadżetów po spójne portrety zespołu i karty dań — każdy pobrany PNG jest wolny od znaków wodnych i gotowy do komercyjnego użycia."
-      ],
-      "faqs": [
-        {
-          "q": "Czy Kreator Przezroczysty PNG zachowuje dokładną rozdzielczość zdjęcia?",
-          "a": "Tak. Zarówno ujęcia Full-HD, jak i 4K zachowują w Tveezal BG 100% swoich pierwotnych wymiarów w pikselach."
-        },
-        {
-          "q": "Dlaczego za moim wycięciem na ekranie widać szaro-białą szachownicę?",
-          "a": "Delikatna szachownica sygnalizuje jedynie prawdziwą przezroczystość alfa podczas podglądu i nigdy nie zapisuje się w pobranym pliku PNG."
-        },
-        {
-          "q": "Czy mogę zmienić pliki JPG lub WEBP w przezroczyste PNG?",
-          "a": "Tak. Wgraj zdjęcia JPG, JPEG, WEBP lub spłaszczone PNG do 15 MB i automatycznie pobierz prawdziwy Przezroczysty PNG."
-        },
-        {
-          "q": "Czy pobrane pliki PNG zawierają znak wodny Tveezal BG?",
-          "a": "Nie. Nawet darmowe codzienne pobrania są całkowicie pozbawione jakichkolwiek stempli czy znaków wodnych."
-        }
-      ],
-      "ctaLabel": "Utwórz Przezroczysty PNG za darmo"
-    },
-    "passport-photo-maker": {
-      "badge": "Indie • USA • UK • Schengen",
-      "h1": "Darmowy kreator zdjęć paszportowych online w HD",
-      "subtitle": "Przerabiaj domowe portrety na oficjalne zdjęcia do paszportu, wizy i dowodu z równym tłem Czysta Biel lub Paszportowy Błękit w sekundy.",
-      "imageAlt": "Portret studyjny gotowy do paszportu na tle Czysta Biel i Paszportowy Błękit",
-      "highlights": [
-        {
-          "title": "Oficjalne wymiary dokumentów",
-          "desc": "Przystosowane do norm Indie 35×45 mm, USA 2×2 cale, UK 35×45 mm i wiz Schengen."
-        },
-        {
-          "title": "Wyraźne brzegi okularów i kołnierzy",
-          "desc": "Zachowuje naturalną cerę, oprawki, widoczność uszu oraz linię włosów."
-        },
-        {
-          "title": "Ostrość oryginału do druku",
-          "desc": "Pobierz nieskompresowane pliki HD do urzędowych wniosków online oraz odbitek."
-        }
-      ],
-      "longCopyHeading": "Przygotuj poprawne zdjęcia paszportowe i wizowe w domu lub w punkcie foto",
-      "longCopy": [
-        "Portaly paszportowe, wizowe, systemy praw jazdy i rekrutacje uczelniane odrzucają domowe zdjęcia w ułamku sekundy, jeśli ściana za Tobą ma cienie lamp, wzorzystą tapetę lub ciepły zafarb.",
-        "Tveezal BG upraszcza przygotowanie fotografii do dokumentów, czysto usuwając pokoje, cegły czy zasłony za głową, ramionami i okularami w kilka sekund. Przejście na Czysta Biel (#FFFFFF) lub Paszportowy Błękit (#0066CC) wygląda jak z ekranu studyjnego.",
-        "Zacznij od równego portretu na wprost wykonanego przy spokojnym świetle dziennym z okna, wgraj go tutaj i kliknij Paszportowy Błękit lub Czysta Biel w Edytorze Studyjnym. Sprawdź dokładnie brzegi za pomocą przycisku Porównaj.",
-        "Różne urzędy wymagają innych odcieni: indyjskie formularze paszportowe oraz amerykańskie 2×2 cala wymagają tła Czysta Biel #FFFFFF, podczas gdy wiele legitymacji i praw jazdy wymaga koloru Paszportowy Błękit #0066CC.",
-        "Niezależnie od tego, czy obsługujesz klientów w punkcie fotograficznym, czy aktualizujesz własne dokumenty telefonem, Tveezal BG automatycznie kasuje portret zaraz po obróbce dla pełnej prywatności."
-      ],
-      "faqs": [
-        {
-          "q": "Jakie kraje obejmują gotowe tła do zdjęć paszportowych?",
-          "a": "Przełączaj między Czysta Biel (#FFFFFF) dla Indie 35×45mm, USA 2×2in, UK i Schengen lub Paszportowy Błękit (#0066CC) do legitymacji."
-        },
-        {
-          "q": "Czy usunięcie tła zniekształci kolczyki, okulary lub kręcone włosy?",
-          "a": "Nie. Tveezal BG dokładnie chroni delikatne kontury oprawek okularów, naturalnych loków i kołnierzyków."
-        },
-        {
-          "q": "Czy pobrana rozdzielczość wystarczy do druku w 300 DPI?",
-          "a": "Tak. Ponieważ Tveezal BG zachowuje 100% oryginalnych pikseli aparatu bez kompresji, odbitki są idealnie ostre."
-        },
-        {
-          "q": "Czy prywatne zdjęcia do dokumentów pozostają na Waszych serwerach?",
-          "a": "Nie. Każda fotografia przesyłana jest bezpiecznie i automatycznie usuwana zaraz po zakończeniu obróbki."
-        }
-      ],
-      "ctaLabel": "Utwórz zdjęcie paszportowe"
-    },
     "passport-photo-blue": {
       "badge": "Paszportowy Błękit (#0066CC)",
       "h1": "Natychmiastowe niebieskie tło (#0066CC) do dokumentów",
@@ -1262,53 +1101,6 @@
         }
       ],
       "ctaLabel": "Uruchom partię 10 zdjęć (VIP)"
-    },
-    "blur-background": {
-      "badge": "Studio głębi DSLR",
-      "h1": "Rozmycie tła zdjęcia online jak obiektyw DSLR",
-      "subtitle": "Zmiękcz rozpraszający pokój, przechodniów i biura za portretem lub produktem, zachowując pełną ostrość i żywe barwy pierwszego planu.",
-      "imageAlt": "Portret z płynnym rozmyciem tła DSLR wykonanym w Tveezal BG",
-      "highlights": [
-        {
-          "title": "Płynny suwak głębi",
-          "desc": "Ustaw miękkość efektu bokeh od 0px do 20px w naszym Edytorze Studyjnym."
-        },
-        {
-          "title": "Brak mętnych obwódek na włosach",
-          "desc": "Najpierw oddzielany jest obiekt, dlatego włosy, okulary i ramiona są idealnie ostre."
-        },
-        {
-          "title": "Połączenie z cieniem obiektu",
-          "desc": "Łącz subtelne rozmycie tła z naturalnym cieniem dla efektu profesjonalnego studia."
-        }
-      ],
-      "longCopyHeading": "Uzyskaj naturalną głębię ostrości bokeh bez ciężkiego sprzętu foto",
-      "longCopy": [
-        "Zwykłe ujęcia smartfonem pokazują wyraźnie zagracone stoliki kawiarniane, plątaninę kabli albo przechodniów tuż za głową. Proste filtry rozmycia kołowego zamazują też uszy i kosmyki włosów.",
-        "Tveezal BG zapobiega błędom brzegowym, oddzielając pierwszy plan w pełnym HD, a następnie nakładając płynne rozmycie tła DSLR od 0px do 20px wyłącznie na rzeczywisty plan dalszy.",
-        "Otwórz zakładkę Rozmycie i cień zaraz po wgraniu portretu, zdjęcia do CV albo wyrobu rękodzielniczego. Przetestuj delikatne 4px lub mocniejsze 16px+ dla wyróżnienia awatara na LinkedIn.",
-        "W przeciwieństwie do sztucznych podmian tła łagodne rozmycie oryginalnej scenerii zachowuje naturalny kierunek światła i prawdziwe odbicia.",
-        "Możesz używać rozmycia tła wraz z darmowym pobieraniem w 100% oryginalnym HD do 5 razy dziennie bez rejestracji."
-      ],
-      "faqs": [
-        {
-          "q": "Czy mogę regulować moc rozmycia tła za postacią?",
-          "a": "Tak! W zakładce Rozmycie i cień przesuń suwak Rozmycie tła DSLR płynnie między 0px a 20px."
-        },
-        {
-          "q": "Czy rozmycie przypadkowo nie zmiękczy mojej twarzy ani ubrania?",
-          "a": "Nie. Tveezal BG najpierw oddziela pierwszy plan, więc rozmycie działa wyłącznie na tło za nim."
-        },
-        {
-          "q": "Czy rozmycie tła DSLR sprawdzi się dla produktów i Etsy?",
-          "a": "Tak. Twórcy rękodzieła chętnie stosują lekkie 4px–8px, by zostawić ciepło pracowni bez odciągania wzroku bałaganem."
-        },
-        {
-          "q": "Czy rozmyty eksport HD ma kompresję albo znak wodny?",
-          "a": "Nigdy. Tveezal BG zapisuje obrazy w 100% oryginalnym HD bez żadnych znaków wodnych."
-        }
-      ],
-      "ctaLabel": "Wgraj zdjęcie, by rozmyć tło"
     },
     "ecommerce-background-remover": {
       "badge": "Amazon • Flipkart • Shopify",

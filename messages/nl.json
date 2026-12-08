@@ -81,21 +81,6 @@
       "metaDescription": "Bekijk de voorwaarden van Tveezal BG over dagelijkse gratis HD-credits, eenmalige VIP-passen zonder verlenging, volledige auteursrechten en eerlijk gebruik.",
       "breadcrumbLabel": "Voorwaarden"
     },
-    "remove-white-background": {
-      "title": "Witte Achtergrond Verwijderen Online – Tveezal BG",
-      "metaDescription": "Verwijder effen witte achtergronden van logo's, handtekeningen en producten in seconden. Download scherpe transparante PNG's gratis in 100% originele HD.",
-      "breadcrumbLabel": "Witte Achtergrond Verwijderen"
-    },
-    "transparent-png-maker": {
-      "title": "Transparante PNG Maken in Full HD – Tveezal BG",
-      "metaDescription": "Zet elke JPG- of WEBP-foto om naar een zuivere transparante PNG zonder inloggen. Behoud fijne haarlijnen en originele Full-HD scherpte gratis online.",
-      "breadcrumbLabel": "Transparante PNG Maker"
-    },
-    "passport-photo-maker": {
-      "title": "Gratis Online Pasfoto Achtergrond Maker – Tveezal BG",
-      "metaDescription": "Maak geschikte pasfoto's voor India 35x45mm, VS 2x2in, VK en Schengen met Zuiver Wit of Paspoortblauw in 100% originele HD gratis op Tveezal BG.",
-      "breadcrumbLabel": "Pasfotomaker"
-    },
     "passport-photo-blue": {
       "title": "Pasfoto Blauwe Achtergrond Tool – Tveezal BG",
       "metaDescription": "Verander portretachtergronden in seconden naar egaal Paspoortblauw (#0066CC) of neutraal wit. Download drukklare ID-uitsneden gratis online bij Tveezal BG.",
@@ -105,11 +90,6 @@
       "title": "Bulk Achtergrondverwijderaar (10 Foto's) – Tveezal BG",
       "metaDescription": "Verwerk tot 10 product-, auto- of portretfoto's in één reeks met 100% originele HD-resolutie. Bespaar uren cataloguswerk met VIP Bulkmodus van Tveezal BG.",
       "breadcrumbLabel": "Bulk Achtergrond Verwijderen"
-    },
-    "blur-background": {
-      "title": "Fotoachtergrond Vervagen als DSLR – Tveezal BG",
-      "metaDescription": "Vervaag rommelige kamers en drukke straten terwijl uw portret haarscherp blijft. Voeg gratis realistische DSLR-lensvervaging toe online met Tveezal BG.",
-      "breadcrumbLabel": "Achtergrond Vervagen"
     },
     "ecommerce-background-remover": {
       "title": "E-Commerce Product Achtergrond Tool – Tveezal BG",
@@ -1028,147 +1008,6 @@
     "exploreMoreSub": "Bekijk pasfotoformaten, marktplaatseisen, bestandslimieten en de Gratis vs. VIP vergelijking."
   },
   "tools": {
-    "remove-white-background": {
-      "badge": "Transparante Uitsnede Tool",
-      "h1": "Witte Achtergrond Verwijderen Uit Elke Foto in HD",
-      "subtitle": "Zet witte studiofoto's, logo's, pictogrammen en gescande handtekeningen in seconden om in zuivere Transparante PNG lagen met volle scherpte.",
-      "imageAlt": "Transparant merklogo zonder witte achtergrond op Tveezal BG",
-      "highlights": [
-        {
-          "title": "Zuivere Alfakanalen voor Logo's",
-          "desc": "Verwijder witte vakken rond emblemen, stickers en illustraties zonder kartels."
-        },
-        {
-          "title": "Klaar voor Canva, Figma & Slides",
-          "desc": "Exporteer een strak PNG-bestand voor donkere thema's, headers en posters."
-        },
-        {
-          "title": "100% Originele Resolutie",
-          "desc": "Geen verkleining bij gratis downloads: zelfs kleine tekst blijft haarscherp."
-        }
-      ],
-      "longCopyHeading": "Waarom Witte Vakken Verwijderen Essentieel Is voor Ontwerp & Webshops",
-      "longCopy": [
-        "Een wit blok achter een bedrijfslogo, stickerillustratie, papieren handtekening of productfoto stoort direct zodra u dat beeld op een gekleurde presentatie, donkere websiteheader of verpakking zet. Oude toverstafselecties laten vaak rafelige randen achter of verwijderen per ongeluk lichte accenten in uw onderwerp.",
-        "Tveezal BG analyseert helderheidsovergangen, randafvlakking en gesloten binnenvormen zoals in de letters B, O, P en R of handvatten van tassen, brillen en mokken. Binnen drie tot zes seconden in uw browser wordt effen wit of licht getint papier omgezet naar een echt 32-bits alfakanaal.",
-        "In tegenstelling tot tools die een account verplichten of gratis downloads terugbrengen tot wazige miniaturen, behoudt onze online studio 100% originele resolutie van upload tot Transparante PNG download. Plaats logo's strak op donkere achtergronden, thumbnails, facturen en mockups zonder witte waas.",
-        "Zo behaalt u keer op keer het zuiverste resultaat: kies een scherp JPG-, PNG- of WEBP-bestand tot 15 MB, upload het of plak via Ctrl+V op desktop. Schakel voor de download even naar Antracietzwart in de Studio Editor om op fijne resten te controleren en ga terug naar Doorzichtig.",
-        "Of u nu partnerlogo's voor een pitchdeck verzamelt, leveranciersfoto's uniform maakt, vinylstickers voorbereidt of handtekeningen digitaliseert, Tveezal BG werkt direct in Chrome of Safari en wist geüploade bestanden automatisch na verwerking."
-      ],
-      "faqs": [
-        {
-          "q": "Wist het verwijderen van wit ook lichte witte productdetails?",
-          "a": "Nee. Tveezal BG onderscheidt onderwerpranden zuiver van het omringende vlak zodat witte sneakers, kragen, porselein en etiketten intact blijven."
-        },
-        {
-          "q": "Welk bestandsformaat is het beste na het verwijderen van wit?",
-          "a": "Verliesvrije Transparante PNG staat standaard gekozen zodat echte alfatransparantie behouden blijft op gekleurde banners en documenten."
-        },
-        {
-          "q": "Werkt dit ook goed bij schermafbeeldingen, iconen en tekstlogo's?",
-          "a": "Ja. Contrastrijke typografie, gebogen logo's, stickers en gesloten letteropeningen worden vloeiend geïsoleerd zonder witte rafelranden."
-        },
-        {
-          "q": "Is gratis transparante export beperkt tot kleine formaten?",
-          "a": "Nooit. Bezoekers exporteren dagelijks tot 5 gratis uitsneden in 100% originele bronresolutie zonder watermerken en zonder inloggen."
-        }
-      ],
-      "ctaLabel": "Upload Foto om Transparant te Maken"
-    },
-    "transparent-png-maker": {
-      "badge": "Verliesvrije PNG Export",
-      "h1": "Gratis Transparante PNG Maker in 100% Originele HD",
-      "subtitle": "Isoleer personen, glazen flessen, huisdieren en producten op een zuiver alfacanvas zonder watermerken en zonder account.",
-      "imageAlt": "Transparante PNG parfumfles uitsnede op transparant dambord",
-      "highlights": [
-        {
-          "title": "Zonder Aanmelden Beginnen",
-          "desc": "Start direct in Chrome, Safari of mobiele browser met 5 gratis HD-uitsneden per dag."
-        },
-        {
-          "title": "Glas, Vacht & Haar Precisie",
-          "desc": "Automatische randdetectie behoudt doorschijnend glas en fijne haarlokken nauwkeurig."
-        },
-        {
-          "title": "100% Ongecomprimeerd Full-HD & 4K",
-          "desc": "Behoud volledige resolutie op iedere gratis export voor drukwerk, video en winkels."
-        }
-      ],
-      "longCopyHeading": "Maak Herbruikbare Transparante PNG-Bestanden Zonder Zware Software",
-      "longCopy": [
-        "Elke maker, winkelier en marketeer heeft betrouwbare Transparante PNG bestanden nodig om direct op posters, presentaties, advertenties en verpakkingen te plaatsen. Traditionele bewerkingsprogramma's vragen hoge abonnementen en kostbaar handmatig tekenwerk.",
-        "Met Tveezal BG zet u elk druk portret, parfumflesje, huisdier of apparaat binnen drie tot zes seconden volledig in uw browser om naar een strakke Transparante PNG. Klik op Afbeelding uploaden, sleep het bestand in beeld of plak vanaf uw klembord met Ctrl+V.",
-        "De Studio Editor verwerkt krullend haar, glazen doppen, metalen horloges, bloemenvazen en schaduwhoeken vloeiend en bewaart uw Transparante PNG exact in de originele pixelafmetingen. Met Vergelijken controleert u de uitsnede direct naast uw bronfoto.",
-        "Wilt u daarna extra diepte? Test in dezelfde editor een realistische slagschaduw, pas DSLR achtergrondvervaging toe of koppel extra dagcredits via @TveezalBgBot op Telegram.",
-        "Van opvallende YouTube-thumbnails en productmockups tot teamportretten en menukaarten: elk gedownload PNG-bestand is vrij van watermerken en klaar voor professioneel gebruik."
-      ],
-      "faqs": [
-        {
-          "q": "Behoudt de Transparante PNG Maker exact mijn originele resolutie?",
-          "a": "Ja. Zowel Full-HD als 4K foto's behouden bij Tveezal BG 100% van hun oorspronkelijke pixelafmetingen."
-        },
-        {
-          "q": "Waarom toont mijn uitsnede op het scherm een grijs-wit dambord?",
-          "a": "Het subtiele dambord geeft transparante alfadelers weer op uw scherm en wordt nooit opgeslagen in het gedownloade PNG-bestand."
-        },
-        {
-          "q": "Kan ik JPG- of WEBP-foto's omzetten in transparante PNG's?",
-          "a": "Ja. Upload JPG, JPEG, WEBP of PNG bestanden tot 15 MB en exporteer automatisch een echte Transparante PNG met alfakanaal."
-        },
-        {
-          "q": "Bevatten gedownloade PNG's een watermerk van Tveezal BG?",
-          "a": "Nee. Zelfs gratis dagelijkse downloads zijn volledig vrij van logo's of hoekstempels."
-        }
-      ],
-      "ctaLabel": "Maak Gratis Transparante PNG"
-    },
-    "passport-photo-maker": {
-      "badge": "India • VS • VK • Schengen",
-      "h1": "Gratis Online Pasfoto Achtergrond Maker in HD",
-      "subtitle": "Maak van gewone portretten officiële paspoort-, visum- en ID-foto's met egale Zuiver Wit of Paspoortblauw achtergrond in seconden.",
-      "imageAlt": "Studioportret klaar voor pasfoto met Zuiver Wit of Paspoortblauw achtergrond",
-      "highlights": [
-        {
-          "title": "Officiële Formaatpresets",
-          "desc": "Afgestemd op India 35×45 mm, VS 2×2 in, VK 35×45 mm en Schengenvisum-eisen."
-        },
-        {
-          "title": "Strakke Bril- & Kraagranden",
-          "desc": "Behoudt natuurlijke huidtinten, monturen, oren en haarlijnen nauwkeurig."
-        },
-        {
-          "title": "Drukklare Originele Scherpte",
-          "desc": "Download ongecomprimeerde HD-bestanden geschikt voor overheidsportalen en fotoprints."
-        }
-      ],
-      "longCopyHeading": "Geschikte Paspoort-, Visum- en ID-Foto's Voorbereiden Thuis of in de Studio",
-      "longCopy": [
-        "Portalen voor paspoorten, visa, rijbewijzen en examens keuren thuisgemaakte foto's direct af als de muur erachter schaduwen, behangpatronen of warm kamerlicht vertoont. Steeds naar een winkel rijden voor een andere achtergrondkleur kost onnodig tijd.",
-        "Tveezal BG verwijdert rommelige kamers, bakstenen of gordijnen in seconden zuiver rond hoofd, schouders, oren en bril. Doordat fijne haren netjes worden vrijgesteld, ogen Zuiver Wit (#FFFFFF) en Paspoortblauw (#0066CC) als een echte studio-opname.",
-        "Start altijd met een recht naar voren gericht portret bij gelijkmatig raamlicht, upload het hier en kies Paspoortblauw of Zuiver Wit in de Studio Editor. Controleer kraag- en brilranden via Vergelijken voordat u in HD downloadt.",
-        "Verschillende instanties eisen specifieke kleuren: Indiase paspoorten en Amerikaanse 2×2 in DS-160 formulieren vragen Zuiver Wit #FFFFFF of neutraal lichtgrijs, terwijl veel ID-kaarten, toegangspassen en rijbewijzen Paspoortblauw #0066CC vereisen.",
-        "Of u nu een servicebalie runt met tientallen bezoekers per dag of thuis op uw telefoon een aanvraag voorbereidt: Tveezal BG wist uw persoonlijke portret direct na verwerking automatisch voor veilige privacy."
-      ],
-      "faqs": [
-        {
-          "q": "Welke landen dekken de pasfoto-achtergrondpresets?",
-          "a": "Wissel soepel tussen Zuiver Wit (#FFFFFF) voor India 35×45mm, VS 2×2in, VK en Schengen, of officieel Paspoortblauw (#0066CC) voor passen."
-        },
-        {
-          "q": "Vervormt achtergrondverwijdering oorbellen, brillen of krullend haar?",
-          "a": "Nee. Tveezal BG behoudt fijne contouren rond brilmonturen, natuurlijk haar en overhemdboorden."
-        },
-        {
-          "q": "Is de gedownloade kwaliteit scherp genoeg voor 300 DPI studioafdruk?",
-          "a": "Ja. Omdat Tveezal BG 100% van de originele camerapixels zonder compressie bewaart, drukken portretten haarscherp af."
-        },
-        {
-          "q": "Worden persoonlijke pas- en visumfoto's op uw servers bewaard?",
-          "a": "Nee. Elke foto gaat versleuteld en wordt onmiddellijk na verwerking automatisch verwijderd."
-        }
-      ],
-      "ctaLabel": "Maak Nu Uw Pasfoto"
-    },
     "passport-photo-blue": {
       "badge": "Paspoortblauw (#0066CC)",
       "h1": "Directe Pasfoto Blauwe (#0066CC) Achtergrond",
@@ -1262,53 +1101,6 @@
         }
       ],
       "ctaLabel": "Start 10-Foto Reeks (VIP)"
-    },
-    "blur-background": {
-      "badge": "DSLR Dieptestudio",
-      "h1": "Fotoachtergrond Online Vervagen als een DSLR-Lens",
-      "subtitle": "Verzacht drukke kamers, voorbijgangers en kantoren achter uw portret of product terwijl uw onderwerp haarscherp en levendig blijft.",
-      "imageAlt": "Portret met vloeiende DSLR achtergrondvervaging toegepast in Tveezal BG",
-      "highlights": [
-        {
-          "title": "Instelbare Diepteschuif",
-          "desc": "Stel de bokeh-zachtheid vloeiend in van 0px tot 20px in de Studio Editor."
-        },
-        {
-          "title": "Geen Modderige Randhalo's",
-          "desc": "Onderwerpsisolatie gaat voorop zodat haarlokken en schouders strak blijven."
-        },
-        {
-          "title": "Combineer Met Slagschaduw",
-          "desc": "Paar zachte achtergrondvervaging met natuurlijke slagschaduw voor studiodiepte."
-        }
-      ],
-      "longCopyHeading": "Creëer Natuurlijke Scherptediepte Zonder Zware Camera-Uitrusting",
-      "longCopy": [
-        "Standaard telefoonfoto's leggen vaak drukke tafels, kabels, voorbijgangers of rommelige boekenkasten haarscherp vast achter een gezicht of product. Gewone vervagingstools vegen vage vlekken over oren en haren heen omdat ze het onderwerp niet eerst scheiden.",
-        "Tveezal BG voorkomt dit door eerst de voorgrond in volle HD scherp vrij te stellen en daarna tussen 0px en 20px DSLR achtergrondvervaging uitsluitend op de echte achtergrond toe te passen. Brillen, krullen en revers blijven loepzuiver.",
-        "Open het tabblad Vervaging & Schaduw na het uploaden van een portret, cv-foto of handwerkproduct. Probeer subtiele 4px voor natuurlijke sfeer of kies 16px+ voor sterke focus op LinkedIn- en kanaalfoto's.",
-        "In tegenstelling tot kunstmatige achtergronden bewaart zachte lensvervaging het echte omgevingslicht en natuurlijke huidtinten.",
-        "Gebruik DSLR vervaging gratis tot 5 keer per dag in 100% originele HD zonder aanmelding."
-      ],
-      "faqs": [
-        {
-          "q": "Kan ik de sterkte van de achtergrondvervaging zelf regelen?",
-          "a": "Ja! In het tabblad Vervaging & Schaduw schuift u de regelaar DSLR Achtergrondvervaging soepel van 0px tot 20px."
-        },
-        {
-          "q": "Worden mijn gezicht of kleding per ongeluk ook onscherp?",
-          "a": "Nee. Tveezal BG isoleert uw voorgrondonderwerp eerst zodat alleen de achterliggende laag vervaagt."
-        },
-        {
-          "q": "Werkt DSLR achtergrondvervaging ook goed voor producten en Etsy?",
-          "a": "Ja. Makers gebruiken vaak 4px–8px om werktafels subtiel te verzachten terwijl het handwerk scherp blijft."
-        },
-        {
-          "q": "Wordt een vervaagde HD-export gecomprimeerd of voorzien van een watermerk?",
-          "a": "Nooit. Tveezal BG exporteert 100% originele HD-foto's zonder watermerk."
-        }
-      ],
-      "ctaLabel": "Upload Foto om Achtergrond te Vervagen"
     },
     "ecommerce-background-remover": {
       "badge": "Amazon • Flipkart • Shopify",

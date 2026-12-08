@@ -307,12 +307,8 @@ export const STATIC_VIEWS = [
 ];
 
 export const TOOL_SLUGS = [
-  'remove-white-background',
-  'transparent-png-maker',
-  'passport-photo-maker',
   'passport-photo-blue',
   'bulk-background-remover',
-  'blur-background',
   'ecommerce-background-remover',
   'logo-background-remover',
   'car-background-remover',
@@ -320,11 +316,7 @@ export const TOOL_SLUGS = [
 ];
 
 export const CORE_FEATURE_TOOL_SLUGS = [
-  'remove-white-background',
-  'transparent-png-maker',
-  'passport-photo-maker',
   'bulk-background-remover',
-  'blur-background',
 ];
 
 export const ALL_VIEWS = ['home', ...STATIC_VIEWS, ...TOOL_SLUGS];
@@ -379,30 +371,6 @@ export const ROUTE_SLUGS = {
     it: 'termini', tr: 'kosullar', id: 'ketentuan', vi: 'dieu-khoan', th: 'terms', pl: 'regulamin',
     nl: 'voorwaarden', uk: 'terms', fa: 'terms', bn: 'terms', mr: 'terms', ta: 'terms',
   },
-  'remove-white-background': {
-    en: 'remove-white-background', hi: 'safed-background-hataye', es: 'quitar-fondo-blanco', pt: 'remover-fundo-branco',
-    fr: 'supprimer-fond-blanc', de: 'weissen-hintergrund-entfernen', ru: 'remove-white-background', ja: 'remove-white-background',
-    ko: 'remove-white-background', 'zh-CN': 'remove-white-background', 'zh-TW': 'remove-white-background', ar: 'remove-white-background',
-    it: 'rimuovere-sfondo-bianco', tr: 'beyaz-arka-plan-kaldirma', id: 'hapus-background-putih', vi: 'xoa-nen-trang',
-    th: 'remove-white-background', pl: 'usun-biale-tlo', nl: 'witte-achtergrond-verwijderen', uk: 'remove-white-background',
-    fa: 'remove-white-background', bn: 'remove-white-background', mr: 'remove-white-background', ta: 'remove-white-background',
-  },
-  'transparent-png-maker': {
-    en: 'transparent-png-maker', hi: 'transparent-png-banaye', es: 'creador-png-transparente', pt: 'criador-png-transparente',
-    fr: 'creer-png-transparent', de: 'transparenter-png-ersteller', ru: 'transparent-png-maker', ja: 'transparent-png-maker',
-    ko: 'transparent-png-maker', 'zh-CN': 'transparent-png-maker', 'zh-TW': 'transparent-png-maker', ar: 'transparent-png-maker',
-    it: 'creatore-png-trasparente', tr: 'seffaf-png-yapici', id: 'pembuat-png-transparan', vi: 'tao-png-trong-suot',
-    th: 'transparent-png-maker', pl: 'kreator-przezroczystego-png', nl: 'transparante-png-maker', uk: 'transparent-png-maker',
-    fa: 'transparent-png-maker', bn: 'transparent-png-maker', mr: 'transparent-png-maker', ta: 'transparent-png-maker',
-  },
-  'passport-photo-maker': {
-    en: 'passport-photo-maker', hi: 'passport-photo-banaye', es: 'creador-foto-pasaporte', pt: 'criador-foto-passaporte',
-    fr: 'createur-photo-identite', de: 'passfoto-ersteller', ru: 'passport-photo-maker', ja: 'passport-photo-maker',
-    ko: 'passport-photo-maker', 'zh-CN': 'passport-photo-maker', 'zh-TW': 'passport-photo-maker', ar: 'passport-photo-maker',
-    it: 'creatore-fototessera', tr: 'vesikalik-fotograf-yapici', id: 'pembuat-foto-paspor', vi: 'tao-anh-ho-chieu',
-    th: 'passport-photo-maker', pl: 'kreator-zdjec-paszportowych', nl: 'pasfoto-maker', uk: 'passport-photo-maker',
-    fa: 'passport-photo-maker', bn: 'passport-photo-maker', mr: 'passport-photo-maker', ta: 'passport-photo-maker',
-  },
   'passport-photo-blue': {
     en: 'passport-photo-blue', hi: 'passport-photo-blue', es: 'foto-pasaporte-azul', pt: 'foto-passaporte-azul',
     fr: 'photo-identite-fond-bleu', de: 'passfoto-blauer-hintergrund', ru: 'passport-photo-blue', ja: 'passport-photo-blue',
@@ -418,14 +386,6 @@ export const ROUTE_SLUGS = {
     it: 'rimuovi-sfondo-in-blocco', tr: 'toplu-arka-plan-kaldirma', id: 'hapus-background-massal', vi: 'xoa-nen-hang-loat',
     th: 'bulk-background-remover', pl: 'masowe-usuwanie-tla', nl: 'bulk-achtergrond-verwijderen', uk: 'bulk-background-remover',
     fa: 'bulk-background-remover', bn: 'bulk-background-remover', mr: 'bulk-background-remover', ta: 'bulk-background-remover',
-  },
-  'blur-background': {
-    en: 'blur-background', hi: 'blur-background-dslr', es: 'desenfocar-fondo', pt: 'desfocar-fundo',
-    fr: 'flouter-arriere-plan', de: 'hintergrund-weichzeichnen', ru: 'blur-background', ja: 'blur-background',
-    ko: 'blur-background', 'zh-CN': 'blur-background', 'zh-TW': 'blur-background', ar: 'blur-background',
-    it: 'sfoca-sfondo', tr: 'arka-plan-bulaniklastirma', id: 'blur-background-foto', vi: 'lam-mo-phong-nen',
-    th: 'blur-background', pl: 'rozmycie-tla', nl: 'achtergrond-vervagen', uk: 'blur-background',
-    fa: 'blur-background', bn: 'blur-background', mr: 'blur-background', ta: 'blur-background',
   },
   'ecommerce-background-remover': {
     en: 'ecommerce-background-remover', hi: 'ecommerce-background-remover', es: 'quitar-fondo-ecommerce', pt: 'remover-fundo-ecommerce',

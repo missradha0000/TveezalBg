@@ -39,11 +39,11 @@ import { Logo } from './components/Logo';
 import { TOOL_MEDIA_CONFIG } from './toolLandingPages';
 import {
   acceptCookieConsent,
+  ALL_VIEWS,
   applyDocumentLocale,
   buildAbsoluteUrl,
   buildLocalizedPath,
   CanonicalView,
-  CORE_FEATURE_TOOL_SLUGS,
   formatLocaleCurrency,
   formatLocaleDate,
   formatLocaleNumber,
@@ -220,6 +220,10 @@ const DESKTOP_NAV_VIEWS = ['home', 'features', 'pricing', 'contact'] as const;
 
 function isToolSlug(view: AppView): view is ToolPageSlug {
   return (TOOL_SLUGS as string[]).includes(view);
+}
+
+function resolveActiveView(slug: string): AppView {
+  return (ALL_VIEWS as string[]).includes(slug) ? (slug as AppView) : 'home';
 }
 
 export default function App({
@@ -2256,10 +2260,10 @@ export default function App({
                     <p className="text-xs sm:text-sm text-gray-600 leading-relaxed font-medium">
                       {t.row2BodyBeforeLink}
                       <a
-                        href={buildLocalizedPath('transparent-png-maker', lang)}
+                        href={buildLocalizedPath('home', lang)}
                         onClick={(e) => {
                           e.preventDefault();
-                          navigateTo('transparent-png-maker', lang);
+                          window.scrollTo({ top: 0, behavior: 'smooth' });
                         }}
                         className="text-[#7C3AED] underline font-bold"
                       >
@@ -2618,22 +2622,24 @@ export default function App({
                   </div>
 
                   <div className="lg:col-span-8 flex flex-wrap gap-2.5">
-                    {t.exploreLinks.map((item) => {
-                      const targetSlug = item.href.replace(/^\//, '') as AppView;
-                      return (
-                        <a
-                          key={item.href}
-                          href={buildLocalizedPath(targetSlug, lang)}
-                          onClick={(e) => {
-                            e.preventDefault();
-                            navigateTo(targetSlug, lang);
-                          }}
-                          className="px-4 py-2 rounded-full bg-white hover:bg-gray-50 border border-gray-300 hover:border-[#7C3AED] text-xs font-semibold text-[#18181B] transition"
-                        >
-                          {item.label}
-                        </a>
-                      );
-                    })}
+                    {t.exploreLinks
+                      .filter((item) => (ALL_VIEWS as string[]).includes(item.href.replace(/^\//, '')))
+                      .map((item) => {
+                        const targetSlug = item.href.replace(/^\//, '') as AppView;
+                        return (
+                          <a
+                            key={item.href}
+                            href={buildLocalizedPath(targetSlug, lang)}
+                            onClick={(e) => {
+                              e.preventDefault();
+                              navigateTo(targetSlug, lang);
+                            }}
+                            className="px-4 py-2 rounded-full bg-white hover:bg-gray-50 border border-gray-300 hover:border-[#7C3AED] text-xs font-semibold text-[#18181B] transition"
+                          >
+                            {item.label}
+                          </a>
+                        );
+                      })}
                   </div>
                 </section>
               </div>
@@ -2896,48 +2902,6 @@ export default function App({
               </p>
             </div>
 
-            {/* CORE FEATURE TOOLS DIRECTORY */}
-            <div className="max-w-6xl mx-auto bg-white rounded-[32px] p-6 sm:p-10 shadow-xl border border-amber-200/80 space-y-6">
-              <div className="text-center space-y-2 max-w-2xl mx-auto">
-                <h2 className="text-2xl sm:text-3xl font-extrabold text-[#18181B]">
-                  {fui.toolsDirectoryHeading}
-                </h2>
-                <p className="text-xs sm:text-sm text-gray-600 font-medium">{fui.toolsDirectorySub}</p>
-              </div>
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
-                {(CORE_FEATURE_TOOL_SLUGS as ToolPageSlug[]).map((slug) => {
-                  const toolItem = m.tools[slug];
-                  const localizedTitle = m.meta[slug]?.breadcrumbLabel || toolItem.h1;
-                  return (
-                    <a
-                      key={slug}
-                      href={buildLocalizedPath(slug, lang)}
-                      onClick={(e) => {
-                        e.preventDefault();
-                        navigateTo(slug, lang);
-                      }}
-                      className="group rounded-2xl border border-gray-200 bg-gray-50/70 hover:bg-[#FEFCE8] hover:border-[#FBBF24] p-5 flex flex-col justify-between gap-3 transition shadow-xs"
-                    >
-                      <div className="space-y-2">
-                        <span className="inline-block text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-white border border-amber-200 text-[#18181B]">
-                          {toolItem.badge}
-                        </span>
-                        <h3 className="text-sm font-extrabold text-[#18181B] group-hover:text-[#7C3AED] transition">
-                          {localizedTitle}
-                        </h3>
-                        <p className="text-[11px] text-gray-600 font-medium line-clamp-3">
-                          {toolItem.subtitle}
-                        </p>
-                      </div>
-                      <span className="inline-flex items-center gap-1 text-xs font-extrabold text-[#7C3AED]">
-                        {fui.openPageLabel} <ArrowRight className="w-3.5 h-3.5 rtl:rotate-180" />
-                      </span>
-                    </a>
-                  );
-                })}
-              </div>
-            </div>
-
             {/* EXPANDED VISUAL SHOWCASE (3 Blocks) */}
             <div className="space-y-12 pt-2 max-w-6xl mx-auto">
               <div className="text-center max-w-3xl mx-auto">
@@ -2982,24 +2946,16 @@ export default function App({
                   </ul>
                   <div className="pt-2 flex flex-wrap gap-3">
                     <a
-                      href={buildLocalizedPath('transparent-png-maker', lang)}
+                      href={buildLocalizedPath('home', lang)}
                       onClick={(e) => {
                         e.preventDefault();
-                        navigateTo('transparent-png-maker', lang);
+                        navigateTo('home', lang);
+                        setCurrentImage(null);
+                        setOriginalImage(null);
                       }}
                       className="inline-flex items-center gap-2 bg-[#7C3AED] hover:bg-[#6D28D9] text-white font-bold px-5 py-2.5 rounded-xl text-xs shadow-sm transition"
                     >
                       {fui.block1CtaPrimary} <ArrowRight className="w-3.5 h-3.5 rtl:rotate-180" />
-                    </a>
-                    <a
-                      href={buildLocalizedPath('remove-white-background', lang)}
-                      onClick={(e) => {
-                        e.preventDefault();
-                        navigateTo('remove-white-background', lang);
-                      }}
-                      className="inline-flex items-center gap-1.5 bg-[#FEFCE8] hover:bg-amber-100 text-[#18181B] border border-[#FBBF24] font-bold px-4 py-2.5 rounded-xl text-xs transition"
-                    >
-                      {fui.block1CtaSecondary} <ArrowRight className="w-3.5 h-3.5 rtl:rotate-180" />
                     </a>
                   </div>
                 </div>
@@ -3025,24 +2981,16 @@ export default function App({
                   </ul>
                   <div className="pt-2 flex flex-wrap gap-3">
                     <a
-                      href={buildLocalizedPath('passport-photo-maker', lang)}
+                      href={buildLocalizedPath('home', lang)}
                       onClick={(e) => {
                         e.preventDefault();
-                        navigateTo('passport-photo-maker', lang);
+                        navigateTo('home', lang);
+                        setCurrentImage(null);
+                        setOriginalImage(null);
                       }}
                       className="inline-flex items-center gap-2 bg-[#7C3AED] hover:bg-[#6D28D9] text-white font-bold px-5 py-2.5 rounded-xl text-xs shadow-sm transition"
                     >
                       {fui.block2CtaPrimary} <ArrowRight className="w-3.5 h-3.5 rtl:rotate-180" />
-                    </a>
-                    <a
-                      href={buildLocalizedPath('blur-background', lang)}
-                      onClick={(e) => {
-                        e.preventDefault();
-                        navigateTo('blur-background', lang);
-                      }}
-                      className="inline-flex items-center gap-1.5 bg-[#FEFCE8] hover:bg-amber-100 text-[#18181B] border border-[#FBBF24] font-bold px-4 py-2.5 rounded-xl text-xs transition"
-                    >
-                      {fui.block2CtaSecondary} <ArrowRight className="w-3.5 h-3.5 rtl:rotate-180" />
                     </a>
                   </div>
                 </div>
@@ -3205,10 +3153,12 @@ export default function App({
                       <p className="text-xs text-gray-600 font-medium leading-relaxed">{preset.note}</p>
                     </div>
                     <a
-                      href={buildLocalizedPath('passport-photo-maker', lang)}
+                      href={buildLocalizedPath('home', lang)}
                       onClick={(e) => {
                         e.preventDefault();
-                        navigateTo('passport-photo-maker', lang);
+                        navigateTo('home', lang);
+                        setCurrentImage(null);
+                        setOriginalImage(null);
                       }}
                       className="inline-flex items-center gap-1.5 text-xs font-extrabold text-[#7C3AED] hover:underline"
                     >
@@ -3229,7 +3179,7 @@ export default function App({
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
                 {fui.marketplacePresets.map((mp) => {
-                  const mpSlug = mp.slug as ToolPageSlug;
+                  const mpSlug = resolveActiveView(mp.slug);
                   return (
                     <div
                       key={mp.platform}
@@ -3247,6 +3197,10 @@ export default function App({
                         onClick={(e) => {
                           e.preventDefault();
                           navigateTo(mpSlug, lang);
+                          if (mpSlug === 'home') {
+                            setCurrentImage(null);
+                            setOriginalImage(null);
+                          }
                         }}
                         className="inline-flex items-center gap-1.5 text-xs font-extrabold text-[#7C3AED] hover:underline"
                       >
@@ -3356,7 +3310,7 @@ export default function App({
 
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 {fui.builtForCards.map((card, idx) => {
-                  const targetSlug = card.slug as ToolPageSlug;
+                  const targetSlug = resolveActiveView(card.slug);
                   return (
                     <a
                       key={card.title}
@@ -3364,6 +3318,10 @@ export default function App({
                       onClick={(e) => {
                         e.preventDefault();
                         navigateTo(targetSlug, lang);
+                        if (targetSlug === 'home') {
+                          setCurrentImage(null);
+                          setOriginalImage(null);
+                        }
                       }}
                       className="group bg-white rounded-[28px] p-8 shadow-xl border border-gray-100 hover:border-[#FBBF24] flex flex-col justify-between gap-4 hover:shadow-2xl transition"
                     >
@@ -4294,20 +4252,18 @@ export default function App({
               {m.common.popularToolsTitle}
             </h4>
             <ul className="space-y-2 text-xs font-medium text-gray-600">
-              {(CORE_FEATURE_TOOL_SLUGS as ToolPageSlug[]).map((slug) => (
-                <li key={slug}>
-                  <a
-                    href={buildLocalizedPath(slug, lang)}
-                    onClick={(e) => {
-                      e.preventDefault();
-                      navigateTo(slug, lang);
-                    }}
-                    className="hover:text-[#18181B]"
-                  >
-                    {m.meta[slug]?.breadcrumbLabel || slug}
-                  </a>
-                </li>
-              ))}
+              <li>
+                <a
+                  href={buildLocalizedPath('bulk-background-remover', lang)}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    navigateTo('bulk-background-remover', lang);
+                  }}
+                  className="hover:text-[#18181B]"
+                >
+                  {m.meta['bulk-background-remover'].breadcrumbLabel}
+                </a>
+              </li>
               <li>
                 <a
                   href={`https://t.me/${CONFIG.TELEGRAM_BOT_USERNAME}`}
@@ -4317,14 +4273,6 @@ export default function App({
                 >
                   {m.common.telegramBotLink}
                 </a>
-              </li>
-              <li>
-                <button
-                  onClick={handleClaimChannelCredit}
-                  className="text-blue-600 font-bold hover:underline"
-                >
-                  {m.common.claimChannelReward}
-                </button>
               </li>
             </ul>
           </div>
