@@ -56,6 +56,8 @@ interface LanguageDropdownProps {
   onSelect: (code: WorldLanguageCode) => void;
   variant?: 'navbar' | 'drawer';
   labels: LanguageDropdownLabels;
+  getLocaleHref?: (code: WorldLanguageCode) => string;
+  nativeNamesOnly?: boolean;
 }
 
 export function LanguageDropdown({
@@ -63,10 +65,13 @@ export function LanguageDropdown({
   onSelect,
   variant = 'navbar',
   labels,
+  getLocaleHref,
+  nativeNamesOnly = false,
 }: LanguageDropdownProps) {
   const [isOpen, setIsOpen] = useState(false);
   const [query, setQuery] = useState('');
   const containerRef = useRef<HTMLDivElement | null>(null);
+  const menuPanelRef = useRef<HTMLDivElement | null>(null);
   const searchInputRef = useRef<HTMLInputElement | null>(null);
 
   const activeLanguage = useMemo(
@@ -89,6 +94,9 @@ export function LanguageDropdown({
   useEffect(() => {
     if (!isOpen) return;
     const focusTimer = window.setTimeout(() => {
+      if (variant === 'drawer') {
+        menuPanelRef.current?.scrollIntoView({ block: 'nearest' });
+      }
       searchInputRef.current?.focus();
     }, 30);
 
@@ -111,7 +119,7 @@ export function LanguageDropdown({
       document.removeEventListener('mousedown', handleClickOutside);
       document.removeEventListener('keydown', handleEscape);
     };
-  }, [isOpen]);
+  }, [isOpen, variant]);
 
   const handleToggle = () => {
     setIsOpen((prev) => {
@@ -139,14 +147,14 @@ export function LanguageDropdown({
         aria-label={labels.selectLanguageAria}
         className={
           isDrawer
-            ? 'w-full flex items-center justify-between gap-2.5 bg-gray-50 hover:bg-gray-100 text-[#18181B] border border-gray-200 px-3.5 py-2.5 rounded-xl text-xs font-bold transition'
-            : 'inline-flex items-center gap-1.5 sm:gap-2 bg-gray-100 hover:bg-gray-200/80 text-[#18181B] border border-gray-200 px-3 sm:px-3.5 py-1.5 rounded-full text-xs font-bold shadow-xs transition whitespace-nowrap'
+            ? 'w-full min-h-[44px] flex items-center justify-between gap-2.5 bg-gray-50 hover:bg-gray-100 text-[#18181B] border border-gray-200 px-3.5 py-2.5 rounded-xl text-xs font-bold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#18181B]'
+            : 'inline-flex items-center gap-1.5 lg:gap-2 bg-gray-100 hover:bg-gray-200/80 text-[#18181B] border border-gray-200 px-2.5 lg:px-3.5 py-1.5 rounded-full text-xs font-bold shadow-xs transition whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#18181B]'
         }
       >
         <span className="inline-flex items-center gap-1.5 min-w-0">
           <Globe className="w-3.5 h-3.5 text-[#18181B] shrink-0" />
-          <span className="truncate max-w-[115px] sm:max-w-[160px]">
-            {isDrawer ? activeLanguage.fullLabel : activeLanguage.shortLabel}
+          <span className="truncate max-w-[90px] lg:max-w-[160px]">
+            {isDrawer && !nativeNamesOnly ? activeLanguage.fullLabel : activeLanguage.shortLabel}
           </span>
         </span>
         <ChevronDown
@@ -158,13 +166,13 @@ export function LanguageDropdown({
 
       {isOpen && (
         <div
+          ref={menuPanelRef}
           className={
             isDrawer
               ? 'mt-2 w-full bg-white rounded-2xl shadow-xl border border-gray-200 p-2.5 z-50 text-[#18181B]'
               : 'absolute end-0 mt-2 w-72 bg-white rounded-2xl shadow-2xl border border-gray-200 p-2.5 z-50 text-[#18181B]'
           }
         >
-          {/* Search Input */}
           <div className="relative mb-2">
             <Search className="w-3.5 h-3.5 text-gray-400 absolute start-3 top-1/2 -translate-y-1/2 pointer-events-none" />
             <input
@@ -178,38 +186,60 @@ export function LanguageDropdown({
             />
           </div>
 
-          {/* 24 Languages Scrollable List */}
           <ul
             role="listbox"
             aria-label={labels.languagesListAria}
-            className="max-h-64 overflow-y-auto divide-y divide-gray-50 space-y-0.5 pe-0.5"
+            className="max-h-60 overflow-y-auto divide-y divide-gray-50 space-y-0.5 pe-0.5"
           >
             {filteredLanguages.length > 0 ? (
               filteredLanguages.map((item) => {
                 const isSelected = item.code === activeLanguage.code;
+                const optionLabel = nativeNamesOnly ? item.shortLabel : item.fullLabel;
+                const optionClasses = `w-full text-start px-3 py-2 rounded-xl text-xs flex items-center justify-between gap-2 transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#18181B] ${
+                  isSelected
+                    ? 'bg-[#FEFCE8] text-[#18181B] font-extrabold border border-[#FBBF24]/60'
+                    : 'text-gray-700 hover:bg-gray-50 font-semibold'
+                }`;
+                const optionContent = (
+                  <>
+                    <span className="truncate">{optionLabel}</span>
+                    <span className="inline-flex items-center gap-1.5 shrink-0">
+                      {item.rtl && (
+                        <span className="text-[9px] font-extrabold uppercase tracking-wider px-1.5 py-0.5 rounded bg-gray-100 text-gray-500">
+                          {labels.rtlTag}
+                        </span>
+                      )}
+                      {isSelected && <Check className="w-3.5 h-3.5 text-[#7C3AED]" />}
+                    </span>
+                  </>
+                );
                 return (
                   <li key={item.code}>
-                    <button
-                      type="button"
-                      role="option"
-                      aria-selected={isSelected}
-                      onClick={() => handlePick(item.code)}
-                      className={`w-full text-start px-3 py-2 rounded-xl text-xs flex items-center justify-between gap-2 transition ${
-                        isSelected
-                          ? 'bg-[#FEFCE8] text-[#18181B] font-extrabold border border-[#FBBF24]/60'
-                          : 'text-gray-700 hover:bg-gray-50 font-semibold'
-                      }`}
-                    >
-                      <span className="truncate">{item.fullLabel}</span>
-                      <span className="inline-flex items-center gap-1.5 shrink-0">
-                        {item.rtl && (
-                          <span className="text-[9px] font-extrabold uppercase tracking-wider px-1.5 py-0.5 rounded bg-gray-100 text-gray-500">
-                            {labels.rtlTag}
-                          </span>
-                        )}
-                        {isSelected && <Check className="w-3.5 h-3.5 text-[#7C3AED]" />}
-                      </span>
-                    </button>
+                    {getLocaleHref ? (
+                      <a
+                        href={getLocaleHref(item.code)}
+                        hrefLang={item.code}
+                        role="option"
+                        aria-selected={isSelected}
+                        onClick={(e) => {
+                          e.preventDefault();
+                          handlePick(item.code);
+                        }}
+                        className={optionClasses}
+                      >
+                        {optionContent}
+                      </a>
+                    ) : (
+                      <button
+                        type="button"
+                        role="option"
+                        aria-selected={isSelected}
+                        onClick={() => handlePick(item.code)}
+                        className={optionClasses}
+                      >
+                        {optionContent}
+                      </button>
+                    )}
                   </li>
                 );
               })

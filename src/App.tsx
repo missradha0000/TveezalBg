@@ -22,6 +22,7 @@ import {
   Layers,
   Lock,
   LogOut,
+  Menu,
   RefreshCw,
   Send,
   Share2,
@@ -34,6 +35,7 @@ import {
 } from 'lucide-react';
 import studioWhitePassportImg from './assets/images/tveezal-bg-passport-blue-studio.webp';
 import bulk10GridImg from './assets/images/tveezal-bg-bulk-10-grid.webp';
+import { Logo } from './components/Logo';
 import { TOOL_MEDIA_CONFIG } from './toolLandingPages';
 import {
   acceptCookieConsent,
@@ -214,6 +216,7 @@ const GALLERY_MEDIA = [
 ] as const;
 
 const BUILT_FOR_ICONS = ['🛍️', '📸', '🎬', '🎨', '🚗', '👤'] as const;
+const DESKTOP_NAV_VIEWS = ['home', 'features', 'pricing', 'contact'] as const;
 
 function isToolSlug(view: AppView): view is ToolPageSlug {
   return (TOOL_SLUGS as string[]).includes(view);
@@ -327,7 +330,28 @@ export default function App({
   const [showReferralModal, setShowReferralModal] = useState(false);
   const [showPaymentModal, setShowPaymentModal] = useState(false);
   const [showProfileDropdown, setShowProfileDropdown] = useState(false);
-  const [showTriangleMenu, setShowTriangleMenu] = useState(false);
+  const [showMenu, setShowMenu] = useState(false);
+
+  useEffect(() => {
+    setShowMenu(false);
+  }, [currentView, lang]);
+
+  useEffect(() => {
+    if (!showMenu) return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') {
+        setShowMenu(false);
+      }
+    };
+    document.addEventListener('keydown', handleKeyDown);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      document.removeEventListener('keydown', handleKeyDown);
+    };
+  }, [showMenu]);
   const [contactName, setContactName] = useState('');
   const [contactEmail, setContactEmail] = useState('');
   const [contactCategoryIndex, setContactCategoryIndex] = useState(0);
@@ -916,7 +940,7 @@ export default function App({
           if (typeof data.token === 'string') setAuthToken(data.token);
           setUser(data.user as UserProfile);
           setShowLoginModal(false);
-          setShowTriangleMenu(false);
+          setShowMenu(false);
           showToast(m.toasts.loggedInGoogle);
         } catch {
           showToast(m.toasts.authServiceConnecting);
@@ -954,7 +978,7 @@ export default function App({
         if (typeof data.token === 'string') setAuthToken(data.token);
         setUser(data.user as UserProfile);
         setShowLoginModal(false);
-        setShowTriangleMenu(false);
+        setShowMenu(false);
         showToast(m.toasts.loggedInTelegram);
       } catch {
         showToast(m.toasts.authServiceConnecting);
@@ -1093,7 +1117,6 @@ export default function App({
   };
 
   const formattedUpdatedDate = formatLocaleDate(lang, '2026-12-05');
-  const brandFirstWord = m.common.brandName.split(' ')[0] || 'Tveezal';
 
   return (
     <div
@@ -1114,14 +1137,13 @@ export default function App({
       {/* NAVBAR */}
       {currentView !== 'contact' && (
         <header
-          className={`fixed top-0 inset-x-0 z-40 h-[72px] bg-white border-b border-[#E5E7EB] flex items-center justify-between px-4 sm:px-8 shadow-xs transition-transform duration-300 ${
+          className={`fixed top-0 inset-x-0 z-40 h-[72px] bg-white border-b border-[#E5E7EB] flex items-center justify-between gap-2 px-4 lg:px-8 shadow-xs transition-transform duration-300 ${
             showNavbar ? 'translate-y-0' : '-translate-y-full'
           }`}
         >
-          {/* Logo on Start */}
           <a
             href={buildLocalizedPath('home', lang)}
-            className="flex items-center gap-3 cursor-pointer group"
+            className="min-w-0 flex items-center cursor-pointer group rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#18181B]"
             onClick={(e) => {
               e.preventDefault();
               navigateTo('home', lang);
@@ -1129,72 +1151,38 @@ export default function App({
               setOriginalImage(null);
             }}
           >
-            <div className="w-11 h-11 flex items-center justify-center overflow-hidden group-hover:scale-105 transition">
-              <img
-                src="/assets/media/tveezal-bg-brand-logo.webp"
-                alt={m.common.brandName}
-                width={1600}
-                height={1600}
-                className="w-full h-full object-contain"
-              />
-            </div>
-            <div className="flex items-center gap-2">
-              <span className="text-xl font-extrabold tracking-tight text-[#18181B]">{brandFirstWord}</span>
-              <span className="bg-[#FBBF24] text-[#18181B] text-xs px-2.5 py-0.5 rounded-full font-extrabold uppercase tracking-wider shadow-xs">
-                {m.common.badgeBg}
-              </span>
-            </div>
+            <Logo brandName={m.common.brandName} badgeBg={m.common.badgeBg} size="header" eager />
           </a>
 
-          {/* Desktop & Tablet Navigation Links */}
-          <nav className="hidden md:flex items-center gap-7 font-semibold text-sm text-[#18181B]">
-            <button
-              onClick={() => {
-                navigateTo('home', lang);
-                setCurrentImage(null);
-                setOriginalImage(null);
-              }}
-              className={`transition hover:text-black pb-1 relative ${
-                currentView === 'home'
-                  ? 'text-[#18181B] after:absolute after:bottom-0 after:inset-x-0 after:h-0.5 after:bg-[#FBBF24]'
-                  : 'text-gray-600'
-              }`}
-            >
-              {getNavLabel('home')}
-            </button>
-            <button
-              onClick={() => navigateTo('features', lang)}
-              className={`transition hover:text-black pb-1 relative ${
-                currentView === 'features'
-                  ? 'text-[#18181B] after:absolute after:bottom-0 after:inset-x-0 after:h-0.5 after:bg-[#FBBF24]'
-                  : 'text-gray-600'
-              }`}
-            >
-              {m.meta.features.breadcrumbLabel}
-            </button>
-            <button
-              onClick={() => navigateTo('pricing', lang)}
-              className={`transition hover:text-black pb-1 relative ${
-                currentView === 'pricing'
-                  ? 'text-[#18181B] after:absolute after:bottom-0 after:inset-x-0 after:h-0.5 after:bg-[#FBBF24]'
-                  : 'text-gray-600'
-              }`}
-            >
-              {m.meta.pricing.breadcrumbLabel}
-            </button>
-            <button
-              onClick={() => navigateTo('contact', lang)}
-              className="transition hover:text-black pb-1 relative text-gray-600"
-            >
-              {m.meta.contact.breadcrumbLabel}
-            </button>
+          <nav
+            aria-label={m.common.navPagesTitle}
+            className="hidden md:flex items-center gap-5 lg:gap-7 font-semibold text-xs lg:text-sm text-[#18181B] min-w-0"
+          >
+            {DESKTOP_NAV_VIEWS.map((navKey) => (
+              <button
+                key={navKey}
+                type="button"
+                onClick={() => {
+                  navigateTo(navKey, lang);
+                  if (navKey === 'home') {
+                    setCurrentImage(null);
+                    setOriginalImage(null);
+                  }
+                }}
+                className={`whitespace-nowrap transition hover:text-black pb-1 relative rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#18181B] ${
+                  currentView === navKey
+                    ? 'text-[#18181B] after:absolute after:bottom-0 after:inset-x-0 after:h-0.5 after:bg-[#FBBF24]'
+                    : 'text-gray-600'
+                }`}
+              >
+                {getNavLabel(navKey)}
+              </button>
+            ))}
           </nav>
 
-          {/* End Side */}
-          <div className="flex items-center gap-2 sm:gap-3">
-            {/* Show Profile Avatar Chip in Navbar ONLY after user has logged in */}
+          <div className="hidden md:flex items-center gap-2 lg:gap-3 shrink-0">
             {user && (
-              <div className="hidden md:flex items-center">
+              <div className="flex items-center">
                 <div className="relative">
                   <button
                     onClick={() => setShowProfileDropdown(!showProfileDropdown)}
@@ -1301,79 +1289,91 @@ export default function App({
               </div>
             )}
 
-            {/* Single Clean 24-Language Searchable Dropdown Pill */}
             <LanguageDropdown
               selectedCode={selectedWorldLang}
               onSelect={handleSelectWorldLanguage}
               variant="navbar"
               labels={languageDropdownLabels}
+              getLocaleHref={(code) => buildLocalizedPath(currentView, code)}
             />
 
-            {/* Compact Share Pill Button */}
             <button
               type="button"
               onClick={() => void handleShareWebsite()}
               aria-label={m.common.shareWebsite}
               title={m.common.shareWebsite}
-              className="inline-flex items-center gap-1.5 bg-gray-100 hover:bg-gray-200/80 text-[#18181B] border border-gray-200 px-2.5 sm:px-3.5 py-1.5 rounded-full text-xs font-bold shadow-xs transition whitespace-nowrap"
+              className="hidden lg:inline-flex items-center gap-1.5 bg-gray-100 hover:bg-gray-200/80 text-[#18181B] border border-gray-200 px-3.5 py-1.5 rounded-full text-xs font-bold shadow-xs transition whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#18181B]"
             >
               <Share2 className="w-3.5 h-3.5 text-[#18181B] shrink-0" />
               <span>{m.common.shareBtn}</span>
             </button>
 
-            {/* 3-Dot Triangle Menu Button */}
             <div className="flex items-center">
               <button
-                onClick={() => setShowTriangleMenu(!showTriangleMenu)}
-                className="w-10 h-10 bg-transparent border-none shadow-none flex items-center justify-center text-[#18181B] hover:opacity-75 transition"
-                title={m.common.menuTitle}
-                aria-label={m.common.menuTitle}
+                type="button"
+                onClick={() => setShowMenu((prev) => !prev)}
+                className="w-10 h-10 bg-transparent border-none shadow-none flex items-center justify-center text-[#18181B] hover:bg-gray-100 transition rounded-xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#18181B]"
+                title={showMenu ? m.common.closeMenuAria : m.common.openMenuAria}
+                aria-label={showMenu ? m.common.closeMenuAria : m.common.openMenuAria}
+                aria-expanded={showMenu}
+                aria-controls="main-nav-menu"
               >
-                <svg className="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
-                  <circle cx="12" cy="7" r="2.2" />
-                  <circle cx="6.5" cy="17" r="2.2" />
-                  <circle cx="17.5" cy="17" r="2.2" />
-                </svg>
+                {showMenu ? (
+                  <X className="w-6 h-6" aria-hidden="true" />
+                ) : (
+                  <Menu className="w-6 h-6" aria-hidden="true" />
+                )}
               </button>
             </div>
           </div>
+
+          <button
+            type="button"
+            onClick={() => setShowMenu((prev) => !prev)}
+            aria-label={showMenu ? m.common.closeMenuAria : m.common.openMenuAria}
+            aria-expanded={showMenu}
+            aria-controls="main-nav-menu"
+            className="md:hidden w-11 h-11 min-w-[44px] min-h-[44px] shrink-0 inline-flex items-center justify-center rounded-xl text-[#18181B] hover:bg-gray-100 transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#18181B]"
+          >
+            {showMenu ? <X className="w-6 h-6" aria-hidden="true" /> : <Menu className="w-6 h-6" aria-hidden="true" />}
+          </button>
         </header>
       )}
 
-      {/* Unified Clean Menu & Sign-In Card */}
-      {showTriangleMenu && (
+      {showMenu && (
         <div
-          onClick={() => setShowTriangleMenu(false)}
-          className="fixed inset-0 z-50 bg-black/50 backdrop-blur-xs flex items-start justify-end p-4 pt-20"
+          onClick={() => setShowMenu(false)}
+          className="fixed inset-0 z-50 bg-black/50 backdrop-blur-xs flex justify-end md:items-start md:p-4 md:pt-20"
         >
           <div
+            id="main-nav-menu"
+            role="dialog"
+            aria-modal="true"
+            aria-label={m.common.navPagesTitle}
             onClick={(e) => e.stopPropagation()}
-            className="w-full max-w-sm bg-white rounded-3xl shadow-2xl border border-gray-100 p-6 z-50 text-[#18181B] space-y-5 animate-in slide-in-from-top-4 duration-200 max-h-[calc(100vh-6rem)] overflow-y-auto"
+            className="w-full max-w-[320px] md:max-w-sm h-full md:h-auto md:max-h-[calc(100vh-6rem)] bg-white md:rounded-3xl shadow-2xl border-s md:border border-gray-100 p-5 md:p-6 z-50 text-[#18181B] space-y-5 overflow-y-auto animate-in slide-in-from-top-4 duration-200"
           >
-            {/* Header */}
-            <div className="flex items-center justify-between">
-              <div className="flex items-center gap-2.5">
-                <div className="w-8 h-8 flex items-center justify-center overflow-hidden">
-                  <img
-                    src="/assets/media/tveezal-bg-brand-logo.webp"
-                    alt={m.common.brandName}
-                    width={1600}
-                    height={1600}
-                    loading="lazy"
-                    className="w-full h-full object-contain border-none ring-0 outline-none"
-                  />
-                </div>
-                <span className="text-base font-extrabold tracking-tight text-[#18181B]">{brandFirstWord}</span>
-                <span className="bg-[#FBBF24] text-[#18181B] text-[10px] px-2 py-0.5 rounded-full font-extrabold uppercase tracking-wider">
-                  {m.common.badgeBg}
-                </span>
-              </div>
+            <div className="flex items-center justify-between gap-2 pb-3 border-b border-gray-100 md:border-b-0 md:pb-0">
+              <a
+                href={buildLocalizedPath('home', lang)}
+                onClick={(e) => {
+                  e.preventDefault();
+                  navigateTo('home', lang);
+                  setCurrentImage(null);
+                  setOriginalImage(null);
+                  setShowMenu(false);
+                }}
+                className="min-w-0 flex items-center rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#18181B]"
+              >
+                <Logo brandName={m.common.brandName} badgeBg={m.common.badgeBg} size="sm" />
+              </a>
               <button
-                onClick={() => setShowTriangleMenu(false)}
-                className="w-9 h-9 rounded-full bg-gray-100 hover:bg-gray-200 flex items-center justify-center text-gray-700 transition"
+                type="button"
+                onClick={() => setShowMenu(false)}
+                className="w-11 h-11 min-w-[44px] min-h-[44px] md:w-9 md:h-9 md:min-w-0 md:min-h-0 shrink-0 rounded-full bg-gray-100 hover:bg-gray-200 flex items-center justify-center text-gray-700 transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#18181B]"
                 aria-label={m.common.closeMenuAria}
               >
-                <X className="w-5 h-5" />
+                <X className="w-5 h-5" aria-hidden="true" />
               </button>
             </div>
 
@@ -1383,10 +1383,11 @@ export default function App({
                 <p className="text-xs font-bold text-[#18181B] text-center">{m.auth.welcomeSignIn}</p>
                 <div className="space-y-2.5">
                   <button
+                    type="button"
                     onClick={handleGoogleLogin}
                     className="w-full bg-white hover:bg-gray-50 text-[#18181B] border border-gray-200 font-bold py-2.5 px-4 rounded-xl shadow-xs transition flex items-center justify-center gap-2.5 text-xs"
                   >
-                    <svg className="w-4 h-4 shrink-0" viewBox="0 0 24 24">
+                    <svg className="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
                       <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" />
                       <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" />
                       <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" />
@@ -1396,10 +1397,11 @@ export default function App({
                   </button>
 
                   <button
+                    type="button"
                     onClick={handleTelegramLogin}
                     className="w-full bg-[#24A1DE] hover:bg-[#1d8ec7] text-white font-bold py-2.5 px-4 rounded-xl shadow-sm transition flex items-center justify-center gap-2.5 text-xs"
                   >
-                    <svg className="w-4 h-4 fill-white shrink-0" viewBox="0 0 24 24">
+                    <svg className="w-4 h-4 fill-white shrink-0" viewBox="0 0 24 24" aria-hidden="true">
                       <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.161c-.18 1.897-.962 6.502-1.359 8.622-.168.9-.5 1.201-.82 1.23-.697.064-1.226-.461-1.901-.903-1.056-.693-1.653-1.124-2.678-1.8-1.185-.781-.417-1.21.258-1.911.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.012-1.252-.242-1.865-.442-.752-.245-1.349-.375-1.297-.789.027-.216.324-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635.099-.002.321.023.465.14.12.098.153.228.166.32.016.108.032.353.017.545z" />
                     </svg>
                     {m.auth.continueTelegram}
@@ -1426,10 +1428,11 @@ export default function App({
                   </div>
                 </div>
                 <button
+                  type="button"
                   onClick={() => {
                     setUser(null);
                     setAuthToken(null);
-                    setShowTriangleMenu(false);
+                    setShowMenu(false);
                     showToast(m.toasts.loggedOut);
                   }}
                   className="text-xs font-bold text-red-600 hover:bg-red-50 px-2.5 py-1.5 rounded-xl transition shrink-0"
@@ -1439,41 +1442,56 @@ export default function App({
               </div>
             )}
 
-            {/* 24-Language Searchable Selector inside 3-Dot Menu */}
+            {/* 24-Language Searchable Selector */}
             <div className="space-y-1.5">
               <p className="px-1 text-[11px] font-extrabold uppercase tracking-wider text-gray-500">
                 {m.common.languageHeading}
               </p>
               <LanguageDropdown
                 selectedCode={selectedWorldLang}
-                onSelect={handleSelectWorldLanguage}
+                onSelect={(code) => {
+                  void handleSelectWorldLanguage(code);
+                  setShowMenu(false);
+                }}
                 variant="drawer"
                 labels={languageDropdownLabels}
+                getLocaleHref={(code) => buildLocalizedPath(currentView, code)}
+                nativeNamesOnly
               />
             </div>
 
-            {/* Clean Arrow-List Navigation */}
-            <div className="space-y-1">
+            {/* All Pages Navigation */}
+            <nav aria-label={m.common.navPagesTitle} className="space-y-1">
               {(
                 ['home', 'features', 'pricing', 'about', 'contact', 'blog'] as const
-              ).map((navKey) => (
-                <button
-                  key={navKey}
-                  onClick={() => {
-                    navigateTo(navKey, lang);
-                    if (navKey === 'home') {
-                      setCurrentImage(null);
-                      setOriginalImage(null);
-                    }
-                    setShowTriangleMenu(false);
-                  }}
-                  className="w-full text-start px-3 py-2.5 text-sm font-bold text-[#18181B] hover:bg-gray-50 rounded-xl flex items-center justify-between transition"
-                >
-                  <span>{getNavLabel(navKey)}</span>
-                  <ArrowRight className="w-4 h-4 text-gray-400 rtl:rotate-180" />
-                </button>
-              ))}
-            </div>
+              ).map((navKey) => {
+                const isActive = currentView === navKey;
+                return (
+                  <a
+                    key={navKey}
+                    href={buildLocalizedPath(navKey, lang)}
+                    aria-current={isActive ? 'page' : undefined}
+                    onClick={(e) => {
+                      e.preventDefault();
+                      navigateTo(navKey, lang);
+                      if (navKey === 'home') {
+                        setCurrentImage(null);
+                        setOriginalImage(null);
+                      }
+                      setShowMenu(false);
+                    }}
+                    className={`min-h-[44px] w-full text-start px-3.5 py-2.5 text-sm font-bold rounded-xl flex items-center justify-between transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#18181B] ${
+                      isActive
+                        ? 'bg-[#FEFCE8] text-[#18181B] border border-[#FBBF24]/60'
+                        : 'text-[#18181B] hover:bg-gray-50'
+                    }`}
+                  >
+                    <span>{getNavLabel(navKey)}</span>
+                    <ArrowRight className="w-4 h-4 text-gray-400 rtl:rotate-180" aria-hidden="true" />
+                  </a>
+                );
+              })}
+            </nav>
 
             {/* Full-Width Blue Telegram Bot Button */}
             <a
@@ -1482,44 +1500,48 @@ export default function App({
               rel="noopener noreferrer"
               className="w-full bg-[#24A1DE] hover:bg-[#1d8ec7] text-white font-bold py-3 px-4 rounded-2xl shadow-sm transition flex items-center justify-center gap-2 text-sm"
             >
-              <Send className="w-4 h-4" />
+              <Send className="w-4 h-4" aria-hidden="true" />
               <span>{m.common.navTelegramBot}</span>
-              <ExternalLink className="w-3.5 h-3.5 opacity-80" />
+              <ExternalLink className="w-3.5 h-3.5 opacity-80" aria-hidden="true" />
             </a>
 
             {/* Full-Width Share Tveezal BG Button */}
             <button
               type="button"
               onClick={() => {
-                setShowTriangleMenu(false);
+                setShowMenu(false);
                 void handleShareWebsite();
               }}
               className="w-full bg-[#FEFCE8] hover:bg-amber-100 text-[#18181B] border border-amber-200/80 font-bold py-3 px-4 rounded-2xl shadow-xs transition flex items-center justify-center gap-2 text-sm"
             >
-              <Share2 className="w-4 h-4 text-[#18181B]" />
+              <Share2 className="w-4 h-4 text-[#18181B]" aria-hidden="true" />
               <span>{m.common.shareTveezal}</span>
             </button>
 
             {/* Legal Links */}
             <div className="pt-3 border-t border-gray-100 flex items-center justify-between px-2 text-xs font-semibold text-gray-500">
-              <button
-                onClick={() => {
+              <a
+                href={buildLocalizedPath('privacy', lang)}
+                onClick={(e) => {
+                  e.preventDefault();
                   navigateTo('privacy', lang);
-                  setShowTriangleMenu(false);
+                  setShowMenu(false);
                 }}
-                className="hover:text-[#18181B] transition"
+                className="hover:text-[#18181B] transition py-1"
               >
                 {m.meta.privacy.breadcrumbLabel}
-              </button>
-              <button
-                onClick={() => {
+              </a>
+              <a
+                href={buildLocalizedPath('terms', lang)}
+                onClick={(e) => {
+                  e.preventDefault();
                   navigateTo('terms', lang);
-                  setShowTriangleMenu(false);
+                  setShowMenu(false);
                 }}
-                className="hover:text-[#18181B] transition"
+                className="hover:text-[#18181B] transition py-1"
               >
                 {m.meta.terms.breadcrumbLabel}
-              </button>
+              </a>
             </div>
           </div>
         </div>
@@ -4218,21 +4240,7 @@ export default function App({
       <footer className="bg-white relative z-20 border-t border-gray-100 py-12 px-4 sm:px-8 pb-28">
         <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
           <div className="space-y-4">
-            <div className="flex items-center gap-3">
-              <div className="w-11 h-11 flex items-center justify-center overflow-hidden">
-                <img
-                  src="/assets/media/tveezal-bg-brand-logo.webp"
-                  alt={m.common.brandName}
-                  width={1600}
-                  height={1600}
-                  loading="lazy"
-                  className="w-full h-full object-contain border-none ring-0 outline-none"
-                />
-              </div>
-              <span className="text-lg font-extrabold tracking-tight text-[#18181B]">
-                {m.common.brandName}
-              </span>
-            </div>
+            <Logo brandName={m.common.brandName} badgeBg={m.common.badgeBg} size="footer" />
             <p className="text-xs text-gray-500 font-medium">{m.common.tagline}</p>
             <div className="flex flex-wrap gap-1.5 pt-1 text-[11px] font-bold text-gray-600">
               {(SUPPORTED_LANGS as SupportedLang[]).map((code) => (
@@ -4378,21 +4386,8 @@ export default function App({
               <X className="w-5 h-5" />
             </button>
 
-            <div className="flex items-center justify-center gap-2.5 pt-1">
-              <div className="w-9 h-9 flex items-center justify-center overflow-hidden">
-                <img
-                  src="/assets/media/tveezal-bg-brand-logo.webp"
-                  alt={m.common.brandName}
-                  width={1600}
-                  height={1600}
-                  loading="lazy"
-                  className="w-full h-full object-contain border-none ring-0 outline-none"
-                />
-              </div>
-              <span className="text-lg font-extrabold tracking-tight text-[#18181B]">{brandFirstWord}</span>
-              <span className="bg-[#FBBF24] text-[#18181B] text-[10px] px-2 py-0.5 rounded-full font-extrabold uppercase tracking-wider">
-                {m.common.badgeBg}
-              </span>
+            <div className="flex items-center justify-center pt-1">
+              <Logo brandName={m.common.brandName} badgeBg={m.common.badgeBg} size="modal" />
             </div>
 
             <div className="bg-[#FEFCE8] border border-amber-200/80 rounded-2xl p-5 space-y-4">
