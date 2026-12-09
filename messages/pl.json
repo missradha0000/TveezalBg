@@ -27,18 +27,31 @@
     "popularToolsTitle": "Popularne narzędzia i Telegram",
     "legalSupportTitle": "Kwestie prawne i wsparcie",
     "telegramBotLink": "Bot Telegram (@TveezalBgBot)",
-    "claimChannelReward": "Odbierz nagrodę kanału (+2)",
+    "claimChannelReward": "Kanał Telegram: Emotch Deals (@emotch)",
     "navTelegramBot": "Bot Telegram",
     "breadcrumbAria": "Ścieżka nawigacji",
-    "cookieBannerText": "Używamy niezbędnego pliku cookie preferencji, aby zapamiętać wybrany język i zachować płynność pracy edytora. Przesłane zdjęcia są automatycznie usuwane po przetworzeniu.",
-    "cookieAccept": "Akceptuj preferencje",
+    "cookieBannerText": "Używamy niezbędnej pamięci i plików cookie do zapisania języka, stanu edytora oraz limitu 5 darmowych zdjęć lub salda kredytów bez rejestracji. Opcjonalne pliki analityczne i reklamowe pomagają utrzymać Tveezal BG za darmo.",
+    "cookieAccept": "Zaakceptuj wszystkie",
     "cookieLearnMore": "Polityka prywatności",
-    "softAppDesc": "Darmowe usuwanie tła online zapewniające wycięcia Przezroczysty PNG w 100% oryginalnym HD, tła Czysta Biel do e-commerce, Paszportowy Błękit oraz partie po 10 zdjęć.",
+    "softAppDesc": "Darmowe usuwanie tła online zapewniające wycięcia Przezroczysty PNG w 100% oryginalnym HD, tła Czysta Biel do e-commerce, Paszportowy Błękit oraz partie po 5 zdjęć.",
     "shareBtn": "Udostępnij",
     "shareTveezal": "Udostępnij Tveezal BG",
     "shareWebsite": "Udostępnij stronę",
     "shareTitle": "Tveezal BG – Darmowe usuwanie tła w 100% oryginalnym HD",
-    "openMenuAria": "Otwórz menu"
+    "openMenuAria": "Otwórz menu",
+    "cookieTitle": "Pliki cookie i prywatność",
+    "cookiePhotoNote": "Przesłane zdjęcia są przetwarzane wyłącznie w celu usunięcia tła i automatycznie usuwane.",
+    "cookieEssentialOnly": "Tylko niezbędne",
+    "cookieManage": "Zarządzaj",
+    "cookieSavePrefs": "Zapisz ustawienia",
+    "cookieTermsLink": "Regulamin",
+    "cookiePrefEssentialTitle": "Niezbędna pamięć i cookie",
+    "cookiePrefEssentialDesc": "Język, stan obszaru roboczego oraz darmowy limit 5 zdjęć / saldo kredytów.",
+    "cookiePrefAnalyticsTitle": "Analityka",
+    "cookiePrefAnalyticsDesc": "Anonimowe statystyki pomagające zwiększać szybkość i niezawodność.",
+    "cookiePrefAdsTitle": "Reklamy",
+    "cookiePrefAdsDesc": "Dopasowane reklamy (w tym Google AdSense) wspierające darmowe narzędzia HD.",
+    "cookieAlwaysOn": "Zawsze włączone"
   },
   "meta": {
     "home": {
@@ -48,7 +61,7 @@
     },
     "features": {
       "title": "Funkcje usuwania tła i tryb masowy – Tveezal BG",
-      "metaDescription": "Funkcje Tveezal BG: wycinanie 100% Original HD, tryb 10 zdjęć, presety Amazon, Flipkart, Shopify i Meesho, wymiary paszportowe oraz lista API.",
+      "metaDescription": "Funkcje Tveezal BG: wycinanie 100% Original HD, tryb 5 zdjęć, presety Amazon, Flipkart, Shopify i Meesho, wymiary paszportowe oraz lista API.",
       "breadcrumbLabel": "Funkcje"
     },
     "pricing": {
@@ -87,8 +100,8 @@
       "breadcrumbLabel": "Zdjęcie paszportowe niebieskie tło"
     },
     "bulk-background-remover": {
-      "title": "Masowe usuwanie tła (10 zdjęć) – Tveezal BG",
-      "metaDescription": "Przetwarzaj do 10 zdjęć produktów, aut lub portretów w jednej partii w 100% oryginalnym HD. Oszczędzaj godziny pracy nad katalogiem dzięki trybowi VIP Tveezal BG.",
+      "title": "Masowe usuwanie tła (5 zdjęć) – Tveezal BG",
+      "metaDescription": "Przetwarzaj do 5 zdjęć produktów, aut lub portretów w jednej partii w 100% oryginalnym HD. Oszczędzaj godziny pracy nad katalogiem dzięki trybowi VIP Tveezal BG.",
       "breadcrumbLabel": "Masowe usuwanie tła"
     },
     "ecommerce-background-remover": {
@@ -110,6 +123,11 @@
       "title": "Usuń tło z podpisu odręcznego w HD – Tveezal BG",
       "metaDescription": "Zmień skan lub zdjęcie podpisu długopisem w wyraźny Przezroczysty PNG do umów PDF, faktur i formularzy w 100% oryginalnym HD całkowicie za darmo online.",
       "breadcrumbLabel": "Wycięcia podpisu"
+    },
+    "api-pricing": {
+      "title": "Cennik API i Plany Deweloperskie – Tveezal BG",
+      "metaDescription": "Sprawdź cennik API Tveezal BG w INR i USD: API Starter (500), API Growth (1500) i API Scale (4000 zapytań/mies.) w planach Miesięcznym, Kwartalnym i Rocznym.",
+      "breadcrumbLabel": "Plany API"
     }
   },
   "auth": {
@@ -122,7 +140,7 @@
     "creditsLeft": "{count, plural, =0 {Pozostało 0 kredytów HD} one {Pozostał 1 kredyt HD} few {Pozostały # kredyty HD} many {Pozostało # kredytów HD} other {Pozostało # kredytu HD}}",
     "walletLabel": "Portfel poleceń:",
     "channelClaimed": "Kanał Telegram odebrany (+2)",
-    "joinChannelBtn": "Dołącz do kanału Telegram (+2 kredyty)",
+    "joinChannelBtn": "Kanał Telegram: Emotch Deals (@emotch)",
     "referralsMenuBtn": "Moje polecenia i nagrody",
     "upgradeVipBtn": "Przejdź na VIP Pro",
     "logout": "Wyloguj się"
@@ -160,7 +178,7 @@
     "heroSubtitle": "Zamień dowolny portret, zdjęcie produktu, samochód lub logo w ostry Przezroczysty PNG lub studyjne tło białe i niebieskie w przeglądarce bez zakładania konta.",
     "dropHint": "Przeciągnij zdjęcie tutaj lub wklej przez",
     "uploadBtn": "Prześlij obraz",
-    "telegramReward": "Dołącz do kanału @EMOTCH na Telegramie (+2 kredyty)",
+    "telegramReward": "Kanał Telegram: Emotch Deals (@emotch)",
     "originalLabel": "Oryginał",
     "removedLabel": "Tło usunięte",
     "heroImageAlt": "Porównanie przed i po usunięciu tła portretu w Tveezal BG",
@@ -309,13 +327,13 @@
       },
       {
         "title": "Jednorazowy pakiet VIP od ₹69",
-        "desc": "Odblokuj przesyłanie masowe 10 zdjęć w partii bez wymuszonego automatycznego przedłużenia."
+        "desc": "Odblokuj przesyłanie masowe 5 zdjęć w partii bez wymuszonego automatycznego przedłużenia."
       }
     ],
-    "bulkHeading": "Przetwarzaj do 10 zdjęć w jednej partii",
-    "bulkBody": "Przestań wgrywać zdjęcia katalogowe pojedynczo. Wyczyść do 10 zdjęć produktów, portretów lub oferty razem w jednej partii VIP przy zachowaniu 100% oryginalnej rozdzielczości.",
+    "bulkHeading": "Przetwarzaj do 5 zdjęć w jednej partii",
+    "bulkBody": "Przestań wgrywać zdjęcia katalogowe pojedynczo. Wyczyść do 5 zdjęć produktów, portretów lub oferty razem w jednej partii VIP przy zachowaniu 100% oryginalnej rozdzielczości.",
     "bulkBtn": "Wgraj obrazy (VIP)",
-    "bulkGridAlt": "Siatka pokazowa masowego usuwania tła dla 10 zdjęć produktów",
+    "bulkGridAlt": "Siatka pokazowa masowego usuwania tła dla 5 zdjęć produktów",
     "testimonialsHeading": "Polecane przez sprzedawców, studia foto i twórców",
     "testimonialsSub": "Przykładowe historie pokazujące, jak zespoły korzystają z Tveezal BG na co dzień.",
     "testimonials": [
@@ -380,7 +398,7 @@
       },
       {
         "q": "11. Co zrobić, gdy muszę usunąć tło z wielu zdjęć jednocześnie?",
-        "a": "Pakiety VIP od ₹69/mies. odblokowują tryb partii 10 zdjęć, pozwalający przetworzyć do 10 fotografii w jednym uruchomieniu."
+        "a": "Pakiety VIP od ₹69/mies. odblokowują tryb partii 5 zdjęć, pozwalający przetworzyć do 5 fotografii w jednym uruchomieniu."
       },
       {
         "q": "12. Jak skontaktować się z pomocą w razie pytań lub uwag?",
@@ -406,14 +424,17 @@
         "href": "/pl/rozmycie-tla"
       },
       {
-        "label": "Tryb partii 10 zdjęć",
+        "label": "Tryb partii 5 zdjęć",
         "href": "/pl/masowe-usuwanie-tla"
       },
       {
         "label": "Dziennik studia",
         "href": "/pl/blog"
       }
-    ]
+    ],
+    "officialChannelsLabel": "Emotch Deals · Okazje Zakupowe",
+    "telegramChannelLink": "Kanał Telegram: Emotch Deals (@emotch)",
+    "whatsappChannelLink": "Kanał WhatsApp: Emotch Deals"
   },
   "editor": {
     "processingAlt": "Przetwarzanie",
@@ -462,14 +483,14 @@
   },
   "modals": {
     "vipTitle": "Ekskluzywna funkcja VIP",
-    "vipDesc": "Przetwarzanie masowe 10 obrazów, nielimitowane pobrania HD oraz brak reklam są przeznaczone dla członków VIP Pro.",
+    "vipDesc": "Przetwarzanie masowe 5 obrazów, nielimitowane pobrania HD oraz brak reklam są przeznaczone dla członków VIP Pro.",
     "vipBtn": "Zobacz cennik VIP",
     "refTitle": "Polecenia i nagrody",
-    "refSub": "Dołącz do naszego kanału Telegram @EMOTCH, aby odebrać +2 kredyty!",
+    "refSub": "Dołącz do naszych kanałów Emotch Deals na Telegramie i WhatsAppie po codzienne okazje zakupowe.",
     "refChannelStatus": "Status kanału Telegram:",
     "refJoined": "Dołączono (dodano +2 kredyty)",
     "refNotJoined": "Jeszcze nie dołączono",
-    "refClaimBtn": "Dołącz do kanału @EMOTCH i odbierz +2 kredyty",
+    "refClaimBtn": "Kanał Telegram: Emotch Deals (@emotch)",
     "refInviteLabel": "Twój osobisty link polecający:",
     "copyBtn": "Kopiuj",
     "payTitle": "Dokończ zakup VIP",
@@ -524,12 +545,12 @@
     "block2CtaSecondary": "Rozmycie tła zdjęcia",
     "block3Alt": "Pokaz wycięcia grupowego",
     "block3Badge": "Wycięcie 100% oryginalne HD",
-    "block3Title": "Prawdziwe 100% oryginalne HD i tryb partii VIP 10 zdjęć",
+    "block3Title": "Prawdziwe 100% oryginalne HD i tryb partii VIP 5 zdjęć",
     "block3P1": "W przeciwieństwie do darmowych narzędzi zmniejszających lub silnie kompresujących pliki, Tveezal BG zachowuje 100% oryginalnej rozdzielczości (Full-HD i 4K).",
-    "block3P2": "Członkowie VIP mogą wykonać przesyłanie masowe do 10 zdjęć naraz w partii oraz synchronizować kredyty z @TveezalBgBot.",
+    "block3P2": "Członkowie VIP mogą wykonać przesyłanie masowe do 5 zdjęć naraz w partii oraz synchronizować kredyty z @TveezalBgBot.",
     "block3Bullets": [
       "Zachowanie oryginalnej rozdzielczości Full-HD i 4K bez pomniejszania",
-      "Jednoczesne przesyłanie masowe i obróbka 10 obrazów",
+      "Jednoczesne przesyłanie masowe i obróbka 5 obrazów",
       "Synchronizacja z botem Telegram i codzienne kredyty bonusowe",
       "Edytor bez reklam z priorytetową kolejką renderowania"
     ],
@@ -542,17 +563,17 @@
     "comparisonRows": [
       {
         "cap": "Dzienne / miesięczne limity HD",
-        "free": "5 darmowych wycięć / dzień",
-        "basic": "1 000 / mies. (35 / dz.)",
-        "plus": "2 500 / mies. (85 / dz.)",
-        "pro": "5 000 / mies. (170 / dz.)"
+        "free": "5–6 Web + Telegram Gratis",
+        "basic": "300 / mies. (~10/dzień)",
+        "plus": "1 000 / mies. (~33/dzień)",
+        "pro": "3 000 / mies. (~100/dzień)"
       },
       {
-        "cap": "Tryb wsadowy 10 zdjęć",
+        "cap": "Tryb zbiorczy 5 zdjęć",
         "free": "1 zdjęcie na raz",
-        "basic": "Do 10 zdjęć w partii",
-        "plus": "Do 10 zdjęć w partii",
-        "pro": "Do 10 zdjęć w partii"
+        "basic": "Do 5 zdjęć / partia",
+        "plus": "Do 5 zdjęć / partia",
+        "pro": "Do 5 zdjęć / partia"
       },
       {
         "cap": "Studio bez reklam",
@@ -578,9 +599,9 @@
       {
         "cap": "Jednorazowa płatność (zero auto-odnowień)",
         "free": "₹0 na zawsze",
-        "basic": "₹69 / mies.",
-        "plus": "₹119 / mies.",
-        "pro": "₹199 / mies."
+        "basic": "₹79 / mies. ($1.99)",
+        "plus": "₹149 / mies. ($3.99)",
+        "pro": "₹299 / mies. ($6.99)"
       }
     ],
     "formatsHeading": "Obsługiwane formaty, wymiary i limity szybkości",
@@ -606,8 +627,8 @@
       },
       {
         "spec": "Jednoczesna partia",
-        "std": "1 zdjęcie (Free) • 10 zdjęć (VIP)",
-        "note": "Przetwarzaj 10 ujęć katalogowych jednocześnie w VIP Basic, VIP Plus i VIP Pro"
+        "std": "1 zdjęcie (Free) • 5 zdjęć (VIP)",
+        "note": "Przetwarzaj 5 ujęć katalogowych jednocześnie w VIP Basic, VIP Plus i VIP Pro"
       },
       {
         "spec": "Typowa szybkość",
@@ -656,8 +677,8 @@
       },
       {
         "platform": "Flipkart",
-        "spec": "Czysta biel #FFFFFF • Partia 10 zdjęć",
-        "desc": "Przygotuj po 10 zdjęć katalogowych dla Flipkart Seller Hub w jednym uruchomieniu.",
+        "spec": "Czysta biel #FFFFFF • Partia 5 zdjęć",
+        "desc": "Przygotuj po 5 zdjęć katalogowych dla Flipkart Seller Hub w jednym uruchomieniu.",
         "slug": "bulk-background-remover",
         "cta": "Otwórz tryb masowy"
       },
@@ -726,7 +747,7 @@
       {
         "title": "E-Commerce i sprzedawcy online",
         "p1": "Sprzedawcy na Amazon, Flipkart, Meesho i Shopify stawiają na Czysta Biel, by spełniać regulaminy i zwiększać zaufanie kupujących.",
-        "p2": "Wykorzystaj studio białego tła oraz tryb partii 10 zdjęć, by w kilka minut wyczyścić cały katalog sklepu.",
+        "p2": "Wykorzystaj studio białego tła oraz tryb partii 5 zdjęć, by w kilka minut wyczyścić cały katalog sklepu.",
         "slug": "remove-white-background",
         "cta": "Oczyść zdjęcia sklepu"
       },
@@ -749,7 +770,7 @@
         "p1": "Oszczędzaj godziny ręcznego wycinania podczas przygotowywania kampanii, makiet produktów, ulotek i reklam.",
         "p2": "Zachowanie Full-HD i 4K daje ostrość zarówno w mediach społecznościowych, jak i w dużym druku.",
         "slug": "bulk-background-remover",
-        "cta": "Przetwórz 10 zdjęć naraz"
+        "cta": "Przetwórz 5 zdjęć naraz"
       },
       {
         "title": "Motoryzacja i nieruchomości",
@@ -804,7 +825,7 @@
       },
       {
         "q": "9. Co odróżnia darmowy tryb pojedynczy od VIP Basic, VIP Plus i VIP Pro?",
-        "a": "Darmowy plan daje 5 wycięć HD dziennie, a VIP Basic (₹69), VIP Plus (₹119) i VIP Pro (₹199) odblokowują partie po 10 zdjęć, brak reklam i 1 000–5 000 kredytów/mies."
+        "a": "Darmowy plan daje 5 wycięć HD dziennie, a VIP Basic (₹69), VIP Plus (₹119) i VIP Pro (₹199) odblokowują partie po 5 zdjęć, brak reklam i 1 000–5 000 kredytów/mies."
       },
       {
         "q": "10. Jak działa podgląd Przytrzymaj aby porównać przed pobraniem?",
@@ -843,84 +864,95 @@
     "keyFeaturesHeading": "Kluczowe funkcje"
   },
   "pricing": {
-    "badge": "Pakiety VIP i Cennik Tveezal BG",
-    "h1": "Wybierz swój pakiet profesjonalny",
-    "subtitle": "Odblokuj eksport w 100% oryginalnym HD, partie po 10 obrazów, priorytetową kolejkę oraz synchronizację z Telegramem bez ograniczeń.",
+    "badge": "Usuwanie tła 100% Oryginalne HD · Cennik",
+    "h1": "Prosty, przejrzysty cennik HD",
+    "subtitle": "Studyjne wycinanie tła w 100% oryginalnym HD. Przełączaj INR (₹) i USD ($) oraz oszczędzaj na planach kwartalnych i rocznych.",
     "billingMonthly": "Miesięcznie",
-    "billingQuarterly": "Kwartalnie (-15%)",
-    "billingYearly": "Rocznie (-30%)",
-    "periodMonthly": "miesięcznie",
-    "periodQuarterly": "kwartalnie",
-    "periodYearly": "rocznie",
+    "billingQuarterly": "Kwartalnie (3 m.)",
+    "billingYearly": "Rocznie (12 m.)",
+    "periodMonthly": "mies.",
+    "periodQuarterly": "3 miesiące",
+    "periodYearly": "12 miesięcy",
     "currencyInr": "INR (₹)",
     "currencyUsd": "USD ($)",
-    "mostPopular": "Najczęstszy wybór",
-    "basicName": "VIP Podstawowy",
-    "basicQuota": "1 000 zdjęć HD / mies. (do 35/dzień)",
-    "basicCta": "Wybierz VIP Podstawowy",
-    "plusName": "VIP Plus",
-    "plusQuota": "2 500 zdjęć HD / mies. (do 85/dzień)",
-    "plusCta": "Wybierz VIP Plus",
-    "proName": "VIP Pro",
-    "proQuota": "5 000 zdjęć HD / mies. (do 170/dzień)",
-    "proCta": "Wybierz VIP Pro",
-    "sharedFeat1": "100% oryginalna rozdzielczość Full-HD",
-    "sharedFeat2": "Przesyłanie masowe 10 obrazów w partii",
-    "sharedFeat3": "Studio całkowicie bez reklam",
-    "sharedFeat4": "Synchronizacja Strona + Telegram",
-    "faqBadge": "Poradnik rozliczeń i pakietów",
-    "faqHeading": "Często zadawane pytania o cennik",
-    "faqSub": "Przejrzyste odpowiedzi o płatnościach jednorazowych, limitach miesięcznych HD, synchronizacji oraz metodach płatności.",
+    "mostPopular": "Najpopularniejszy",
+    "basicName": "Starter",
+    "basicQuota": "300 kredytów HD / mies. (śr. ~10/dzień)",
+    "basicCta": "Wybierz Starter",
+    "plusName": "Pro",
+    "plusQuota": "1 000 kredytów HD / mies. (śr. ~33/dzień)",
+    "plusCta": "Wybierz Pro",
+    "proName": "Business",
+    "proQuota": "3 000 kredytów HD / mies. (śr. ~100/dzień)",
+    "proCta": "Wybierz Business",
+    "sharedFeat1": "Wycinanie w 100% oryginalnym HD",
+    "sharedFeat2": "Elastyczne zużycie w 30 dni — bez dziennego limitu",
+    "sharedFeat3": "Przetwarzanie zbiorcze 5 zdjęć naraz",
+    "sharedFeat4": "Synchronizacja Web + Bot Telegram",
+    "faqBadge": "FAQ Płatności i Kredyty",
+    "faqHeading": "Najczęstsze pytania o cennik",
+    "faqSub": "Wszystko o kredytach HD, 30-dniowym resecie, planach kwartalnych/rocznych i płatnościach INR/USD.",
     "faqs": [
       {
-        "q": "1. Czy opłata będzie pobierana automatycznie co miesiąc?",
-        "a": "Nie! Wszystkie pakiety Tveezal BG (miesięczne, kwartalne i roczne) są płatnością jednorazową bez automatycznego obciążenia."
+        "q": "1. Czy w planach Starter, Pro lub Business jest dzienny limit?",
+        "a": "Nie! Nie ma dziennej blokady — całą miesięczną pulę (300, 1 000 lub 3 000 kredytów HD) możesz wykorzystać dowolnie w ciągu 30 dni."
       },
       {
-        "q": "2. Czy mogę anulować pakiet i otrzymać zwrot po zakupie?",
-        "a": "Po dokonaniu zakupu pakiet pozostaje aktywny do końca okresu bez wcześniejszego zwrotu. Ponieważ brak tu auto-przedłużenia, po prostu nie kupuj kolejnego."
+        "q": "2. Czy niewykorzystane kredyty przechodzą na kolejny miesiąc?",
+        "a": "Nie. Po każdym 30-dniowym cyklu niewykorzystane płatne kredyty wygasają i przyznawany jest nowy limit. Bonusy z kanałów Telegram i WhatsApp oraz kredyty za polecenia nigdy nie wygasają."
       },
       {
-        "q": "3. Jak działa mój miesięczny limit zdjęć?",
-        "a": "Aktywny pakiet daje 1 000 (VIP Podstawowy), 2 500 (VIP Plus) lub 5 000 (VIP Pro) wycięć HD miesięcznie z uczciwym limitem dziennym (35 / 85 / 170 na dzień)."
+        "q": "3. Jak przyznawane są kredyty w planach 3- i 12-miesięcznych?",
+        "a": "Miesiąc po miesiącu (300 / 1 000 / 3 000 na cykl 30-dniowy) z comiesięcznym resetem — łącznie 900/3 000/9 000 w 3 mies. i 3 600/12 000/36 000 w 12 mies."
       },
       {
-        "q": "4. Czy niewykorzystane kredyty miesięczne przechodzą na kolejny miesiąc?",
-        "a": "Limity pakietowe obowiązują w aktywnym cyklu 30-dniowym. Natomiast kredyty bonusowe zdobyte za polecenia nigdy nie wygasają!"
+        "q": "4. Co zawiera plan darmowy (₹0 / $0)?",
+        "a": "5–6 darmowych zdjęć HD na stronie oraz darmowy poziom @TveezalBgBot (2 dziennie + 1 za kanał + 1 za unikalne polecenie bez wygasania)."
       },
       {
-        "q": "5. Czy jeden pakiet VIP działa jednocześnie na stronie i w bocie Telegram?",
-        "a": "Tak! Jedna przepustka VIP obsługuje obie platformy jednocześnie. Połącz Google i Telegram, by współdzielić limit z @TveezalBgBot."
+        "q": "5. Ile oszczędzam w planie kwartalnym i rocznym?",
+        "a": "Kwartalnie: ₹38 ($0.98) Starter, ₹68 ($1.98) Pro, ₹148 ($2.98) Business. Rocznie: ₹299 ($6.89), ₹539 ($14.89), ₹1 089 ($24.89)."
       },
       {
-        "q": "6. Co się stanie, gdy przejdę na VIP Plus lub VIP Pro w trakcie miesiąca?",
-        "a": "Po przejściu na wyższy pakiet nowe limity dzienne i miesięczne zostają odblokowane natychmiast."
+        "q": "6. Które plany obejmują kolejkę priorytetową?",
+        "a": "Zarówno Pro (Najpopularniejszy), jak i Business oferują priorytetową kolejkę szybszego renderowania HD."
       },
       {
-        "q": "7. Jakie metody płatności są akceptowane w Indiach i na świecie?",
-        "a": "W Indiach akceptujemy szybkie UPI i karty przez Razorpay. Użytkownicy międzynarodowi płacą bezpiecznie przez PayPal oraz karty płatnicze."
+        "q": "7. Czy pobierane są automatyczne opłaty (Auto-Debit)?",
+        "a": "Nie. Każdy plan to jednorazowa płatność za wybrany okres bez automatycznego odnawiania."
       },
       {
-        "q": "8. Czy do wyświetlanej ceny doliczane są ukryte podatki?",
-        "a": "Żadnych ukrytych dopłat! Cena widoczna na karcie pakietu jest ostateczną kwotą przy płatności."
-      },
-      {
-        "q": "9. Ile oszczędzam przy rozliczeniu kwartalnym i rocznym?",
-        "a": "Płatność kwartalna daje 15% zniżki względem miesięcznej, a rozliczenie roczne zapewnia najwyższy rabat 30%."
-      },
-      {
-        "q": "10. Na czym polega przetwarzanie masowe 10 obrazów?",
-        "a": "Dostępne we wszystkich pakietach VIP (Podstawowy, Plus i Pro) — pozwala wgrać i oczyścić z tła do 10 zdjęć jednocześnie w jednej partii."
-      },
-      {
-        "q": "11. Czy mogę przełączać się między stroną a Telegramem po zużyciu limitu dziennego?",
-        "a": "Limity dzienne i miesięczne sumują się na powiązanym profilu Strona + Telegram, a kredyty z poleceń zawsze pozostają gotowe do użycia."
-      },
-      {
-        "q": "12. Jak sprawdzić potwierdzenie płatności i status VIP?",
-        "a": "Zaraz po płatności odznaka profilu zmienia się na VIP i pokazuje nowe saldo kredytów w pasku nawigacji oraz menu."
+        "q": "8. Jakie metody płatności działają dla INR i USD?",
+        "a": "W Indiach UPI i karty przez Razorpay (INR ₹), a globalnie PayPal i karty międzynarodowe (USD $)."
       }
-    ]
+    ],
+    "billingSaveQuarterlyTag": "Oszczędź do 17%",
+    "billingSaveYearlyTag": "Oszczędź do 31%",
+    "bestValueTag": "Najlepsza cena za zdjęcie",
+    "starterDesc": "Dla twórców, studentów i codziennej edycji HD.",
+    "proDesc": "Dla aktywnych projektantów, studiów foto i marek.",
+    "businessDesc": "Najlepsza cena za obraz dla sprzedawców i dużych wolumenów.",
+    "saveBadge": "Oszczędzasz {amount} vs miesięcznie",
+    "monthlyEquiv": "Średnio {amount}/mies.",
+    "totalAcrossPeriod": "Łącznie {total} przez {months} mies. ({monthly}/mies.)",
+    "dualCurrencyNote": "Również {otherPrice}",
+    "monthlyResetNote": "Cykl 30-dniowy · niewykorzystane kredyty wygasają co miesiąc",
+    "priorityQueueFeat": "Priorytetowa kolejka renderowania",
+    "freeTitle": "Plan darmowy",
+    "freeBadge": "Zacznij za darmo · Bez karty",
+    "freeWebLimit": "5–6 darmowych zdjęć HD w przeglądarce w 100% oryginalnej jakości",
+    "freeTgLimit": "Bot Telegram: 2 dziennie + 1 za kanał + 1 za polecenie (bez wygasania)",
+    "freeWebCta": "Wypróbuj za darmo",
+    "freeTgCta": "Otwórz bota Telegram",
+    "rulesHeading": "Jak działają kredyty i miesięczny reset",
+    "rulesSub": "Jasne zasady kredytów bez ukrytych dziennych blokad.",
+    "rule1Title": "Korzystaj swobodnie w cyklu 30-dniowym",
+    "rule1Desc": "Wykorzystaj 300, 1 000 lub 3 000 kredytów kiedy chcesz w trakcie 30 dni. Wartości dzienne (~10, ~33, ~100/dzień) to tylko średnia bez sztywnej blokady.",
+    "rule2Title": "Niewykorzystane kredyty wygasają co 30 dni",
+    "rule2Desc": "Po każdym 30-dniowym cyklu przyznawany jest nowy miesięczny limit, a niewykorzystane kredyty planu wygasają bez przenoszenia. Kredyty bonusowe z kanałów Telegram i WhatsApp oraz kredyty za polecenia nigdy nie wygasają.",
+    "rule3Title": "Przyznawanie co miesiąc w planach 3- i 12-miesięcznych",
+    "rule3Desc": "W planach kwartalnych i rocznych kredyty trafiają na konto co 30 dni (300 / 1 000 / 3 000 miesięcznie), a nie jednorazowo z góry.",
+    "apiPricingBtn": "Cennik API"
   },
   "blog": {
     "badge": "Dziennik Tveezal BG",
@@ -932,7 +964,7 @@
     "post1Cta": "Wypróbuj teraz",
     "post2Tag": "Porady E-Commerce",
     "post2Title": "Większa sprzedaż na Shopify i Amazon z tłem Czysta Biel",
-    "post2Body": "Czyste wycięcia budują zaufanie kupujących i spełniają reguły serwisów. Dowiedz się, jak partia 10 zdjęć oszczędza sprzedawcom godziny ręcznej obróbki.",
+    "post2Body": "Czyste wycięcia budują zaufanie kupujących i spełniają reguły serwisów. Dowiedz się, jak partia 5 zdjęć oszczędza sprzedawcom godziny ręcznej obróbki.",
     "post2Cta": "Zobacz pakiety VIP"
   },
   "privacy": {
@@ -957,7 +989,7 @@
     "sec1Title": "1. Akceptacja postanowień regulaminu",
     "sec1Body": "Uzyskując dostęp do serwisu lub używając naszych narzędzi do usuwania tła, zobowiązujesz się przestrzegać tego Regulaminu. W przypadku braku zgody zaprzestań korzystania.",
     "sec2Title": "2. Kredyty, pakiety VIP i rozliczenia",
-    "sec2Body": "Tveezal BG zapewnia 5 bezpłatnych dziennych wycięć HD dla gości oraz opcjonalne jednorazowe pakiety VIP bez automatycznych obciążeń, dające większe limity i partie 10 zdjęć.",
+    "sec2Body": "Tveezal BG zapewnia 5 bezpłatnych dziennych wycięć HD dla gości oraz opcjonalne jednorazowe pakiety VIP bez automatycznych obciążeń, dające większe limity i partie 5 zdjęć.",
     "sec3Title": "3. Własność intelektualna użytkownika",
     "sec3Body": "Zachowujesz 100% praw autorskich, praw komercyjnych oraz pełnej własności do wszystkich oryginalnych zdjęć i pobranych plików PNG lub JPG.",
     "sec4Title": "4. Zakazane działania i zasady fair use",
@@ -969,7 +1001,7 @@
     "badge": "O studiu Tveezal BG",
     "h1": "Stworzone do szybkich wycięć w pełnej rozdzielczości",
     "p1": "Tveezal BG powstało z myślą o właścicielach sklepów, punktach zdjęć do dokumentów, twórcach i użytkownikach szukających czystych wycięć w 100% oryginalnym HD bez drogich abonamentów.",
-    "p2": "Natychmiastowa edycja w przeglądarce, gotowe tła Czysta Biel (#FFFFFF) i Paszportowy Błękit, partie VIP 10 zdjęć oraz synchronizacja z @TveezalBgBot zapewniają szybkość i prywatność.",
+    "p2": "Natychmiastowa edycja w przeglądarce, gotowe tła Czysta Biel (#FFFFFF) i Paszportowy Błękit, partie VIP 5 zdjęć oraz synchronizacja z @TveezalBgBot zapewniają szybkość i prywatność.",
     "cta": "Rozpocznij usuwanie tła"
   },
   "contact": {
@@ -1057,12 +1089,12 @@
     },
     "bulk-background-remover": {
       "badge": "Tryb partii VIP",
-      "h1": "Masowe usuwanie tła do 10 zdjęć naraz",
-      "subtitle": "Wgraj i wyczyść 10 zdjęć katalogowych, pojazdów lub portretów w jednej zsynchronizowanej partii — zachowując 100% oryginalnego Full-HD.",
-      "imageAlt": "10 wyciętych produktów na przezroczystej siatce w trybie partii VIP",
+      "h1": "Masowe usuwanie tła do 5 zdjęć naraz",
+      "subtitle": "Wgraj i wyczyść 5 zdjęć katalogowych, pojazdów lub portretów w jednej zsynchronizowanej partii — zachowując 100% oryginalnego Full-HD.",
+      "imageAlt": "5 wyciętych produktów na przezroczystej siatce w trybie partii VIP",
       "highlights": [
         {
-          "title": "10 jednoczesnych wgrań",
+          "title": "5 jednoczesnych wgrań",
           "desc": "Przestań obrabiać towary po sztuce — wyczyść całe kolekcje w jednej kolejce."
         },
         {
@@ -1074,10 +1106,10 @@
           "desc": "Szybko przygotuj całe linie katalogowe dla Amazon, Flipkart i Shopify."
         }
       ],
-      "longCopyHeading": "Przyspiesz obsługę sklepów i katalogów dzięki partii po 10 zdjęć",
+      "longCopyHeading": "Przyspiesz obsługę sklepów i katalogów dzięki partii po 5 zdjęć",
       "longCopy": [
         "Przy wdrażaniu nowej kolekcji odzieży, obuwia sezonowego, elektroniki czy ogłoszeń samochodowych pojedyncze usuwanie tła z kilkudziesięciu zdjęć pochłania cały dzień roboczy.",
-        "Tryb partii VIP w Tveezal BG usuwa powtarzalną pracę, pozwalając zaznaczyć i przetworzyć do 10 zdjęć JPG, PNG lub WEBP wysokiej jakości w jednym przebiegu, bez utraty ostrości małych napisów.",
+        "Tryb partii VIP w Tveezal BG usuwa powtarzalną pracę, pozwalając zaznaczyć i przetworzyć do 5 zdjęć JPG, PNG lub WEBP wysokiej jakości w jednym przebiegu, bez utraty ostrości małych napisów.",
         "Zamiast drogich stawek korporacyjnych za plik jednorazowe pakiety VIP zaczynają się od ₹69/mies. (VIP Podstawowy na 1 000 zdjęć), ₹119/mies. (VIP Plus na 2 500 zdjęć) i ₹199/mies. (VIP Pro Studio na 5 000 zdjęć), dzielone z @TveezalBgBot.",
         "Wykorzystuj przesyłanie masowe, aby ujednolicić obuwie, kosmetyki, zegarki, meble oraz auta na płótnach Czysta Biel (#FFFFFF) lub Przezroczysty PNG dla Shopify, Meesho i Etsy.",
         "Każda sesja masowa korzysta z szybszej kolejki, edytora bez reklam, braku ukrytych odnowień oraz błyskawicznego kasowania plików."
@@ -1085,11 +1117,11 @@
       "faqs": [
         {
           "q": "Ile zdjęć mogę wgrać w pojedynczej partii VIP?",
-          "a": "Posiadacze VIP Podstawowy, VIP Plus i VIP Pro mogą wgrywać oraz przetwarzać do 10 zdjęć wysokiej rozdzielczości w jednej partii."
+          "a": "Posiadacze VIP Podstawowy, VIP Plus i VIP Pro mogą wgrywać oraz przetwarzać do 5 zdjęć wysokiej rozdzielczości w jednej partii."
         },
         {
           "q": "Czy tryb masowy kompresuje lub zmniejsza pobierane PNG?",
-          "a": "Nigdy. Każde wycięcie z partii 10 zdjęć zachowuje 100% oryginalnych pikseli oraz ostrość krawędzi."
+          "a": "Nigdy. Każde wycięcie z partii 5 zdjęć zachowuje 100% oryginalnych pikseli oraz ostrość krawędzi."
         },
         {
           "q": "Czy pakiety masowe VIP odnawiają się automatycznie co miesiąc?",
@@ -1100,7 +1132,7 @@
           "a": "Tak! Powiązanie Google i Telegrama udostępnia pulę kredytów oraz partii na obu urządzeniach."
         }
       ],
-      "ctaLabel": "Uruchom partię 10 zdjęć (VIP)"
+      "ctaLabel": "Uruchom partię 5 zdjęć (VIP)"
     },
     "ecommerce-background-remover": {
       "badge": "Amazon • Flipkart • Shopify",
@@ -1126,7 +1158,7 @@
         "Kupujący szybko przeglądają wyniki wyszukiwania i klikają oferty, których główne zdjęcia prezentują wyraźny produkt na czystym tle Czysta Biel (#FFFFFF). Duże serwisy odrzucają ciemne blaty i widoczne szwy namiotów bezcieniowych.",
         "Tveezal BG daje sprzedawcom, markom D2C i małym sklepom szybkie narzędzie w przeglądarce stworzone pod wymagania handlu. Wgraj ujęcia kosmetyków, szkła, torebek czy sprzętu z telefonu i wyczyść tło w kilka sekund.",
         "Wybierz od razu Czysta Biel (#FFFFFF) dla zdjęć głównych, zapisz Przezroczysty PNG na banery Shopify albo włącz Realistyczny cień obiektu dla naturalnej głębi.",
-        "Wgrywasz całą kolekcję produktów? Tryb partii VIP od ₹69/mies. pozwala oczyścić do 10 ujęć naraz w 100% oryginalnym HD.",
+        "Wgrywasz całą kolekcję produktów? Tryb partii VIP od ₹69/mies. pozwala oczyścić do 5 ujęć naraz w 100% oryginalnym HD.",
         "Dzięki 5 codziennym darmowym wycięciom w przeglądarce i synchronizacji w @TveezalBgBot zespoły publikują czyste oferty znacznie szybciej."
       ],
       "faqs": [
@@ -1144,7 +1176,7 @@
         },
         {
           "q": "Jaki jest najszybszy sposób na obróbkę kilkudziesięciu produktów?",
-          "a": "Aktywuj pakiet VIP od ₹69/mies., aby włączyć przetwarzanie w partii po 10 zdjęć i szybszą kolejkę."
+          "a": "Aktywuj pakiet VIP od ₹69/mies., aby włączyć przetwarzanie w partii po 5 zdjęć i szybszą kolejkę."
         }
       ],
       "ctaLabel": "Wyczyść zdjęcie produktu"
@@ -1211,7 +1243,7 @@
           "desc": "Utrzymuje realistyczne refleksy na masce, chromowanych grillach i reflektorach."
         },
         {
-          "title": "Gotowe na partie po 10 aut",
+          "title": "Gotowe na partie po 5 aut",
           "desc": "Oczyść pełen zestaw zdjęć wokół pojazdu razem w trybie partii VIP."
         }
       ],
@@ -1220,7 +1252,7 @@
         "Portale motoryzacyjne, salony aut używanych i komisy motocyklowe wiedzą, że czyste zdjęcia studyjne wzbudzają większe zaufanie i sprzedają szybciej niż kadry pełne słupków, linii energetycznych i obcych busów.",
         "Tveezal BG pozwala fotografować auta na zewnątrz placu, wgrać ujęcia na stronę i w trzy do sześciu sekund usunąć ogrodzenia oraz sąsiednie pojazdy — zostawiając ostry bieżnik opon, szprychy felg i lakier.",
         "Eksportuj pojazdy jako Przezroczysty PNG na własny szablon salonu, ustaw Czysta Biel do ogłoszeń lub włącz miękkie rozmycie tła DSLR, aby delikatnie wygładzić otoczenie placu.",
-        "Większe komisy włączają tryb partii VIP od ₹69/mies., by przetwarzać do 10 zdjęć nadwozia i wnętrza w jednej partii w pełnym oryginalnym HD.",
+        "Większe komisy włączają tryb partii VIP od ₹69/mies., by przetwarzać do 5 zdjęć nadwozia i wnętrza w jednej partii w pełnym oryginalnym HD.",
         "Eksportuj bez znaków wodnych przez komputer lub @TveezalBgBot z dowolnego miejsca."
       ],
       "faqs": [
@@ -1233,8 +1265,8 @@
           "a": "Każdy eksport zachowuje 100% oryginalnych wymiarów aparatu (Full-HD i 4K), aby przybliżanie detali było ostre."
         },
         {
-          "q": "Czy mogę usunąć tło z pełnego kompletu 10 ujęć auta na raz?",
-          "a": "Tak! Wybierz dowolny pakiet VIP od ₹69/mies., aby włączyć tryb partii 10 zdjęć."
+          "q": "Czy mogę usunąć tło z pełnego kompletu 5 ujęć auta na raz?",
+          "a": "Tak! Wybierz dowolny pakiet VIP od ₹69/mies., aby włączyć tryb partii 5 zdjęć."
         },
         {
           "q": "Czy rozmycie tła dobrze wygląda przy plenerowych zdjęciach aut?",
@@ -1292,6 +1324,68 @@
     }
   },
   "nav": {
-    "removeBackground": "Usuń tło"
+    "removeBackground": "Usuń tło",
+    "apiPlans": "Plany API"
+  },
+  "apiPricing": {
+    "badge": "API dla Deweloperów · 100% Oryginalne HD",
+    "h1": "Prosty i przewidywalny cennik API",
+    "subtitle": "Zautomatyzuj usuwanie tła w 100% oryginalnym HD w aplikacji lub sklepie. Przełączaj INR (₹) i USD ($) i oszczędzaj na planach kwartalnych oraz rocznych.",
+    "backToUserPlans": "Wróć do Planów Użytkownika",
+    "starterName": "API Starter",
+    "starterDesc": "Dla aplikacji indie, prototypów i automatyzacji.",
+    "starterQuota": "500 zapytań API / mies. (~17/dzień śr.)",
+    "starterRpm": "Limit 15 RPM",
+    "starterCta": "Wybierz API Starter",
+    "growthName": "API Growth",
+    "growthDesc": "Dla sklepów produkcyjnych, SaaS i rozwijających się zespołów.",
+    "growthQuota": "1 500 zapytań API / mies. (~50/dzień śr.)",
+    "growthRpm": "Limit 30 RPM",
+    "growthCta": "Wybierz API Growth",
+    "scaleName": "API Scale",
+    "scaleDesc": "Najlepsza cena za zapytanie dla dużych katalogów i platform.",
+    "scaleQuota": "4 000 zapytań API / mies. (~133/dzień śr.)",
+    "scaleRpm": "Limit 60 RPM",
+    "scaleCta": "Wybierz API Scale",
+    "bestValueCallTag": "Najlepsza cena za zapytanie",
+    "sharedFeat1": "Odpowiedzi PNG i WebP w 100% oryginalnym HD",
+    "sharedFeat2": "Limit na cykl 30 dni — bez dziennej blokady",
+    "sharedFeat3": "Endpoint REST z autoryzacją kluczem API",
+    "sharedFeat4": "Automatyczne usuwanie bez przechowywania plików",
+    "resetRpmNote": "Cykl 30 dni · niewykorzystane zapytania wygasają co miesiąc · obowiązują limity RPM",
+    "totalCallsAcrossPeriod": "Łącznie {total} zapytań w {months} mies. ({monthly}/mies.)",
+    "rulesHeading": "Jak działają zapytania API, reset i RPM",
+    "rulesSub": "Przejrzyste limity w 30-dniowych cyklach i stabilne limity przepustowości.",
+    "rule1Title": "Przyznawane na cykl 30-dniowy",
+    "rule1Desc": "Zapytania API (500, 1 500 lub 4 000) są przyznawane na 30-dniowy cykl. W planach Kwartalnym i Rocznym przydział następuje co miesiąc—liczby dzienne (~17, ~50, ~133/dzień) to średnie.",
+    "rule2Title": "Reset co 30 dni (bez przenoszenia)",
+    "rule2Desc": "Po zakończeniu każdego 30-dniowego cyklu przyznawany jest nowy miesięczny limit, a niewykorzystane zapytania wygasają bez przenoszenia.",
+    "rule3Title": "Obowiązują limity RPM",
+    "rule3Desc": "Limity zapytań na minutę (RPM) zapewniają szybkie odpowiedzi: 15 RPM w API Starter, 30 RPM w API Growth i 60 RPM w API Scale.",
+    "faqBadge": "FAQ API",
+    "faqHeading": "Najczęstsze pytania o API",
+    "faqSub": "Odpowiedzi na temat 30-dniowego resetu, limitów RPM i zniżek kwartalnych/rocznych.",
+    "faqs": [
+      {
+        "q": "1. Czy niewykorzystane zapytania API przechodzą na kolejny miesiąc?",
+        "a": "Nie. Zapytania są przyznawane na cykl 30-dniowy, a niewykorzystana pula wygasa wraz z początkiem nowego cyklu."
+      },
+      {
+        "q": "2. Jakie są limity RPM w poszczególnych planach?",
+        "a": "API Starter to 15 RPM, API Growth to 30 RPM, a API Scale to 60 RPM."
+      },
+      {
+        "q": "3. Jak przyznawane są zapytania w planach Kwartalnym i Rocznym?",
+        "a": "Miesiąc po miesiącu w cyklach 30-dniowych (500 / 1 500 / 4 000 miesięcznie) z comiesięcznym resetem."
+      },
+      {
+        "q": "4. Ile oszczędzam w planach Kwartalnym i Rocznym?",
+        "a": "Kwartalnie ₹98 ($1.48)–₹398 ($4.98), a rocznie ₹739 ($10.89)–₹2,889 ($36.89)."
+      },
+      {
+        "q": "5. Czy przesyłane przez API zdjęcia są przechowywane?",
+        "a": "Nigdy. Każde zdjęcie służy wyłącznie do usunięcia tła i jest automatycznie usuwane."
+      }
+    ]
   }
 }

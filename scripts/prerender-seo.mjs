@@ -199,6 +199,20 @@ function buildJsonLdScripts(view, lang, msg) {
         },
       })),
     });
+  } else if (view === 'api-pricing') {
+    payloads.push({
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      inLanguage: langMeta.htmlLang,
+      mainEntity: msg.apiPricing.faqs.map((item) => ({
+        '@type': 'Question',
+        name: item.q.replace(/^\d+\.\s*/, ''),
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: item.a,
+        },
+      })),
+    });
   } else if (TOOL_SLUGS.includes(view)) {
     const toolCopy = msg.tools[view];
     payloads.push({
@@ -471,16 +485,6 @@ ${faqsHtml}
               <button type="submit">${escapeHtml(f.waitlistBtn)}</button>
             </form>
           </article>
-          <article>
-            <span>${escapeHtml(f.videoBadge)}</span>
-            <h2>${escapeHtml(f.videoHeading)}</h2>
-            <p>${escapeHtml(f.videoSub)}</p>
-            <form action="${FORMSPREE_URL}" method="POST">
-              <input type="hidden" name="type" value="Video BG Waitlist" />
-              <input type="email" name="email" required placeholder="${escapeHtml(f.videoEmailPh)}" />
-              <button type="submit">${escapeHtml(f.waitlistBtn)}</button>
-            </form>
-          </article>
         </section>
 
         <section aria-label="${escapeHtml(f.testimonialsHeading)}">
@@ -498,11 +502,15 @@ function buildStaticBodyFallback(view, lang, msg) {
   const formattedLegalDate = formatLocaleDate(lang, LEGAL_DATE_ISO);
   const copyrightText = msg.common.copyright.replace(/\{year\}/g, currentYear);
 
-  const navLinksHtml = ['home', 'features', 'pricing', 'blog', 'about', 'contact']
+  const navLinksHtml = ['home', 'features', 'pricing', 'api-pricing', 'blog', 'about', 'contact']
     .map(
       (navView) =>
         `<a href="${escapeHtml(buildLocalizedPath(navView, lang))}">${escapeHtml(
-          navView === 'home' ? msg.nav.removeBackground : msg.meta[navView].breadcrumbLabel
+          navView === 'home'
+            ? msg.nav.removeBackground
+            : navView === 'api-pricing'
+            ? msg.nav.apiPlans
+            : msg.meta[navView].breadcrumbLabel
         )}</a>`
     )
     .join(' | ');
@@ -541,6 +549,18 @@ function buildStaticBodyFallback(view, lang, msg) {
         `${msg.pricing.proName}: ${msg.pricing.proQuota}`
       );
       faqs = msg.pricing.faqs;
+    } else if (view === 'api-pricing') {
+      h1Text = msg.apiPricing.h1;
+      subtitleText = msg.apiPricing.subtitle;
+      paragraphs.push(
+        `${msg.apiPricing.starterName}: ${msg.apiPricing.starterQuota} (${msg.apiPricing.starterRpm})`,
+        `${msg.apiPricing.growthName}: ${msg.apiPricing.growthQuota} (${msg.apiPricing.growthRpm})`,
+        `${msg.apiPricing.scaleName}: ${msg.apiPricing.scaleQuota} (${msg.apiPricing.scaleRpm})`,
+        msg.apiPricing.rule1Desc,
+        msg.apiPricing.rule2Desc,
+        msg.apiPricing.rule3Desc
+      );
+      faqs = msg.apiPricing.faqs;
     } else if (view === 'blog') {
       h1Text = msg.blog.h1;
       subtitleText = msg.blog.subtitle;

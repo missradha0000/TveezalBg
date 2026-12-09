@@ -27,18 +27,31 @@
     "popularToolsTitle": "Alat Populer & Telegram",
     "legalSupportTitle": "Hukum & Dukungan",
     "telegramBotLink": "Bot Telegram (@TveezalBgBot)",
-    "claimChannelReward": "Klaim Hadiah Saluran (+2)",
+    "claimChannelReward": "Saluran Telegram: Emotch Deals (@emotch)",
     "navTelegramBot": "Bot Telegram",
     "breadcrumbAria": "Navigasi remah roti",
-    "cookieBannerText": "Kami menggunakan cookie preferensi penting untuk mengingat bahasa pilihan Anda dan menjaga ruang edit tetap responsif. Foto yang diunggah terhapus otomatis setelah selesai diproses.",
-    "cookieAccept": "Terima Preferensi",
+    "cookieBannerText": "Kami menggunakan penyimpanan dan cookie esensial untuk bahasa, status ruang kerja, serta melacak batas gratis 5 gambar atau saldo kredit tanpa perlu daftar. Cookie analitik dan iklan opsional membantu menjaga Tveezal BG tetap gratis.",
+    "cookieAccept": "Terima Semua",
     "cookieLearnMore": "Kebijakan Privasi",
-    "softAppDesc": "Penghapus Latar Belakang online gratis yang menghasilkan potongan objek PNG Transparan 100% HD asli, latar Putih Murni untuk toko online, pasfoto Biru Paspor, dan unggah massal 10 foto.",
+    "softAppDesc": "Penghapus Latar Belakang online gratis yang menghasilkan potongan objek PNG Transparan 100% HD asli, latar Putih Murni untuk toko online, pasfoto Biru Paspor, dan unggah massal 5 foto.",
     "shareBtn": "Bagikan",
     "shareTveezal": "Bagikan Tveezal BG",
     "shareWebsite": "Bagikan Situs Web",
     "shareTitle": "Tveezal BG – Penghapus Latar Belakang HD 100% Asli Gratis",
-    "openMenuAria": "Buka menu"
+    "openMenuAria": "Buka menu",
+    "cookieTitle": "Pemberitahuan Cookie & Privasi",
+    "cookiePhotoNote": "Foto yang diunggah diproses hanya untuk menghapus latar belakang dan dihapus otomatis.",
+    "cookieEssentialOnly": "Esensial Saja",
+    "cookieManage": "Kelola Preferensi",
+    "cookieSavePrefs": "Simpan Preferensi",
+    "cookieTermsLink": "Ketentuan",
+    "cookiePrefEssentialTitle": "Penyimpanan & Cookie Esensial",
+    "cookiePrefEssentialDesc": "Bahasa, status editor, dan batas gratis 5 gambar / saldo kredit.",
+    "cookiePrefAnalyticsTitle": "Analitik",
+    "cookiePrefAnalyticsDesc": "Statistik penggunaan anonim untuk meningkatkan kecepatan dan keandalan.",
+    "cookiePrefAdsTitle": "Periklanan",
+    "cookiePrefAdsDesc": "Iklan relevan (termasuk Google AdSense) agar alat HD gratis tetap tersedia.",
+    "cookieAlwaysOn": "Selalu aktif"
   },
   "meta": {
     "home": {
@@ -48,7 +61,7 @@
     },
     "features": {
       "title": "Fitur Penghapus Latar & Edit Massal – Tveezal BG",
-      "metaDescription": "Fitur Tveezal BG: potongan 100% HD Asli, mode batch 10 foto, preset Amazon, Flipkart, Shopify & Meesho, paspor India/AS, dan daftar tunggu API.",
+      "metaDescription": "Fitur Tveezal BG: potongan 100% HD Asli, mode batch 5 foto, preset Amazon, Flipkart, Shopify & Meesho, paspor India/AS, dan daftar tunggu API.",
       "breadcrumbLabel": "Fitur"
     },
     "pricing": {
@@ -87,8 +100,8 @@
       "breadcrumbLabel": "Pasfoto Biru Paspor"
     },
     "bulk-background-remover": {
-      "title": "Hapus Latar Belakang Massal (10 Foto) – Tveezal BG",
-      "metaDescription": "Proses hingga 10 foto produk, kendaraan, atau potret model sekaligus pada resolusi 100% HD asli. Hemat waktu katalog dengan Mode Kelompok VIP Tveezal BG.",
+      "title": "Hapus Latar Belakang Massal (5 Foto) – Tveezal BG",
+      "metaDescription": "Proses hingga 5 foto produk, kendaraan, atau potret model sekaligus pada resolusi 100% HD asli. Hemat waktu katalog dengan Mode Kelompok VIP Tveezal BG.",
       "breadcrumbLabel": "Penghapus Massal"
     },
     "ecommerce-background-remover": {
@@ -110,6 +123,11 @@
       "title": "Hapus Latar Tanda Tangan Digital – Tveezal BG",
       "metaDescription": "Ubah pindaian tanda tangan tinta pena menjadi PNG Transparan tajam untuk kontrak, faktur, dan formulir resmi dalam 100% HD asli gratis di Tveezal BG.",
       "breadcrumbLabel": "Potongan Tanda Tangan"
+    },
+    "api-pricing": {
+      "title": "Harga API & Paket Developer – Tveezal BG",
+      "metaDescription": "Lihat harga API Tveezal BG dalam INR & USD: API Starter (500), API Growth (1.500), dan API Scale (4.000 panggilan/bulan) dengan paket Bulanan, 3 Bulan & Tahunan.",
+      "breadcrumbLabel": "Paket API"
     }
   },
   "auth": {
@@ -122,7 +140,7 @@
     "creditsLeft": "{count, plural, =0 {Tersisa 0 kredit HD} one {Tersisa 1 kredit HD} other {Tersisa # kredit HD}}",
     "walletLabel": "Dompet rujukan:",
     "channelClaimed": "Saluran Telegram Diklaim (+2)",
-    "joinChannelBtn": "Gabung Saluran Telegram (+2 Kredit)",
+    "joinChannelBtn": "Saluran Telegram: Emotch Deals (@emotch)",
     "referralsMenuBtn": "Rujukan & Hadiah Saya",
     "upgradeVipBtn": "Tingkatkan ke VIP Pro",
     "logout": "Keluar"
@@ -160,7 +178,7 @@
     "heroSubtitle": "Ubah foto potret, produk, mobil, atau logo menjadi PNG Transparan tajam atau latar Putih Murni dan Biru Paspor langsung di peramban—tanpa akun.",
     "dropHint": "Seret foto ke sini atau tempel dengan",
     "uploadBtn": "Unggah gambar",
-    "telegramReward": "Gabung Saluran Telegram @EMOTCH (+2 Kredit)",
+    "telegramReward": "Saluran Telegram: Emotch Deals (@emotch)",
     "originalLabel": "Asli",
     "removedLabel": "Latar Dihapus",
     "heroImageAlt": "Perbandingan sebelum dan sesudah hapus latar potret di Tveezal BG",
@@ -309,13 +327,13 @@
       },
       {
         "title": "VIP Sekali Bayar Mulai ₹69",
-        "desc": "Buka unggah massal 10 gambar tanpa pernah dikenai pemotongan otomatis berulang."
+        "desc": "Buka unggah massal 5 gambar tanpa pernah dikenai pemotongan otomatis berulang."
       }
     ],
-    "bulkHeading": "Proses hingga 10 foto dalam satu kelompok",
-    "bulkBody": "Berhenti mengunggah foto katalog satu per satu. Bersihkan hingga 10 foto produk, potret, atau inventaris bersama dalam satu kelompok VIP dengan mempertahankan 100% resolusi asli.",
+    "bulkHeading": "Proses hingga 5 foto dalam satu kelompok",
+    "bulkBody": "Berhenti mengunggah foto katalog satu per satu. Bersihkan hingga 5 foto produk, potret, atau inventaris bersama dalam satu kelompok VIP dengan mempertahankan 100% resolusi asli.",
     "bulkBtn": "Unggah gambar (VIP)",
-    "bulkGridAlt": "Tampilan kisi penghapusan latar belakang 10 foto produk secara massal",
+    "bulkGridAlt": "Tampilan kisi penghapusan latar belakang 5 foto produk secara massal",
     "testimonialsHeading": "Dipercaya oleh penjual, studio, dan kreator",
     "testimonialsSub": "Kisah komunitas contoh yang menunjukkan pemakaian harian Tveezal BG dalam kerja kreatif.",
     "testimonials": [
@@ -380,7 +398,7 @@
       },
       {
         "q": "11. Bagaimana jika saya perlu menghapus latar banyak foto sekaligus?",
-        "a": "Paket VIP mulai ₹69/bulan membuka Mode Kelompok 10 Gambar sehingga Anda dapat memproses hingga 10 foto sekaligus dalam sekali jalan."
+        "a": "Paket VIP mulai ₹69/bulan membuka Mode Kelompok 5 Gambar sehingga Anda dapat memproses hingga 5 foto sekaligus dalam sekali jalan."
       },
       {
         "q": "12. Bagaimana cara menghubungi dukungan jika saya memiliki pertanyaan atau saran?",
@@ -406,14 +424,17 @@
         "href": "/id/blur-background-foto"
       },
       {
-        "label": "Mode Massal 10 Foto",
+        "label": "Mode Massal 5 Foto",
         "href": "/id/hapus-background-massal"
       },
       {
         "label": "Blog Studio",
         "href": "/id/blog"
       }
-    ]
+    ],
+    "officialChannelsLabel": "Emotch Deals · Promo Belanja",
+    "telegramChannelLink": "Saluran Telegram: Emotch Deals (@emotch)",
+    "whatsappChannelLink": "Saluran WhatsApp: Emotch Deals"
   },
   "editor": {
     "processingAlt": "Memproses",
@@ -462,14 +483,14 @@
   },
   "modals": {
     "vipTitle": "Fitur Eksklusif VIP",
-    "vipDesc": "Pemrosesan Kelompok 10 Gambar, Unduhan HD Tanpa Batas, dan Studio Bebas Iklan dikhususkan bagi anggota VIP Pro.",
+    "vipDesc": "Pemrosesan Kelompok 5 Gambar, Unduhan HD Tanpa Batas, dan Studio Bebas Iklan dikhususkan bagi anggota VIP Pro.",
     "vipBtn": "Lihat Halaman Harga VIP",
     "refTitle": "Rujukan & Hadiah",
-    "refSub": "Gabung saluran Telegram kami @EMOTCH untuk klaim +2 kredit!",
+    "refSub": "Bergabunglah dengan saluran Emotch Deals di Telegram & WhatsApp untuk promo belanja harian.",
     "refChannelStatus": "Status Saluran Telegram:",
     "refJoined": "Sudah Bergabung (+2 Kredit Ditambahkan)",
     "refNotJoined": "Belum Bergabung",
-    "refClaimBtn": "Gabung Saluran Telegram (@EMOTCH) & Klaim +2 Kredit",
+    "refClaimBtn": "Saluran Telegram: Emotch Deals (@emotch)",
     "refInviteLabel": "Tautan Undangan Eksklusif Anda:",
     "copyBtn": "Salin",
     "payTitle": "Selesaikan Pembayaran VIP",
@@ -524,12 +545,12 @@
     "block2CtaSecondary": "Blur Latar Belakang Foto",
     "block3Alt": "Tampilan Potongan Grup",
     "block3Badge": "Potongan 100% HD Asli",
-    "block3Title": "Kualitas 100% HD Asli Sejati & Mode Kelompok VIP 10 Foto",
+    "block3Title": "Kualitas 100% HD Asli Sejati & Mode Kelompok VIP 5 Foto",
     "block3P1": "Berbeda dengan alat gratis umum yang memperkecil atau mengompres hasil Anda, Tveezal BG mempertahankan 100% resolusi foto asli (mendukung Full-HD dan 4K).",
-    "block3P2": "Anggota VIP dapat melakukan unggah massal hingga 10 foto sekaligus dan menyinkronkan kredit dengan mulus antara web dan @TveezalBgBot di Telegram.",
+    "block3P2": "Anggota VIP dapat melakukan unggah massal hingga 5 foto sekaligus dan menyinkronkan kredit dengan mulus antara web dan @TveezalBgBot di Telegram.",
     "block3Bullets": [
       "Pertahanan resolusi asli Full-HD & 4K (Tanpa pengecilan)",
-      "Unggah massal dan pemrosesan 10 gambar sekaligus",
+      "Unggah massal dan pemrosesan 5 gambar sekaligus",
       "Sinkron bot Telegram lintas platform & bonus kredit harian",
       "Editor studio bebas iklan dengan antrean render prioritas"
     ],
@@ -542,17 +563,17 @@
     "comparisonRows": [
       {
         "cap": "Kuota HD Harian / Bulanan",
-        "free": "5 potongan gratis / hari",
-        "basic": "1.000 / bln (35 / hr)",
-        "plus": "2.500 / bln (85 / hr)",
-        "pro": "5.000 / bln (170 / hr)"
+        "free": "5–6 Web + Telegram Gratis",
+        "basic": "300 / bln (~10/hari)",
+        "plus": "1.000 / bln (~33/hari)",
+        "pro": "3.000 / bln (~100/hari)"
       },
       {
-        "cap": "Mode Batch 10 Gambar",
+        "cap": "Mode Batch 5 Gambar",
         "free": "1 gambar per unggahan",
-        "basic": "Hingga 10 gambar / batch",
-        "plus": "Hingga 10 gambar / batch",
-        "pro": "Hingga 10 gambar / batch"
+        "basic": "Hingga 5 gambar / batch",
+        "plus": "Hingga 5 gambar / batch",
+        "pro": "Hingga 5 gambar / batch"
       },
       {
         "cap": "Studio Bebas Iklan",
@@ -578,9 +599,9 @@
       {
         "cap": "Sekali Bayar (Tanpa Auto-Debit)",
         "free": "₹0 Selamanya",
-        "basic": "₹69 / bulan",
-        "plus": "₹119 / bulan",
-        "pro": "₹199 / bulan"
+        "basic": "₹79 / bln ($1.99)",
+        "plus": "₹149 / bln ($3.99)",
+        "pro": "₹299 / bln ($6.99)"
       }
     ],
     "formatsHeading": "Format Didukung, Dimensi & Batas Kecepatan",
@@ -606,8 +627,8 @@
       },
       {
         "spec": "Kapasitas Batch Simultan",
-        "std": "1 foto (Gratis) • 10 foto (VIP)",
-        "note": "Proses 10 foto katalog sekaligus di VIP Basic, VIP Plus, dan VIP Pro"
+        "std": "1 foto (Gratis) • 5 foto (VIP)",
+        "note": "Proses 5 foto katalog sekaligus di VIP Basic, VIP Plus, dan VIP Pro"
       },
       {
         "spec": "Kecepatan Proses",
@@ -656,8 +677,8 @@
       },
       {
         "platform": "Flipkart",
-        "spec": "Putih Murni #FFFFFF • Siap Batch 10 Foto",
-        "desc": "Siapkan gambar Flipkart Seller Hub hingga 10 foto katalog dalam satu batch.",
+        "spec": "Putih Murni #FFFFFF • Siap Batch 5 Foto",
+        "desc": "Siapkan gambar Flipkart Seller Hub hingga 5 foto katalog dalam satu batch.",
         "slug": "bulk-background-remover",
         "cta": "Buka Mode Massal"
       },
@@ -726,7 +747,7 @@
       {
         "title": "E-Commerce & Penjual Online",
         "p1": "Penjual di Amazon, Flipkart, Meesho, dan Shopify bergantung pada daftar produk Putih Murni untuk mematuhi aturan dan meningkatkan kepercayaan pembeli.",
-        "p2": "Gunakan studio latar putih serta unggah massal 10 gambar untuk memproses seluruh katalog dalam menit tanpa kehilangan detail kemasan.",
+        "p2": "Gunakan studio latar putih serta unggah massal 5 gambar untuk memproses seluruh katalog dalam menit tanpa kehilangan detail kemasan.",
         "slug": "remove-white-background",
         "cta": "Rapikan Foto Toko Online"
       },
@@ -749,7 +770,7 @@
         "p1": "Hilangkan berjam-jam masking manual yang membosankan saat menyiapkan kampanye klien, mockup produk, selebaran, dan iklan digital.",
         "p2": "Retensi Full-HD dan 4K memastikan setiap potongan tampak tajam baik di feed sosial maupun cetakan berskala besar.",
         "slug": "bulk-background-remover",
-        "cta": "Proses 10 Foto Sekaligus"
+        "cta": "Proses 5 Foto Sekaligus"
       },
       {
         "title": "Profesional Otomotif & Properti",
@@ -804,7 +825,7 @@
       },
       {
         "q": "9. Apa perbedaan mode tunggal Gratis dengan VIP Basic, VIP Plus, dan VIP Pro?",
-        "a": "Pengunjung gratis mendapat 5 potongan HD tunggal per hari; VIP Basic (₹69), VIP Plus (₹119), dan VIP Pro (₹199) membuka batch 10 gambar, ruang bebas iklan, dan 1.000–5.000 kredit/bulan."
+        "a": "Pengunjung gratis mendapat 5 potongan HD tunggal per hari; VIP Basic (₹69), VIP Plus (₹119), dan VIP Pro (₹199) membuka batch 5 gambar, ruang bebas iklan, dan 1.000–5.000 kredit/bulan."
       },
       {
         "q": "10. Bagaimana cara kerja pemeriksa Tahan untuk Bandingkan sebelum mengunduh?",
@@ -843,84 +864,95 @@
     "keyFeaturesHeading": "Fitur utama"
   },
   "pricing": {
-    "badge": "Harga & Paket VIP Tveezal BG",
-    "h1": "Pilih Paket Profesional Anda",
-    "subtitle": "Buka ekspor 100% HD asli, pemrosesan kelompok 10 gambar, antrean studio prioritas, dan sinkron bot Telegram tanpa batas.",
+    "badge": "Hapus Latar HD 100% Asli · Harga",
+    "h1": "Harga HD Simpel & Transparan",
+    "subtitle": "Hasil potongan HD 100% asli kualitas studio. Ganti mata uang INR (₹) atau USD ($), hemat di paket 3 Bulan atau Tahunan.",
     "billingMonthly": "Bulanan",
-    "billingQuarterly": "Triwulan (-15%)",
-    "billingYearly": "Tahunan (-30%)",
-    "periodMonthly": "bulanan",
-    "periodQuarterly": "triwulanan",
-    "periodYearly": "tahunan",
+    "billingQuarterly": "3 Bulan",
+    "billingYearly": "Tahunan (12 Bln)",
+    "periodMonthly": "bulan",
+    "periodQuarterly": "3 bulan",
+    "periodYearly": "12 bulan",
     "currencyInr": "INR (₹)",
     "currencyUsd": "USD ($)",
-    "mostPopular": "Pilihan Paling Populer",
-    "basicName": "VIP Basic",
-    "basicQuota": "1.000 Gambar HD / Bulan (hingga 35/hari)",
-    "basicCta": "Pilih VIP Basic",
-    "plusName": "VIP Plus",
-    "plusQuota": "2.500 Gambar HD / Bulan (hingga 85/hari)",
-    "plusCta": "Pilih VIP Plus",
-    "proName": "VIP Pro",
-    "proQuota": "5.000 Gambar HD / Bulan (hingga 170/hari)",
-    "proCta": "Pilih VIP Pro",
-    "sharedFeat1": "Resolusi Full-HD 100% Asli",
-    "sharedFeat2": "Unggah Massal Kelompok 10 Gambar",
-    "sharedFeat3": "Pengalaman Studio Bebas Iklan",
-    "sharedFeat4": "Sinkron Situs Web + Telegram",
-    "faqBadge": "Panduan Paket & Pembayaran",
-    "faqHeading": "Pertanyaan Umum Seputar Harga",
-    "faqSub": "Jawaban jelas tentang pembayaran sekali bayar, kuota HD bulanan, sinkron lintas platform, dan metode bayar.",
+    "mostPopular": "Paling Populer",
+    "basicName": "Starter",
+    "basicQuota": "300 kredit HD / bulan (rata-rata ~10/hari)",
+    "basicCta": "Pilih Starter",
+    "plusName": "Pro",
+    "plusQuota": "1.000 kredit HD / bulan (rata-rata ~33/hari)",
+    "plusCta": "Pilih Pro",
+    "proName": "Business",
+    "proQuota": "3.000 kredit HD / bulan (rata-rata ~100/hari)",
+    "proCta": "Pilih Business",
+    "sharedFeat1": "Potongan HD 100% Asli",
+    "sharedFeat2": "Pakai fleksibel 30 hari — tanpa kunci harian",
+    "sharedFeat3": "Pemrosesan massal 5 gambar sekaligus",
+    "sharedFeat4": "Sinkronisasi Web Studio + Bot Telegram",
+    "faqBadge": "FAQ Tagihan & Kredit",
+    "faqHeading": "Pertanyaan Umum Harga",
+    "faqSub": "Semua info tentang kredit HD, reset 30 hari, paket 3/12 bulan, dan pembayaran INR/USD.",
     "faqs": [
       {
-        "q": "1. Apakah saldo saya akan dipotong otomatis setiap bulan (Auto-Debit)?",
-        "a": "Tidak! Semua paket Tveezal BG (Bulanan, Triwulanan, dan Tahunan) adalah pembayaran satu kali tanpa auto-debit. Anda hanya membayar lagi jika memilih memperpanjang."
+        "q": "1. Apakah ada batas harian di paket Starter, Pro, atau Business?",
+        "a": "Tidak! Tidak ada kunci harian. Anda bebas menggunakan seluruh kuota bulanan (300, 1.000, atau 3.000 kredit HD) kapan saja dalam siklus 30 hari."
       },
       {
-        "q": "2. Bisakah saya membatalkan paket dan meminta pengembalian dana?",
-        "a": "Setelah dibeli, paket tidak dapat dibatalkan atau diuangkan kembali di tengah periode dan tetap aktif penuh hingga masa berlaku habis. Tanpa auto-debit, Anda cukup tidak membeli lagi."
+        "q": "2. Apakah sisa kredit bulanan terakumulasi ke bulan berikutnya?",
+        "a": "Tidak. Di akhir setiap siklus 30 hari, sisa kredit berbayar hangus dan kuota baru diberikan. Kredit bonus saluran Telegram & WhatsApp serta kredit bonus referral tidak pernah kedaluwarsa."
       },
       {
-        "q": "3. Bagaimana cara kerja kuota foto bulanan saya?",
-        "a": "Paket aktif memberi 1.000 (VIP Basic), 2.500 (VIP Plus), atau 5.000 (VIP Pro) potongan objek 100% HD asli per bulan dengan batas wajar harian (35 / 85 / 170 per hari)."
+        "q": "3. Bagaimana pembagian kredit di paket 3 Bulan dan Tahunan?",
+        "a": "Diberikan per bulan (300 / 1.000 / 3.000 tiap 30 hari) dan direset tiap bulan — total 900/3.000/9.000 dalam 3 bulan dan 3.600/12.000/36.000 dalam 12 bulan."
       },
       {
-        "q": "4. Apakah kredit bulanan yang tidak terpakai terbawa ke bulan berikutnya?",
-        "a": "Kuota paket bulanan berlaku selama siklus aktif 30 hari dan tidak diakumulasikan. Namun, kredit bonus tambahan dari Program Rujukan tidak pernah kedaluwarsa!"
+        "q": "4. Apa saja yang didapat di Paket Gratis (₹0 / $0)?",
+        "a": "Pengguna web mendapat 5–6 potongan HD gratis, ditambah tier gratis @TveezalBgBot (2 harian + 1 gabung saluran + 1 per referral unik, tidak hangus)."
       },
       {
-        "q": "5. Apakah satu paket VIP berlaku di Situs Web sekaligus Bot Telegram?",
-        "a": "Ya! Satu langganan VIP bekerja di kedua platform secara bersamaan. Cukup tautkan Google dan Telegram untuk berbagi kuota antara situs dan @TveezalBgBot."
+        "q": "5. Berapa penghematan di paket 3 Bulan dan Tahunan?",
+        "a": "3 Bulan hemat ₹38 ($0.98) Starter, ₹68 ($1.98) Pro, ₹148 ($2.98) Business. Tahunan hemat ₹299 ($6.89), ₹539 ($14.89), dan ₹1.089 ($24.89)."
       },
       {
-        "q": "6. Apa yang terjadi bila saya meningkatkan dari VIP Basic ke Plus atau Pro di tengah bulan?",
-        "a": "Saat meningkatkan paket ke tingkat lebih tinggi, batas harian dan bulanan HD baru Anda langsung terbuka seketika."
+        "q": "6. Paket mana yang mendapat Antrean Prioritas?",
+        "a": "Paket Pro (Paling Populer) dan Business keduanya menyertakan Antrean Prioritas untuk pemrosesan HD lebih cepat."
       },
       {
-        "q": "7. Metode pembayaran apa yang diterima di India dan internasional?",
-        "a": "Di India kami menerima UPI instan dan semua kartu Debit/Kredit via Razorpay. Pengguna internasional membayar aman via PayPal dan semua kartu utama."
+        "q": "7. Apakah ada pemotongan otomatis (Auto-Debit)?",
+        "a": "Tidak. Semua paket adalah pembayaran satu kali tanpa perpanjangan otomatis."
       },
       {
-        "q": "8. Apakah ada pajak tersembunyi atau biaya tambahan selain harga tampil?",
-        "a": "Tidak ada kejutan! Harga yang tertera pada kartu paket adalah total transparan yang dibayar saat checkout."
-      },
-      {
-        "q": "9. Berapa hemat yang didapat dari paket Triwulan dan Tahunan?",
-        "a": "Memilih tagihan Triwulan memberi hemat langsung 15% dibanding bulanan, sedangkan paket Tahunan memberi diskon terbesar kami sebesar 30%."
-      },
-      {
-        "q": "10. Apa saja yang termasuk dalam fitur Pemrosesan Kelompok 10 Gambar?",
-        "a": "Tersedia di semua paket VIP (Basic, Plus, dan Pro), Mode Kelompok memungkinkan unggah dan hapus latar hingga 10 foto sekaligus alih-alih satu per satu."
-      },
-      {
-        "q": "11. Bisakah saya berganti antara Situs & Telegram jika batas harian habis?",
-        "a": "Kuota harian dan bulanan Anda terlacak serentak di akun terhubung Situs + Telegram, dan kredit rujukan bonus selalu siap dipakai kapan saja."
-      },
-      {
-        "q": "12. Bagaimana cara memeriksa bukti pembayaran dan status VIP saya?",
-        "a": "Tepat setelah pembayaran selesai, lencana profil langsung berubah ke VIP dan menampilkan sisa kuota terbaru di bilah atas maupun menu."
+        "q": "8. Metode pembayaran apa yang didukung untuk INR dan USD?",
+        "a": "Di India melalui Razorpay (UPI & kartu dalam INR ₹). Global melalui PayPal dan kartu internasional (USD $)."
       }
-    ]
+    ],
+    "billingSaveQuarterlyTag": "Hemat hingga 17%",
+    "billingSaveYearlyTag": "Hemat hingga 31%",
+    "bestValueTag": "Nilai terbaik per gambar",
+    "starterDesc": "Untuk kreator, pelajar, dan edit foto HD harian.",
+    "proDesc": "Untuk desainer aktif, studio foto, dan brand berkembang.",
+    "businessDesc": "Nilai terbaik per gambar untuk seller e-commerce & volume tinggi.",
+    "saveBadge": "Hemat {amount} vs bulanan",
+    "monthlyEquiv": "Efektif {amount}/bln",
+    "totalAcrossPeriod": "Total {total} selama {months} bulan ({monthly}/bln)",
+    "dualCurrencyNote": "Juga {otherPrice}",
+    "monthlyResetNote": "Siklus 30 hari · sisa kredit direset tiap bulan (tidak akumulasi)",
+    "priorityQueueFeat": "Antrean render prioritas",
+    "freeTitle": "Paket Gratis",
+    "freeBadge": "Mulai Gratis · Tanpa Kartu",
+    "freeWebLimit": "5–6 potongan HD web gratis dengan kualitas 100% asli",
+    "freeTgLimit": "Bot Telegram: 2 harian + 1 gabung channel + 1 per referral unik (tidak kedaluwarsa)",
+    "freeWebCta": "Coba Gratis di Web",
+    "freeTgCta": "Buka Bot Telegram",
+    "rulesHeading": "Cara Kerja Kredit & Reset Bulanan",
+    "rulesSub": "Aturan kredit jelas dan transparan tanpa batas harian tersembunyi.",
+    "rule1Title": "Gunakan bebas selama siklus 30 hari",
+    "rule1Desc": "Habiskan 300, 1.000, atau 3.000 kredit bulanan kapan saja dalam siklus 30 hari. Angka harian (~10, ~33, ~100/hari) hanya rata-rata—tanpa kunci harian.",
+    "rule2Title": "Kredit tak terpakai direset setiap 30 hari",
+    "rule2Desc": "Di akhir setiap siklus 30 hari, kuota bulanan baru diberikan dan sisa kredit paket hangus (tanpa rollover). Kredit bonus saluran Telegram & WhatsApp serta kredit bonus referral tidak pernah kedaluwarsa.",
+    "rule3Title": "Diberikan per bulan di paket 3 Bulan & Tahunan",
+    "rule3Desc": "Paket 3 bulan dan 12 bulan memberikan kredit bulan demi bulan (300 / 1.000 / 3.000 per siklus 30 hari), bukan sekaligus di awal.",
+    "apiPricingBtn": "Harga API"
   },
   "blog": {
     "badge": "Jurnal Tveezal BG",
@@ -932,7 +964,7 @@
     "post1Cta": "Coba sekarang juga",
     "post2Tag": "Tips E-Commerce",
     "post2Title": "Meningkatkan Konversi Shopify & Amazon dengan Latar Putih Murni",
-    "post2Body": "Potongan produk yang rapi menaikkan kepercayaan pembeli serta memenuhi aturan ketat marketplace. Temukan cara edit kelompok 10 gambar menghemat berjam-jam waktu pemilik toko.",
+    "post2Body": "Potongan produk yang rapi menaikkan kepercayaan pembeli serta memenuhi aturan ketat marketplace. Temukan cara edit kelompok 5 gambar menghemat berjam-jam waktu pemilik toko.",
     "post2Cta": "Jelajahi Paket VIP"
   },
   "privacy": {
@@ -957,7 +989,7 @@
     "sec1Title": "1. Penerimaan Ketentuan & Persetujuan",
     "sec1Body": "Dengan mengakses situs ini atau memakai alat penghapus latar serta editor studio kami, Anda setuju terikat pada Syarat dan Ketentuan ini. Jika tidak setuju dengan bagian mana pun, harap hentikan pemakaian.",
     "sec2Title": "2. Kredit, Pas VIP & Penagihan",
-    "sec2Body": "Tveezal BG menyediakan 5 potongan HD harian gratis untuk pengunjung dan pas VIP sekali bayar opsional bagi kuota bulanan besar serta unggah massal 10 gambar. Pas VIP tidak pernah auto-debit dan tidak dapat dikembalikan setelah kredit terpakai.",
+    "sec2Body": "Tveezal BG menyediakan 5 potongan HD harian gratis untuk pengunjung dan pas VIP sekali bayar opsional bagi kuota bulanan besar serta unggah massal 5 gambar. Pas VIP tidak pernah auto-debit dan tidak dapat dikembalikan setelah kredit terpakai.",
     "sec3Title": "3. Hak Kekayaan Intelektual & Kepemilikan Pengguna",
     "sec3Body": "Anda memegang 100% hak cipta, hak komersial, dan kepemilikan penuh atas seluruh foto asli serta file PNG atau JPG hasil potongan yang dibuat lewat Tveezal BG.",
     "sec4Title": "4. Larangan & Penggunaan Wajar",
@@ -969,7 +1001,7 @@
     "badge": "Tentang Tveezal BG",
     "h1": "Dibangun untuk Potongan Foto Cepat Beresolusi Penuh",
     "p1": "Tveezal BG dirancang bagi pemilik toko online, pusat pasfoto, kreator, dan pengguna sehari-hari yang menginginkan potongan objek rapi 100% HD asli tanpa tagihan langganan bulanan mahal.",
-    "p2": "Dengan pengeditan instan di peramban, preset Putih Murni (#FFFFFF) & Biru Paspor, pemrosesan kelompok VIP 10 gambar, serta akses sinkron via @TveezalBgBot, setiap pekerjaan visual tetap mudah, privat, dan cepat.",
+    "p2": "Dengan pengeditan instan di peramban, preset Putih Murni (#FFFFFF) & Biru Paspor, pemrosesan kelompok VIP 5 gambar, serta akses sinkron via @TveezalBgBot, setiap pekerjaan visual tetap mudah, privat, dan cepat.",
     "cta": "Mulai Hapus Latar Belakang"
   },
   "contact": {
@@ -1057,12 +1089,12 @@
     },
     "bulk-background-remover": {
       "badge": "Mode Kelompok VIP",
-      "h1": "Penghapus Latar Belakang Massal Hingga 10 Foto",
-      "subtitle": "Unggah dan bersihkan 10 foto katalog, kendaraan, atau potret dalam satu kelompok tersinkron—menjaga kejernihan 100% Full-HD Asli di tiap file.",
+      "h1": "Penghapus Latar Belakang Massal Hingga 5 Foto",
+      "subtitle": "Unggah dan bersihkan 5 foto katalog, kendaraan, atau potret dalam satu kelompok tersinkron—menjaga kejernihan 100% Full-HD Asli di tiap file.",
       "imageAlt": "Sepuluh potongan produk tertata pada kisi transparan dalam Mode Kelompok VIP",
       "highlights": [
         {
-          "title": "10 Unggah Massal Sekaligus",
+          "title": "5 Unggah Massal Sekaligus",
           "desc": "Berhenti membersihkan SKU satu per satu—proses seluruh koleksi dalam satu antrean."
         },
         {
@@ -1074,10 +1106,10 @@
           "desc": "Siapkan rangkaian marketplace penuh secara rapi untuk Amazon, Flipkart, dan Shopify."
         }
       ],
-      "longCopyHeading": "Percepat Etalase E-Commerce & Produksi Katalog dengan Mode Kelompok 10 Foto",
+      "longCopyHeading": "Percepat Etalase E-Commerce & Produksi Katalog dengan Mode Kelompok 5 Foto",
       "longCopy": [
         "Saat meluncurkan koleksi pakaian baru, lini alas kaki musiman, toko elektronik, atau halaman inventaris mobil bekas, menghapus latar lima puluh hingga dua ratus foto satu per satu menghabiskan satu hari penuh kerja. Berganti jendela dan mengunduh tunggal memperlambat peluncuran produk.",
-        "Mode Kelompok VIP Tveezal BG menyingkirkan pengulangan manual dengan membiarkan Anda memilih hingga 10 foto produk, potret, atau otomotif JPG, PNG, maupun WEBP beresolusi tinggi sekaligus. Setiap gambar mempertahankan 100% detail kamera tanpa memburamkan teks kemasan.",
+        "Mode Kelompok VIP Tveezal BG menyingkirkan pengulangan manual dengan membiarkan Anda memilih hingga 5 foto produk, potret, atau otomotif JPG, PNG, maupun WEBP beresolusi tinggi sekaligus. Setiap gambar mempertahankan 100% detail kamera tanpa memburamkan teks kemasan.",
         "Alih-alih menarik biaya mahal per gambar atau langganan otomatis berulang, pas VIP sekali bayar kami mulai ₹69/bulan (VIP Basic untuk 1.000 gambar), ₹119/bulan (VIP Plus untuk 2.500 gambar), dan ₹199/bulan (VIP Pro Studio untuk 5.000 gambar), tersinkron ke @TveezalBgBot.",
         "Gunakan unggah massal untuk menyeragamkan sepatu, kosmetik, jam tangan, furnitur, koper, serta stok mobil di atas kanvas Putih Murni (#FFFFFF) atau kartu PNG Transparan untuk Shopify, Meesho, Etsy, dan katalog PDF.",
         "Setiap foto kelompok memperoleh prioritas kecepatan, Studio Editor bebas iklan, nol kejutan auto-debit, serta pembersihan tembolok segera agar purwarupa produk tetap rahasia."
@@ -1085,11 +1117,11 @@
       "faqs": [
         {
           "q": "Berapa banyak gambar yang bisa saya unggah dalam satu kelompok VIP?",
-          "a": "Anggota VIP Basic, VIP Plus, dan VIP Pro dapat mengunggah massal dan memproses hingga 10 foto resolusi tinggi sekaligus per kelompok."
+          "a": "Anggota VIP Basic, VIP Plus, dan VIP Pro dapat mengunggah massal dan memproses hingga 5 foto resolusi tinggi sekaligus per kelompok."
         },
         {
           "q": "Apakah mode kelompok mengompres atau memperkecil PNG hasil ekspor?",
-          "a": "Tidak pernah. Setiap potongan objek di kelompok 10 gambar mempertahankan 100% resolusi asli dan ketajaman tepi."
+          "a": "Tidak pernah. Setiap potongan objek di kelompok 5 gambar mempertahankan 100% resolusi asli dan ketajaman tepi."
         },
         {
           "q": "Apakah paket kelompok VIP ditagih otomatis setiap bulan?",
@@ -1100,7 +1132,7 @@
           "a": "Ya! Menautkan Google dan Telegram langsung membagikan akses kelompok bulanan dan saldo kredit di kedua platform."
         }
       ],
-      "ctaLabel": "Mulai Kelompok 10 Foto (VIP)"
+      "ctaLabel": "Mulai Kelompok 5 Foto (VIP)"
     },
     "ecommerce-background-remover": {
       "badge": "Amazon • Flipkart • Shopify",
@@ -1126,7 +1158,7 @@
         "Pembeli online menggulir halaman pencarian dengan cepat, hanya mengeklik produk yang gambar utamanya menampilkan detail cerah di atas kanvas Putih Murni (#FFFFFF) bersih. Marketplace besar menerapkan pemeriksaan latar putih ketat pada gambar utama sebelum produk bisa tayang.",
         "Tveezal BG membekali pedagang ritel, merek D2C, dropshipper, dan penjual butik dengan ruang kerja cepat yang dirancang untuk standar toko online. Unggah jepretan ponsel kosmetik, botol kaca, tas kulit, sepatu, atau alat dapur dan saksikan meja berantakan hilang dalam detik.",
         "Beralih langsung ke Putih Murni (#FFFFFF) untuk foto utama Amazon dan Flipkart, ekspor PNG Transparan untuk spanduk promo Shopify, atau aktifkan Bayangan Jatuh Realistis agar botol keramik serta jam tangan tetap bervolume nyata.",
-        "Perlu memperbarui puluhan SKU musiman sekaligus? Mode Kelompok VIP mulai ₹69/bulan memungkinkan unggah hingga 10 sudut produk sekaligus dalam resolusi HD asli penuh tanpa biaya jasa edit mahal.",
+        "Perlu memperbarui puluhan SKU musiman sekaligus? Mode Kelompok VIP mulai ₹69/bulan memungkinkan unggah hingga 5 sudut produk sekaligus dalam resolusi HD asli penuh tanpa biaya jasa edit mahal.",
         "Dengan 5 potongan gratis setiap hari di peramban mana pun serta sinkron kredit lewat @TveezalBgBot di Telegram, tim toko meluncurkan etalase lebih rapi sambil menjaga produk baru tetap rahasia."
       ],
       "faqs": [
@@ -1144,7 +1176,7 @@
         },
         {
           "q": "Apa cara tercepat mengedit puluhan SKU katalog sekaligus?",
-          "a": "Aktifkan pas VIP mulai ₹69/bulan untuk membuka Pemrosesan Kelompok 10 Gambar beserta antrean render prioritas."
+          "a": "Aktifkan pas VIP mulai ₹69/bulan untuk membuka Pemrosesan Kelompok 5 Gambar beserta antrean render prioritas."
         }
       ],
       "ctaLabel": "Bersihkan Foto Produk Sekarang"
@@ -1211,7 +1243,7 @@
           "desc": "Menjaga pantulan kap mesin mengilap dan gril krom tampak nyata dan tajam."
         },
         {
-          "title": "Siap Unggah Massal 10 Mobil",
+          "title": "Siap Unggah Massal 5 Mobil",
           "desc": "Bersihkan rangkaian foto keliling kendaraan bersama dengan Mode Kelompok VIP."
         }
       ],
@@ -1220,7 +1252,7 @@
         "Portal otomotif, diler mobil bekas bersertifikat, ruang pamer motor, dan armada rental paham bahwa foto studio rapi menjual kendaraan lebih cepat dibanding foto parkiran yang dipenuhi kabel tiang, kerucut oranye, mobil tetangga, dan noda oli.",
         "Tveezal BG memungkinkan fotografer diler memotret kendaraan langsung di halaman luar, mengunggahnya, lalu memisahkan pagar, tiang, dan latar ramai dalam tiga hingga enam detik tanpa menyentuh alur ban, velg alloy, rak atap, serta cat mengilap.",
         "Ekspor mobil dan motor sebagai PNG Transparan tanpa kompresi untuk ditempel ke templat showroom diler standar, tambah latar Putih Murni atau Arang untuk situs iklan, atau gunakan blur latar belakang DSLR agar parkiran lembut namun bodi tetap sangat tajam.",
-        "Diler bervolume tinggi dapat mengaktifkan Mode Kelompok VIP mulai ₹69/bulan untuk membersihkan hingga 10 foto otomotif sekaligus pada resolusi HD asli guna memangkas biaya produksi katalog.",
+        "Diler bervolume tinggi dapat mengaktifkan Mode Kelompok VIP mulai ₹69/bulan untuk membersihkan hingga 5 foto otomotif sekaligus pada resolusi HD asli guna memangkas biaya produksi katalog.",
         "Baik mengelola bengkel motor lokal maupun jaringan diler regional lewat web serta Telegram @TveezalBgBot, setiap foto diekspor cepat tanpa tanda air."
       ],
       "faqs": [
@@ -1233,8 +1265,8 @@
           "a": "Setiap ekspor menjaga 100% dimensi kamera asli (mendukung Full-HD dan 4K) agar pemeriksaan zoom pada situs iklan tetap sangat tajam."
         },
         {
-          "q": "Bisakah saya menghapus latar rangkaian lengkap 10 foto kendaraan sekaligus?",
-          "a": "Ya! Tingkatkan ke paket VIP mana pun mulai ₹69/bulan untuk membuka Mode Kelompok 10 Gambar."
+          "q": "Bisakah saya menghapus latar rangkaian lengkap 5 foto kendaraan sekaligus?",
+          "a": "Ya! Tingkatkan ke paket VIP mana pun mulai ₹69/bulan untuk membuka Mode Kelompok 5 Gambar."
         },
         {
           "q": "Apakah blur latar belakang bekerja rapi untuk foto mobil luar ruangan?",
@@ -1292,6 +1324,68 @@
     }
   },
   "nav": {
-    "removeBackground": "Hapus Latar Belakang"
+    "removeBackground": "Hapus Latar Belakang",
+    "apiPlans": "Paket API"
+  },
+  "apiPricing": {
+    "badge": "API Developer · HD 100% Asli",
+    "h1": "Harga API Sederhana & Transparan",
+    "subtitle": "Otomatiskan hapus latar belakang HD 100% asli di aplikasi atau toko Anda. Ganti mata uang INR (₹) atau USD ($) dan hemat di paket 3 Bulan atau Tahunan.",
+    "backToUserPlans": "Kembali ke Paket Pengguna",
+    "starterName": "API Starter",
+    "starterDesc": "Untuk aplikasi indie, prototipe, dan proyek otomatisasi.",
+    "starterQuota": "500 panggilan API / bulan (~17/hari rata-rata)",
+    "starterRpm": "Batas kecepatan 15 RPM",
+    "starterCta": "Pilih API Starter",
+    "growthName": "API Growth",
+    "growthDesc": "Untuk toko produksi, alur kerja SaaS, dan tim berkembang.",
+    "growthQuota": "1.500 panggilan API / bulan (~50/hari rata-rata)",
+    "growthRpm": "Batas kecepatan 30 RPM",
+    "growthCta": "Pilih API Growth",
+    "scaleName": "API Scale",
+    "scaleDesc": "Nilai terbaik per panggilan untuk katalog & platform volume tinggi.",
+    "scaleQuota": "4.000 panggilan API / bulan (~133/hari rata-rata)",
+    "scaleRpm": "Batas kecepatan 60 RPM",
+    "scaleCta": "Pilih API Scale",
+    "bestValueCallTag": "Nilai terbaik per panggilan",
+    "sharedFeat1": "Respons PNG & WebP HD 100% Asli",
+    "sharedFeat2": "Alokasi siklus 30 hari — tanpa kunci harian",
+    "sharedFeat3": "Endpoint REST dengan autentikasi kunci API",
+    "sharedFeat4": "Unggahan otomatis terhapus tanpa penyimpanan",
+    "resetRpmNote": "Siklus 30 hari · sisa panggilan reset tiap bulan (tanpa rollover) · batas RPM berlaku",
+    "totalCallsAcrossPeriod": "{total} total panggilan selama {months} bulan ({monthly}/bln)",
+    "rulesHeading": "Cara Kerja Panggilan API, Reset & RPM",
+    "rulesSub": "Kuota developer yang jelas dengan siklus 30 hari dan batas kecepatan stabil.",
+    "rule1Title": "Diberikan per siklus 30 hari",
+    "rule1Desc": "Panggilan API (500, 1.500, atau 4.000) diberikan per siklus 30 hari. Pada paket 3 Bulan dan Tahunan alokasi dilakukan per bulan—angka harian (~17, ~50, ~133/hari) hanyalah rata-rata.",
+    "rule2Title": "Sisa panggilan reset setiap 30 hari (tanpa rollover)",
+    "rule2Desc": "Di akhir setiap siklus 30 hari, kuota bulanan baru diberikan dan panggilan API yang tidak terpakai hangus tanpa rollover.",
+    "rule3Title": "Batas kecepatan RPM berlaku",
+    "rule3Desc": "Batas permintaan per menit (RPM) menjaga respons tetap cepat: 15 RPM di API Starter, 30 RPM di API Growth, dan 60 RPM di API Scale.",
+    "faqBadge": "FAQ API",
+    "faqHeading": "Pertanyaan Umum tentang API",
+    "faqSub": "Jawaban tentang reset 30 hari, batas RPM, penghematan 3/12 bulan, dan pembayaran.",
+    "faqs": [
+      {
+        "q": "1. Apakah panggilan API yang tidak terpakai terakumulasi ke bulan berikutnya?",
+        "a": "Tidak. Panggilan diberikan per siklus 30 hari dan sisa yang tidak terpakai direset saat kuota baru dimulai."
+      },
+      {
+        "q": "2. Berapa batas RPM tiap paket API?",
+        "a": "API Starter 15 RPM, API Growth 30 RPM, dan API Scale 60 RPM."
+      },
+      {
+        "q": "3. Bagaimana alokasi paket 3 Bulan dan Tahunan?",
+        "a": "Dialokasikan bulan per bulan tiap siklus 30 hari (500 / 1.500 / 4.000 per bulan) dan direset tiap 30 hari."
+      },
+      {
+        "q": "4. Berapa penghematan di paket 3 Bulan dan Tahunan?",
+        "a": "3 Bulan hemat ₹98 ($1.48)–₹398 ($4.98), Tahunan hemat ₹739 ($10.89)–₹2,889 ($36.89)."
+      },
+      {
+        "q": "5. Apakah gambar yang dikirim lewat API disimpan?",
+        "a": "Tidak pernah. Gambar diproses hanya untuk menghapus latar lalu otomatis dihapus."
+      }
+    ]
   }
 }

@@ -27,18 +27,31 @@
     "popularToolsTitle": "Beliebte Tools & Telegram",
     "legalSupportTitle": "Rechtliches & Support",
     "telegramBotLink": "Telegram-Bot (@TveezalBgBot)",
-    "claimChannelReward": "Kanal-Bonus sichern (+2)",
+    "claimChannelReward": "Telegram-Kanal: Emotch Deals (@emotch)",
     "navTelegramBot": "Telegram-Bot",
     "breadcrumbAria": "Brotkrümelnavigation",
-    "cookieBannerText": "Wir verwenden ein essenzielles Präferenz-Cookie, um Ihre gewählte Sprache zu speichern und den Editor flüssig zu halten. Hochgeladene Fotos werden nach der Verarbeitung automatisch gelöscht.",
-    "cookieAccept": "Einstellungen akzeptieren",
+    "cookieBannerText": "Wir nutzen notwendigen Speicher und Cookies für Sprache, Arbeitsbereich und die Erfassung deines kostenlosen 5-Bilder-Limits bzw. Guthabens ohne Anmeldung. Optionale Analyse- und Werbe-Cookies helfen, Tveezal BG kostenlos zu halten.",
+    "cookieAccept": "Alle akzeptieren",
     "cookieLearnMore": "Datenschutz",
-    "softAppDesc": "Kostenloser Online-Hintergrund-Entferner für Transparenter PNG Freisteller in 100% Original-HD, Reinweiß Produktfotos, Pass-Blau Passfoto und Stapel-Upload bis 10 Bilder.",
+    "softAppDesc": "Kostenloser Online-Hintergrund-Entferner für Transparenter PNG Freisteller in 100% Original-HD, Reinweiß Produktfotos, Pass-Blau Passfoto und Stapel-Upload bis 5 Bilder.",
     "shareBtn": "Teilen",
     "shareTveezal": "Tveezal BG teilen",
     "shareWebsite": "Website teilen",
     "shareTitle": "Tveezal BG – Kostenloser 100% Original-HD Hintergrund-Entferner",
-    "openMenuAria": "Menü öffnen"
+    "openMenuAria": "Menü öffnen",
+    "cookieTitle": "Cookie- & Datenschutzhinweis",
+    "cookiePhotoNote": "Hochgeladene Fotos werden nur zur Hintergrundentfernung verarbeitet und automatisch gelöscht.",
+    "cookieEssentialOnly": "Nur notwendige",
+    "cookieManage": "Einstellungen",
+    "cookieSavePrefs": "Auswahl speichern",
+    "cookieTermsLink": "Bedingungen",
+    "cookiePrefEssentialTitle": "Notwendiger Speicher & Cookies",
+    "cookiePrefEssentialDesc": "Sprache, Editor-Status sowie kostenloses 5-Bilder-Limit / Guthaben.",
+    "cookiePrefAnalyticsTitle": "Analyse",
+    "cookiePrefAnalyticsDesc": "Anonyme Nutzungsdaten für mehr Geschwindigkeit und Stabilität.",
+    "cookiePrefAdsTitle": "Werbung",
+    "cookiePrefAdsDesc": "Relevante Anzeigen (inkl. Google AdSense) zur Finanzierung der kostenlosen HD-Tools.",
+    "cookieAlwaysOn": "Immer aktiv"
   },
   "meta": {
     "home": {
@@ -48,7 +61,7 @@
     },
     "features": {
       "title": "Funktionen, Stapelmodus & Passfotos – Tveezal BG",
-      "metaDescription": "Tveezal BG Funktionen: 100% Original-HD, 10-Foto-Stapelmodus, Amazon, Flipkart, Shopify & Meesho Presets, Indien/US-Passfoto und Entwickler-API-Warteliste.",
+      "metaDescription": "Tveezal BG Funktionen: 100% Original-HD, 5-Foto-Stapelmodus, Amazon, Flipkart, Shopify & Meesho Presets, Indien/US-Passfoto und Entwickler-API-Warteliste.",
       "breadcrumbLabel": "Funktionen"
     },
     "pricing": {
@@ -87,8 +100,8 @@
       "breadcrumbLabel": "Passfoto Pass-Blau"
     },
     "bulk-background-remover": {
-      "title": "Stapel Hintergrund-Entferner (10 Fotos) – Tveezal BG",
-      "metaDescription": "Verarbeiten Sie bis zu 10 Produkt-, Fahrzeug- oder Modellfotos gleichzeitig in 100% Original-HD. Sparen Sie Katalogzeit mit dem Tveezal BG VIP-Stapelmodus.",
+      "title": "Stapel Hintergrund-Entferner (5 Fotos) – Tveezal BG",
+      "metaDescription": "Verarbeiten Sie bis zu 5 Produkt-, Fahrzeug- oder Modellfotos gleichzeitig in 100% Original-HD. Sparen Sie Katalogzeit mit dem Tveezal BG VIP-Stapelmodus.",
       "breadcrumbLabel": "Massenupload"
     },
     "ecommerce-background-remover": {
@@ -110,6 +123,11 @@
       "title": "Digitale Unterschrift Freistellen HD – Tveezal BG",
       "metaDescription": "Verwandeln Sie abfotografierte Tinten-Unterschriften in scharfe Transparenter PNG für Verträge, PDFs und Rechnungen in 100% Original-HD gratis online.",
       "breadcrumbLabel": "Unterschrift Freistellen"
+    },
+    "api-pricing": {
+      "title": "API-Preise & Entwickler-Pläne – Tveezal BG",
+      "metaDescription": "Tveezal BG API-Preise in INR & USD: API Starter (500), API Growth (1.500) & API Scale (4.000 Aufrufe/Monat) mit Monats-, Quartals- und Jahresplänen sowie RPM-Limits.",
+      "breadcrumbLabel": "API-Pläne"
     }
   },
   "auth": {
@@ -122,7 +140,7 @@
     "creditsLeft": "{count, plural, =0 {Noch 0 HD-Guthaben} one {Noch 1 HD-Guthaben} other {Noch # HD-Guthaben}}",
     "walletLabel": "Empfehlungs-Guthaben:",
     "channelClaimed": "Telegram-Kanal eingelöst (+2)",
-    "joinChannelBtn": "Telegram-Kanal beitreten (+2 Guthaben)",
+    "joinChannelBtn": "Telegram-Kanal: Emotch Deals (@emotch)",
     "referralsMenuBtn": "Meine Empfehlungen & Prämien",
     "upgradeVipBtn": "Auf VIP Pro upgraden",
     "logout": "Abmelden"
@@ -160,7 +178,7 @@
     "heroSubtitle": "Verwandeln Sie Porträts, Produktfotos, Autos oder Logos direkt im Browser in gestochen scharfe Transparenter PNG oder Reinweiß und Pass-Blau Hintergründe – ohne Konto.",
     "dropHint": "Foto hierher ziehen oder einfügen mit",
     "uploadBtn": "Bild hochladen",
-    "telegramReward": "@EMOTCH Telegram-Kanal beitreten (+2 Guthaben)",
+    "telegramReward": "Telegram-Kanal: Emotch Deals (@emotch)",
     "originalLabel": "Original",
     "removedLabel": "Hintergrund entfernt",
     "heroImageAlt": "Vorher-Nachher-Vergleich einer Porträt-Freistellung auf Tveezal BG",
@@ -309,13 +327,13 @@
       },
       {
         "title": "Einmal-VIP ab ₹69",
-        "desc": "Schalten Sie 10-Bilder Massenupload im Stapel ganz ohne erzwungene Auto-Verlängerung frei."
+        "desc": "Schalten Sie 5-Bilder Massenupload im Stapel ganz ohne erzwungene Auto-Verlängerung frei."
       }
     ],
-    "bulkHeading": "Bis zu 10 Fotos in einem Stapel verarbeiten",
-    "bulkBody": "Laden Sie Katalogbilder nicht mehr einzeln hoch. Reinigen Sie bis zu 10 Produkt-, Porträt- oder Bestandsfotos gemeinsam in einem VIP-Stapel bei 100% Originalauflösung.",
+    "bulkHeading": "Bis zu 5 Fotos in einem Stapel verarbeiten",
+    "bulkBody": "Laden Sie Katalogbilder nicht mehr einzeln hoch. Reinigen Sie bis zu 5 Produkt-, Porträt- oder Bestandsfotos gemeinsam in einem VIP-Stapel bei 100% Originalauflösung.",
     "bulkBtn": "Bilder hochladen (VIP)",
-    "bulkGridAlt": "Übersicht über die Massen-Hintergrundentfernung von 10 Produktfotos",
+    "bulkGridAlt": "Übersicht über die Massen-Hintergrundentfernung von 5 Produktfotos",
     "testimonialsHeading": "Geschätzt von Händlern, Studios und Kreativen",
     "testimonialsSub": "Beispiel-Kundenstimmen zeigen, wie Teams Tveezal BG täglich im Arbeitsalltag einsetzen.",
     "testimonials": [
@@ -380,7 +398,7 @@
       },
       {
         "q": "11. Was tun, wenn ich viele Fotos gleichzeitig freistellen möchte?",
-        "a": "VIP-Tarife ab ₹69/Monat schalten den 10-Bilder Stapel-Modus frei, sodass Sie bis zu 10 Fotos gleichzeitig verarbeiten."
+        "a": "VIP-Tarife ab ₹69/Monat schalten den 5-Bilder Stapel-Modus frei, sodass Sie bis zu 5 Fotos gleichzeitig verarbeiten."
       },
       {
         "q": "12. Wie erreiche ich den Support bei Fragen oder Feedback?",
@@ -406,14 +424,17 @@
         "href": "/de/hintergrund-weichzeichnen"
       },
       {
-        "label": "10-Bilder Stapelmodus",
+        "label": "5-Bilder Stapelmodus",
         "href": "/de/stapel-hintergrund-entferner"
       },
       {
         "label": "Studio-Blog",
         "href": "/de/blog"
       }
-    ]
+    ],
+    "officialChannelsLabel": "Emotch Deals · Shopping-Angebote",
+    "telegramChannelLink": "Telegram-Kanal: Emotch Deals (@emotch)",
+    "whatsappChannelLink": "WhatsApp-Kanal: Emotch Deals"
   },
   "editor": {
     "processingAlt": "Wird verarbeitet",
@@ -462,14 +483,14 @@
   },
   "modals": {
     "vipTitle": "Exklusive VIP-Funktion",
-    "vipDesc": "10-Bilder Stapelverarbeitung, unbegrenzte HD-Downloads und werbefreies Studio sind VIP Pro Mitgliedern vorbehalten.",
+    "vipDesc": "5-Bilder Stapelverarbeitung, unbegrenzte HD-Downloads und werbefreies Studio sind VIP Pro Mitgliedern vorbehalten.",
     "vipBtn": "VIP-Preisseite ansehen",
     "refTitle": "Empfehlungen & Prämien",
-    "refSub": "Treten Sie unserem Telegram-Kanal @EMOTCH bei, um +2 Guthaben zu sichern!",
+    "refSub": "Tritt unseren Emotch Deals-Kanälen auf Telegram & WhatsApp für tägliche Shopping-Angebote bei.",
     "refChannelStatus": "Telegram-Kanal Status:",
     "refJoined": "Beigetreten (+2 Guthaben erhalten)",
     "refNotJoined": "Noch nicht beigetreten",
-    "refClaimBtn": "Telegram-Kanal (@EMOTCH) beitreten & +2 sichern",
+    "refClaimBtn": "Telegram-Kanal: Emotch Deals (@emotch)",
     "refInviteLabel": "Ihr persönlicher Einladungslink:",
     "copyBtn": "Kopieren",
     "payTitle": "VIP-Kauf abschließen",
@@ -524,12 +545,12 @@
     "block2CtaSecondary": "Hintergrund weichzeichnen",
     "block3Alt": "Gruppen-Freisteller Vorschau",
     "block3Badge": "100% Original-HD Freisteller",
-    "block3Title": "Echte 100% Original-HD Qualität & 10-Bilder VIP Stapel-Modus",
+    "block3Title": "Echte 100% Original-HD Qualität & 5-Bilder VIP Stapel-Modus",
     "block3P1": "Anders als Tools, die kostenlose Exporte verkleinern oder stark komprimieren, bewahrt Tveezal BG 100% Ihrer Originalauflösung (Full-HD & 4K).",
-    "block3P2": "VIP-Mitglieder können bis zu 10 Fotos per Massenupload gleichzeitig im Stapel verarbeiten und Guthaben mit @TveezalBgBot synchronisieren.",
+    "block3P2": "VIP-Mitglieder können bis zu 5 Fotos per Massenupload gleichzeitig im Stapel verarbeiten und Guthaben mit @TveezalBgBot synchronisieren.",
     "block3Bullets": [
       "Erhalt von Full-HD & 4K Originalauflösung ohne Herunterskalieren",
-      "Gleichzeitiger Massenupload und Stapelverarbeitung von 10 Bildern",
+      "Gleichzeitiger Massenupload und Stapelverarbeitung von 5 Bildern",
       "Plattformübergreifender Telegram-Bot-Sync & tägliche Bonus-Guthaben",
       "Werbefreier Studio-Editor mit priorisierter Warteschlange"
     ],
@@ -542,17 +563,17 @@
     "comparisonRows": [
       {
         "cap": "Tägliche / monatliche HD-Kontingente",
-        "free": "5 Gratis-Freisteller / Tag",
-        "basic": "1.000 / Mon. (35 / Tag)",
-        "plus": "2.500 / Mon. (85 / Tag)",
-        "pro": "5.000 / Mon. (170 / Tag)"
+        "free": "5–6 Web + Telegram Gratis",
+        "basic": "300 / Mon. (~10/Tag Ø)",
+        "plus": "1.000 / Mon. (~33/Tag Ø)",
+        "pro": "3.000 / Mon. (~100/Tag Ø)"
       },
       {
-        "cap": "10-Bilder-Stapelmodus",
+        "cap": "5-Bilder-Stapelmodus",
         "free": "1 Bild gleichzeitig",
-        "basic": "Bis zu 10 Bilder / Stapel",
-        "plus": "Bis zu 10 Bilder / Stapel",
-        "pro": "Bis zu 10 Bilder / Stapel"
+        "basic": "Bis zu 5 Bilder / Stapel",
+        "plus": "Bis zu 5 Bilder / Stapel",
+        "pro": "Bis zu 5 Bilder / Stapel"
       },
       {
         "cap": "Werbefreies Studio",
@@ -578,9 +599,9 @@
       {
         "cap": "Einmalpreis (ohne Abo-Falle)",
         "free": "₹0 für immer",
-        "basic": "₹69 / Monat",
-        "plus": "₹119 / Monat",
-        "pro": "₹199 / Monat"
+        "basic": "₹79 / Mon. ($1.99)",
+        "plus": "₹149 / Mon. ($3.99)",
+        "pro": "₹299 / Mon. ($6.99)"
       }
     ],
     "formatsHeading": "Unterstützte Formate, Maße & Geschwindigkeitslimits",
@@ -606,8 +627,8 @@
       },
       {
         "spec": "Stapelkapazität",
-        "std": "1 Foto (Gratis) • 10 Fotos (VIP)",
-        "note": "10 Katalogbilder gleichzeitig bearbeiten mit VIP Basic, VIP Plus und VIP Pro"
+        "std": "1 Foto (Gratis) • 5 Fotos (VIP)",
+        "note": "5 Katalogbilder gleichzeitig bearbeiten mit VIP Basic, VIP Plus und VIP Pro"
       },
       {
         "spec": "Verarbeitungszeit",
@@ -656,8 +677,8 @@
       },
       {
         "platform": "Flipkart",
-        "spec": "Reinweiß #FFFFFF • 10er-Stapel",
-        "desc": "Erstellt konforme Flipkart Seller Hub Bilder für 10 Produkte gleichzeitig.",
+        "spec": "Reinweiß #FFFFFF • 5er-Stapel",
+        "desc": "Erstellt konforme Flipkart Seller Hub Bilder für 5 Produkte gleichzeitig.",
         "slug": "bulk-background-remover",
         "cta": "Stapelmodus öffnen"
       },
@@ -726,7 +747,7 @@
       {
         "title": "E-Commerce & Onlinehändler",
         "p1": "Anbieter auf Amazon, Flipkart, Meesho und Shopify benötigen Reinweiß Produktfotos für strenge Richtlinien und hohes Käufervertrauen.",
-        "p2": "Nutzen Sie das Weiß-Studio und den 10-Bilder Massenupload im Stapel für komplette Kataloge in Minuten ohne unscharfe Etiketten.",
+        "p2": "Nutzen Sie das Weiß-Studio und den 5-Bilder Massenupload im Stapel für komplette Kataloge in Minuten ohne unscharfe Etiketten.",
         "slug": "remove-white-background",
         "cta": "Shop-Bilder optimieren"
       },
@@ -749,7 +770,7 @@
         "p1": "Sparen Sie Stunden manueller Maskierungsarbeit bei Kundenkampagnen, Produkt-Mockups, Flyern und Online-Anzeigen.",
         "p2": "Volle Full-HD- und 4K-Auflösung sorgt für messerscharfe Ergebnisse in Feeds ebenso wie auf großformatigen Drucksachen.",
         "slug": "bulk-background-remover",
-        "cta": "10 Fotos im Stapel"
+        "cta": "5 Fotos im Stapel"
       },
       {
         "title": "Automobil- & Immobilienprofis",
@@ -804,7 +825,7 @@
       },
       {
         "q": "9. Was unterscheidet Gratis-Einzelbilder von VIP Basic, VIP Plus und VIP Pro?",
-        "a": "Gratis-Nutzer erhalten 5 HD-Einzelbilder pro Tag; VIP Basic (₹69), VIP Plus (₹119) und VIP Pro (₹199) bieten 10er-Stapel, werbefreies Arbeiten und 1.000–5.000 Credits/Monat."
+        "a": "Gratis-Nutzer erhalten 5 HD-Einzelbilder pro Tag; VIP Basic (₹69), VIP Plus (₹119) und VIP Pro (₹199) bieten 5er-Stapel, werbefreies Arbeiten und 1.000–5.000 Credits/Monat."
       },
       {
         "q": "10. Wie funktioniert der Vergleichen-Inspektor vor dem Download?",
@@ -843,84 +864,95 @@
     "keyFeaturesHeading": "Hauptfunktionen"
   },
   "pricing": {
-    "badge": "Tveezal BG VIP-Preise & Tarife",
-    "h1": "Wählen Sie Ihren professionellen Tarif",
-    "subtitle": "Schalten Sie 100% Original-HD Exporte, 10-Bilder Stapelverarbeitung, Prioritäts-Rendering und Telegram-Bot-Sync ohne Limits frei.",
+    "badge": "100% Original-HD Hintergrund-Entferner · Preise",
+    "h1": "Klare, transparente HD-Preise",
+    "subtitle": "Studio-Freistellungen in 100% Original-HD. Wechsle zwischen INR (₹) und USD ($), spare im Quartals- oder Jahresplan und nutze dein Guthaben flexibel.",
     "billingMonthly": "Monatlich",
-    "billingQuarterly": "Vierteljährlich (-15%)",
-    "billingYearly": "Jährlich (-30%)",
-    "periodMonthly": "monatlich",
-    "periodQuarterly": "vierteljährlich",
-    "periodYearly": "jährlich",
+    "billingQuarterly": "Quartal (3 Mon.)",
+    "billingYearly": "Jährlich (12 Mon.)",
+    "periodMonthly": "Monat",
+    "periodQuarterly": "3 Monate",
+    "periodYearly": "12 Monate",
     "currencyInr": "INR (₹)",
     "currencyUsd": "USD ($)",
-    "mostPopular": "Beliebteste Wahl",
-    "basicName": "VIP Basic",
-    "basicQuota": "1.000 HD-Bilder / Monat (bis 35/Tag)",
-    "basicCta": "VIP Basic wählen",
-    "plusName": "VIP Plus",
-    "plusQuota": "2.500 HD-Bilder / Monat (bis 85/Tag)",
-    "plusCta": "VIP Plus wählen",
-    "proName": "VIP Pro",
-    "proQuota": "5.000 HD-Bilder / Monat (bis 170/Tag)",
-    "proCta": "VIP Pro wählen",
-    "sharedFeat1": "100% originale Full-HD Auflösung",
-    "sharedFeat2": "10-Bilder Massenupload im Stapel",
-    "sharedFeat3": "Werbefreie Studio-Umgebung",
-    "sharedFeat4": "Website + Telegram Synchronisierung",
-    "faqBadge": "Abrechnungs- & Tarifratgeber",
-    "faqHeading": "Häufig gestellte Fragen zu den Preisen",
-    "faqSub": "Klare Antworten zu Einmalzahlungen, monatlichen HD-Kontingenten, plattformübergreifendem Sync und Zahlungsarten.",
+    "mostPopular": "Am beliebtesten",
+    "basicName": "Starter",
+    "basicQuota": "300 HD-Credits / Monat (~10/Tag Ø)",
+    "basicCta": "Starter wählen",
+    "plusName": "Pro",
+    "plusQuota": "1.000 HD-Credits / Monat (~33/Tag Ø)",
+    "plusCta": "Pro wählen",
+    "proName": "Business",
+    "proQuota": "3.000 HD-Credits / Monat (~100/Tag Ø)",
+    "proCta": "Business wählen",
+    "sharedFeat1": "100% Original-HD Freistellungen",
+    "sharedFeat2": "Flexible 30-Tage-Nutzung — kein Tageslimit",
+    "sharedFeat3": "Stapelverarbeitung für 5 Bilder",
+    "sharedFeat4": "Web-Studio + Telegram-Bot-Sync",
+    "faqBadge": "Abrechnung & Credit-Regeln FAQ",
+    "faqHeading": "Häufige Fragen zu den Preisen",
+    "faqSub": "Alle Details zu HD-Credits, 30-Tage-Reset, Quartals-/Jahreszuteilung und INR/USD-Zahlung.",
     "faqs": [
       {
-        "q": "1. Wird mir jeden Monat automatisch Geld abgebucht (Abo-Abbuchung)?",
-        "a": "Nein! Alle Tveezal BG Tarife (Monatlich, Vierteljährlich und Jährlich) sind Einmalzahlungen ohne automatische Abbuchung. Sie zahlen nur erneut, wenn Sie selbst verlängern."
+        "q": "1. Gibt es ein Tageslimit bei Starter, Pro oder Business?",
+        "a": "Nein! Es gibt keine harte Tagesgrenze. Du kannst dein gesamtes Monatskontingent (300, 1.000 oder 3.000 HD-Credits) jederzeit innerhalb deines 30-Tage-Zyklus nutzen."
       },
       {
-        "q": "2. Kann ich meinen Tarif nach dem Kauf stornieren und erstatten lassen?",
-        "a": "Nach dem Kauf ist keine vorzeitige Stornierung oder Rückerstattung möglich; der Zugang bleibt bis Laufzeitende aktiv. Ohne Auto-Abbuchung läuft er einfach aus."
+        "q": "2. Werden ungenutzte Monats-Credits in den nächsten Monat übertragen?",
+        "a": "Nein. Am Ende jedes 30-Tage-Zyklus verfallen ungenutzte bezahlte Plan-Credits und das neue Kontingent startet. Kanal-Bonuscredits über Telegram und WhatsApp sowie Empfehlungs-Bonuscredits verfallen jedoch niemals."
       },
       {
-        "q": "3. Wie funktioniert mein monatliches Bildkontingent?",
-        "a": "Ihr aktiver Tarif bietet 1.000 (VIP Basic), 2.500 (VIP Plus) oder 5.000 (VIP Pro) 100% Original-HD Freisteller im Monat bei fairem Tageslimit (35 / 85 / 170 täglich)."
+        "q": "3. Wie werden Credits im Quartals- und Jahresplan gutgeschrieben?",
+        "a": "Monat für Monat (300 / 1.000 / 3.000 pro 30-Tage-Zyklus) mit monatlichem Reset — insgesamt 900 / 3.000 / 9.000 in 3 Monaten bzw. 3.600 / 12.000 / 36.000 in 12 Monaten."
       },
       {
-        "q": "4. Werden ungenutzte Monatsguthaben in den nächsten Monat übertragen?",
-        "a": "Monatskontingente gelten für Ihren aktiven 30-Tage-Zyklus und verfallen danach. Empfehlungs-Bonusguthaben hingegen verfallen niemals!"
+        "q": "4. Was bietet der kostenlose Tarif (₹0 / $0)?",
+        "a": "Im Web gibt es 5–6 kostenlose HD-Freistellungen plus den kostenlosen @TveezalBgBot (2 täglich + 1 Kanalbeitritt + 1 unverfallbarer Credit pro Empfehlung)."
       },
       {
-        "q": "5. Gilt ein VIP-Tarif gleichzeitig auf der Website und im Telegram-Bot?",
-        "a": "Ja! Ein VIP-Pass funktioniert auf beiden Plattformen gleichzeitig. Verknüpfen Sie Google und Telegram, um Kontingent und Stapelmodus mit @TveezalBgBot zu teilen."
+        "q": "5. Wie viel spare ich im Quartals- und Jahresplan?",
+        "a": "Quartalsweise sparst du ₹38 ($0.98) bei Starter, ₹68 ($1.98) bei Pro und ₹148 ($2.98) bei Business. Jährlich sparst du ₹299 ($6.89), ₹539 ($14.89) und ₹1.089 ($24.89)."
       },
       {
-        "q": "6. Was passiert, wenn ich mitten im Monat auf VIP Plus oder VIP Pro upgrade?",
-        "a": "Beim Wechsel in eine höhere Stufe werden Ihre neuen täglichen und monatlichen HD-Limits sofort freigeschaltet."
+        "q": "6. Welche Tarife enthalten die Prioritätswarteschlange?",
+        "a": "Sowohl Pro (Am beliebtesten) als auch Business bieten eine Prioritäts-Warteschlange für schnelleres HD-Rendering."
       },
       {
-        "q": "7. Welche Zahlungsmethoden werden in Indien und weltweit akzeptiert?",
-        "a": "In Indien akzeptieren wir sofortiges UPI sowie Debit-/Kreditkarten über Razorpay. Internationale Nutzer zahlen sicher per PayPal und gängigen Karten."
+        "q": "7. Gibt es automatische Abbuchungen (Auto-Debit)?",
+        "a": "Nein. Jeder Tarif ist eine einmalige Zahlung für den gewählten Zeitraum ohne automatische Verlängerung."
       },
       {
-        "q": "8. Gibt es versteckte Steuern oder Zusatzgebühren auf den angezeigten Preis?",
-        "a": "Keine versteckten Überraschungen! Der auf der Preiskarte angezeigte Betrag ist der transparente Endpreis beim Checkout."
-      },
-      {
-        "q": "9. Wie viel spare ich bei vierteljährlichen und jährlichen Tarifen?",
-        "a": "Vierteljährliche Zahlung spart direkt 15% gegenüber dem Monatspreis, jährliche Abrechnung bietet unseren größten Rabatt von 30%."
-      },
-      {
-        "q": "10. Was umfasst die 10-Bilder Stapelverarbeitung?",
-        "a": "Exklusiv in allen VIP-Tarifen (Basic, Plus und Pro) verfügbar: Laden und verarbeiten Sie bis zu 10 Fotos gleichzeitig statt einzeln."
-      },
-      {
-        "q": "11. Kann ich zwischen Website & Telegram wechseln, wenn mein Tageslimit voll ist?",
-        "a": "Ihre Tages- und Monatslimits zählen gemeinsam auf Ihrem verknüpften Konto; Bonus-Empfehlungsguthaben stehen jederzeit zusätzlich bereit."
-      },
-      {
-        "q": "12. Wie überprüfe ich meinen Zahlungsbeleg und VIP-Status?",
-        "a": "Direkt nach erfolgreichem Checkout wechselt Ihr Profilabzeichen auf VIP und zeigt das neue Guthaben oben in Navigationsleiste und Menü."
+        "q": "8. Welche Zahlungsmethoden werden für INR und USD unterstützt?",
+        "a": "In Indien per UPI und Karte über Razorpay in INR (₹). Weltweit per PayPal und internationalen Karten in USD ($)."
       }
-    ]
+    ],
+    "billingSaveQuarterlyTag": "Bis zu 17% sparen",
+    "billingSaveYearlyTag": "Bis zu 31% sparen",
+    "bestValueTag": "Bester Preis pro Bild",
+    "starterDesc": "Für Creator, Studierende und alltägliche HD-Bearbeitungen.",
+    "proDesc": "Für aktive Designer, Fotostudios und wachsende Marken.",
+    "businessDesc": "Bester Preis pro Bild für Online-Shops & hohes Volumen.",
+    "saveBadge": "{amount} sparen ggü. monatlich",
+    "monthlyEquiv": "Effektiv {amount}/Monat",
+    "totalAcrossPeriod": "{total} gesamt in {months} Monaten ({monthly}/Monat)",
+    "dualCurrencyNote": "Auch {otherPrice}",
+    "monthlyResetNote": "30-Tage-Zyklus · ungenutzte Credits verfallen monatlich",
+    "priorityQueueFeat": "Prioritäts-Renderwarteschlange",
+    "freeTitle": "Kostenloser Tarif",
+    "freeBadge": "Kostenlos starten · Keine Karte nötig",
+    "freeWebLimit": "5–6 kostenlose HD-Web-Freistellungen in 100% Originalqualität",
+    "freeTgLimit": "Telegram-Bot: 2 täglich + 1 Kanal-Beitritt + 1 je eindeutiger Empfehlung (ohne Ablauf)",
+    "freeWebCta": "Kostenlos im Web testen",
+    "freeTgCta": "Telegram-Bot öffnen",
+    "rulesHeading": "So funktionieren Credits & Monats-Reset",
+    "rulesSub": "Transparente Credit-Regeln ohne verstecktes Tageslimit.",
+    "rule1Title": "Frei nutzbar im 30-Tage-Zyklus",
+    "rule1Desc": "Nutze deine 300, 1.000 oder 3.000 Monats-Credits jederzeit im aktiven 30-Tage-Zyklus. Tageswerte (~10, ~33, ~100/Tag) sind nur Durchschnittswerte ohne harte Tagesgrenze.",
+    "rule2Title": "Ungenutzte Credits verfallen alle 30 Tage",
+    "rule2Desc": "Nach jedem 30-Tage-Zyklus wird ein neues Monatskontingent gewährt und ungenutzte Plan-Credits verfallen ohne Übertrag. Telegram- & WhatsApp-Kanal-Bonuscredits sowie Empfehlungs-Bonuscredits verfallen niemals.",
+    "rule3Title": "Monatliche Gutschrift bei Quartal & Jahr",
+    "rule3Desc": "Bei 3- und 12-Monats-Plänen werden Credits Monat für Monat (300 / 1.000 / 3.000 pro 30-Tage-Zyklus) gutgeschrieben und monatlich zurückgesetzt, nicht komplett im Voraus.",
+    "apiPricingBtn": "API-Preise"
   },
   "blog": {
     "badge": "Tveezal BG Magazin",
@@ -932,7 +964,7 @@
     "post1Cta": "Jetzt ausprobieren",
     "post2Tag": "E-Commerce Tipps",
     "post2Title": "Mehr Verkäufe auf Shopify & Amazon durch Reinweiß Hintergründe",
-    "post2Body": "Klare Produktfreisteller stärken das Käufervertrauen und erfüllen Marktplatz-Vorgaben. Entdecken Sie, wie 10er-Stapel Onlinehändlern Stunden an Retusche sparen.",
+    "post2Body": "Klare Produktfreisteller stärken das Käufervertrauen und erfüllen Marktplatz-Vorgaben. Entdecken Sie, wie 5er-Stapel Onlinehändlern Stunden an Retusche sparen.",
     "post2Cta": "VIP-Tarife ansehen"
   },
   "privacy": {
@@ -957,7 +989,7 @@
     "sec1Title": "1. Annahme der Bedingungen",
     "sec1Body": "Durch den Besuch dieser Website oder die Nutzung unserer Freistell- und Studio-Werkzeuge erklären Sie sich mit diesen Bedingungen einverstanden. Bei Ablehnung bitten wir, den Dienst nicht zu nutzen.",
     "sec2Title": "2. Guthaben, VIP-Pässe & Abrechnung",
-    "sec2Body": "Tveezal BG gewährt kostenlosen Besuchern täglich 5 gratis HD-Freisteller sowie optionale einmalige VIP-Pässe für größere Monatskontingente und 10-Bilder Massenupload. VIP-Pässe buchen niemals automatisch ab und sind nach Guthabenverbrauch nicht erstattungsfähig.",
+    "sec2Body": "Tveezal BG gewährt kostenlosen Besuchern täglich 5 gratis HD-Freisteller sowie optionale einmalige VIP-Pässe für größere Monatskontingente und 5-Bilder Massenupload. VIP-Pässe buchen niemals automatisch ab und sind nach Guthabenverbrauch nicht erstattungsfähig.",
     "sec3Title": "3. Geistiges Eigentum & Nutzerrechte",
     "sec3Body": "Sie behalten zu 100% das Urheberrecht, alle kommerziellen Verwertungsrechte sowie das volle Eigentum an sämtlichen Originalfotos und über Tveezal BG exportierten PNG- oder JPG-Dateien.",
     "sec4Title": "4. Verbotenes Verhalten & faire Nutzung",
@@ -969,7 +1001,7 @@
     "badge": "Über Tveezal BG",
     "h1": "Entwickelt für schnelle Fotofreisteller in voller Auflösung",
     "p1": "Tveezal BG richtet sich an Onlineshop-Betreiber, Passfoto-Studios, Kreative und Alltagsnutzer, die saubere Freisteller in 100% Original-HD ohne hohe Software-Abokosten wünschen.",
-    "p2": "Mit sofortiger Browser-Bearbeitung, Reinweiß (#FFFFFF) und Pass-Blau Vorgaben, 10-Bilder VIP-Stapelverarbeitung sowie synchronisiertem @TveezalBgBot Zugang bleibt jeder Workflow einfach, privat und schnell.",
+    "p2": "Mit sofortiger Browser-Bearbeitung, Reinweiß (#FFFFFF) und Pass-Blau Vorgaben, 5-Bilder VIP-Stapelverarbeitung sowie synchronisiertem @TveezalBgBot Zugang bleibt jeder Workflow einfach, privat und schnell.",
     "cta": "Jetzt Hintergründe entfernen"
   },
   "contact": {
@@ -1057,12 +1089,12 @@
     },
     "bulk-background-remover": {
       "badge": "VIP Stapel-Modus",
-      "h1": "Massen-Hintergrund-Entferner für bis zu 10 Fotos",
-      "subtitle": "Laden Sie 10 Katalog-, Fahrzeug- oder Porträtfotos gemeinsam im Stapel hoch – bei 100% Original-Full-HD Schärfe in jeder einzelnen Datei.",
+      "h1": "Massen-Hintergrund-Entferner für bis zu 5 Fotos",
+      "subtitle": "Laden Sie 5 Katalog-, Fahrzeug- oder Porträtfotos gemeinsam im Stapel hoch – bei 100% Original-Full-HD Schärfe in jeder einzelnen Datei.",
       "imageAlt": "Zehn Produkt-Freisteller im transparenten Raster des VIP-Stapelmodus",
       "highlights": [
         {
-          "title": "10 gleichzeitige Uploads",
+          "title": "5 gleichzeitige Uploads",
           "desc": "Hören Sie auf, Artikel einzeln zu reinigen – ganze Kollektionen in einer Warteschlange."
         },
         {
@@ -1074,10 +1106,10 @@
           "desc": "Ganze Marktplatz-Serien einheitlich für Amazon, Flipkart und Shopify vorbereiten."
         }
       ],
-      "longCopyHeading": "Onlineshops & Katalogproduktion mit dem 10-Fotos Stapel-Modus skalieren",
+      "longCopyHeading": "Onlineshops & Katalogproduktion mit dem 5-Fotos Stapel-Modus skalieren",
       "longCopy": [
         "Beim Start einer neuen Bekleidungskollektion, Schuhserie, eines Elektronikshops oder Gebrauchtwagenbestands kostet das einzelne Freistellen von fünfzig bis zweihundert Fotos einen ganzen Arbeitstag. Ständiges Fensterwechseln bremst den Verkaufsstart.",
-        "Der Tveezal BG VIP-Stapelmodus beendet manuelle Wiederholung: Wählen Sie bis zu 10 hochauflösende JPG-, PNG- oder WEBP-Aufnahmen aus Produkt, Porträt oder Fahrzeugbestand gemeinsam für einen einzigen Durchlauf. Jedes Bild behält 100% seiner Kameraschärfe ohne unscharfe Etiketten.",
+        "Der Tveezal BG VIP-Stapelmodus beendet manuelle Wiederholung: Wählen Sie bis zu 5 hochauflösende JPG-, PNG- oder WEBP-Aufnahmen aus Produkt, Porträt oder Fahrzeugbestand gemeinsam für einen einzigen Durchlauf. Jedes Bild behält 100% seiner Kameraschärfe ohne unscharfe Etiketten.",
         "Statt teurer Einzelbildpreise oder automatischer Abos starten unsere einmaligen VIP-Pässe ab ₹69/Monat (VIP Basic für 1.000 Bilder), ₹119/Monat (VIP Plus für 2.500 Bilder) und ₹199/Monat (VIP Pro Studio für 5.000 Bilder), verknüpft mit @TveezalBgBot.",
         "Nutzen Sie den Massenupload, um Schuhe, Kosmetik, Uhren, Möbel und Autohaus-Bestände sauber auf Reinweiß (#FFFFFF) oder Transparenter PNG Kacheln für Shopify, Meesho, Etsy und PDF-Kataloge zu vereinheitlichen.",
         "Jedes Bild profitiert von Prioritäts-Rendering, werbefreiem Editor, null Auto-Abbuchung und sofortiger Cache-Löschung für vertrauliche Prototypen."
@@ -1085,11 +1117,11 @@
       "faqs": [
         {
           "q": "Wie viele Bilder kann ich in einem einzigen VIP-Stapel hochladen?",
-          "a": "VIP Basic, VIP Plus und VIP Pro Mitglieder können bis zu 10 hochauflösende Fotos gleichzeitig je Stapel hochladen und bearbeiten."
+          "a": "VIP Basic, VIP Plus und VIP Pro Mitglieder können bis zu 5 hochauflösende Fotos gleichzeitig je Stapel hochladen und bearbeiten."
         },
         {
           "q": "Komprimiert oder verkleinert der Stapelmodus exportierte PNGs?",
-          "a": "Niemals. Jeder Freisteller in Ihrem 10-Bilder-Stapel behält 100% Originalauflösung und Kantenschärfe."
+          "a": "Niemals. Jeder Freisteller in Ihrem 5-Bilder-Stapel behält 100% Originalauflösung und Kantenschärfe."
         },
         {
           "q": "Werden VIP-Stapeltarife jeden Monat automatisch abgebucht?",
@@ -1100,7 +1132,7 @@
           "a": "Ja! Die Verknüpfung von Google und Telegram teilt monatliche Stapelrechte und Guthaben nahtlos über beide Plattformen."
         }
       ],
-      "ctaLabel": "10-Bilder Stapel starten (VIP)"
+      "ctaLabel": "5-Bilder Stapel starten (VIP)"
     },
     "ecommerce-background-remover": {
       "badge": "Amazon • Flipkart • Shopify",
@@ -1126,7 +1158,7 @@
         "Onlinekäufer überfliegen Suchergebnisse schnell und klicken zuerst auf Angebote, deren Hauptbilder kräftige Produktdetails vor einem blitzsauberen Reinweiß (#FFFFFF) zeigen. Große Marktplätze lehnen graue Lichtzelt-Ecken oder dunkle Lagertische bei Hauptbildern streng ab.",
         "Tveezal BG gibt Einzelhändlern, D2C-Marken, Dropshippern und Boutiquen einen schnellen Browser-Arbeitsplatz an die Hand. Laden Sie Smartphone-Bilder von Kosmetik, Glasflakons, Ledertaschen, Schuhen oder Küchengeräten hoch und entfernen Sie den Tisch in Sekunden.",
         "Wechseln Sie direkt auf Reinweiß (#FFFFFF) für Amazon und Flipkart Hauptbilder, speichern Sie Transparenter PNG für saisonale Shopify-Banner oder aktivieren Sie realistische Schlagschatten für räumliche Tiefe.",
-        "Ganze Saison-Kollektionen einpflegen? Der VIP-Stapelmodus ab ₹69/Monat bearbeitet bis zu 10 Produktperspektiven gleichzeitig in Original-HD und senkt Kosten je Artikel enorm.",
+        "Ganze Saison-Kollektionen einpflegen? Der VIP-Stapelmodus ab ₹69/Monat bearbeitet bis zu 5 Produktperspektiven gleichzeitig in Original-HD und senkt Kosten je Artikel enorm.",
         "Mit täglich 5 kostenlosen Freistellern in jedem Browser sowie Guthaben-Sync über @TveezalBgBot veröffentlichen Teams schneller und halten Produktneuheiten vertraulich."
       ],
       "faqs": [
@@ -1144,7 +1176,7 @@
         },
         {
           "q": "Wie bearbeite ich Dutzende Katalog-Artikel am schnellsten?",
-          "a": "Aktivieren Sie einen VIP-Pass ab ₹69/Monat für die 10-Bilder Stapelverarbeitung mit Prioritäts-Warteschlange."
+          "a": "Aktivieren Sie einen VIP-Pass ab ₹69/Monat für die 5-Bilder Stapelverarbeitung mit Prioritäts-Warteschlange."
         }
       ],
       "ctaLabel": "Produktfoto jetzt freistellen"
@@ -1211,7 +1243,7 @@
           "desc": "Hält spiegelnde Motorhauben und Chromgrills lebendig und realistisch."
         },
         {
-          "title": "10-Autos Stapel-Upload bereit",
+          "title": "5-Autos Stapel-Upload bereit",
           "desc": "Bereinigen Sie ganze Rundum-Fotoserien gemeinsam im VIP-Stapelmodus."
         }
       ],
@@ -1220,7 +1252,7 @@
         "Automobilbörsen, Gebrauchtwagenzentren, Motorradhändler und Flottenanbieter wissen aus Erfahrung, dass saubere Studio-Aufnahmen schneller verkaufen als überladene Hofbilder voller Stromleitungen, Leitkegel und Nachbarwagen.",
         "Mit Tveezal BG fotografieren Händler rund ums Fahrzeug draußen auf dem Hof, laden die Serie hoch und entfernen Zäune, Masten und Hintergrundunruhe in drei bis sechs Sekunden – Reifenprofil, Aluspeichen, Dachreling und Lackglanz bleiben unberührt.",
         "Exportieren Sie freigestellte Autos und Bikes verlustfrei als Transparenter PNG für einheitliche Autohaus-Vorlagen, setzen Sie Reinweiß oder Anthrazit für Inserate ein, oder dämpfen Sie den Parkplatz mit sanfter DSLR Hintergrundunschärfe.",
-        "Volumenhändler nutzen den VIP-Stapelmodus ab ₹69/Monat, um bis zu 10 Fahrzeugbilder je Durchgang in voller Original-HD-Auflösung zu bereinigen und Bearbeitungskosten massiv zu senken.",
+        "Volumenhändler nutzen den VIP-Stapelmodus ab ₹69/Monat, um bis zu 5 Fahrzeugbilder je Durchgang in voller Original-HD-Auflösung zu bereinigen und Bearbeitungskosten massiv zu senken.",
         "Ob lokaler Zweirad-Shop oder regionales Autohaus über Browser und @TveezalBgBot auf Telegram – jedes Foto verlässt den Editor blitzschnell ohne Wasserzeichen."
       ],
       "faqs": [
@@ -1233,8 +1265,8 @@
           "a": "Jeder Export behält 100% der ursprünglichen Kameramaße (Full-HD & 4K), sodass Detail-Zooms auf Fahrzeugportalen scharf bleiben."
         },
         {
-          "q": "Kann ich eine komplette 10-Foto-Rundumserie gleichzeitig freistellen?",
-          "a": "Ja! Schalten Sie mit einem beliebigen VIP-Tarif ab ₹69/Monat den 10-Bilder Stapelmodus frei."
+          "q": "Kann ich eine komplette 5-Foto-Rundumserie gleichzeitig freistellen?",
+          "a": "Ja! Schalten Sie mit einem beliebigen VIP-Tarif ab ₹69/Monat den 5-Bilder Stapelmodus frei."
         },
         {
           "q": "Funktioniert Hintergrundunschärfe auch sauber bei Außenaufnahmen von Autos?",
@@ -1292,6 +1324,68 @@
     }
   },
   "nav": {
-    "removeBackground": "Hintergrund entfernen"
+    "removeBackground": "Hintergrund entfernen",
+    "apiPlans": "API-Pläne"
+  },
+  "apiPricing": {
+    "badge": "Entwickler-API · 100% Original-HD",
+    "h1": "Klare, planbare API-Preise",
+    "subtitle": "Automatisiere 100% Original-HD Freistellungen in Apps, Shops oder Pipelines. Wechsle zwischen INR (₹) und USD ($) und spare im 3-Monats- oder Jahresplan.",
+    "backToUserPlans": "Zurück zu Nutzer-Plänen",
+    "starterName": "API Starter",
+    "starterDesc": "Für Indie-Apps, Prototypen und automatisierte Projekte.",
+    "starterQuota": "500 API-Aufrufe / Monat (~17/Tag Ø)",
+    "starterRpm": "15 RPM Rate-Limit",
+    "starterCta": "API Starter wählen",
+    "growthName": "API Growth",
+    "growthDesc": "Für Live-Shops, SaaS-Workflows und wachsende Teams.",
+    "growthQuota": "1.500 API-Aufrufe / Monat (~50/Tag Ø)",
+    "growthRpm": "30 RPM Rate-Limit",
+    "growthCta": "API Growth wählen",
+    "scaleName": "API Scale",
+    "scaleDesc": "Bestes Preis-Leistungs-Verhältnis für große Kataloge & Plattformen.",
+    "scaleQuota": "4.000 API-Aufrufe / Monat (~133/Tag Ø)",
+    "scaleRpm": "60 RPM Rate-Limit",
+    "scaleCta": "API Scale wählen",
+    "bestValueCallTag": "Bester Preis pro Aufruf",
+    "sharedFeat1": "100% Original-HD PNG- & WebP-Antworten",
+    "sharedFeat2": "30-Tage-Kontingent — kein Tageslimit",
+    "sharedFeat3": "REST-Endpunkt mit API-Key-Authentifizierung",
+    "sharedFeat4": "Automatische Löschung ohne Speicherung",
+    "resetRpmNote": "30-Tage-Zyklus · ungenutzte Aufrufe verfallen monatlich · RPM-Limits gelten",
+    "totalCallsAcrossPeriod": "{total} Aufrufe insgesamt über {months} Monate ({monthly}/Monat)",
+    "rulesHeading": "So funktionieren API-Aufrufe, Reset & RPM",
+    "rulesSub": "Transparente Entwickler-Kontingente mit klaren 30-Tage-Zyklen und Rate-Limits.",
+    "rule1Title": "Zuteilung pro 30-Tage-Zyklus",
+    "rule1Desc": "API-Aufrufe (500, 1.500 oder 4.000) gelten je 30-Tage-Zyklus. Bei Quartals- und Jahresplänen erfolgt die Zuteilung monatlich—Tageswerte (~17, ~50, ~133/Tag) sind nur Durchschnittswerte.",
+    "rule2Title": "Reset alle 30 Tage (kein Übertrag)",
+    "rule2Desc": "Nach jedem 30-Tage-Zyklus startet ein frisches Monatskontingent und ungenutzte API-Aufrufe verfallen ohne Übertrag.",
+    "rule3Title": "RPM Rate-Limits gelten",
+    "rule3Desc": "Anfragen pro Minute (RPM) sichern konstante Antwortzeiten: 15 RPM bei API Starter, 30 RPM bei API Growth und 60 RPM bei API Scale.",
+    "faqBadge": "API-FAQ",
+    "faqHeading": "Häufige Fragen zur API",
+    "faqSub": "Antworten zu 30-Tage-Resets, RPM-Limits, Quartals-/Jahresrabatten und Zahlung.",
+    "faqs": [
+      {
+        "q": "1. Werden ungenutzte API-Aufrufe übertragen?",
+        "a": "Nein. API-Aufrufe gelten pro 30-Tage-Zyklus und verfallen am Ende des Zyklus ohne Übertrag."
+      },
+      {
+        "q": "2. Welche RPM-Limits gelten je Tarif?",
+        "a": "API Starter bietet 15 RPM, API Growth 30 RPM und API Scale 60 RPM."
+      },
+      {
+        "q": "3. Wie werden Aufrufe bei Quartals- und Jahresplänen zugeteilt?",
+        "a": "Monat für Monat je 30-Tage-Zyklus (500 / 1.500 / 4.000 pro Monat) mit monatlichem Reset."
+      },
+      {
+        "q": "4. Wie viel spare ich im Quartals- und Jahresplan?",
+        "a": "Quartal spart ₹98 ($1.48), ₹198 ($2.98) bzw. ₹398 ($4.98). Jahr spart ₹739 ($10.89), ₹1,489 ($21.89) bzw. ₹2,889 ($36.89)."
+      },
+      {
+        "q": "5. Werden über die API gesendete Bilder gespeichert?",
+        "a": "Niemals. Jedes Bild wird nur zur Hintergrundentfernung verarbeitet und sofort gelöscht."
+      }
+    ]
   }
 }

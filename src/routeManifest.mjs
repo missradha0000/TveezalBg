@@ -299,6 +299,7 @@ export const LANG_LABELS = {
 export const STATIC_VIEWS = [
   'features',
   'pricing',
+  'api-pricing',
   'blog',
   'about',
   'contact',
@@ -340,6 +341,12 @@ export const ROUTE_SLUGS = {
     ru: 'pricing', ja: 'pricing', ko: 'pricing', 'zh-CN': 'pricing', 'zh-TW': 'pricing', ar: 'pricing',
     it: 'prezzi', tr: 'fiyatlandirma', id: 'harga', vi: 'bang-gia', th: 'pricing', pl: 'cennik',
     nl: 'prijzen', uk: 'pricing', fa: 'pricing', bn: 'pricing', mr: 'pricing', ta: 'pricing',
+  },
+  'api-pricing': {
+    en: 'api-pricing', hi: 'api-mulya', es: 'precios-api', pt: 'precos-api', fr: 'tarifs-api', de: 'api-preise',
+    ru: 'api-pricing', ja: 'api-pricing', ko: 'api-pricing', 'zh-CN': 'api-pricing', 'zh-TW': 'api-pricing', ar: 'api-pricing',
+    it: 'prezzi-api', tr: 'api-fiyatlandirma', id: 'harga-api', vi: 'bang-gia-api', th: 'api-pricing', pl: 'cennik-api',
+    nl: 'api-prijzen', uk: 'api-pricing', fa: 'api-pricing', bn: 'api-pricing', mr: 'api-pricing', ta: 'api-pricing',
   },
   blog: {
     en: 'blog', hi: 'blog', es: 'blog', pt: 'blog', fr: 'blog', de: 'blog',

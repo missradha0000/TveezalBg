@@ -27,18 +27,31 @@
     "popularToolsTitle": "Populaire tools & Telegram",
     "legalSupportTitle": "Juridisch & Ondersteuning",
     "telegramBotLink": "Telegram-bot (@TveezalBgBot)",
-    "claimChannelReward": "Kanaalbeloning claimen (+2)",
+    "claimChannelReward": "Telegram-kanaal: Emotch Deals (@emotch)",
     "navTelegramBot": "Telegram Bot",
     "breadcrumbAria": "Kruimelpad",
-    "cookieBannerText": "We gebruiken een essentiële voorkeurscookie om uw gekozen taal te onthouden en uw bewerkingsruimte snel te houden. Geüploade foto's worden direct na verwerking automatisch verwijderd.",
-    "cookieAccept": "Voorkeuren accepteren",
+    "cookieBannerText": "We gebruiken noodzakelijke opslag en cookies voor taalvoorkeur, werkruimte-status en het bijhouden van je gratis limiet van 5 afbeeldingen of tegoed zonder account. Optionele analyse- en advertentiecookies houden Tveezal BG gratis.",
+    "cookieAccept": "Alles accepteren",
     "cookieLearnMore": "Privacybeleid",
-    "softAppDesc": "Gratis online achtergrondverwijderaar voor 100% originele HD Transparante PNG uitsneden, Zuiver Wit productachtergronden, Paspoortblauw pasfoto's en 10-foto bulkverwerking.",
+    "softAppDesc": "Gratis online achtergrondverwijderaar voor 100% originele HD Transparante PNG uitsneden, Zuiver Wit productachtergronden, Paspoortblauw pasfoto's en 5-foto bulkverwerking.",
     "shareBtn": "Delen",
     "shareTveezal": "Deel Tveezal BG",
     "shareWebsite": "Website delen",
     "shareTitle": "Tveezal BG – Gratis 100% originele HD achtergrondverwijderaar",
-    "openMenuAria": "Menu openen"
+    "openMenuAria": "Menu openen",
+    "cookieTitle": "Cookie- & Privacymelding",
+    "cookiePhotoNote": "Geüploade foto’s worden alleen verwerkt om de achtergrond te verwijderen en automatisch gewist.",
+    "cookieEssentialOnly": "Alleen noodzakelijk",
+    "cookieManage": "Voorkeuren beheren",
+    "cookieSavePrefs": "Voorkeuren opslaan",
+    "cookieTermsLink": "Voorwaarden",
+    "cookiePrefEssentialTitle": "Noodzakelijke opslag & cookies",
+    "cookiePrefEssentialDesc": "Taal, werkruimte-status en gratis 5-afbeeldingenlimiet / tegoed.",
+    "cookiePrefAnalyticsTitle": "Statistieken",
+    "cookiePrefAnalyticsDesc": "Anonieme gebruiksgegevens om snelheid en betrouwbaarheid te verbeteren.",
+    "cookiePrefAdsTitle": "Advertenties",
+    "cookiePrefAdsDesc": "Relevante advertenties (incl. Google AdSense) om gratis HD-tools aan te bieden.",
+    "cookieAlwaysOn": "Altijd aan"
   },
   "meta": {
     "home": {
@@ -48,7 +61,7 @@
     },
     "features": {
       "title": "Functies Achtergrond Verwijderen & Bulk – Tveezal BG",
-      "metaDescription": "Tveezal BG-functies: 100% Original HD-uitsnijdingen, batchmodus voor 10 foto’s, Amazon/Flipkart/Shopify/Meesho-presets, pasfoto’s en API-wachtlijst.",
+      "metaDescription": "Tveezal BG-functies: 100% Original HD-uitsnijdingen, batchmodus voor 5 foto’s, Amazon/Flipkart/Shopify/Meesho-presets, pasfoto’s en API-wachtlijst.",
       "breadcrumbLabel": "Functies"
     },
     "pricing": {
@@ -87,8 +100,8 @@
       "breadcrumbLabel": "Pasfoto Blauw"
     },
     "bulk-background-remover": {
-      "title": "Bulk Achtergrondverwijderaar (10 Foto's) – Tveezal BG",
-      "metaDescription": "Verwerk tot 10 product-, auto- of portretfoto's in één reeks met 100% originele HD-resolutie. Bespaar uren cataloguswerk met VIP Bulkmodus van Tveezal BG.",
+      "title": "Bulk Achtergrondverwijderaar (5 Foto's) – Tveezal BG",
+      "metaDescription": "Verwerk tot 5 product-, auto- of portretfoto's in één reeks met 100% originele HD-resolutie. Bespaar uren cataloguswerk met VIP Bulkmodus van Tveezal BG.",
       "breadcrumbLabel": "Bulk Achtergrond Verwijderen"
     },
     "ecommerce-background-remover": {
@@ -110,6 +123,11 @@
       "title": "Handtekening Achtergrond Verwijderen – Tveezal BG",
       "metaDescription": "Zet gescande penhandtekeningen om naar scherpe transparante PNG's voor PDF-contracten, facturen en formulieren gratis in 100% originele HD op Tveezal BG.",
       "breadcrumbLabel": "Handtekening Uitsneden"
+    },
+    "api-pricing": {
+      "title": "API-prijzen & Developer-plannen – Tveezal BG",
+      "metaDescription": "Bekijk Tveezal BG API-prijzen in INR & USD: API Starter (500), API Growth (1.500) en API Scale (4.000 aanroepen/mnd) met Maand-, Kwartaal- en Jaarplannen + RPM.",
+      "breadcrumbLabel": "API-plannen"
     }
   },
   "auth": {
@@ -122,7 +140,7 @@
     "creditsLeft": "{count, plural, =0 {0 HD-credits over} one {1 HD-credit over} other {# HD-credits over}}",
     "walletLabel": "Verwijzingssaldo:",
     "channelClaimed": "Telegram-kanaal geclaimd (+2)",
-    "joinChannelBtn": "Word lid van Telegram-kanaal (+2 credits)",
+    "joinChannelBtn": "Telegram-kanaal: Emotch Deals (@emotch)",
     "referralsMenuBtn": "Mijn uitnodigingen & beloningen",
     "upgradeVipBtn": "Upgraden naar VIP Pro",
     "logout": "Uitloggen"
@@ -160,7 +178,7 @@
     "heroSubtitle": "Maak van elk portret, product, voertuig of logo een strakke transparante PNG of professionele witte en blauwe achtergrond direct in uw browser zonder account.",
     "dropHint": "Sleep hier een foto naartoe of plak met",
     "uploadBtn": "Afbeelding uploaden",
-    "telegramReward": "Word lid van @EMOTCH Telegram-kanaal (+2 credits)",
+    "telegramReward": "Telegram-kanaal: Emotch Deals (@emotch)",
     "originalLabel": "Origineel",
     "removedLabel": "Achtergrond Verwijderd",
     "heroImageAlt": "Vergelijking voor en na het verwijderen van portretachtergrond op Tveezal BG",
@@ -309,13 +327,13 @@
       },
       {
         "title": "Eenmalige VIP Vanaf ₹69",
-        "desc": "Ontgrendel 10-afbeeldingen bulk-upload in één reeks zonder ooit verplichte verlenging."
+        "desc": "Ontgrendel 5-afbeeldingen bulk-upload in één reeks zonder ooit verplichte verlenging."
       }
     ],
-    "bulkHeading": "Verwerk tot 10 foto's in één reeks",
-    "bulkBody": "Upload catalogusfoto's niet langer één voor één. Maak tot 10 product-, portret- of voorraadfoto's tegelijk schoon in één VIP-reeks met behoud van 100% originele resolutie.",
+    "bulkHeading": "Verwerk tot 5 foto's in één reeks",
+    "bulkBody": "Upload catalogusfoto's niet langer één voor één. Maak tot 5 product-, portret- of voorraadfoto's tegelijk schoon in één VIP-reeks met behoud van 100% originele resolutie.",
     "bulkBtn": "Afbeeldingen uploaden (VIP)",
-    "bulkGridAlt": "Overzicht van 10-foto bulk-verwijdering voor producten",
+    "bulkGridAlt": "Overzicht van 5-foto bulk-verwijdering voor producten",
     "testimonialsHeading": "Vertrouwd door verkopers, fotostudio's en makers",
     "testimonialsSub": "Voorbeeldverhalen die tonen hoe teams Tveezal BG in dagelijks creatief werk inzetten.",
     "testimonials": [
@@ -380,7 +398,7 @@
       },
       {
         "q": "11. Wat als ik veel foto's tegelijk wil vrijstaand maken?",
-        "a": "VIP-pakketten vanaf ₹69/maand ontgrendelen de 10-Foto Bulkmodus zodat u tot 10 afbeeldingen tegelijk kunt verwerken."
+        "a": "VIP-pakketten vanaf ₹69/maand ontgrendelen de 5-Foto Bulkmodus zodat u tot 5 afbeeldingen tegelijk kunt verwerken."
       },
       {
         "q": "12. Hoe neem ik contact op bij vragen of feedback?",
@@ -406,14 +424,17 @@
         "href": "/nl/achtergrond-vervagen"
       },
       {
-        "label": "10-Foto Bulkmodus",
+        "label": "5-Foto Bulkmodus",
         "href": "/nl/bulk-achtergrond-verwijderen"
       },
       {
         "label": "Studio Dagboek",
         "href": "/nl/blog"
       }
-    ]
+    ],
+    "officialChannelsLabel": "Emotch Deals · Winkelaanbiedingen",
+    "telegramChannelLink": "Telegram-kanaal: Emotch Deals (@emotch)",
+    "whatsappChannelLink": "WhatsApp-kanaal: Emotch Deals"
   },
   "editor": {
     "processingAlt": "Bezig met verwerken",
@@ -462,14 +483,14 @@
   },
   "modals": {
     "vipTitle": "Exclusieve VIP-Functie",
-    "vipDesc": "Bulkverwerking voor 10 afbeeldingen, onbeperkte HD-downloads en een reclamevrije studio zijn voorbehouden aan VIP Pro-leden.",
+    "vipDesc": "Bulkverwerking voor 5 afbeeldingen, onbeperkte HD-downloads en een reclamevrije studio zijn voorbehouden aan VIP Pro-leden.",
     "vipBtn": "Bekijk VIP-Tarieven",
     "refTitle": "Uitnodigingen & Beloningen",
-    "refSub": "Word lid van ons Telegram-kanaal @EMOTCH en ontvang +2 credits!",
+    "refSub": "Volg onze Emotch Deals-kanalen op Telegram en WhatsApp voor dagelijkse shoppingdeals.",
     "refChannelStatus": "Telegram-kanaalstatus:",
     "refJoined": "Lid geworden (+2 credits toegevoegd)",
     "refNotJoined": "Nog geen lid",
-    "refClaimBtn": "Word lid van @EMOTCH & Claim +2 Credits",
+    "refClaimBtn": "Telegram-kanaal: Emotch Deals (@emotch)",
     "refInviteLabel": "Uw persoonlijke uitnodigingslink:",
     "copyBtn": "Kopiëren",
     "payTitle": "VIP-aankoop afronden",
@@ -524,12 +545,12 @@
     "block2CtaSecondary": "Achtergrond Vervagen",
     "block3Alt": "Voorbeeld groepsuitsnede",
     "block3Badge": "100% Originele HD Uitsnede",
-    "block3Title": "Echte 100% Originele HD-Kwaliteit & 10-Foto VIP Bulkmodus",
+    "block3Title": "Echte 100% Originele HD-Kwaliteit & 5-Foto VIP Bulkmodus",
     "block3P1": "In tegenstelling tot gratis tools die foto's verkleinen of zwaar comprimeren, behoudt Tveezal BG 100% van uw originele resolutie (Full HD & 4K).",
-    "block3P2": "VIP-leden kunnen tot 10 foto's tegelijk via bulk-upload verwerken in één reeks en credits synchroniseren met @TveezalBgBot op Telegram.",
+    "block3P2": "VIP-leden kunnen tot 5 foto's tegelijk via bulk-upload verwerken in één reeks en credits synchroniseren met @TveezalBgBot op Telegram.",
     "block3Bullets": [
       "Volledig behoud van Full-HD & 4K resolutie zonder verkleining",
-      "Gelijktijdige bulk-upload en verwerking van 10 afbeeldingen",
+      "Gelijktijdige bulk-upload en verwerking van 5 afbeeldingen",
       "Cross-platform Telegram-botkoppeling & dagelijkse bonuscredits",
       "Reclamevrije studio-editor met prioriteitswachtrij"
     ],
@@ -542,17 +563,17 @@
     "comparisonRows": [
       {
         "cap": "Dagelijkse / maandelijkse HD-quota",
-        "free": "5 gratis uitsnijdingen / dag",
-        "basic": "1.000 / mnd (35 / dag)",
-        "plus": "2.500 / mnd (85 / dag)",
-        "pro": "5.000 / mnd (170 / dag)"
+        "free": "5–6 Web + Telegram Gratis",
+        "basic": "300 / mnd (~10/dag)",
+        "plus": "1.000 / mnd (~33/dag)",
+        "pro": "3.000 / mnd (~100/dag)"
       },
       {
-        "cap": "Batchmodus voor 10 foto’s",
+        "cap": "Batchmodus voor 5 foto’s",
         "free": "1 foto per keer",
-        "basic": "Tot 10 foto’s / batch",
-        "plus": "Tot 10 foto’s / batch",
-        "pro": "Tot 10 foto’s / batch"
+        "basic": "Tot 5 foto’s / batch",
+        "plus": "Tot 5 foto’s / batch",
+        "pro": "Tot 5 foto’s / batch"
       },
       {
         "cap": "Reclamevrije Studio",
@@ -578,9 +599,9 @@
       {
         "cap": "Eenmalige prijs (geen incasso)",
         "free": "₹0 voor altijd",
-        "basic": "₹69 / maand",
-        "plus": "₹119 / maand",
-        "pro": "₹199 / maand"
+        "basic": "₹79 / mnd ($1.99)",
+        "plus": "₹149 / mnd ($3.99)",
+        "pro": "₹299 / mnd ($6.99)"
       }
     ],
     "formatsHeading": "Ondersteunde Formaten, Afmetingen & Limieten",
@@ -606,8 +627,8 @@
       },
       {
         "spec": "Gelijktijdige batchcapaciteit",
-        "std": "1 foto (Gratis) • 10 foto’s (VIP)",
-        "note": "Verwerk 10 catalogusfoto’s tegelijk in VIP Basic, VIP Plus en VIP Pro"
+        "std": "1 foto (Gratis) • 5 foto’s (VIP)",
+        "note": "Verwerk 5 catalogusfoto’s tegelijk in VIP Basic, VIP Plus en VIP Pro"
       },
       {
         "spec": "Verwerkingssnelheid",
@@ -656,8 +677,8 @@
       },
       {
         "platform": "Flipkart",
-        "spec": "Zuiver Wit #FFFFFF • 10-Foto Batch",
-        "desc": "Maak 10 Flipkart Seller Hub productfoto’s tegelijk gereed in één batch.",
+        "spec": "Zuiver Wit #FFFFFF • 5-Foto Batch",
+        "desc": "Maak 5 Flipkart Seller Hub productfoto’s tegelijk gereed in één batch.",
         "slug": "bulk-background-remover",
         "cta": "Open Batchmodus"
       },
@@ -726,7 +747,7 @@
       {
         "title": "E-Commerce & Webwinkels",
         "p1": "Verkopers op Amazon, Flipkart, Meesho en Shopify vertrouwen op Zuiver Wit foto's voor naleving en hoger klantvertrouwen.",
-        "p2": "Gebruik onze witte achtergronden en 10-foto bulk-upload om complete voorraadlijsten binnen enkele minuten af te werken.",
+        "p2": "Gebruik onze witte achtergronden en 5-foto bulk-upload om complete voorraadlijsten binnen enkele minuten af te werken.",
         "slug": "remove-white-background",
         "cta": "Webshopfoto’s Opschonen"
       },
@@ -749,7 +770,7 @@
         "p1": "Bespaar uren handmatig maskeerwerk bij campagnes, productmockups, brochures en digitale advertenties.",
         "p2": "Full-HD en 4K resolutiebehoud zorgen voor messcherpe beelden zowel online als op groot drukwerk.",
         "slug": "bulk-background-remover",
-        "cta": "Verwerk 10 Foto’s Samen"
+        "cta": "Verwerk 5 Foto’s Samen"
       },
       {
         "title": "Automotive & Makelaars",
@@ -804,7 +825,7 @@
       },
       {
         "q": "9. Wat is het verschil tussen Gratis enkelvoudig en VIP Basic, VIP Plus en VIP Pro?",
-        "a": "Gratis bezoekers krijgen 5 HD-uitsnijdingen per dag; VIP Basic (₹69), VIP Plus (₹119) en VIP Pro (₹199) bieden batch voor 10 foto’s, reclamevrij werken en 1.000–5.000 credits/mnd."
+        "a": "Gratis bezoekers krijgen 5 HD-uitsnijdingen per dag; VIP Basic (₹69), VIP Plus (₹119) en VIP Pro (₹199) bieden batch voor 5 foto’s, reclamevrij werken en 1.000–5.000 credits/mnd."
       },
       {
         "q": "10. Hoe werkt Vasthouden om te vergelijken vóór het downloaden?",
@@ -843,84 +864,95 @@
     "keyFeaturesHeading": "Belangrijkste functies"
   },
   "pricing": {
-    "badge": "Tveezal BG VIP-Tarieven & Pakketten",
-    "h1": "Kies Uw Professionele Pakket",
-    "subtitle": "Ontgrendel 100% originele HD-exports, 10-afbeeldingen bulkverwerking, voorrangswachtrij en Telegram-synchronisatie zonder grenzen.",
+    "badge": "100% Originele HD Achtergrondverwijderaar · Prijzen",
+    "h1": "Eenvoudige, transparante HD-prijzen",
+    "subtitle": "Studio-uitsneden in 100% originele HD. Wissel tussen INR (₹) en USD ($), bespaar per kwartaal of jaar en besteed credits vrij.",
     "billingMonthly": "Maandelijks",
-    "billingQuarterly": "Per kwartaal (-15%)",
-    "billingYearly": "Jaarlijks (-30%)",
-    "periodMonthly": "maandelijks",
-    "periodQuarterly": "per kwartaal",
-    "periodYearly": "jaarlijks",
+    "billingQuarterly": "Kwartaal (3 mnd)",
+    "billingYearly": "Jaarlijks (12 mnd)",
+    "periodMonthly": "maand",
+    "periodQuarterly": "3 maanden",
+    "periodYearly": "12 maanden",
     "currencyInr": "INR (₹)",
     "currencyUsd": "USD ($)",
-    "mostPopular": "Meest Gekozen",
-    "basicName": "VIP Basis",
-    "basicQuota": "1.000 HD-foto's / maand (tot 35/dag)",
-    "basicCta": "Kies VIP Basis",
-    "plusName": "VIP Plus",
-    "plusQuota": "2.500 HD-foto's / maand (tot 85/dag)",
-    "plusCta": "Kies VIP Plus",
-    "proName": "VIP Pro",
-    "proQuota": "5.000 HD-foto's / maand (tot 170/dag)",
-    "proCta": "Kies VIP Pro",
-    "sharedFeat1": "100% originele Full-HD resolutie",
-    "sharedFeat2": "10-afbeeldingen bulk-upload",
-    "sharedFeat3": "Reclamevrije studio-ervaring",
-    "sharedFeat4": "Website + Telegram synchronisatie",
-    "faqBadge": "Facturatie & Pakketgids",
-    "faqHeading": "Veelgestelde Vragen Over Tarieven",
-    "faqSub": "Heldere antwoorden over eenmalige betalingen, maandelijkse HD-quota, platformkoppeling en betaalmethoden.",
+    "mostPopular": "Meest populair",
+    "basicName": "Starter",
+    "basicQuota": "300 HD-credits / maand (~10/dag gem.)",
+    "basicCta": "Kies Starter",
+    "plusName": "Pro",
+    "plusQuota": "1.000 HD-credits / maand (~33/dag gem.)",
+    "plusCta": "Kies Pro",
+    "proName": "Business",
+    "proQuota": "3.000 HD-credits / maand (~100/dag gem.)",
+    "proCta": "Kies Business",
+    "sharedFeat1": "100% originele HD-uitsneden",
+    "sharedFeat2": "Flexibel verbruik in 30 dagen — geen daglimiet",
+    "sharedFeat3": "Batchverwerking van 5 afbeeldingen",
+    "sharedFeat4": "Web Studio + Telegram Bot-synchronisatie",
+    "faqBadge": "FAQ Facturering & Credits",
+    "faqHeading": "Veelgestelde vragen over prijzen",
+    "faqSub": "Alles over HD-credits, 30-daagse reset, kwartaal-/jaartoewijzing en INR/USD-betalingen.",
     "faqs": [
       {
-        "q": "1. Wordt er elke maand automatisch geld afgeschreven?",
-        "a": "Nee! Alle Tveezal BG pakketten (Maandelijks, Kwartaal en Jaarlijks) zijn eenmalige betalingen zonder automatische incasso. U betaalt alleen opnieuw als u zelf verlengt."
+        "q": "1. Is er een daglimiet op Starter, Pro of Business?",
+        "a": "Nee! Geen harde daglimiet — je kunt al je 300, 1.000 of 3.000 HD-credits vrij gebruiken binnen je cyclus van 30 dagen."
       },
       {
-        "q": "2. Kan ik mijn pakket annuleren en terugbetaling vragen na aankoop?",
-        "a": "Na aankoop kan een pakket niet tussentijds worden geannuleerd of terugbetaald; de toegang blijft geldig tot het einde van de looptijd."
+        "q": "2. Gaan ongebruikte maandcredits mee naar de volgende maand?",
+        "a": "Nee. Na elke cyclus van 30 dagen vervallen ongebruikte betaalde credits en start een nieuw maandtegoed. Bonuscredits van de Telegram- en WhatsApp-kanalen en verwijzingsbonuscredits verlopen echter nooit."
       },
       {
-        "q": "3. Hoe werkt mijn maandelijkse fotoquotum?",
-        "a": "Uw actieve pakket geeft 1.000 (VIP Basis), 2.500 (VIP Plus) of 5.000 (VIP Pro) originele HD-uitsneden per maand met een ruim daglimiet (35 / 85 / 170 per dag)."
+        "q": "3. Hoe worden credits toegekend bij Kwartaal- en Jaarplannen?",
+        "a": "Maand voor maand (300 / 1.000 / 3.000 per 30 dagen) met maandelijkse reset — in totaal 900/3.000/9.000 over 3 maanden en 3.600/12.000/36.000 over 12 maanden."
       },
       {
-        "q": "4. Gaan ongebruikte maandcredits mee naar volgende maand?",
-        "a": "Maandquota gelden voor de lopende 30-daagse periode en vervallen daarna. Bonuscredits uit ons uitnodigingsprogramma verlopen echter nooit!"
+        "q": "4. Wat zit er in het Gratis pakket (₹0 / $0)?",
+        "a": "5–6 gratis HD-uitsneden op de website plus de gratis @TveezalBgBot (2 per dag + 1 kanaalbonus + 1 per unieke verwijzing, verloopt niet)."
       },
       {
-        "q": "5. Werkt één VIP-pakket zowel op de Website als op Telegram?",
-        "a": "Ja! Eén VIP-pas werkt op beide platformen tegelijk. Koppel Google en Telegram om saldo en 10-foto bulk-toegang te delen via @TveezalBgBot."
+        "q": "5. Hoeveel bespaar ik met Kwartaal en Jaarlijks?",
+        "a": "Kwartaal bespaart ₹38 ($0.98) Starter, ₹68 ($1.98) Pro, ₹148 ($2.98) Business. Jaarlijks bespaart ₹299 ($6.89), ₹539 ($14.89), ₹1.089 ($24.89)."
       },
       {
-        "q": "6. Wat gebeurt er als ik tussentijds upgrade naar VIP Plus of VIP Pro?",
-        "a": "Bij een upgrade worden uw nieuwe dag- en maandlimieten direct vrijgegeven zodat u meteen meer beelden kunt verwerken."
+        "q": "6. Welke plannen bevatten de Prioriteitswachtrij?",
+        "a": "Zowel Pro (Meest gekozen) als Business bevatten een prioriteitswachtrij voor snellere HD-verwerking."
       },
       {
-        "q": "7. Welke betaalmethoden worden geaccepteerd in India en wereldwijd?",
-        "a": "In India accepteren wij direct UPI en bankpassen via Razorpay. Internationale gebruikers betalen veilig via PayPal en gangbare creditcards."
+        "q": "7. Is er automatische incasso?",
+        "a": "Nee. Elk plan is een eenmalige betaling voor de gekozen periode zonder automatische verlenging."
       },
       {
-        "q": "8. Komen er verborgen belastingen of toeslagen bij de getoonde prijs?",
-        "a": "Geen verborgen kosten! De prijs op de prijskaart is het volledige bedrag bij afrekenen."
-      },
-      {
-        "q": "9. Hoeveel bespaar ik met kwartaal- of jaarbetaling?",
-        "a": "Kwartaalfacturering bespaart direct 15% ten opzichte van maandelijks, terwijl jaarlijks afrekenen 30% korting biedt."
-      },
-      {
-        "q": "10. Wat houdt de 10-afbeeldingen bulkverwerking precies in?",
-        "a": "Beschikbaar in alle VIP-pakketten (Basis, Plus en Pro): upload en verwijder achtergronden bij tot 10 foto's tegelijk in één reeks."
-      },
-      {
-        "q": "11. Kan ik wisselen tussen Website en Telegram als mijn daglimiet bereikt is?",
-        "a": "Uw dag- en maandquotum tellen gezamenlijk op uw gekoppelde account, terwijl bonuscredits uit uitnodigingen altijd beschikbaar blijven."
-      },
-      {
-        "q": "12. Hoe controleer ik mijn betaalbewijs en VIP-status?",
-        "a": "Direct na betaling verandert uw profielbadge in VIP en ziet u het vernieuwde creditsaldo in zowel de navigatiebalk als het menu."
+        "q": "8. Welke betaalmethoden werken voor INR en USD?",
+        "a": "In India UPI en kaarten via Razorpay (INR ₹); wereldwijd PayPal en internationale kaarten (USD $)."
       }
-    ]
+    ],
+    "billingSaveQuarterlyTag": "Bespaar tot 17%",
+    "billingSaveYearlyTag": "Bespaar tot 31%",
+    "bestValueTag": "Beste prijs per foto",
+    "starterDesc": "Voor makers, studenten en dagelijkse HD-bewerkingen.",
+    "proDesc": "Voor actieve ontwerpers, fotostudio’s en groeiende merken.",
+    "businessDesc": "Beste prijs per foto voor webshops en hoge volumes.",
+    "saveBadge": "Bespaar {amount} t.o.v. maandelijks",
+    "monthlyEquiv": "Effectief {amount}/mnd",
+    "totalAcrossPeriod": "Totaal {total} in {months} maanden ({monthly}/mnd)",
+    "dualCurrencyNote": "Ook {otherPrice}",
+    "monthlyResetNote": "Cyclus van 30 dagen · ongebruikte credits vervallen maandelijks",
+    "priorityQueueFeat": "Prioriteitswachtrij voor rendering",
+    "freeTitle": "Gratis pakket",
+    "freeBadge": "Start gratis · Geen kaart nodig",
+    "freeWebLimit": "5–6 gratis HD-webuitsneden in 100% originele kwaliteit",
+    "freeTgLimit": "Telegram Bot: 2 per dag + 1 kanaalbonus + 1 per unieke verwijzing (verloopt niet)",
+    "freeWebCta": "Gratis testen op web",
+    "freeTgCta": "Telegram-bot openen",
+    "rulesHeading": "Hoe credits & maandelijkse reset werken",
+    "rulesSub": "Heldere creditregels zonder verborgen daglimieten.",
+    "rule1Title": "Vrij besteden binnen je 30-daagse cyclus",
+    "rule1Desc": "Gebruik je 300, 1.000 of 3.000 maandcredits wanneer je wilt binnen 30 dagen. Dagcijfers (~10, ~33, ~100/dag) zijn alleen gemiddelden zonder daglimiet.",
+    "rule2Title": "Ongebruikte credits resetten elke 30 dagen",
+    "rule2Desc": "Aan het einde van elke 30-daagse cyclus krijg je een nieuw maandtegoed en vervallen ongebruikte plancredits zonder meenemen. Telegram- & WhatsApp-kanaalbonuscredits en verwijzingsbonuscredits verlopen nooit.",
+    "rule3Title": "Maandelijkse toekenning bij Kwartaal & Jaar",
+    "rule3Desc": "Bij 3- en 12-maandsplannen worden credits maand voor maand toegekend (300 / 1.000 / 3.000 per 30 dagen), niet in één keer vooraf.",
+    "apiPricingBtn": "API-prijzen"
   },
   "blog": {
     "badge": "Tveezal BG Dagboek",
@@ -932,7 +964,7 @@
     "post1Cta": "Nu uitproberen",
     "post2Tag": "Webshoptips",
     "post2Title": "Hogere Conversie op Shopify & Amazon met Zuiver Wit Achtergronden",
-    "post2Body": "Nette productuitsneden vergroten klantvertrouwen en voldoen aan strenge marktplaatsregels. Ontdek hoe reeksen van 10 foto's winkeliers uren retoucheerwerk besparen.",
+    "post2Body": "Nette productuitsneden vergroten klantvertrouwen en voldoen aan strenge marktplaatsregels. Ontdek hoe reeksen van 5 foto's winkeliers uren retoucheerwerk besparen.",
     "post2Cta": "Bekijk VIP-Pakketten"
   },
   "privacy": {
@@ -957,7 +989,7 @@
     "sec1Title": "1. Aanvaarding van Voorwaarden",
     "sec1Body": "Door deze website te bezoeken of onze achtergrondverwijdering en studiogereedschappen te gebruiken gaat u akkoord met deze voorwaarden. Gaat u niet akkoord, stop dan het gebruik.",
     "sec2Title": "2. Credits, VIP-Passen & Facturering",
-    "sec2Body": "Tveezal BG biedt bezoekers 5 gratis dagelijkse HD-uitsneden en optionele eenmalige VIP-passen voor grotere maandquota en 10-foto bulk-uploads. VIP-passen schrijven nooit automatisch af en zijn niet restitueerbaar zodra credits zijn gebruikt.",
+    "sec2Body": "Tveezal BG biedt bezoekers 5 gratis dagelijkse HD-uitsneden en optionele eenmalige VIP-passen voor grotere maandquota en 5-foto bulk-uploads. VIP-passen schrijven nooit automatisch af en zijn niet restitueerbaar zodra credits zijn gebruikt.",
     "sec3Title": "3. Intellectueel Eigendom van de Gebruiker",
     "sec3Body": "U behoudt 100% auteursrecht, commerciële gebruiksrechten en volledig eigendom over alle originele foto's en via Tveezal BG geëxporteerde PNG- of JPG-uitsneden.",
     "sec4Title": "4. Verboden Gebruik & Fair Use",
@@ -969,7 +1001,7 @@
     "badge": "Over Tveezal BG",
     "h1": "Gebouwd voor Snelle Uitsneden in Volledige Resolutie",
     "p1": "Tveezal BG is gemaakt voor webshopondernemers, pasfotozaken, videomakers en alledaagse gebruikers die zuivere uitsneden in 100% originele HD willen zonder dure maandabonnementen.",
-    "p2": "Dankzij directe browserbewerking, Zuiver Wit (#FFFFFF) en Paspoortblauw presets, 10-afbeeldingen VIP-reeksen en gesynchroniseerde @TveezalBgBot toegang blijft elke stap eenvoudig, privé en razendsnel.",
+    "p2": "Dankzij directe browserbewerking, Zuiver Wit (#FFFFFF) en Paspoortblauw presets, 5-afbeeldingen VIP-reeksen en gesynchroniseerde @TveezalBgBot toegang blijft elke stap eenvoudig, privé en razendsnel.",
     "cta": "Begin Met Achtergronden Verwijderen"
   },
   "contact": {
@@ -1057,12 +1089,12 @@
     },
     "bulk-background-remover": {
       "badge": "VIP Reeks-Modus",
-      "h1": "Bulk Achtergrondverwijderaar tot 10 Foto's Tegelijk",
-      "subtitle": "Upload en reinig 10 product-, auto- of portretfoto's in één gesynchroniseerde reeks met 100% originele Full-HD scherpte op elk bestand.",
-      "imageAlt": "10 productuitsneden op een transparant raster in VIP Bulkmodus",
+      "h1": "Bulk Achtergrondverwijderaar tot 5 Foto's Tegelijk",
+      "subtitle": "Upload en reinig 5 product-, auto- of portretfoto's in één gesynchroniseerde reeks met 100% originele Full-HD scherpte op elk bestand.",
+      "imageAlt": "5 productuitsneden op een transparant raster in VIP Bulkmodus",
       "highlights": [
         {
-          "title": "10 Gelijktijdige Uploads",
+          "title": "5 Gelijktijdige Uploads",
           "desc": "Verwerk volledige productseries in één wachtrij in plaats van één voor één."
         },
         {
@@ -1074,10 +1106,10 @@
           "desc": "Bereid complete winkelcatalogi voor op Amazon, Flipkart en Shopify."
         }
       ],
-      "longCopyHeading": "Schaal Webshopcatalogi Sneller Op Met 10-Foto Bulkverwerking",
+      "longCopyHeading": "Schaal Webshopcatalogi Sneller Op Met 5-Foto Bulkverwerking",
       "longCopy": [
         "Bij het lanceren van nieuwe kledinglijnen, schoenencollecties, elektronica of tientallen occasions kost het één voor één verwijderen van vijftig tot tweehonderd achtergronden uren aan saai klikwerk.",
-        "Tveezal BG VIP Bulkmodus voorkomt herhaling door tot 10 scherpe JPG-, PNG- of WEBP-foto's samen in één reeks te verwerken. Elk bestand behoudt 100% van zijn originele detail zonder verpakkingsteksten te vervagen.",
+        "Tveezal BG VIP Bulkmodus voorkomt herhaling door tot 5 scherpe JPG-, PNG- of WEBP-foto's samen in één reeks te verwerken. Elk bestand behoudt 100% van zijn originele detail zonder verpakkingsteksten te vervagen.",
         "In plaats van dure bedrijfsrekeningen per foto beginnen onze eenmalige VIP-passen al bij ₹69/maand (VIP Basis voor 1.000 beelden), ₹119/maand (VIP Plus voor 2.500 beelden) en ₹199/maand (VIP Pro Studio voor 5.000 beelden), gesynchroniseerd met @TveezalBgBot op Telegram.",
         "Gebruik bulk-upload om schoenen, cosmetica, horloges, meubels en voertuigen snel op uniforme Zuiver Wit (#FFFFFF) of Transparante PNG sjablonen voor Shopify, Meesho en Etsy te zetten.",
         "Elke bulksessie profiteert van voorrangsverwerking, geen reclame, geen automatische verlengingen en directe opschoning van tijdelijke bestanden."
@@ -1085,11 +1117,11 @@
       "faqs": [
         {
           "q": "Hoeveel afbeeldingen kan ik in één VIP-reeks uploaden?",
-          "a": "VIP Basis, VIP Plus en VIP Pro leden kunnen tot 10 hoge-resolutie foto's tegelijk uploaden en in één reeks verwerken."
+          "a": "VIP Basis, VIP Plus en VIP Pro leden kunnen tot 5 hoge-resolutie foto's tegelijk uploaden en in één reeks verwerken."
         },
         {
           "q": "Comprimeert of verkleint de bulkmodus geëxporteerde PNG's?",
-          "a": "Nooit. Elke uitsnede in uw 10-foto reeks behoudt 100% originele resolutie en randscherpte."
+          "a": "Nooit. Elke uitsnede in uw 5-foto reeks behoudt 100% originele resolutie en randscherpte."
         },
         {
           "q": "Worden VIP-bulkpakketten maandelijks automatisch verlengd?",
@@ -1100,7 +1132,7 @@
           "a": "Ja! Door Google en Telegram te koppelen deelt u reeks-toegang en credits moeiteloos op beide platformen."
         }
       ],
-      "ctaLabel": "Start 10-Foto Reeks (VIP)"
+      "ctaLabel": "Start 5-Foto Reeks (VIP)"
     },
     "ecommerce-background-remover": {
       "badge": "Amazon • Flipkart • Shopify",
@@ -1126,7 +1158,7 @@
         "Online kopers scannen zoekresultaten razendsnel en klikken op artikelen die strak en licht afsteken tegen een egaal Zuiver Wit (#FFFFFF) vlak. Grote platforms wijzen schemerige magazijntafels of grijze hoeken direct af.",
         "Tveezal BG geeft webshops, merken en boutiqueverkopers een vlotte browserstudio gericht op verkoopeisen. Upload telefoonfoto's van cosmetica, glazen potjes, lederwaren of elektronica en verwijder rommelige tafels binnen seconden.",
         "Kies direct Zuiver Wit (#FFFFFF) voor verplichte hoofdbeelden, bewaar Transparante PNG voor Shopify-actiebanners of schakel Realistische slagschaduw in zodat flessen en horloges stevig lijken te staan.",
-        "Meerdere producthoeken nodig? Met VIP Bulkmodus vanaf ₹69/maand bewerkt u tot 10 productfoto's in één reeks in 100% originele kwaliteit.",
+        "Meerdere producthoeken nodig? Met VIP Bulkmodus vanaf ₹69/maand bewerkt u tot 5 productfoto's in één reeks in 100% originele kwaliteit.",
         "Met 5 dagelijkse gratis uitsneden in de browser en @TveezalBgBot op Telegram zet u sneller strakke productpagina's live."
       ],
       "faqs": [
@@ -1144,7 +1176,7 @@
         },
         {
           "q": "Wat is de snelste manier om tientallen artikelnummers te bewerken?",
-          "a": "Activeer een VIP-pas vanaf ₹69/maand voor 10-Foto Bulkverwerking en een snellere wachtrij."
+          "a": "Activeer een VIP-pas vanaf ₹69/maand voor 5-Foto Bulkverwerking en een snellere wachtrij."
         }
       ],
       "ctaLabel": "Productfoto Nu Vrijstaand Maken"
@@ -1211,7 +1243,7 @@
           "desc": "Behoudt realistische reflecties op motorkappen, chroom en koplampen."
         },
         {
-          "title": "Klaar voor 10-Auto Reeksen",
+          "title": "Klaar voor 5-Auto Reeksen",
           "desc": "Verwerk volledige rondom-fotoseries samen met de VIP Bulkmodus."
         }
       ],
@@ -1220,7 +1252,7 @@
         "Autoportalen en dealerbedrijven merken direct dat verzorgde studio-opnamen sneller vertrouwen wekken dan snelle plaatjes tussen hoogspanningsmasten, pylonen en geparkeerde busjes.",
         "Met Tveezal BG fotografeert u voertuigen gewoon buiten op het terrein, uploadt de reeks en ziet hekken, kabels en naburige auto's in drie tot zes seconden verdwijnen — met intacte bandenprofielen, velgspaken en lakglans.",
         "Exporteer als Transparante PNG voor uw eigen showroomsjabloon, kies Zuiver Wit of Antracietzwart, of pas zachte DSLR achtergrondvervaging toe om de buitenomgeving subtiel te verzachten.",
-        "Dealers met veel wisselende voorraad verwerken via VIP Bulkmodus vanaf ₹69/maand tot 10 voertuigfoto's per keer in 100% originele HD.",
+        "Dealers met veel wisselende voorraad verwerken via VIP Bulkmodus vanaf ₹69/maand tot 5 voertuigfoto's per keer in 100% originele HD.",
         "Exporteer elke auto of motor razendsnel via browser of @TveezalBgBot zonder watermerken."
       ],
       "faqs": [
@@ -1233,8 +1265,8 @@
           "a": "Elke download behoudt 100% originele cameramaat (Full HD en 4K) zodat inzoomen op occasions haarscherp blijft."
         },
         {
-          "q": "Kan ik een complete 10-foto rondgang van één voertuig tegelijk reinigen?",
-          "a": "Ja! Kies een VIP-pakket vanaf ₹69/maand voor 10-Foto Bulkmodus."
+          "q": "Kan ik een complete 5-foto rondgang van één voertuig tegelijk reinigen?",
+          "a": "Ja! Kies een VIP-pakket vanaf ₹69/maand voor 5-Foto Bulkmodus."
         },
         {
           "q": "Werkt achtergrondvervaging ook mooi bij buitenfoto's van auto's?",
@@ -1292,6 +1324,68 @@
     }
   },
   "nav": {
-    "removeBackground": "Achtergrond verwijderen"
+    "removeBackground": "Achtergrond verwijderen",
+    "apiPlans": "API-plannen"
+  },
+  "apiPricing": {
+    "badge": "Developer API · 100% Originele HD",
+    "h1": "Heldere, voorspelbare API-prijzen",
+    "subtitle": "Automatiseer 100% originele HD achtergrondverwijdering in je app of webshop. Wissel tussen INR (₹) en USD ($) en bespaar op kwartaal- of jaarplannen.",
+    "backToUserPlans": "Terug naar Gebruikersplannen",
+    "starterName": "API Starter",
+    "starterDesc": "Voor indie-apps, prototypes en automatiseringsprojecten.",
+    "starterQuota": "500 API-aanroepen / maand (~17/dag gem.)",
+    "starterRpm": "15 RPM snelheidslimiet",
+    "starterCta": "Kies API Starter",
+    "growthName": "API Growth",
+    "growthDesc": "Voor live webshops, SaaS-workflows en groeiende teams.",
+    "growthQuota": "1.500 API-aanroepen / maand (~50/dag gem.)",
+    "growthRpm": "30 RPM snelheidslimiet",
+    "growthCta": "Kies API Growth",
+    "scaleName": "API Scale",
+    "scaleDesc": "Beste prijs per aanroep voor grote catalogi en platforms.",
+    "scaleQuota": "4.000 API-aanroepen / maand (~133/dag gem.)",
+    "scaleRpm": "60 RPM snelheidslimiet",
+    "scaleCta": "Kies API Scale",
+    "bestValueCallTag": "Beste prijs per aanroep",
+    "sharedFeat1": "100% originele HD PNG- & WebP-responses",
+    "sharedFeat2": "Toewijzing per 30-daagse cyclus — geen daglimiet",
+    "sharedFeat3": "REST-endpoint met API-sleutelverificatie",
+    "sharedFeat4": "Uploads automatisch gewist zonder opslag",
+    "resetRpmNote": "30-daagse cyclus · ongebruikte aanroepen vervallen maandelijks · RPM-limieten gelden",
+    "totalCallsAcrossPeriod": "{total} aanroepen totaal over {months} maanden ({monthly}/mnd)",
+    "rulesHeading": "Hoe API-aanroepen, reset & RPM werken",
+    "rulesSub": "Transparante limieten per 30-daagse cyclus met heldere snelheidslimieten.",
+    "rule1Title": "Toegekend per cyclus van 30 dagen",
+    "rule1Desc": "API-aanroepen (500, 1.500 of 4.000) worden per cyclus van 30 dagen toegekend. Bij kwartaal- en jaarplannen gebeurt dit maand per maand—dagcijfers (~17, ~50, ~133/dag) zijn gemiddelden.",
+    "rule2Title": "Reset elke 30 dagen (geen overdracht)",
+    "rule2Desc": "Aan het einde van elke 30-daagse cyclus start een nieuw maandtegoed en vervallen ongebruikte API-aanroepen zonder meenemen.",
+    "rule3Title": "RPM-snelheidslimieten zijn van toepassing",
+    "rule3Desc": "Limieten per minuut (RPM) garanderen stabiele snelheid: 15 RPM bij API Starter, 30 RPM bij API Growth en 60 RPM bij API Scale.",
+    "faqBadge": "API-FAQ",
+    "faqHeading": "Veelgestelde vragen over de API",
+    "faqSub": "Antwoorden over 30-daagse resets, RPM-limieten, kwartaal-/jaarkorting en betalingen.",
+    "faqs": [
+      {
+        "q": "1. Worden ongebruikte API-aanroepen meegenomen naar de volgende maand?",
+        "a": "Nee. Aanroepen gelden per cyclus van 30 dagen en ongebruikte aantallen vervallen bij de nieuwe cyclus."
+      },
+      {
+        "q": "2. Wat zijn de RPM-limieten per plan?",
+        "a": "API Starter heeft 15 RPM, API Growth 30 RPM en API Scale 60 RPM."
+      },
+      {
+        "q": "3. Hoe worden aanroepen bij kwartaal- en jaarplannen toegekend?",
+        "a": "Maand per maand per 30-daagse cyclus (500 / 1.500 / 4.000 per maand) met maandelijkse reset."
+      },
+      {
+        "q": "4. Hoeveel bespaar ik per kwartaal of jaar?",
+        "a": "Per kwartaal ₹98 ($1.48)–₹398 ($4.98), en per jaar ₹739 ($10.89)–₹2,889 ($36.89)."
+      },
+      {
+        "q": "5. Worden foto’s via de API bewaard?",
+        "a": "Nooit. Foto’s worden alleen verwerkt om de achtergrond te verwijderen en direct automatisch gewist."
+      }
+    ]
   }
 }

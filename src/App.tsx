@@ -23,6 +23,7 @@ import {
   Lock,
   LogOut,
   Menu,
+  MessageCircle,
   RefreshCw,
   Send,
   Share2,
@@ -36,9 +37,11 @@ import {
 import studioWhitePassportImg from './assets/images/tveezal-bg-passport-blue-studio.webp';
 import bulk10GridImg from './assets/images/tveezal-bg-bulk-10-grid.webp';
 import { Logo } from './components/Logo';
+import { PricingSection } from './components/PricingSection';
+import { ApiPricingSection } from './components/ApiPricingSection';
+import { CookieConsentBanner } from './components/CookieConsentBanner';
 import { TOOL_MEDIA_CONFIG } from './toolLandingPages';
 import {
-  acceptCookieConsent,
   ALL_VIEWS,
   applyDocumentLocale,
   buildAbsoluteUrl,
@@ -72,6 +75,8 @@ export const CONFIG = {
   BACKEND_API_URL: (import.meta.env.VITE_BACKEND_API_URL || '').trim().replace(/\/+$/, ''),
   GOOGLE_CLIENT_ID: (import.meta.env.VITE_GOOGLE_CLIENT_ID || '').trim(),
   TELEGRAM_BOT_USERNAME: (import.meta.env.VITE_TELEGRAM_BOT_USERNAME || 'TveezalBgBot').trim(),
+  TELEGRAM_CHANNEL_URL: 'https://t.me/emotch',
+  WHATSAPP_CHANNEL_URL: 'https://whatsapp.com/channel/0029VbELYlY0lwgnQqypej0t',
   RAZORPAY_KEY_ID: (import.meta.env.VITE_RAZORPAY_KEY_ID || '').trim(),
   PAYPAL_CLIENT_ID: (import.meta.env.VITE_PAYPAL_CLIENT_ID || '').trim(),
   FORMSPREE_URL: (import.meta.env.VITE_FORMSPREE_URL || 'https://formspree.io/f/mbgyjyev').trim(),
@@ -161,24 +166,6 @@ interface AppProps {
   initialLang?: SupportedLang;
   initialMessages?: LocaleMessages;
 }
-
-const PRICING_AMOUNTS = {
-  basic: {
-    INR: { monthly: 69, quarterly: 176, yearly: 580 },
-    USD: { monthly: 1.49, quarterly: 3.8, yearly: 12.52 },
-    credits: '1000',
-  },
-  plus: {
-    INR: { monthly: 119, quarterly: 303, yearly: 1000 },
-    USD: { monthly: 2.49, quarterly: 6.35, yearly: 20.92 },
-    credits: '2500',
-  },
-  pro: {
-    INR: { monthly: 199, quarterly: 507, yearly: 1672 },
-    USD: { monthly: 3.99, quarterly: 10.17, yearly: 33.52 },
-    credits: '5000',
-  },
-} as const;
 
 const PASSPORT_SWATCHES = ['#FFFFFF', '#F8FAFC', '#E2E8F0', '#DBEAFE'] as const;
 
@@ -387,7 +374,7 @@ export default function App({
   const [billingCycle, setBillingCycle] = useState<'monthly' | 'quarterly' | 'yearly'>('monthly');
   const [currency, setCurrency] = useState<'INR' | 'USD'>('INR');
   const [selectedPlanForPayment, setSelectedPlanForPayment] = useState<{
-    tier: 'basic' | 'plus' | 'pro';
+    tier: 'basic' | 'plus' | 'pro' | 'api_starter' | 'api_growth' | 'api_scale';
     name: string;
     priceINR: string;
     priceUSD: string;
@@ -395,12 +382,11 @@ export default function App({
   } | null>(null);
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(null);
   const [openPricingFaqIndex, setOpenPricingFaqIndex] = useState<number | null>(null);
+  const [openApiFaqIndex, setOpenApiFaqIndex] = useState<number | null>(null);
   const [openHomeFaqIndex, setOpenHomeFaqIndex] = useState<number | null>(null);
   const [openToolFaqIndex, setOpenToolFaqIndex] = useState<number | null>(0);
   const [apiWaitlistEmail, setApiWaitlistEmail] = useState('');
   const [apiWaitlistJoined, setApiWaitlistJoined] = useState(false);
-  const [videoWaitlistEmail, setVideoWaitlistEmail] = useState('');
-  const [videoWaitlistJoined, setVideoWaitlistJoined] = useState(false);
   const [activeShowcaseCategory, setActiveShowcaseCategory] = useState<
     'people' | 'products' | 'cars' | 'objects' | 'logos'
   >('people');
@@ -796,7 +782,7 @@ export default function App({
       return;
     }
 
-    const selectedFiles = Array.from(fileList).slice(0, 10);
+    const selectedFiles = Array.from(fileList).slice(0, 5);
     for (const file of selectedFiles) {
       const validation = validateImageFile(file);
       if (validation === 'type') {
@@ -865,8 +851,14 @@ export default function App({
     return m.features.comparisonCol2;
   };
 
-  const getNavLabel = (navView: 'home' | 'features' | 'pricing' | 'about' | 'contact' | 'blog') =>
-    navView === 'home' ? m.nav.removeBackground : m.meta[navView].breadcrumbLabel;
+  const getNavLabel = (
+    navView: 'home' | 'features' | 'pricing' | 'api-pricing' | 'about' | 'contact' | 'blog'
+  ) =>
+    navView === 'home'
+      ? m.nav.removeBackground
+      : navView === 'api-pricing'
+      ? m.nav.apiPlans
+      : m.meta[navView].breadcrumbLabel;
 
   const copyShareFallback = async (urlToCopy: string) => {
     try {
@@ -1061,36 +1053,6 @@ export default function App({
     }
   };
 
-  const handleClaimChannelCredit = async () => {
-    if (!user) {
-      setShowLoginModal(true);
-      return;
-    }
-    if (user.hasJoinedChannel) {
-      showToast(m.toasts.channelAlreadyClaimed);
-      return;
-    }
-    if (!isConfiguredUrl(CONFIG.BACKEND_API_URL)) {
-      showToast(m.toasts.authServiceConnecting);
-      return;
-    }
-    try {
-      const resp = await fetch(`${CONFIG.BACKEND_API_URL}/api/rewards/claim-channel`, {
-        method: 'POST',
-        headers: buildAuthHeaders(),
-        credentials: 'include',
-      });
-      if (!resp.ok) throw new Error('Claim failed');
-      const data = await resp.json();
-      if (data?.user) {
-        setUser(data.user as UserProfile);
-        showToast(m.toasts.channelClaimedToast);
-      }
-    } catch {
-      showToast(m.toasts.authServiceConnecting);
-    }
-  };
-
   const handleDownloadHD = () => {
     if (!currentImage) return;
     const a = document.createElement('a');
@@ -1101,16 +1063,6 @@ export default function App({
     document.body.removeChild(a);
     showToast(m.toasts.downloadedHd);
   };
-
-  const formatPlanPrice = (tier: 'basic' | 'plus' | 'pro', curr: 'INR' | 'USD' = currency) =>
-    formatLocaleCurrency(lang, PRICING_AMOUNTS[tier][curr][billingCycle], curr);
-
-  const periodLabel =
-    billingCycle === 'monthly'
-      ? m.pricing.periodMonthly
-      : billingCycle === 'quarterly'
-      ? m.pricing.periodQuarterly
-      : m.pricing.periodYearly;
 
   const languageDropdownLabels = {
     selectLanguageAria: m.common.selectLanguageAria,
@@ -1240,19 +1192,30 @@ export default function App({
                           </span>
                         </div>
                       </div>
-                      <div className="px-4 py-2 border-b border-gray-100">
-                        <button
-                          onClick={handleClaimChannelCredit}
-                          disabled={user.hasJoinedChannel}
-                          className={`w-full py-2 px-3 rounded-2xl text-xs font-bold flex items-center justify-center gap-2 transition ${
-                            user.hasJoinedChannel
-                              ? 'bg-emerald-100 text-emerald-700 cursor-default'
-                              : 'bg-blue-600 hover:bg-blue-700 text-white shadow-md'
-                          }`}
-                        >
-                          <Send className="w-3.5 h-3.5" />
-                          {user.hasJoinedChannel ? m.auth.channelClaimed : m.auth.joinChannelBtn}
-                        </button>
+                      <div className="px-4 py-2.5 border-b border-gray-100 space-y-1.5">
+                        <p className="text-[10px] font-bold text-gray-500">
+                          {t.officialChannelsLabel}
+                        </p>
+                        <div className="flex flex-col gap-1.5">
+                          <a
+                            href={CONFIG.TELEGRAM_CHANNEL_URL}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="w-full py-1.5 px-3 rounded-xl text-xs font-bold flex items-center justify-center gap-1.5 bg-sky-50 hover:bg-sky-100 text-sky-700 border border-sky-200/80 transition"
+                          >
+                            <Send className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                            <span>{t.telegramChannelLink}</span>
+                          </a>
+                          <a
+                            href={CONFIG.WHATSAPP_CHANNEL_URL}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="w-full py-1.5 px-3 rounded-xl text-xs font-bold flex items-center justify-center gap-1.5 bg-emerald-50 hover:bg-emerald-100 text-emerald-700 border border-emerald-200/80 transition"
+                          >
+                            <MessageCircle className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                            <span>{t.whatsappChannelLink}</span>
+                          </a>
+                        </div>
                       </div>
                       <div className="p-2 space-y-1">
                         <button
@@ -1467,7 +1430,7 @@ export default function App({
             {/* All Pages Navigation */}
             <nav aria-label={m.common.navPagesTitle} className="space-y-1">
               {(
-                ['home', 'features', 'pricing', 'about', 'contact', 'blog'] as const
+                ['home', 'features', 'pricing', 'api-pricing', 'about', 'contact', 'blog'] as const
               ).map((navKey) => {
                 const isActive = currentView === navKey;
                 return (
@@ -1497,17 +1460,45 @@ export default function App({
               })}
             </nav>
 
-            {/* Full-Width Blue Telegram Bot Button */}
-            <a
-              href={`https://t.me/${CONFIG.TELEGRAM_BOT_USERNAME}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-full bg-[#24A1DE] hover:bg-[#1d8ec7] text-white font-bold py-3 px-4 rounded-2xl shadow-sm transition flex items-center justify-center gap-2 text-sm"
-            >
-              <Send className="w-4 h-4" aria-hidden="true" />
-              <span>{m.common.navTelegramBot}</span>
-              <ExternalLink className="w-3.5 h-3.5 opacity-80" aria-hidden="true" />
-            </a>
+            {/* Telegram Bot & Emotch Deals Shopping Channels */}
+            <div className="space-y-2">
+              <a
+                href={`https://t.me/${CONFIG.TELEGRAM_BOT_USERNAME}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full bg-[#24A1DE] hover:bg-[#1d8ec7] text-white font-bold py-3 px-4 rounded-2xl shadow-sm transition flex items-center justify-center gap-2 text-sm"
+              >
+                <Send className="w-4 h-4 shrink-0" aria-hidden="true" />
+                <span>{m.common.navTelegramBot}</span>
+                <ExternalLink className="w-3.5 h-3.5 opacity-80 shrink-0" aria-hidden="true" />
+              </a>
+
+              <div className="bg-[#FEFCE8] border border-[#FBBF24]/60 rounded-2xl p-3 space-y-2">
+                <p className="text-[11px] font-extrabold text-[#18181B]/80 text-center">
+                  {t.officialChannelsLabel}
+                </p>
+                <a
+                  href={CONFIG.TELEGRAM_CHANNEL_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full bg-white hover:bg-sky-50 text-sky-700 border border-sky-200/80 font-bold py-2.5 px-3 rounded-xl shadow-2xs transition flex items-center justify-center gap-2 text-xs"
+                >
+                  <Send className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                  <span>{t.telegramChannelLink}</span>
+                  <ExternalLink className="w-3 h-3 opacity-70 shrink-0" aria-hidden="true" />
+                </a>
+                <a
+                  href={CONFIG.WHATSAPP_CHANNEL_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full bg-white hover:bg-emerald-50 text-emerald-700 border border-emerald-200/80 font-bold py-2.5 px-3 rounded-xl shadow-2xs transition flex items-center justify-center gap-2 text-xs"
+                >
+                  <MessageCircle className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                  <span>{t.whatsappChannelLink}</span>
+                  <ExternalLink className="w-3 h-3 opacity-70 shrink-0" aria-hidden="true" />
+                </a>
+              </div>
+            </div>
 
             {/* Full-Width Share Tveezal BG Button */}
             <button
@@ -1599,13 +1590,43 @@ export default function App({
                   </div>
                 </label>
 
-                <div className="pt-6 border-t border-gray-100 w-full text-center">
-                  <button
-                    onClick={handleClaimChannelCredit}
-                    className="text-xs font-bold text-blue-600 hover:underline flex items-center justify-center gap-1.5 mx-auto"
+                <div className="w-full bg-[#FEFCE8] border border-[#FBBF24]/70 rounded-2xl p-3.5 sm:p-4 text-center space-y-3">
+                  <a
+                    href={`https://t.me/${CONFIG.TELEGRAM_BOT_USERNAME}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-[#FBBF24] hover:bg-[#F59E0B] text-[#18181B] font-extrabold text-xs shadow-xs transition"
                   >
-                    <Send className="w-3.5 h-3.5" /> {t.telegramReward}
-                  </button>
+                    <Send className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                    <span>{m.common.telegramBotLink}</span>
+                    <ExternalLink className="w-3 h-3 opacity-75 shrink-0" aria-hidden="true" />
+                  </a>
+
+                  <div className="pt-2.5 border-t border-amber-200/80 space-y-2">
+                    <p className="text-[11px] font-extrabold text-[#18181B]/75">
+                      {t.officialChannelsLabel}
+                    </p>
+                    <div className="flex flex-wrap items-center justify-center gap-2">
+                      <a
+                        href={CONFIG.TELEGRAM_CHANNEL_URL}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white hover:bg-sky-50 text-sky-700 border border-sky-200/80 text-xs font-bold transition shadow-2xs"
+                      >
+                        <Send className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                        <span>{t.telegramChannelLink}</span>
+                      </a>
+                      <a
+                        href={CONFIG.WHATSAPP_CHANNEL_URL}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white hover:bg-emerald-50 text-emerald-700 border border-emerald-200/80 text-xs font-bold transition shadow-2xs"
+                      >
+                        <MessageCircle className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                        <span>{t.whatsappChannelLink}</span>
+                      </a>
+                    </div>
+                  </div>
                 </div>
               </div>
 
@@ -2687,202 +2708,47 @@ export default function App({
 
         {/* ---------------- VIEW 2: PRICING PAGE ---------------- */}
         {currentView === 'pricing' && (
-          <div className="py-8 space-y-12">
-            <div className="text-center space-y-4 max-w-3xl mx-auto">
-              <div className="inline-flex items-center gap-2 bg-[#FBBF24]/20 border border-[#FBBF24] px-4 py-1.5 rounded-full text-xs font-extrabold text-[#18181B]">
-                <Crown className="w-4 h-4 text-[#FBBF24] fill-[#FBBF24]" />
-                {m.pricing.badge}
-              </div>
-              <h1 className="text-4xl sm:text-6xl font-extrabold text-[#18181B] tracking-tight">
-                {m.pricing.h1}
-              </h1>
-              <p className="text-gray-700 text-base sm:text-lg">{m.pricing.subtitle}</p>
+          <PricingSection
+            lang={lang}
+            pricing={m.pricing}
+            billingCycle={billingCycle}
+            onBillingCycleChange={setBillingCycle}
+            currency={currency}
+            onCurrencyChange={setCurrency}
+            telegramBotUsername={CONFIG.TELEGRAM_BOT_USERNAME}
+            onTryFreeWeb={() => {
+              navigateTo('home', lang);
+              setCurrentImage(null);
+              setOriginalImage(null);
+            }}
+            onOpenApiPricing={() => navigateTo('api-pricing', lang)}
+            onSelectPlan={(planPayload) => {
+              setSelectedPlanForPayment(planPayload);
+              setShowPaymentModal(true);
+            }}
+            openFaqIndex={openPricingFaqIndex}
+            onToggleFaq={setOpenPricingFaqIndex}
+          />
+        )}
 
-              {/* Billing Toggle & Currency Switcher */}
-              <div className="flex flex-wrap items-center justify-center gap-4 pt-4">
-                <div className="bg-white p-1.5 rounded-2xl border border-gray-200 shadow-sm flex items-center">
-                  <button
-                    onClick={() => setBillingCycle('monthly')}
-                    className={`py-2 px-4 rounded-xl text-xs font-bold transition ${
-                      billingCycle === 'monthly' ? 'bg-[#18181B] text-[#FEFCE8]' : 'text-gray-600 hover:text-[#18181B]'
-                    }`}
-                  >
-                    {m.pricing.billingMonthly}
-                  </button>
-                  <button
-                    onClick={() => setBillingCycle('quarterly')}
-                    className={`py-2 px-4 rounded-xl text-xs font-bold transition ${
-                      billingCycle === 'quarterly'
-                        ? 'bg-[#18181B] text-[#FEFCE8]'
-                        : 'text-gray-600 hover:text-[#18181B]'
-                    }`}
-                  >
-                    {m.pricing.billingQuarterly}
-                  </button>
-                  <button
-                    onClick={() => setBillingCycle('yearly')}
-                    className={`py-2 px-4 rounded-xl text-xs font-bold transition ${
-                      billingCycle === 'yearly' ? 'bg-[#18181B] text-[#FEFCE8]' : 'text-gray-600 hover:text-[#18181B]'
-                    }`}
-                  >
-                    {m.pricing.billingYearly}
-                  </button>
-                </div>
-
-                <div className="bg-white p-1.5 rounded-2xl border border-gray-200 shadow-sm flex items-center">
-                  <button
-                    onClick={() => setCurrency('INR')}
-                    className={`py-2 px-4 rounded-xl text-xs font-bold transition ${
-                      currency === 'INR' ? 'bg-[#7C3AED] text-white' : 'text-gray-600 hover:text-[#18181B]'
-                    }`}
-                  >
-                    🇮🇳 {m.pricing.currencyInr}
-                  </button>
-                  <button
-                    onClick={() => setCurrency('USD')}
-                    className={`py-2 px-4 rounded-xl text-xs font-bold transition ${
-                      currency === 'USD' ? 'bg-[#7C3AED] text-white' : 'text-gray-600 hover:text-[#18181B]'
-                    }`}
-                  >
-                    🌍 {m.pricing.currencyUsd}
-                  </button>
-                </div>
-              </div>
-            </div>
-
-            {/* Pricing Cards */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch pt-4">
-              {(
-                [
-                  {
-                    tier: 'basic' as const,
-                    name: m.pricing.basicName,
-                    quota: m.pricing.basicQuota,
-                    cta: m.pricing.basicCta,
-                    featured: false,
-                  },
-                  {
-                    tier: 'plus' as const,
-                    name: m.pricing.plusName,
-                    quota: m.pricing.plusQuota,
-                    cta: m.pricing.plusCta,
-                    featured: true,
-                  },
-                  {
-                    tier: 'pro' as const,
-                    name: m.pricing.proName,
-                    quota: m.pricing.proQuota,
-                    cta: m.pricing.proCta,
-                    featured: false,
-                  },
-                ] as const
-              ).map((plan) => (
-                <div
-                  key={plan.tier}
-                  className={
-                    plan.featured
-                      ? 'bg-white rounded-[32px] p-8 shadow-2xl border-4 border-[#7C3AED] flex flex-col justify-between space-y-6 relative transform md:-translate-y-3'
-                      : 'bg-white rounded-[32px] p-8 shadow-xl border border-gray-100 flex flex-col justify-between space-y-6'
-                  }
-                >
-                  {plan.featured && (
-                    <div className="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-[#7C3AED] text-white text-xs font-extrabold px-4 py-1.5 rounded-full shadow-md uppercase tracking-wider whitespace-nowrap">
-                      {m.pricing.mostPopular}
-                    </div>
-                  )}
-
-                  <div className="space-y-4">
-                    <h3 className="text-2xl font-extrabold text-[#18181B]">{plan.name}</h3>
-                    <p className="text-xs text-gray-500">{plan.quota}</p>
-
-                    <div className="text-4xl font-extrabold text-[#18181B]">
-                      {formatPlanPrice(plan.tier)}{' '}
-                      <span className="text-xs font-medium text-gray-500">/ {periodLabel}</span>
-                    </div>
-
-                    <ul className="space-y-3 text-xs font-semibold text-gray-700 pt-4 border-t border-gray-100">
-                      <li className="flex items-center gap-2">
-                        <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" /> {plan.quota}
-                      </li>
-                      <li className="flex items-center gap-2">
-                        <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" /> {m.pricing.sharedFeat1}
-                      </li>
-                      <li className="flex items-center gap-2">
-                        <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" /> {m.pricing.sharedFeat2}
-                      </li>
-                      <li className="flex items-center gap-2">
-                        <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" /> {m.pricing.sharedFeat3}
-                      </li>
-                      <li className="flex items-center gap-2">
-                        <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" /> {m.pricing.sharedFeat4}
-                      </li>
-                    </ul>
-                  </div>
-
-                  <button
-                    onClick={() => {
-                      setSelectedPlanForPayment({
-                        tier: plan.tier,
-                        name: plan.name,
-                        priceINR: formatPlanPrice(plan.tier, 'INR'),
-                        priceUSD: formatPlanPrice(plan.tier, 'USD'),
-                        credits: PRICING_AMOUNTS[plan.tier].credits,
-                      });
-                      setShowPaymentModal(true);
-                    }}
-                    className={
-                      plan.featured
-                        ? 'w-full bg-[#7C3AED] hover:bg-[#6D28D9] text-white font-extrabold py-4 px-6 rounded-2xl shadow-lg transition text-sm'
-                        : 'w-full bg-[#18181B] hover:bg-black text-white font-bold py-4 px-6 rounded-2xl shadow-md transition text-sm'
-                    }
-                  >
-                    {plan.cta}
-                  </button>
-                </div>
-              ))}
-            </div>
-
-            {/* Pricing FAQ Accordion */}
-            <div className="max-w-3xl mx-auto space-y-6 pt-4">
-              <div className="text-center space-y-2">
-                <span className="inline-block bg-white/80 border border-amber-200 text-[#18181B] text-[11px] font-extrabold px-3 py-1 rounded-full uppercase tracking-wider shadow-xs">
-                  {m.pricing.faqBadge}
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-extrabold text-[#18181B]">
-                  {m.pricing.faqHeading}
-                </h2>
-                <p className="text-xs sm:text-sm text-gray-700 font-medium">{m.pricing.faqSub}</p>
-              </div>
-
-              <div className="divide-y divide-amber-200/70 rounded-2xl bg-white border border-amber-200/80 shadow-sm overflow-hidden">
-                {m.pricing.faqs.map((faq, index) => {
-                  const isOpen = openPricingFaqIndex === index;
-                  return (
-                    <div key={faq.q} className="transition-colors">
-                      <button
-                        type="button"
-                        onClick={() => setOpenPricingFaqIndex(isOpen ? null : index)}
-                        aria-expanded={isOpen}
-                        className="w-full text-start px-5 py-4 sm:px-6 sm:py-5 hover:bg-amber-50/50 font-bold text-xs sm:text-sm text-[#18181B] flex items-center justify-between gap-4 transition"
-                      >
-                        <span>{faq.q}</span>
-                        <ChevronDown
-                          className={`w-4 h-4 shrink-0 text-gray-500 transform transition-transform duration-200 ${
-                            isOpen ? 'rotate-180 text-[#7C3AED]' : ''
-                          }`}
-                        />
-                      </button>
-                      {isOpen && (
-                        <div className="px-5 pb-5 sm:px-6 sm:pb-5 pt-1 text-xs sm:text-sm text-gray-600 leading-relaxed font-medium bg-amber-50/30">
-                          {faq.a}
-                        </div>
-                      )}
-                    </div>
-                  );
-                })}
-              </div>
-            </div>
-          </div>
+        {/* ---------------- VIEW 2B: API PRICING PAGE ---------------- */}
+        {currentView === 'api-pricing' && (
+          <ApiPricingSection
+            lang={lang}
+            pricing={m.pricing}
+            apiPricing={m.apiPricing}
+            billingCycle={billingCycle}
+            onBillingCycleChange={setBillingCycle}
+            currency={currency}
+            onCurrencyChange={setCurrency}
+            onBackToUserPlans={() => navigateTo('pricing', lang)}
+            onSelectPlan={(planPayload) => {
+              setSelectedPlanForPayment(planPayload);
+              setShowPaymentModal(true);
+            }}
+            openFaqIndex={openApiFaqIndex}
+            onToggleFaq={setOpenApiFaqIndex}
+          />
         )}
 
         {/* ---------------- VIEW 3: FEATURES PAGE ---------------- */}
@@ -3421,8 +3287,8 @@ export default function App({
               </div>
             </div>
 
-            {/* API & VIDEO WAITLISTS */}
-            <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-8">
+            {/* API WAITLIST */}
+            <div className="max-w-3xl mx-auto">
               <div className="bg-white rounded-[32px] p-8 shadow-xl border border-amber-200/80 flex flex-col justify-between space-y-6">
                 <div className="space-y-3">
                   <span className="inline-block bg-purple-100 text-[#7C3AED] text-[11px] font-extrabold px-3 py-1 rounded-full uppercase tracking-wider">
@@ -3486,73 +3352,6 @@ export default function App({
                 {apiWaitlistJoined && (
                   <p className="text-xs font-bold text-emerald-600 flex items-center gap-1.5">
                     <CheckCircle2 className="w-4 h-4" /> {fui.apiSuccess}
-                  </p>
-                )}
-              </div>
-
-              <div className="bg-white rounded-[32px] p-8 shadow-xl border border-amber-200/80 flex flex-col justify-between space-y-6">
-                <div className="space-y-3">
-                  <span className="inline-block bg-[#FEFCE8] border border-[#FBBF24] text-[#18181B] text-[11px] font-extrabold px-3 py-1 rounded-full uppercase tracking-wider">
-                    {fui.videoBadge}
-                  </span>
-                  <h2 className="text-2xl font-extrabold text-[#18181B]">{fui.videoHeading}</h2>
-                  <p className="text-xs sm:text-sm text-gray-600 font-medium leading-relaxed">
-                    {fui.videoSub}
-                  </p>
-                </div>
-                <form
-                  onSubmit={async (e) => {
-                    e.preventDefault();
-                    const cleanEmail = sanitizeTextInput(videoWaitlistEmail, 200);
-                    if (!isValidEmail(cleanEmail)) {
-                      showToast(m.toasts.invalidEmail);
-                      return;
-                    }
-                    try {
-                      const resp = await fetch(CONFIG.FORMSPREE_URL, {
-                        method: 'POST',
-                        headers: { Accept: 'application/json', 'Content-Type': 'application/json' },
-                        body: JSON.stringify({
-                          email: cleanEmail,
-                          type: 'Video BG Waitlist',
-                          subject: 'Tveezal BG Video Removal Waitlist',
-                        }),
-                      });
-                      if (!resp.ok) {
-                        showToast(m.toasts.formSubmitError);
-                        return;
-                      }
-                      setVideoWaitlistJoined(true);
-                      setVideoWaitlistEmail('');
-                      showToast(m.toasts.videoWaitlistToast);
-                    } catch {
-                      showToast(m.toasts.formSubmitError);
-                    }
-                  }}
-                  className="flex flex-col sm:flex-row gap-2.5"
-                >
-                  <input
-                    type="email"
-                    dir="ltr"
-                    required
-                    placeholder={fui.videoEmailPh}
-                    value={videoWaitlistEmail}
-                    onChange={(e) => {
-                      setVideoWaitlistEmail(e.target.value);
-                      if (videoWaitlistJoined) setVideoWaitlistJoined(false);
-                    }}
-                    className="flex-1 bg-gray-50 border border-gray-200 rounded-xl px-4 py-2.5 text-xs text-gray-800 outline-none focus:border-[#7C3AED] text-start"
-                  />
-                  <button
-                    type="submit"
-                    className="bg-[#18181B] hover:bg-black text-[#FEFCE8] font-bold px-5 py-2.5 rounded-xl text-xs whitespace-nowrap transition shadow-sm"
-                  >
-                    {fui.waitlistBtn}
-                  </button>
-                </form>
-                {videoWaitlistJoined && (
-                  <p className="text-xs font-bold text-emerald-600 flex items-center gap-1.5">
-                    <CheckCircle2 className="w-4 h-4" /> {fui.videoSuccess}
                   </p>
                 )}
               </div>
@@ -4269,9 +4068,35 @@ export default function App({
                   href={`https://t.me/${CONFIG.TELEGRAM_BOT_USERNAME}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hover:text-blue-600 flex items-center gap-1"
+                  className="hover:text-blue-600 inline-flex items-center gap-1.5"
                 >
-                  {m.common.telegramBotLink}
+                  <Send className="w-3.5 h-3.5 text-[#24A1DE] shrink-0" aria-hidden="true" />
+                  <span>{m.common.telegramBotLink}</span>
+                </a>
+              </li>
+              <li className="pt-1 text-[11px] font-bold text-[#18181B]/70">
+                {t.officialChannelsLabel}
+              </li>
+              <li>
+                <a
+                  href={CONFIG.TELEGRAM_CHANNEL_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-sky-700 inline-flex items-center gap-1.5"
+                >
+                  <Send className="w-3.5 h-3.5 text-sky-600 shrink-0" aria-hidden="true" />
+                  <span>{t.telegramChannelLink}</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href={CONFIG.WHATSAPP_CHANNEL_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-emerald-700 inline-flex items-center gap-1.5"
+                >
+                  <MessageCircle className="w-3.5 h-3.5 text-emerald-600 shrink-0" aria-hidden="true" />
+                  <span>{t.whatsappChannelLink}</span>
                 </a>
               </li>
             </ul>
@@ -4425,21 +4250,30 @@ export default function App({
               <p className="text-xs text-gray-500">{m.modals.refSub}</p>
             </div>
 
-            <div className="bg-gray-50 p-4 rounded-2xl border border-gray-200 space-y-3">
-              <div className="flex justify-between text-xs">
-                <span className="text-gray-500">{m.modals.refChannelStatus}</span>
-                <span className={`font-bold ${user?.hasJoinedChannel ? 'text-emerald-600' : 'text-blue-600'}`}>
-                  {user?.hasJoinedChannel ? m.modals.refJoined : m.modals.refNotJoined}
-                </span>
-              </div>
-              {!user?.hasJoinedChannel && (
-                <button
-                  onClick={handleClaimChannelCredit}
-                  className="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-2.5 rounded-xl text-xs transition shadow-sm"
+            <div className="bg-gray-50 p-4 rounded-2xl border border-gray-200 space-y-2.5">
+              <p className="text-[11px] font-bold text-gray-600 text-center">
+                {t.officialChannelsLabel}
+              </p>
+              <div className="flex flex-col gap-2">
+                <a
+                  href={CONFIG.TELEGRAM_CHANNEL_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full bg-sky-50 hover:bg-sky-100 text-sky-700 border border-sky-200/80 font-bold py-2.5 px-3 rounded-xl text-xs transition flex items-center justify-center gap-2"
                 >
-                  {m.modals.refClaimBtn}
-                </button>
-              )}
+                  <Send className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                  <span>{t.telegramChannelLink}</span>
+                </a>
+                <a
+                  href={CONFIG.WHATSAPP_CHANNEL_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full bg-emerald-50 hover:bg-emerald-100 text-emerald-700 border border-emerald-200/80 font-bold py-2.5 px-3 rounded-xl text-xs transition flex items-center justify-center gap-2"
+                >
+                  <MessageCircle className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                  <span>{t.whatsappChannelLink}</span>
+                </a>
+              </div>
             </div>
 
             <div className="space-y-3">
@@ -4510,30 +4344,15 @@ export default function App({
         </div>
       )}
 
-      {/* Cookie Consent Notice */}
+      {/* Cookie & Privacy Consent Notice */}
       {!cookieAccepted && (
-        <div className="fixed bottom-20 start-4 end-4 sm:end-auto sm:max-w-md z-40 bg-white border border-amber-200 rounded-2xl shadow-xl p-4 flex flex-col gap-3 text-xs">
-          <p className="text-gray-700 font-medium leading-relaxed">{m.common.cookieBannerText}</p>
-          <div className="flex items-center justify-end gap-2">
-            <button
-              type="button"
-              onClick={() => navigateTo('privacy', lang)}
-              className="px-3 py-1.5 rounded-xl border border-gray-200 text-gray-700 font-bold hover:bg-gray-50 transition"
-            >
-              {m.common.cookieLearnMore}
-            </button>
-            <button
-              type="button"
-              onClick={() => {
-                acceptCookieConsent();
-                setCookieAccepted(true);
-              }}
-              className="px-4 py-1.5 rounded-xl bg-[#18181B] text-white font-bold hover:bg-black transition"
-            >
-              {m.common.cookieAccept}
-            </button>
-          </div>
-        </div>
+        <CookieConsentBanner
+          lang={lang}
+          common={m.common}
+          onNavigatePrivacy={() => navigateTo('privacy', lang)}
+          onNavigateTerms={() => navigateTo('terms', lang)}
+          onDismiss={() => setCookieAccepted(true)}
+        />
       )}
 
       {/* Persistent Frosted Bottom Bar with Upload Button */}

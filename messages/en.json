@@ -27,18 +27,31 @@
     "popularToolsTitle": "Popular Tools & Telegram",
     "legalSupportTitle": "Legal & Support",
     "telegramBotLink": "Telegram Bot (@TveezalBgBot)",
-    "claimChannelReward": "Claim Channel Reward (+2)",
+    "claimChannelReward": "Telegram Channel: Emotch Deals (@emotch)",
     "navTelegramBot": "Telegram Bot",
     "breadcrumbAria": "Breadcrumb",
-    "cookieBannerText": "We use an essential preference cookie to remember your selected language and keep your editing workspace responsive. Uploaded photos are deleted automatically after processing.",
-    "cookieAccept": "Accept Preferences",
+    "cookieBannerText": "We use essential storage and cookies for language preference, workspace state, and tracking your free 5-image limit or credit balance without requiring sign-up. Optional analytics and ad cookies help keep Tveezal BG free.",
+    "cookieAccept": "Accept All",
     "cookieLearnMore": "Privacy Policy",
-    "softAppDesc": "Free online background remover delivering 100% Original HD transparent PNG cutouts, Pure White e-commerce product backdrops, Passport Blue ID photos, and 10-image batch processing.",
+    "softAppDesc": "Free online background remover delivering 100% Original HD transparent PNG cutouts, Pure White e-commerce product backdrops, Passport Blue ID photos, and 5-image batch processing.",
     "shareBtn": "Share",
     "shareTveezal": "Share Tveezal BG",
     "shareWebsite": "Share Website",
     "shareTitle": "Tveezal BG – Free 100% Original HD Background Remover",
-    "openMenuAria": "Open menu"
+    "openMenuAria": "Open menu",
+    "cookieTitle": "Cookie & Privacy Notice",
+    "cookiePhotoNote": "Uploaded photos are processed only to remove the background and auto-deleted.",
+    "cookieEssentialOnly": "Essential Only",
+    "cookieManage": "Manage Preferences",
+    "cookieSavePrefs": "Save Preferences",
+    "cookieTermsLink": "Terms",
+    "cookiePrefEssentialTitle": "Essential Storage & Cookies",
+    "cookiePrefEssentialDesc": "Language, workspace state, and free 5-image limit / credit balance (always active).",
+    "cookiePrefAnalyticsTitle": "Analytics",
+    "cookiePrefAnalyticsDesc": "Anonymous usage insights to improve speed and reliability.",
+    "cookiePrefAdsTitle": "Advertising",
+    "cookiePrefAdsDesc": "Relevant ads (including Google AdSense) to keep free HD tools accessible.",
+    "cookieAlwaysOn": "Always on"
   },
   "meta": {
     "home": {
@@ -48,7 +61,7 @@
     },
     "features": {
       "title": "Background Remover Features & Batch Tools – Tveezal BG",
-      "metaDescription": "Tveezal BG features: 100% Original HD cutouts, 10-photo batch mode, Amazon, Flipkart, Shopify & Meesho presets, Indian & US passport IDs, and API waitlist.",
+      "metaDescription": "Tveezal BG features: 100% Original HD cutouts, 5-photo batch mode, Amazon, Flipkart, Shopify & Meesho presets, Indian & US passport IDs, and API waitlist.",
       "breadcrumbLabel": "Features"
     },
     "pricing": {
@@ -87,8 +100,8 @@
       "breadcrumbLabel": "Passport Blue Photo"
     },
     "bulk-background-remover": {
-      "title": "Bulk Background Remover (10 Photos) – Tveezal BG",
-      "metaDescription": "Process up to 10 product, automotive, or model portraits in one batch at 100% Original HD resolution. Save catalog hours with Tveezal BG VIP Batch Mode.",
+      "title": "Bulk Background Remover (5 Photos) – Tveezal BG",
+      "metaDescription": "Process up to 5 product, automotive, or model portraits in one batch at 100% Original HD resolution. Save catalog hours with Tveezal BG VIP Batch Mode.",
       "breadcrumbLabel": "Bulk Background Remover"
     },
     "ecommerce-background-remover": {
@@ -110,6 +123,11 @@
       "title": "Digital Signature Background Remover – Tveezal BG",
       "metaDescription": "Turn scanned ink pen signatures into crisp transparent PNGs for contracts, invoices, and official forms in 100% Original HD free on Tveezal BG online.",
       "breadcrumbLabel": "Signature Cutouts"
+    },
+    "api-pricing": {
+      "title": "API Pricing & Developer Plans – Tveezal BG",
+      "metaDescription": "Explore Tveezal BG API Pricing in INR & USD: API Starter (500 calls), API Growth (1,500 calls), and API Scale (4,000 calls) with Monthly, 3-Month & Yearly plans.",
+      "breadcrumbLabel": "API Plans"
     }
   },
   "auth": {
@@ -122,7 +140,7 @@
     "creditsLeft": "{count, plural, =0 {0 HD credits left} one {1 HD credit left} other {# HD credits left}}",
     "walletLabel": "Referral Wallet:",
     "channelClaimed": "Telegram Channel Claimed (+2)",
-    "joinChannelBtn": "Join Telegram Channel (+2 Credits)",
+    "joinChannelBtn": "Telegram Channel: Emotch Deals (@emotch)",
     "referralsMenuBtn": "My Referrals & Rewards",
     "upgradeVipBtn": "Upgrade to VIP Pro",
     "logout": "Logout"
@@ -160,7 +178,7 @@
     "heroSubtitle": "Turn any portrait, product shot, car, or logo into a crisp transparent PNG or studio-ready white and blue backdrop right in your browser—no account needed.",
     "dropHint": "Drag a photo here or paste with",
     "uploadBtn": "Upload image",
-    "telegramReward": "Join @EMOTCH Telegram Channel (+2 Credits)",
+    "telegramReward": "Telegram Channel: Emotch Deals (@emotch)",
     "originalLabel": "Original",
     "removedLabel": "Background Removed",
     "heroImageAlt": "Before and after portrait background removal comparison on Tveezal BG",
@@ -309,13 +327,13 @@
       },
       {
         "title": "One-Time VIP From ₹69",
-        "desc": "Unlock 10-image bulk batches with zero forced recurring auto-debit ever."
+        "desc": "Unlock 5-image bulk batches with zero forced recurring auto-debit ever."
       }
     ],
-    "bulkHeading": "Process up to 10 photos in one batch",
-    "bulkBody": "Skip uploading catalog shots one by one. Clean up to 10 product, portrait, or inventory photos together in a single VIP batch while preserving 100% original resolution.",
+    "bulkHeading": "Process up to 5 photos in one batch",
+    "bulkBody": "Skip uploading catalog shots one by one. Clean up to 5 product, portrait, or inventory photos together in a single VIP batch while preserving 100% original resolution.",
     "bulkBtn": "Upload images (VIP)",
-    "bulkGridAlt": "10-photo bulk product background removal grid showcase",
+    "bulkGridAlt": "5-photo bulk product background removal grid showcase",
     "testimonialsHeading": "Trusted by everyday sellers, studios, and creators",
     "testimonialsSub": "Sample community stories showing how teams use Tveezal BG in daily creative work.",
     "testimonials": [
@@ -380,7 +398,7 @@
       },
       {
         "q": "11. What if I need to remove backgrounds from many photos at once?",
-        "a": "VIP plans starting at ₹69/month unlock 10-Image Batch Mode so you can process up to 10 photos together in one run."
+        "a": "VIP plans starting at ₹69/month unlock 5-Image Batch Mode so you can process up to 5 photos together in one run."
       },
       {
         "q": "12. How can I contact support if I have a question or feedback?",
@@ -406,14 +424,17 @@
         "href": "/blur-background"
       },
       {
-        "label": "10-Image Bulk Mode",
+        "label": "5-Image Bulk Mode",
         "href": "/bulk-background-remover"
       },
       {
         "label": "Studio Blog",
         "href": "/blog"
       }
-    ]
+    ],
+    "officialChannelsLabel": "Emotch Deals · Shopping Deals",
+    "telegramChannelLink": "Telegram Channel: Emotch Deals (@emotch)",
+    "whatsappChannelLink": "WhatsApp Channel: Emotch Deals"
   },
   "editor": {
     "processingAlt": "Processing",
@@ -462,14 +483,14 @@
   },
   "modals": {
     "vipTitle": "VIP Exclusive Feature",
-    "vipDesc": "10-Image Batch Processing, Unlimited HD Downloads, and Ad-Free Studio are reserved for VIP Pro members.",
+    "vipDesc": "5-Image Batch Processing, Unlimited HD Downloads, and Ad-Free Studio are reserved for VIP Pro members.",
     "vipBtn": "View VIP Pricing Page",
     "refTitle": "Referrals & Rewards",
-    "refSub": "Join our Telegram channel @EMOTCH to claim +2 credits!",
+    "refSub": "Join our Emotch Deals channels on Telegram & WhatsApp for daily shopping deals.",
     "refChannelStatus": "Telegram Channel Status:",
     "refJoined": "Joined (+2 Credits Added)",
     "refNotJoined": "Not Joined Yet",
-    "refClaimBtn": "Join Telegram Channel (@EMOTCH) & Claim +2 Credits",
+    "refClaimBtn": "Telegram Channel: Emotch Deals (@emotch)",
     "refInviteLabel": "Your Exclusive Invite Link:",
     "copyBtn": "Copy",
     "payTitle": "Complete VIP Checkout",
@@ -524,12 +545,12 @@
     "block2CtaSecondary": "Blur Photo Background",
     "block3Alt": "Group Cutout Showcase",
     "block3Badge": "100% Original HD Cutout",
-    "block3Title": "True 100% Original HD Quality & 10-Image VIP Batch Mode",
+    "block3Title": "True 100% Original HD Quality & 5-Image VIP Batch Mode",
     "block3P1": "Unlike standard free tools that downscale, blur, or heavily compress your exports, Tveezal BG preserves 100% of your original source photo resolution (Full-HD and 4K supported).",
-    "block3P2": "VIP members can upload up to 10 photos simultaneously for rapid batch processing and sync credits seamlessly across web and @TveezalBgBot on Telegram.",
+    "block3P2": "VIP members can upload up to 5 photos simultaneously for rapid batch processing and sync credits seamlessly across web and @TveezalBgBot on Telegram.",
     "block3Bullets": [
       "Full-HD & 4K original resolution retention (Zero downscaling)",
-      "10-image simultaneous batch upload & processing",
+      "5-image simultaneous batch upload & processing",
       "Cross-platform Telegram bot sync & daily bonus credits",
       "Ad-free studio editor with priority rendering queue"
     ],
@@ -542,17 +563,17 @@
     "comparisonRows": [
       {
         "cap": "Daily / Monthly HD Quotas",
-        "free": "5 free cutouts / day",
-        "basic": "1,000 / mo (35 / day)",
-        "plus": "2,500 / mo (85 / day)",
-        "pro": "5,000 / mo (170 / day)"
+        "free": "5–6 Web + Telegram Free",
+        "basic": "300 / mo (~10/day avg)",
+        "plus": "1,000 / mo (~33/day avg)",
+        "pro": "3,000 / mo (~100/day avg)"
       },
       {
-        "cap": "10-Image Batch Mode",
+        "cap": "5-Image Batch Mode",
         "free": "1 image at a time",
-        "basic": "Up to 10 images / batch",
-        "plus": "Up to 10 images / batch",
-        "pro": "Up to 10 images / batch"
+        "basic": "Up to 5 images / batch",
+        "plus": "Up to 5 images / batch",
+        "pro": "Up to 5 images / batch"
       },
       {
         "cap": "Ad-Free Studio",
@@ -578,9 +599,9 @@
       {
         "cap": "One-Time Price (Zero Auto-Debit)",
         "free": "₹0 Forever",
-        "basic": "₹69 / month",
-        "plus": "₹119 / month",
-        "pro": "₹199 / month"
+        "basic": "₹79 / mo ($1.99)",
+        "plus": "₹149 / mo ($3.99)",
+        "pro": "₹299 / mo ($6.99)"
       }
     ],
     "formatsHeading": "Supported Formats, Dimensions & Speed Limits",
@@ -606,8 +627,8 @@
       },
       {
         "spec": "Simultaneous Batch Capacity",
-        "std": "1 photo (Free) • 10 photos (VIP)",
-        "note": "Process 10 catalog shots at once in VIP Basic, VIP Plus, and VIP Pro"
+        "std": "1 photo (Free) • 5 photos (VIP)",
+        "note": "Process 5 catalog shots at once in VIP Basic, VIP Plus, and VIP Pro"
       },
       {
         "spec": "Typical Processing Speed",
@@ -656,8 +677,8 @@
       },
       {
         "platform": "Flipkart",
-        "spec": "Pure White #FFFFFF • 10-Photo Batch Ready",
-        "desc": "Prepare compliant Flipkart Seller Hub product images across 10 catalog photos in one batch.",
+        "spec": "Pure White #FFFFFF • 5-Photo Batch Ready",
+        "desc": "Prepare compliant Flipkart Seller Hub product images across 5 catalog photos in one batch.",
         "slug": "bulk-background-remover",
         "cta": "Open Bulk Remover"
       },
@@ -726,7 +747,7 @@
       {
         "title": "E-Commerce & Online Sellers",
         "p1": "Sellers on Amazon, Flipkart, Meesho, and Shopify depend on Pure White product listings to meet strict marketplace guidelines and boost buyer trust.",
-        "p2": "Use our white background studio and 10-image bulk product background remover to process entire store catalogs in minutes without losing crisp packaging details.",
+        "p2": "Use our white background studio and 5-image bulk product background remover to process entire store catalogs in minutes without losing crisp packaging details.",
         "slug": "remove-white-background",
         "cta": "Clean Storefront Listings"
       },
@@ -749,7 +770,7 @@
         "p1": "Eliminate hours of tedious manual masking when preparing client campaigns, product mockups, marketing flyers, and digital advertisements.",
         "p2": "Full-HD and 4K resolution retention ensures every cutout looks crisp on both social feeds and large-scale print deliverables.",
         "slug": "bulk-background-remover",
-        "cta": "Process 10 Photos in Bulk"
+        "cta": "Process 5 Photos in Bulk"
       },
       {
         "title": "Automotive & Real Estate Professionals",
@@ -804,7 +825,7 @@
       },
       {
         "q": "9. What separates Free single-image mode from VIP Basic, VIP Plus, and VIP Pro?",
-        "a": "Free visitors get 5 daily 100% Original HD single cutouts, whereas VIP Basic (₹69), VIP Plus (₹119), and VIP Pro (₹199) unlock 10-image batch mode, ad-free workspaces, and 1,000–5,000 monthly credits."
+        "a": "Free visitors get 5 daily 100% Original HD single cutouts, whereas VIP Basic (₹69), VIP Plus (₹119), and VIP Pro (₹199) unlock 5-image batch mode, ad-free workspaces, and 1,000–5,000 monthly credits."
       },
       {
         "q": "10. How does the Hold-to-Compare inspector work before downloading?",
@@ -843,84 +864,95 @@
     "keyFeaturesHeading": "Key features"
   },
   "pricing": {
-    "badge": "Tveezal BG VIP Pricing & Plans",
-    "h1": "Choose Your Professional Plan",
-    "subtitle": "Unlock 100% Original HD exports, 10-image batch processing, priority studio rendering queue, and Telegram bot sync without limits.",
+    "badge": "100% Original HD Background Remover · Pricing",
+    "h1": "Simple, Transparent HD Pricing",
+    "subtitle": "Studio-grade cutouts in 100% Original HD. Switch between INR (₹) and USD ($), save on Quarterly or Yearly plans, and spend credits flexibly all month.",
     "billingMonthly": "Monthly",
-    "billingQuarterly": "Quarterly (-15%)",
-    "billingYearly": "Yearly (-30%)",
-    "periodMonthly": "monthly",
-    "periodQuarterly": "quarterly",
-    "periodYearly": "yearly",
+    "billingQuarterly": "Quarterly (3 Mo)",
+    "billingYearly": "Yearly (12 Mo)",
+    "periodMonthly": "month",
+    "periodQuarterly": "3 months",
+    "periodYearly": "12 months",
     "currencyInr": "INR (₹)",
     "currencyUsd": "USD ($)",
-    "mostPopular": "Most Popular Choice",
-    "basicName": "VIP Basic",
-    "basicQuota": "1,000 HD Images / Month (up to 35/day)",
-    "basicCta": "Choose VIP Basic",
-    "plusName": "VIP Plus",
-    "plusQuota": "2,500 HD Images / Month (up to 85/day)",
-    "plusCta": "Choose VIP Plus",
-    "proName": "VIP Pro",
-    "proQuota": "5,000 HD Images / Month (up to 170/day)",
-    "proCta": "Choose VIP Pro",
-    "sharedFeat1": "100% Original Full-HD Resolution",
-    "sharedFeat2": "10-Image Bulk Batch Upload",
-    "sharedFeat3": "Ad-Free Studio Experience",
-    "sharedFeat4": "Website + Telegram Sync",
-    "faqBadge": "Billing & Plan Guide",
+    "mostPopular": "Most Popular",
+    "basicName": "Starter",
+    "basicQuota": "300 HD credits / month (~10/day avg)",
+    "basicCta": "Choose Starter",
+    "plusName": "Pro",
+    "plusQuota": "1,000 HD credits / month (~33/day avg)",
+    "plusCta": "Choose Pro",
+    "proName": "Business",
+    "proQuota": "3,000 HD credits / month (~100/day avg)",
+    "proCta": "Choose Business",
+    "sharedFeat1": "100% Original HD cutouts",
+    "sharedFeat2": "Flexible 30-day spend — no daily lock",
+    "sharedFeat3": "5-image bulk batch processing",
+    "sharedFeat4": "Web Studio + Telegram Bot sync",
+    "faqBadge": "Billing & Credit Rules FAQ",
     "faqHeading": "Frequently Asked Pricing Questions",
-    "faqSub": "Clear answers about one-time billing, monthly HD quotas, cross-platform sync, and supported payment methods.",
+    "faqSub": "Everything you need to know about HD credits, 30-day resets, Quarterly/Yearly grants, and INR/USD billing.",
     "faqs": [
       {
-        "q": "1. Will I be charged automatically every month (Auto-Debit)?",
-        "a": "No! All Tveezal BG plans (Monthly, Quarterly, and Yearly) are one-time payments with zero auto-debit. We never deduct money automatically—you only pay again if you choose to renew."
+        "q": "1. Is there a daily limit on Starter, Pro, or Business plans?",
+        "a": "No! There is no hard daily lock. You can spend your entire monthly quota (300, 1,000, or 3,000 HD credits) anytime during your active 30-day cycle—daily numbers (~10, ~33, ~100/day) are just helpful averages."
       },
       {
-        "q": "2. Can I cancel my plan and get a refund after purchasing?",
-        "a": "Once purchased, a plan cannot be cancelled or refunded mid-term, and it remains active for your full billing period. Since there is no auto-debit, you simply choose not to buy a new plan after it expires."
+        "q": "2. Do unused monthly credits roll over to the next month?",
+        "a": "No. At the end of every 30-day cycle, any unused paid plan credits reset (expire) and a fresh monthly quota is issued. However, Telegram & WhatsApp channel bonus credits and unique referral bonus credits never expire."
       },
       {
-        "q": "3. How does my monthly photo quota work?",
-        "a": "Your active plan gives you 1,000 (VIP Basic), 2,500 (VIP Plus), or 5,000 (VIP Pro) 100% Original HD cutouts per month, along with a fair daily usage cap (35 / 85 / 170 per day) to ensure fast speeds for everyone."
+        "q": "3. How are credits granted in Quarterly (3-month) and Yearly (12-month) plans?",
+        "a": "Credits are allocated month-by-month (300 / 1,000 / 3,000 per 30-day cycle) and reset every 30 days—they are not dumped all at once upfront. Over 3 months that totals 900 / 3,000 / 9,000 credits, and over 12 months 3,600 / 12,000 / 36,000 credits."
       },
       {
-        "q": "4. Do unused monthly credits roll over to the next month?",
-        "a": "Monthly plan quotas are valid for your active 30-day cycle and do not roll over. However, any extra bonus credits you earn through our Referral Program never expire!"
+        "q": "4. What is included in the Free Tier (₹0 / $0)?",
+        "a": "Free web visitors get 5–6 free HD cutouts to test full quality, plus our Telegram Bot (@TveezalBgBot) free tier gives 2 daily credits, 1 channel join bonus, and 1 non-expiring credit per unique referral."
       },
       {
-        "q": "5. Will one VIP plan work on both the Website and Telegram Bot together?",
-        "a": "Yes! One VIP subscription works across both platforms simultaneously. Just link your Google and Telegram accounts to share your HD quota and 10-image batch access across Tveezal BG Website and @TveezalBgBot."
+        "q": "5. How much do I save with Quarterly and Yearly billing?",
+        "a": "Quarterly saves ₹38 ($0.98) on Starter, ₹68 ($1.98) on Pro, and ₹148 ($2.98) on Business vs monthly. Yearly saves ₹299 ($6.89) on Starter, ₹539 ($14.89) on Pro, and ₹1,089 ($24.89) on Business."
       },
       {
-        "q": "6. What happens if I upgrade from VIP Basic to VIP Plus or VIP Pro mid-month?",
-        "a": "When you upgrade to a higher tier, your new daily and monthly HD quota limits are unlocked immediately so you can process more images right away."
+        "q": "6. Which plans include Priority Queue?",
+        "a": "Both Pro (Most Popular) and Business plans include Priority Queue for faster HD rendering during peak traffic."
       },
       {
-        "q": "7. What payment methods are accepted in India and internationally?",
-        "a": "In India, we accept instant UPI and all Debit/Credit cards via Razorpay. International users can pay securely via PayPal and all major cards."
+        "q": "7. Will I be charged automatically (Auto-Debit)?",
+        "a": "No. Every plan is a transparent one-time payment for your chosen cycle (Monthly, 3 Months, or 12 Months) with zero automatic renewals."
       },
       {
-        "q": "8. Are there any hidden taxes or extra charges on the displayed price?",
-        "a": "No hidden surprises! The price displayed on the pricing card is the transparent total payable at checkout."
-      },
-      {
-        "q": "9. How much do I save with Quarterly and Yearly plans?",
-        "a": "Choosing Quarterly billing saves you an instant 15% compared to monthly payments, while Yearly billing gives you our biggest 30% discount."
-      },
-      {
-        "q": "10. What is included in the 10-Image Batch Processing feature?",
-        "a": "Available exclusively on all VIP plans (Basic, Plus, and Pro), Batch Mode lets you upload and remove backgrounds from up to 10 photos at once instead of one by one."
-      },
-      {
-        "q": "11. Can I switch between Website & Telegram if my daily limit runs out?",
-        "a": "Your daily and monthly quotas track cleanly across your linked Website + Telegram account, and bonus referral credits always remain ready whenever needed."
-      },
-      {
-        "q": "12. How do I verify my payment receipt and VIP status?",
-        "a": "Right after checkout completes, your profile badge upgrades to VIP instantly and displays your updated credit quota across both the navbar and 3-dot menu."
+        "q": "8. What payment methods are supported for INR and USD?",
+        "a": "Indian users can pay in INR (₹) via UPI, cards, and netbanking through Razorpay. Global users can pay in USD ($) via PayPal and international cards."
       }
-    ]
+    ],
+    "billingSaveQuarterlyTag": "Save up to 17%",
+    "billingSaveYearlyTag": "Save up to 31%",
+    "bestValueTag": "Best value per image",
+    "starterDesc": "For creators, students, and everyday HD photo edits.",
+    "proDesc": "For active designers, photo studios, and growing brands.",
+    "businessDesc": "Best value per image for e-commerce sellers & high volume.",
+    "saveBadge": "Save {amount} vs monthly",
+    "monthlyEquiv": "{amount}/mo effective",
+    "totalAcrossPeriod": "{total} total across {months} months ({monthly}/mo)",
+    "dualCurrencyNote": "Also {otherPrice}",
+    "monthlyResetNote": "30-day cycle · unused credits reset monthly (no rollover)",
+    "priorityQueueFeat": "Priority rendering queue",
+    "freeTitle": "Free Tier",
+    "freeBadge": "Start Free · No Card Needed",
+    "freeWebLimit": "5–6 free HD web cutouts in 100% original quality",
+    "freeTgLimit": "Telegram Bot: 2 daily + 1 channel join + 1 per unique referral (non-expiring)",
+    "freeWebCta": "Try Free on Web",
+    "freeTgCta": "Open Telegram Bot",
+    "rulesHeading": "How Credits & Reset Work",
+    "rulesSub": "Clear, predictable credit rules with zero hidden daily locks.",
+    "rule1Title": "Spend freely within your 30-day cycle",
+    "rule1Desc": "Use all 300, 1,000, or 3,000 monthly credits whenever you need them inside your active 30-day cycle. Daily averages (~10, ~33, ~100/day) are only guides—never a hard daily lock.",
+    "rule2Title": "Unused credits reset every 30 days",
+    "rule2Desc": "At the end of every 30-day cycle, a fresh monthly quota is granted and unused plan credits reset (expire)—they do not roll over. Telegram & WhatsApp channel bonus credits and referral bonus credits never expire.",
+    "rule3Title": "Month-by-month grants on Quarterly & Yearly",
+    "rule3Desc": "In Quarterly (3-month) and Yearly (12-month) plans, credits are allocated month-by-month (300 / 1,000 / 3,000 per 30-day cycle) and reset each month rather than dumped upfront.",
+    "apiPricingBtn": "API Pricing"
   },
   "blog": {
     "badge": "Tveezal BG Journal",
@@ -932,7 +964,7 @@
     "post1Cta": "Try it out now",
     "post2Tag": "E-Commerce Tips",
     "post2Title": "Boosting Shopify & Amazon Conversions with Pure White Backgrounds",
-    "post2Body": "Clean product cutouts increase buyer trust and meet strict marketplace guidelines. Discover how batch processing 10 images at once saves online store owners hours of manual retouching.",
+    "post2Body": "Clean product cutouts increase buyer trust and meet strict marketplace guidelines. Discover how batch processing 5 images at once saves online store owners hours of manual retouching.",
     "post2Cta": "Explore VIP Plans"
   },
   "privacy": {
@@ -957,7 +989,7 @@
     "sec1Title": "1. Acceptance of Terms & Agreement",
     "sec1Body": "By accessing this website or using our background removal and studio editing tools, you agree to be bound by these Terms and Conditions. If you disagree with any part of these terms, please discontinue use.",
     "sec2Title": "2. Credits, VIP Passes & Billing",
-    "sec2Body": "Tveezal BG provides 5 complimentary daily HD cutouts for free visitors and optional one-time VIP passes for extended monthly quotas and 10-image batch uploads. VIP passes never auto-debit and remain non-refundable once credits are consumed.",
+    "sec2Body": "Tveezal BG provides 5 complimentary daily HD cutouts for free visitors and optional one-time VIP passes for extended monthly quotas and 5-image batch uploads. VIP passes never auto-debit and remain non-refundable once credits are consumed.",
     "sec3Title": "3. User Intellectual Property & Ownership",
     "sec3Body": "You retain 100% copyright, commercial rights, and full ownership over all original photos and exported PNG or JPG cutouts created through Tveezal BG.",
     "sec4Title": "4. Prohibited Conduct & Fair Usage",
@@ -969,7 +1001,7 @@
     "badge": "About Tveezal BG",
     "h1": "Built for Fast, Full-Resolution Photo Cutouts",
     "p1": "Tveezal BG is built for online store owners, ID photo centers, creators, and everyday users who want clean cutouts in 100% Original HD without paying steep monthly software bills.",
-    "p2": "With instant browser editing, Pure White (#FFFFFF) and Passport Blue presets, 10-image VIP batch processing, and synced Telegram Bot access via @TveezalBgBot, every visual workflow stays simple, private, and fast.",
+    "p2": "With instant browser editing, Pure White (#FFFFFF) and Passport Blue presets, 5-image VIP batch processing, and synced Telegram Bot access via @TveezalBgBot, every visual workflow stays simple, private, and fast.",
     "cta": "Start Removing Backgrounds"
   },
   "contact": {
@@ -1057,12 +1089,12 @@
     },
     "bulk-background-remover": {
       "badge": "VIP Batch Mode",
-      "h1": "Bulk Background Remover for Up to 10 Photos at Once",
-      "subtitle": "Upload and clean 10 catalog, vehicle, or portrait photos in one synchronized batch—keeping 100% Original Full-HD clarity across every file.",
-      "imageAlt": "10 product cutouts arranged on transparent grid inside VIP Bulk Batch Mode",
+      "h1": "Bulk Background Remover for Up to 5 Photos at Once",
+      "subtitle": "Upload and clean 5 catalog, vehicle, or portrait photos in one synchronized batch—keeping 100% Original Full-HD clarity across every file.",
+      "imageAlt": "5 product cutouts arranged on transparent grid inside VIP Bulk Batch Mode",
       "highlights": [
         {
-          "title": "10 Simultaneous Uploads",
+          "title": "5 Simultaneous Uploads",
           "desc": "Stop cleaning SKUs one by one—process full collections in a single queue."
         },
         {
@@ -1074,10 +1106,10 @@
           "desc": "Prepare entire marketplace sets cleanly for Amazon, Flipkart, and Shopify."
         }
       ],
-      "longCopyHeading": "Scale E-Commerce Storefronts & Catalog Production With 10-Photo Batch Mode",
+      "longCopyHeading": "Scale E-Commerce Storefronts & Catalog Production With 5-Photo Batch Mode",
       "longCopy": [
         "When launching a new apparel collection, seasonal footwear line, electronics store, or used car inventory page, removing backgrounds from fifty or two hundred individual photographs one file at a time consumes an entire workday. Switching windows, downloading singles, and waiting on repetitive uploads slows down store merchandising when speed directly drives seasonal revenue.",
-        "Tveezal BG VIP Batch Mode eliminates manual repetition by allowing you to select and queue up to 10 high-resolution JPG, PNG, or WEBP product, portrait, or automotive photographs together in a single batch run. Every image in the batch preserves 100% of its original camera detail without shrinking or degrading packaging text.",
+        "Tveezal BG VIP Batch Mode eliminates manual repetition by allowing you to select and queue up to 5 high-resolution JPG, PNG, or WEBP product, portrait, or automotive photographs together in a single batch run. Every image in the batch preserves 100% of its original camera detail without shrinking or degrading packaging text.",
         "Instead of charging enterprise per-image fees or automatic monthly renewals, our one-time VIP passes start at ₹69 per month (VIP Basic for 1,000 images), ₹119 per month (VIP Plus for 2,500 images), and ₹199 per month (VIP Pro Studio for 5,000 images), syncing cleanly between desktop browsers and Telegram via @TveezalBgBot.",
         "Use bulk processing to standardize footwear, cosmetics, watches, furniture, luggage, and auto dealer inventory across uniform Pure White (#FFFFFF) marketplace canvases or transparent PNG product cards across Shopify, Meesho, Etsy, and catalog PDFs.",
         "Every photo processed inside bulk sessions enjoys priority rendering speed, an ad-free Studio Editor, zero auto-debit surprises at renewal, and automatic real-time cache purging so proprietary product prototypes stay strictly confidential."
@@ -1085,11 +1117,11 @@
       "faqs": [
         {
           "q": "How many images can I upload in a single VIP batch?",
-          "a": "VIP Basic, VIP Plus, and VIP Pro members can upload and process up to 10 high-resolution photos simultaneously in each batch."
+          "a": "VIP Basic, VIP Plus, and VIP Pro members can upload and process up to 5 high-resolution photos simultaneously in each batch."
         },
         {
           "q": "Does batch mode compress or downscale exported PNGs?",
-          "a": "Never. Every cutout in your 10-image batch preserves 100% original resolution and edge sharpness."
+          "a": "Never. Every cutout in your 5-image batch preserves 100% original resolution and edge sharpness."
         },
         {
           "q": "Are VIP batch plans billed automatically every month?",
@@ -1100,7 +1132,7 @@
           "a": "Yes! Linking Google and Telegram shares your monthly batch access and credit pool smoothly across both platforms."
         }
       ],
-      "ctaLabel": "Start 10-Image Batch (VIP)"
+      "ctaLabel": "Start 5-Image Batch (VIP)"
     },
     "ecommerce-background-remover": {
       "badge": "Amazon • Flipkart • Shopify",
@@ -1126,7 +1158,7 @@
         "Online shoppers scroll quickly across search results, clicking listings whose main images show vibrant product details over clean, uncluttered Pure White (#FFFFFF) canvases. Major marketplaces enforce strict white-background validation on lead images, rejecting dimly lit warehouse tables, warm tabletop casts, and dusty light-box seams before products ever go live.",
         "Tveezal BG equips retail merchants, D2C brands, dropshippers, and boutique sellers with a fast browser workspace built around marketplace requirements. Upload smartphone shots of cosmetics, glass skincare bottles, leather handbags, footwear, or kitchen gadgets and watch messy tabletops disappear within seconds.",
         "Switch straight to Pure White (#FFFFFF) for compliant Amazon and Flipkart primary photos, export transparent PNGs to drop onto promotional seasonal Shopify banners, or toggle Realistic Drop Shadow so ceramic bottles and watches retain realistic 3D contact depth.",
-        "Need to upload full seasonal SKU lines? VIP Batch Mode starting at ₹69/month lets sellers upload up to 10 product angles in one run at full original HD resolution, dramatically reducing per-listing photography costs without outsourcing slow manual masking.",
+        "Need to upload full seasonal SKU lines? VIP Batch Mode starting at ₹69/month lets sellers upload up to 5 product angles in one run at full original HD resolution, dramatically reducing per-listing photography costs without outsourcing slow manual masking.",
         "With 5 daily complimentary cutouts right in any browser and cross-device credit sync inside @TveezalBgBot on Telegram, e-commerce teams ship cleaner storefronts faster every day while keeping unreleased inventory completely private."
       ],
       "faqs": [
@@ -1144,7 +1176,7 @@
         },
         {
           "q": "What is the fastest way to edit dozens of catalog SKUs?",
-          "a": "Activate a VIP pass from ₹69/month to unlock 10-Image Batch Processing and priority studio rendering queues."
+          "a": "Activate a VIP pass from ₹69/month to unlock 5-Image Batch Processing and priority studio rendering queues."
         }
       ],
       "ctaLabel": "Clean Product Photo Now"
@@ -1211,7 +1243,7 @@
           "desc": "Keeps glossy hood reflections and chrome grills realistic and vivid."
         },
         {
-          "title": "10-Car Batch Upload Ready",
+          "title": "5-Car Batch Upload Ready",
           "desc": "Clean full walk-around vehicle photo sets together with VIP Batch Mode."
         }
       ],
@@ -1220,7 +1252,7 @@
         "Automotive marketplaces, certified pre-owned dealerships, motorcycle showrooms, and rental fleets know firsthand that clean studio photos sell vehicles faster and command higher trust than cluttered lot snapshots packed with powerlines, orange cones, parked neighbor vans, and patchy concrete oil stains.",
         "Tveezal BG lets dealership photographers snap walk-around vehicle sets directly on the outdoor apron, upload or drag shots onto our page, and separate utility poles, fences, and distracting surroundings away cleanly in three to six seconds—leaving crisp tire treads, alloy spokes, roof racks, and glossy body paint untouched.",
         "Export isolated cars and bikes as lossless transparent PNGs to place onto standardized dealership studio showroom templates, add Pure White or Charcoal backdrops for classified portals, or apply soft DSLR background blur to soften outdoor parking lots cleanly while keeping vehicle geometry razor-sharp.",
-        "High-volume dealers uploading multiple exterior angles and interior previews each day can enable VIP Batch Mode from ₹69/month to clean up to 10 automotive photos per run at full original HD resolution, cutting editing overhead across entire used-vehicle catalogs.",
+        "High-volume dealers uploading multiple exterior angles and interior previews each day can enable VIP Batch Mode from ₹69/month to clean up to 5 automotive photos per run at full original HD resolution, cutting editing overhead across entire used-vehicle catalogs.",
         "Whether running a neighborhood bike shop or managing regional dealership inventory across web and Telegram via @TveezalBgBot, every photo exports fast without watermarks or slow manual lasso tracing."
       ],
       "faqs": [
@@ -1233,8 +1265,8 @@
           "a": "Every export retains 100% original camera dimensions (Full-HD and 4K supported) so zoom inspection on classified listings stays crystal sharp."
         },
         {
-          "q": "Can I remove backgrounds from a full 10-photo walk-around vehicle set at once?",
-          "a": "Yes! Upgrade to any VIP plan from ₹69/month to unlock 10-Image Batch Mode."
+          "q": "Can I remove backgrounds from a full 5-photo walk-around vehicle set at once?",
+          "a": "Yes! Upgrade to any VIP plan from ₹69/month to unlock 5-Image Batch Mode."
         },
         {
           "q": "Does background blur work cleanly for outdoor dealership car shots?",
@@ -1292,6 +1324,68 @@
     }
   },
   "nav": {
-    "removeBackground": "Remove Background"
+    "removeBackground": "Remove Background",
+    "apiPlans": "API Plans"
+  },
+  "apiPricing": {
+    "badge": "Developer API · 100% Original HD Cutouts",
+    "h1": "Simple, Predictable API Pricing",
+    "subtitle": "Automate 100% Original HD background removal inside your app, storefront, or pipeline. Switch between INR (₹) and USD ($) and save on 3-Month or Yearly cycles.",
+    "backToUserPlans": "Back to User Plans",
+    "starterName": "API Starter",
+    "starterDesc": "For indie apps, prototypes, and automated side projects.",
+    "starterQuota": "500 API calls / month (~17/day avg)",
+    "starterRpm": "15 RPM rate limit",
+    "starterCta": "Choose API Starter",
+    "growthName": "API Growth",
+    "growthDesc": "For production stores, SaaS workflows, and growing teams.",
+    "growthQuota": "1,500 API calls / month (~50/day avg)",
+    "growthRpm": "30 RPM rate limit",
+    "growthCta": "Choose API Growth",
+    "scaleName": "API Scale",
+    "scaleDesc": "Best value per call for high-volume catalogs & platforms.",
+    "scaleQuota": "4,000 API calls / month (~133/day avg)",
+    "scaleRpm": "60 RPM rate limit",
+    "scaleCta": "Choose API Scale",
+    "bestValueCallTag": "Best value per call",
+    "sharedFeat1": "100% Original HD PNG & WebP responses",
+    "sharedFeat2": "30-day cycle allocation — no hard daily lock",
+    "sharedFeat3": "REST endpoint with API key authentication",
+    "sharedFeat4": "Auto-deleted uploads with zero storage retention",
+    "resetRpmNote": "30-day cycle · unused calls reset monthly (no rollover) · RPM limits apply",
+    "totalCallsAcrossPeriod": "{total} total calls across {months} months ({monthly}/mo)",
+    "rulesHeading": "How API Calls, Reset & RPM Work",
+    "rulesSub": "Transparent developer quotas with predictable 30-day cycles and clear rate limits.",
+    "rule1Title": "Granted per 30-day cycle",
+    "rule1Desc": "API calls (500, 1,500, or 4,000) are granted per 30-day billing cycle. On Quarterly (3-month) and Yearly (12-month) plans, calls are allocated month-by-month per 30-day cycle—daily numbers (~17, ~50, ~133/day) are averages only.",
+    "rule2Title": "Unused calls reset every 30 days (no rollover)",
+    "rule2Desc": "At the end of every 30-day cycle, a fresh monthly call quota is granted and any unused API calls reset (expire). Unused monthly API calls do not roll over to the next cycle.",
+    "rule3Title": "RPM rate limits apply",
+    "rule3Desc": "Requests-per-minute (RPM) limits ensure fast, consistent response times for every developer: 15 RPM on API Starter, 30 RPM on API Growth, and 60 RPM on API Scale.",
+    "faqBadge": "API Billing & Quotas FAQ",
+    "faqHeading": "Frequently Asked API Questions",
+    "faqSub": "Clear answers on 30-day API call resets, RPM limits, Quarterly/Yearly savings, and INR/USD billing.",
+    "faqs": [
+      {
+        "q": "1. Do unused monthly API calls roll over to the next month?",
+        "a": "No. API calls are granted per 30-day cycle, and any unused monthly calls reset (expire) at the end of the 30-day cycle when your fresh monthly quota starts."
+      },
+      {
+        "q": "2. What are the RPM rate limits on each API plan?",
+        "a": "API Starter includes up to 15 requests per minute (15 RPM), API Growth includes 30 RPM, and API Scale includes 60 RPM."
+      },
+      {
+        "q": "3. How are calls allocated on Quarterly (3 Months) and Yearly (12 Months) API plans?",
+        "a": "Calls are allocated month-by-month per 30-day cycle (500 / 1,500 / 4,000 per month) and reset every 30 days. Across 3 months that totals 1,500 / 4,500 / 12,000 calls, and across 12 months 6,000 / 18,000 / 48,000 calls."
+      },
+      {
+        "q": "4. How much do I save with Quarterly and Yearly API billing?",
+        "a": "Quarterly saves ₹98 ($1.48) on API Starter, ₹198 ($2.98) on API Growth, and ₹398 ($4.98) on API Scale vs monthly. Yearly saves ₹739 ($10.89) on API Starter, ₹1,489 ($21.89) on API Growth, and ₹2,889 ($36.89) on API Scale."
+      },
+      {
+        "q": "5. Are uploaded images stored when using the API?",
+        "a": "Never. Every image submitted to the API is processed solely to remove the background and auto-deleted immediately after the response is returned."
+      }
+    ]
   }
 }

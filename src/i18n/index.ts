@@ -43,6 +43,7 @@ export type SupportedLang =
 export type StaticPageKey =
   | 'features'
   | 'pricing'
+  | 'api-pricing'
   | 'blog'
   | 'about'
   | 'contact'
@@ -163,12 +164,84 @@ export function setLanguageCookie(lang: SupportedLang): void {
   setCookieValue(LANG_COOKIE_NAME, lang, 365);
 }
 
+export interface CookieConsentPreferences {
+  essential: true;
+  analytics: boolean;
+  ads: boolean;
+  mode: 'all' | 'essential' | 'custom';
+}
+
+const COOKIE_PREFS_STORAGE_KEY = 'tveezal_cookie_prefs_v1';
+
+export function getCookieConsent(): CookieConsentPreferences | null {
+  if (typeof window !== 'undefined') {
+    try {
+      const raw = window.localStorage.getItem(COOKIE_PREFS_STORAGE_KEY);
+      if (raw) {
+        const parsed = JSON.parse(raw) as Partial<CookieConsentPreferences>;
+        if (typeof parsed.analytics === 'boolean' && typeof parsed.ads === 'boolean') {
+          return {
+            essential: true,
+            analytics: parsed.analytics,
+            ads: parsed.ads,
+            mode:
+              parsed.mode === 'all' || parsed.mode === 'essential' || parsed.mode === 'custom'
+                ? parsed.mode
+                : parsed.analytics && parsed.ads
+                ? 'all'
+                : !parsed.analytics && !parsed.ads
+                ? 'essential'
+                : 'custom',
+          };
+        }
+      }
+    } catch {
+      // Ignore storage access errors in restricted iframes/private windows
+    }
+  }
+  const cookieVal = getCookieValue(COOKIE_CONSENT_NAME);
+  if (cookieVal === 'all' || cookieVal === 'accepted') {
+    return { essential: true, analytics: true, ads: true, mode: 'all' };
+  }
+  if (cookieVal === 'essential') {
+    return { essential: true, analytics: false, ads: false, mode: 'essential' };
+  }
+  if (cookieVal === 'custom') {
+    return { essential: true, analytics: false, ads: false, mode: 'custom' };
+  }
+  return null;
+}
+
 export function hasCookieConsent(): boolean {
-  return getCookieValue(COOKIE_CONSENT_NAME) === 'accepted';
+  return getCookieConsent() !== null;
+}
+
+export function saveCookieConsent(prefs: { analytics: boolean; ads: boolean; mode?: 'all' | 'essential' | 'custom' }): void {
+  const mode: 'all' | 'essential' | 'custom' =
+    prefs.mode ?? (prefs.analytics && prefs.ads ? 'all' : !prefs.analytics && !prefs.ads ? 'essential' : 'custom');
+  const payload: CookieConsentPreferences = {
+    essential: true,
+    analytics: prefs.analytics,
+    ads: prefs.ads,
+    mode,
+  };
+  setCookieValue(COOKIE_CONSENT_NAME, mode, 365);
+  if (typeof window !== 'undefined') {
+    try {
+      window.localStorage.setItem(COOKIE_PREFS_STORAGE_KEY, JSON.stringify(payload));
+    } catch {
+      // Ignore storage quota/privacy mode errors
+    }
+    try {
+      window.dispatchEvent(new CustomEvent('tveezal:consent-updated', { detail: payload }));
+    } catch {
+      // Ignore event dispatch failures
+    }
+  }
 }
 
 export function acceptCookieConsent(): void {
-  setCookieValue(COOKIE_CONSENT_NAME, 'accepted', 365);
+  saveCookieConsent({ analytics: true, ads: true, mode: 'all' });
 }
 
 export function formatLocaleNumber(lang: SupportedLang, value: number): string {

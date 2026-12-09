@@ -27,18 +27,31 @@
     "popularToolsTitle": "Công cụ phổ biến & Telegram",
     "legalSupportTitle": "Pháp lý & Hỗ trợ",
     "telegramBotLink": "Bot Telegram (@TveezalBgBot)",
-    "claimChannelReward": "Nhận thưởng Kênh (+2)",
+    "claimChannelReward": "Kênh Telegram: Emotch Deals (@emotch)",
     "navTelegramBot": "Bot Telegram",
     "breadcrumbAria": "Đường dẫn trang",
-    "cookieBannerText": "Chúng tôi sử dụng cookie tùy chọn thiết yếu để ghi nhớ ngôn ngữ bạn đã chọn và giúp không gian chỉnh sửa hoạt động mượt mà. Ảnh tải lên được xóa tự động sau khi xử lý.",
-    "cookieAccept": "Chấp nhận Tùy chọn",
-    "cookieLearnMore": "Chính sách Bảo mật",
-    "softAppDesc": "Công cụ xóa phông nền trực tuyến miễn phí xuất ảnh tách nền PNG trong suốt 100% HD Gốc, nền Trắng Tinh Khiết cho sản phẩm thương mại điện tử, ảnh hộ chiếu xanh và xử lý hàng loạt 10 ảnh.",
+    "cookieBannerText": "Chúng tôi dùng bộ nhớ và cookie thiết yếu cho ngôn ngữ, trạng thái trình chỉnh sửa và theo dõi giới hạn 5 ảnh miễn phí hoặc số dư lượt mà không cần đăng ký. Cookie phân tích và quảng cáo tùy chọn giúp duy trì Tveezal BG miễn phí.",
+    "cookieAccept": "Chấp nhận tất cả",
+    "cookieLearnMore": "Chính sách bảo mật",
+    "softAppDesc": "Công cụ xóa phông nền trực tuyến miễn phí xuất ảnh tách nền PNG trong suốt 100% HD Gốc, nền Trắng Tinh Khiết cho sản phẩm thương mại điện tử, ảnh hộ chiếu xanh và xử lý hàng loạt 5 ảnh.",
     "shareBtn": "Chia sẻ",
     "shareTveezal": "Chia sẻ Tveezal BG",
     "shareWebsite": "Chia sẻ trang web",
     "shareTitle": "Tveezal BG – Công cụ xóa nền HD 100% gốc miễn phí",
-    "openMenuAria": "Mở menu"
+    "openMenuAria": "Mở menu",
+    "cookieTitle": "Thông báo Cookie & Quyền riêng tư",
+    "cookiePhotoNote": "Ảnh tải lên chỉ được xử lý để xóa nền và tự động xóa ngay sau đó.",
+    "cookieEssentialOnly": "Chỉ thiết yếu",
+    "cookieManage": "Quản lý tùy chọn",
+    "cookieSavePrefs": "Lưu tùy chọn",
+    "cookieTermsLink": "Điều khoản",
+    "cookiePrefEssentialTitle": "Bộ nhớ & Cookie thiết yếu",
+    "cookiePrefEssentialDesc": "Ngôn ngữ, trạng thái không gian làm việc và giới hạn 5 ảnh miễn phí / số dư lượt.",
+    "cookiePrefAnalyticsTitle": "Phân tích",
+    "cookiePrefAnalyticsDesc": "Dữ liệu ẩn danh giúp cải thiện tốc độ và độ ổn định.",
+    "cookiePrefAdsTitle": "Quảng cáo",
+    "cookiePrefAdsDesc": "Quảng cáo phù hợp (gồm Google AdSense) để duy trì công cụ HD miễn phí.",
+    "cookieAlwaysOn": "Luôn bật"
   },
   "meta": {
     "home": {
@@ -48,7 +61,7 @@
     },
     "features": {
       "title": "Tính Năng Xóa Nền, Xử Lý Lô & Ảnh Thẻ – Tveezal BG",
-      "metaDescription": "Tính năng Tveezal BG: tách nền 100% HD gốc, xử lý 10 ảnh hàng loạt, chuẩn Amazon, Flipkart, Shopify & Meesho, ảnh hộ chiếu và danh sách chờ API.",
+      "metaDescription": "Tính năng Tveezal BG: tách nền 100% HD gốc, xử lý 5 ảnh hàng loạt, chuẩn Amazon, Flipkart, Shopify & Meesho, ảnh hộ chiếu và danh sách chờ API.",
       "breadcrumbLabel": "Tính năng"
     },
     "pricing": {
@@ -87,8 +100,8 @@
       "breadcrumbLabel": "Ảnh Hộ Chiếu Nền Xanh"
     },
     "bulk-background-remover": {
-      "title": "Xóa Phông Nền Hàng Loạt (10 Ảnh) – Tveezal BG",
-      "metaDescription": "Xử lý cùng lúc tới 10 ảnh sản phẩm, xe cộ hoặc chân dung trong một lô giữ nguyên 100% HD Gốc. Tiết kiệm hàng giờ dựng danh mục với chế độ VIP trên Tveezal BG.",
+      "title": "Xóa Phông Nền Hàng Loạt (5 Ảnh) – Tveezal BG",
+      "metaDescription": "Xử lý cùng lúc tới 5 ảnh sản phẩm, xe cộ hoặc chân dung trong một lô giữ nguyên 100% HD Gốc. Tiết kiệm hàng giờ dựng danh mục với chế độ VIP trên Tveezal BG.",
       "breadcrumbLabel": "Xóa Nền Hàng Loạt"
     },
     "ecommerce-background-remover": {
@@ -110,6 +123,11 @@
       "title": "Xóa Nền Chữ Ký Số Viết Tay HD – Tveezal BG",
       "metaDescription": "Chuyển ảnh chụp chữ ký mực trên giấy thành file PNG trong suốt sắc nét cho hợp đồng PDF, hóa đơn và biểu mẫu hành chính chuẩn 100% HD Gốc miễn phí ngay.",
       "breadcrumbLabel": "Tách Nền Chữ Ký"
+    },
+    "api-pricing": {
+      "title": "Bảng giá API & Gói Lập trình viên – Tveezal BG",
+      "metaDescription": "Xem bảng giá API Tveezal BG theo INR & USD: API Starter (500), API Growth (1.500) và API Scale (4.000 lượt gọi/tháng) với gói Tháng, Quý & Năm kèm giới hạn RPM.",
+      "breadcrumbLabel": "Gói API"
     }
   },
   "auth": {
@@ -122,7 +140,7 @@
     "creditsLeft": "{count, plural, =0 {Còn 0 lượt HD} other {Còn # lượt HD}}",
     "walletLabel": "Ví Giới Thiệu:",
     "channelClaimed": "Đã nhận thưởng Kênh Telegram (+2)",
-    "joinChannelBtn": "Tham gia Kênh Telegram (+2 Lượt)",
+    "joinChannelBtn": "Kênh Telegram: Emotch Deals (@emotch)",
     "referralsMenuBtn": "Giới thiệu & Phần thưởng",
     "upgradeVipBtn": "Nâng cấp lên VIP Pro",
     "logout": "Đăng xuất"
@@ -160,7 +178,7 @@
     "heroSubtitle": "Biến mọi bức ảnh chân dung, sản phẩm, xe cộ hay logo thành file PNG trong suốt sắc nét hoặc nền trắng và xanh chuẩn studio ngay trên trình duyệt — không cần tài khoản.",
     "dropHint": "Kéo ảnh vào đây hoặc dán nhanh bằng",
     "uploadBtn": "Tải ảnh lên",
-    "telegramReward": "Tham gia Kênh Telegram @EMOTCH (+2 Lượt)",
+    "telegramReward": "Kênh Telegram: Emotch Deals (@emotch)",
     "originalLabel": "Ảnh gốc",
     "removedLabel": "Đã Xóa Nền",
     "heroImageAlt": "So sánh chân dung trước và sau khi xóa phông nền trên Tveezal BG",
@@ -309,13 +327,13 @@
       },
       {
         "title": "VIP Trả Một Lần Chỉ Từ ₹69",
-        "desc": "Mở khóa chế độ xử lý lô 10 ảnh mà không bao giờ bị ép tự động gia hạn trừ tiền."
+        "desc": "Mở khóa chế độ xử lý lô 5 ảnh mà không bao giờ bị ép tự động gia hạn trừ tiền."
       }
     ],
-    "bulkHeading": "Xử lý tới 10 ảnh trong một lô duy nhất",
-    "bulkBody": "Bỏ qua thao tác tải từng ảnh danh mục một cách thủ công. Xử lý tối đa 10 ảnh sản phẩm, chân dung hoặc kho hàng cùng lúc trong một lô VIP mà vẫn bảo toàn 100% độ phân giải gốc.",
+    "bulkHeading": "Xử lý tới 5 ảnh trong một lô duy nhất",
+    "bulkBody": "Bỏ qua thao tác tải từng ảnh danh mục một cách thủ công. Xử lý tối đa 5 ảnh sản phẩm, chân dung hoặc kho hàng cùng lúc trong một lô VIP mà vẫn bảo toàn 100% độ phân giải gốc.",
     "bulkBtn": "Tải ảnh hàng loạt (VIP)",
-    "bulkGridAlt": "Lưới minh họa xử lý xóa phông nền hàng loạt 10 ảnh sản phẩm",
+    "bulkGridAlt": "Lưới minh họa xử lý xóa phông nền hàng loạt 5 ảnh sản phẩm",
     "testimonialsHeading": "Được tin dùng bởi người bán hàng, studio và nhà sáng tạo",
     "testimonialsSub": "Các câu chuyện cộng đồng mẫu minh họa cách nhiều đội ngũ sử dụng Tveezal BG trong công việc hằng ngày.",
     "testimonials": [
@@ -380,7 +398,7 @@
       },
       {
         "q": "11. Nếu tôi cần xóa nền cho nhiều ảnh cùng một lúc thì sao?",
-        "a": "Các gói VIP từ ₹69/tháng sẽ mở khóa Chế độ Lô 10 Ảnh, cho phép bạn xử lý tối đa 10 bức ảnh cùng nhau trong một lần chạy."
+        "a": "Các gói VIP từ ₹69/tháng sẽ mở khóa Chế độ Lô 5 Ảnh, cho phép bạn xử lý tối đa 5 bức ảnh cùng nhau trong một lần chạy."
       },
       {
         "q": "12. Tôi có thể liên hệ hỗ trợ như thế nào nếu có thắc mắc hoặc góp ý?",
@@ -406,14 +424,17 @@
         "href": "/vi/lam-mo-phong-nen"
       },
       {
-        "label": "Xóa Nền Lô 10 Ảnh",
+        "label": "Xóa Nền Lô 5 Ảnh",
         "href": "/vi/xoa-nen-hang-loat"
       },
       {
         "label": "Nhật Ký Studio",
         "href": "/vi/blog"
       }
-    ]
+    ],
+    "officialChannelsLabel": "Emotch Deals · Ưu đãi Mua sắm",
+    "telegramChannelLink": "Kênh Telegram: Emotch Deals (@emotch)",
+    "whatsappChannelLink": "Kênh WhatsApp: Emotch Deals"
   },
   "editor": {
     "processingAlt": "Đang xử lý",
@@ -462,14 +483,14 @@
   },
   "modals": {
     "vipTitle": "Tính năng Độc quyền VIP",
-    "vipDesc": "Xử lý Hàng loạt 10 Ảnh, Tải HD Không Giới Hạn và Studio Không Quảng Cáo được dành riêng cho thành viên VIP Pro.",
+    "vipDesc": "Xử lý Hàng loạt 5 Ảnh, Tải HD Không Giới Hạn và Studio Không Quảng Cáo được dành riêng cho thành viên VIP Pro.",
     "vipBtn": "Xem Trang Bảng Giá VIP",
     "refTitle": "Giới thiệu & Phần thưởng",
-    "refSub": "Tham gia kênh Telegram @EMOTCH của chúng tôi để nhận +2 lượt!",
+    "refSub": "Tham gia các kênh Emotch Deals trên Telegram & WhatsApp để nhận ưu đãi mua sắm hằng ngày.",
     "refChannelStatus": "Trạng thái Kênh Telegram:",
     "refJoined": "Đã tham gia (Đã cộng +2 Lượt)",
     "refNotJoined": "Chưa tham gia",
-    "refClaimBtn": "Tham gia Kênh Telegram (@EMOTCH) & Nhận +2 Lượt",
+    "refClaimBtn": "Kênh Telegram: Emotch Deals (@emotch)",
     "refInviteLabel": "Liên kết Mời Độc quyền của Bạn:",
     "copyBtn": "Sao chép",
     "payTitle": "Hoàn tất Thanh toán VIP",
@@ -524,12 +545,12 @@
     "block2CtaSecondary": "Làm Mờ Phông Nền Ảnh",
     "block3Alt": "Minh họa tách nền ảnh chụp nhóm nhiều người",
     "block3Badge": "Ảnh Tách Nền 100% HD Gốc",
-    "block3Title": "Chất Lượng 100% HD Gốc Thực Thụ & Chế Độ Lô VIP 10 Ảnh",
+    "block3Title": "Chất Lượng 100% HD Gốc Thực Thụ & Chế Độ Lô VIP 5 Ảnh",
     "block3P1": "Khác với các công cụ miễn phí thông thường tự thu nhỏ, làm mờ hay nén nặng tệp xuất ra, Tveezal BG giữ trọn 100% độ phân giải ảnh gốc ban đầu (hỗ trợ cả Full-HD lẫn 4K).",
-    "block3P2": "Thành viên VIP có thể tải lên cùng lúc tới 10 ảnh để xử lý lô tốc độ cao và đồng bộ lượt sử dụng mượt mà giữa trang web với @TveezalBgBot trên Telegram.",
+    "block3P2": "Thành viên VIP có thể tải lên cùng lúc tới 5 ảnh để xử lý lô tốc độ cao và đồng bộ lượt sử dụng mượt mà giữa trang web với @TveezalBgBot trên Telegram.",
     "block3Bullets": [
       "Bảo toàn trọn vẹn độ phân giải gốc Full-HD & 4K (Không giảm pixel)",
-      "Tải lên và xử lý đồng thời tới 10 ảnh cùng một lô",
+      "Tải lên và xử lý đồng thời tới 5 ảnh cùng một lô",
       "Đồng bộ bot Telegram đa nền tảng & thưởng lượt hằng ngày",
       "Trình chỉnh sửa không quảng cáo kèm hàng đợi xử lý ưu tiên"
     ],
@@ -542,17 +563,17 @@
     "comparisonRows": [
       {
         "cap": "Hạn mức HD Ngày / Tháng",
-        "free": "5 ảnh tách nền / ngày",
-        "basic": "1.000 / tháng (35/ngày)",
-        "plus": "2.500 / tháng (85/ngày)",
-        "pro": "5.000 / tháng (170/ngày)"
+        "free": "5–6 Web + Telegram Miễn phí",
+        "basic": "300 / tháng (~10/ngày)",
+        "plus": "1.000 / tháng (~33/ngày)",
+        "pro": "3.000 / tháng (~100/ngày)"
       },
       {
-        "cap": "Chế độ hàng loạt 10 ảnh",
+        "cap": "Chế độ hàng loạt 5 ảnh",
         "free": "Mỗi lần 1 ảnh",
-        "basic": "Tối đa 10 ảnh / lượt",
-        "plus": "Tối đa 10 ảnh / lượt",
-        "pro": "Tối đa 10 ảnh / lượt"
+        "basic": "Tối đa 5 ảnh / lượt",
+        "plus": "Tối đa 5 ảnh / lượt",
+        "pro": "Tối đa 5 ảnh / lượt"
       },
       {
         "cap": "Studio không quảng cáo",
@@ -578,9 +599,9 @@
       {
         "cap": "Giá mua một lần (Không trừ tự động)",
         "free": "₹0 Mãi mãi",
-        "basic": "₹69 / tháng",
-        "plus": "₹119 / tháng",
-        "pro": "₹199 / tháng"
+        "basic": "₹79 / tháng ($1.99)",
+        "plus": "₹149 / tháng ($3.99)",
+        "pro": "₹299 / tháng ($6.99)"
       }
     ],
     "formatsHeading": "Định Dạng Hỗ Trợ, Kích Thước & Giới Hạn Tốc Độ",
@@ -606,8 +627,8 @@
       },
       {
         "spec": "Công suất hàng loạt",
-        "std": "1 ảnh (Miễn phí) • 10 ảnh (VIP)",
-        "note": "Xử lý 10 ảnh sản phẩm cùng lúc với VIP Basic, VIP Plus và VIP Pro"
+        "std": "1 ảnh (Miễn phí) • 5 ảnh (VIP)",
+        "note": "Xử lý 5 ảnh sản phẩm cùng lúc với VIP Basic, VIP Plus và VIP Pro"
       },
       {
         "spec": "Tốc độ xử lý",
@@ -656,8 +677,8 @@
       },
       {
         "platform": "Flipkart",
-        "spec": "Trắng tinh #FFFFFF • Lô 10 ảnh",
-        "desc": "Chuẩn bị đồng loạt 10 ảnh sản phẩm Flipkart Seller Hub chỉ trong một lượt.",
+        "spec": "Trắng tinh #FFFFFF • Lô 5 ảnh",
+        "desc": "Chuẩn bị đồng loạt 5 ảnh sản phẩm Flipkart Seller Hub chỉ trong một lượt.",
         "slug": "bulk-background-remover",
         "cta": "Mở chế độ hàng loạt"
       },
@@ -726,7 +747,7 @@
       {
         "title": "Người bán Thương mại Điện tử & Cửa hàng Trực tuyến",
         "p1": "Các gian hàng trên Amazon, Flipkart, Meesho và Shopify cần ảnh sản phẩm nền Trắng Tinh Khiết để đạt chuẩn duyệt bài và tăng niềm tin mua sắm.",
-        "p2": "Sử dụng studio xóa nền trắng và chế độ xóa nền hàng loạt 10 ảnh để hoàn thiện toàn bộ danh mục cửa hàng trong vài phút mà vẫn giữ nét từng dòng chữ bao bì.",
+        "p2": "Sử dụng studio xóa nền trắng và chế độ xóa nền hàng loạt 5 ảnh để hoàn thiện toàn bộ danh mục cửa hàng trong vài phút mà vẫn giữ nét từng dòng chữ bao bì.",
         "slug": "remove-white-background",
         "cta": "Làm sạch ảnh gian hàng"
       },
@@ -749,7 +770,7 @@
         "p1": "Loại bỏ hàng giờ tách nền thủ công nhàm chán khi chuẩn bị chiến dịch khách hàng, mockup sản phẩm, tờ rơi tiếp thị và quảng cáo kỹ thuật số.",
         "p2": "Khả năng giữ Full-HD và 4K đảm bảo mọi ảnh tách nền đều sắc nét từ bài đăng mạng xã hội tới ấn phẩm in khổ lớn.",
         "slug": "bulk-background-remover",
-        "cta": "Xử lý 10 ảnh hàng loạt"
+        "cta": "Xử lý 5 ảnh hàng loạt"
       },
       {
         "title": "Đại Lý Ô Tô & Chuyên Viên Bất Động Sản",
@@ -804,7 +825,7 @@
       },
       {
         "q": "9. Gói Miễn phí khác gì với VIP Basic, VIP Plus và VIP Pro?",
-        "a": "Khách miễn phí nhận 5 ảnh HD đơn lẻ mỗi ngày; VIP Basic (₹69), VIP Plus (₹119) và VIP Pro (₹199) mở khóa lô 10 ảnh, không quảng cáo và 1.000–5.000 lượt mỗi tháng."
+        "a": "Khách miễn phí nhận 5 ảnh HD đơn lẻ mỗi ngày; VIP Basic (₹69), VIP Plus (₹119) và VIP Pro (₹199) mở khóa lô 5 ảnh, không quảng cáo và 1.000–5.000 lượt mỗi tháng."
       },
       {
         "q": "10. Nút Giữ để so sánh hoạt động thế nào trước khi tải về?",
@@ -843,84 +864,95 @@
     "keyFeaturesHeading": "Tính năng nổi bật"
   },
   "pricing": {
-    "badge": "Bảng Giá & Gói VIP Tveezal BG",
-    "h1": "Chọn Gói Chuyên Nghiệp Phù Hợp Với Bạn",
-    "subtitle": "Mở khóa xuất ảnh 100% HD Gốc, xử lý hàng loạt 10 ảnh, hàng đợi studio ưu tiên và đồng bộ bot Telegram không giới hạn.",
-    "billingMonthly": "Theo tháng",
-    "billingQuarterly": "Theo quý (-15%)",
-    "billingYearly": "Theo năm (-30%)",
-    "periodMonthly": "hằng tháng",
-    "periodQuarterly": "hằng quý",
-    "periodYearly": "hằng năm",
+    "badge": "Xóa nền HD 100% Gốc · Bảng giá",
+    "h1": "Bảng giá HD đơn giản và minh bạch",
+    "subtitle": "Tách nền chuẩn studio 100% HD gốc. Chuyển đổi INR (₹) và USD ($), tiết kiệm hơn với gói Quý hoặc Năm.",
+    "billingMonthly": "Hàng tháng",
+    "billingQuarterly": "Theo quý (3 tháng)",
+    "billingYearly": "Hàng năm (12 tháng)",
+    "periodMonthly": "tháng",
+    "periodQuarterly": "3 tháng",
+    "periodYearly": "12 tháng",
     "currencyInr": "INR (₹)",
     "currencyUsd": "USD ($)",
-    "mostPopular": "Lựa chọn Phổ biến Nhất",
-    "basicName": "VIP Basic",
-    "basicQuota": "1.000 Ảnh HD / Tháng (tối đa 35 ảnh/ngày)",
-    "basicCta": "Chọn VIP Basic",
-    "plusName": "VIP Plus",
-    "plusQuota": "2.500 Ảnh HD / Tháng (tối đa 85 ảnh/ngày)",
-    "plusCta": "Chọn VIP Plus",
-    "proName": "VIP Pro",
-    "proQuota": "5.000 Ảnh HD / Tháng (tối đa 170 ảnh/ngày)",
-    "proCta": "Chọn VIP Pro",
-    "sharedFeat1": "Độ phân giải 100% Full-HD Gốc",
-    "sharedFeat2": "Tải lên Hàng loạt 10 Ảnh mỗi lô",
-    "sharedFeat3": "Trải nghiệm Studio Không Quảng Cáo",
-    "sharedFeat4": "Đồng bộ Website + Telegram",
-    "faqBadge": "Hướng dẫn Thanh toán & Gói",
-    "faqHeading": "Câu Hỏi Thường Gặp về Bảng Giá",
-    "faqSub": "Giải đáp minh bạch về thanh toán một lần, hạn mức HD hằng tháng, đồng bộ đa nền tảng và phương thức thanh toán.",
+    "mostPopular": "Phổ biến nhất",
+    "basicName": "Starter",
+    "basicQuota": "300 lượt HD / tháng (TB ~10/ngày)",
+    "basicCta": "Chọn Starter",
+    "plusName": "Pro",
+    "plusQuota": "1.000 lượt HD / tháng (TB ~33/ngày)",
+    "plusCta": "Chọn Pro",
+    "proName": "Business",
+    "proQuota": "3.000 lượt HD / tháng (TB ~100/ngày)",
+    "proCta": "Chọn Business",
+    "sharedFeat1": "Tách nền 100% HD gốc",
+    "sharedFeat2": "Dùng linh hoạt 30 ngày — không khóa theo ngày",
+    "sharedFeat3": "Xử lý hàng loạt 5 ảnh cùng lúc",
+    "sharedFeat4": "Đồng bộ Web Studio + Telegram Bot",
+    "faqBadge": "Hỏi đáp thanh toán & lượt dùng",
+    "faqHeading": "Câu hỏi thường gặp về giá",
+    "faqSub": "Giải đáp về lượt HD, đặt lại 30 ngày, gói Quý/Năm và thanh toán INR/USD.",
     "faqs": [
       {
-        "q": "1. Tôi có bị tự động trừ tiền hằng tháng (Auto-Debit) không?",
-        "a": "Không! Toàn bộ gói Tveezal BG (Tháng, Quý và Năm) đều là thanh toán một lần không tự động gia hạn. Chúng tôi không bao giờ tự ý trừ tiền — bạn chỉ trả tiếp khi chủ động gia hạn."
+        "q": "1. Gói Starter, Pro hoặc Business có giới hạn theo ngày không?",
+        "a": "Không! Không có khóa theo ngày — bạn dùng toàn bộ 300, 1.000 hoặc 3.000 lượt HD bất cứ lúc nào trong chu kỳ 30 ngày."
       },
       {
-        "q": "2. Tôi có thể hủy gói và yêu cầu hoàn tiền sau khi đã mua không?",
-        "a": "Sau khi mua, gói dịch vụ sẽ duy trì hiệu lực trọn chu kỳ thanh toán và không áp dụng hủy ngang hoặc hoàn tiền giữa kỳ. Vì không tự động trừ tiền, bạn chỉ cần không mua tiếp khi hết hạn."
+        "q": "2. Lượt chưa dùng có được cộng dồn sang tháng sau không?",
+        "a": "Không. Cuối mỗi chu kỳ 30 ngày, lượt trả phí chưa dùng sẽ hết hạn và cấp mới. Tuy nhiên, lượt thưởng kênh Telegram & WhatsApp cùng lượt thưởng giới thiệu không bao giờ hết hạn."
       },
       {
-        "q": "3. Hạn mức ảnh hằng tháng của tôi hoạt động như thế nào?",
-        "a": "Gói đang kích hoạt cung cấp 1.000 (VIP Basic), 2.500 (VIP Plus) hoặc 5.000 (VIP Pro) ảnh tách nền 100% HD Gốc mỗi tháng, kèm giới hạn sử dụng hợp lý hằng ngày (35 / 85 / 170 ảnh/ngày) để đảm bảo tốc độ nhanh cho mọi người."
+        "q": "3. Lượt dùng ở gói 3 tháng và 12 tháng được cấp như thế nào?",
+        "a": "Cấp theo từng tháng (300 / 1.000 / 3.000 mỗi 30 ngày) và đặt lại hàng tháng, tổng 900/3.000/9.000 trong 3 tháng và 3.600/12.000/36.000 trong 12 tháng."
       },
       {
-        "q": "4. Lượt sử dụng tháng chưa dùng hết có được cộng dồn sang tháng sau không?",
-        "a": "Hạn mức gói tháng có giá trị trong chu kỳ 30 ngày kích hoạt và không cộng dồn. Tuy nhiên, mọi lượt thưởng thêm kiếm được qua Chương trình Giới thiệu sẽ không bao giờ hết hạn!"
+        "q": "4. Gói Miễn phí (₹0 / $0) gồm những gì?",
+        "a": "5–6 ảnh HD miễn phí trên web cộng gói miễn phí @TveezalBgBot (2/ngày + 1 vào kênh + 1 mỗi lượt giới thiệu, không hết hạn)."
       },
       {
-        "q": "5. Một gói VIP có dùng chung được cho cả Website và Bot Telegram không?",
-        "a": "Có! Một đăng ký VIP hoạt động đồng thời trên cả hai nền tảng. Chỉ cần liên kết tài khoản Google và Telegram để chia sẻ hạn mức HD cùng quyền xử lý lô 10 ảnh giữa Website Tveezal BG và @TveezalBgBot."
+        "q": "5. Tiết kiệm được bao nhiêu khi mua gói Quý và Năm?",
+        "a": "Gói Quý tiết kiệm ₹38 ($0.98) Starter, ₹68 ($1.98) Pro, ₹148 ($2.98) Business. Gói Năm tiết kiệm ₹299 ($6.89), ₹539 ($14.89), ₹1.089 ($24.89)."
       },
       {
-        "q": "6. Điều gì xảy ra nếu tôi nâng cấp từ VIP Basic lên VIP Plus hoặc VIP Pro giữa tháng?",
-        "a": "Khi nâng cấp lên hạng cao hơn, giới hạn HD hằng ngày và hằng tháng mới sẽ mở khóa ngay lập tức để bạn xử lý thêm nhiều ảnh ngay."
+        "q": "6. Gói nào có Hàng đợi ưu tiên?",
+        "a": "Cả Pro (Phổ biến nhất) và Business đều có Hàng đợi ưu tiên xử lý HD nhanh hơn."
       },
       {
-        "q": "7. Những phương thức thanh toán nào được chấp nhận tại Ấn Độ và quốc tế?",
-        "a": "Tại Ấn Độ, chúng tôi chấp nhận UPI tức thì và mọi thẻ Ghi nợ/Tín dụng qua Razorpay. Người dùng quốc tế thanh toán an toàn qua PayPal và các loại thẻ quốc tế thông dụng."
+        "q": "7. Có tự động trừ tiền gia hạn không?",
+        "a": "Không. Mọi gói đều thanh toán một lần cho chu kỳ đã chọn, không tự động gia hạn."
       },
       {
-        "q": "8. Có thuế ẩn hay phụ phí phát sinh nào ngoài mức giá hiển thị không?",
-        "a": "Không có chi phí ẩn! Mức giá hiển thị trên thẻ gói là tổng số tiền minh bạch cần thanh toán khi chốt đơn."
-      },
-      {
-        "q": "9. Tôi tiết kiệm được bao nhiêu khi chọn gói Quý và gói Năm?",
-        "a": "Chọn thanh toán Theo quý giúp bạn tiết kiệm ngay 15% so với trả từng tháng, còn gói Theo năm mang lại mức giảm lớn nhất tới 30%."
-      },
-      {
-        "q": "10. Tính năng Xử lý Hàng loạt 10 Ảnh bao gồm những gì?",
-        "a": "Có mặt độc quyền trên mọi gói VIP (Basic, Plus và Pro), Chế độ Lô cho phép bạn tải lên và xóa phông nền cùng lúc tối đa 10 bức ảnh thay vì làm lẻ từng tấm."
-      },
-      {
-        "q": "11. Tôi có thể chuyển qua lại giữa Website & Telegram nếu hết hạn mức ngày không?",
-        "a": "Hạn mức ngày và tháng được theo dõi đồng bộ trên tài khoản Website + Telegram đã liên kết, và lượt thưởng giới thiệu luôn sẵn sàng làm nguồn dự phòng bất cứ lúc nào."
-      },
-      {
-        "q": "12. Làm sao để kiểm tra hóa đơn thanh toán và trạng thái VIP của tôi?",
-        "a": "Ngay khi thanh toán hoàn tất, huy hiệu hồ sơ của bạn chuyển sang VIP tức thì và hiển thị số dư lượt cập nhật trên cả thanh điều hướng lẫn menu 3 chấm."
+        "q": "8. Hỗ trợ thanh toán INR và USD qua đâu?",
+        "a": "Tại Ấn Độ qua Razorpay (UPI & thẻ, INR ₹); quốc tế qua PayPal và thẻ quốc tế (USD $)."
       }
-    ]
+    ],
+    "billingSaveQuarterlyTag": "Tiết kiệm tới 17%",
+    "billingSaveYearlyTag": "Tiết kiệm tới 31%",
+    "bestValueTag": "Giá tốt nhất mỗi ảnh",
+    "starterDesc": "Cho nhà sáng tạo, sinh viên và chỉnh sửa HD hàng ngày.",
+    "proDesc": "Cho nhà thiết kế, studio ảnh và thương hiệu đang phát triển.",
+    "businessDesc": "Giá tốt nhất mỗi ảnh cho người bán thương mại điện tử & số lượng lớn.",
+    "saveBadge": "Tiết kiệm {amount} so với theo tháng",
+    "monthlyEquiv": "Chỉ {amount}/tháng",
+    "totalAcrossPeriod": "Tổng {total} trong {months} tháng ({monthly}/tháng)",
+    "dualCurrencyNote": "Hoặc {otherPrice}",
+    "monthlyResetNote": "Chu kỳ 30 ngày · lượt chưa dùng đặt lại mỗi tháng (không cộng dồn)",
+    "priorityQueueFeat": "Hàng đợi xử lý ưu tiên",
+    "freeTitle": "Gói Miễn phí",
+    "freeBadge": "Dùng thử miễn phí · Không cần thẻ",
+    "freeWebLimit": "5–6 ảnh HD miễn phí trên web với chất lượng 100% gốc",
+    "freeTgLimit": "Telegram Bot: 2 lượt/ngày + 1 tham gia kênh + 1 mỗi lượt giới thiệu (không hết hạn)",
+    "freeWebCta": "Dùng thử trên Web",
+    "freeTgCta": "Mở Telegram Bot",
+    "rulesHeading": "Cách hoạt động của lượt dùng & đặt lại hàng tháng",
+    "rulesSub": "Quy tắc rõ ràng, minh bạch, không giới hạn cứng theo ngày.",
+    "rule1Title": "Sử dụng tự do trong chu kỳ 30 ngày",
+    "rule1Desc": "Dùng hết 300, 1.000 hoặc 3.000 lượt hàng tháng bất cứ lúc nào trong chu kỳ 30 ngày. Số liệu theo ngày (~10, ~33, ~100) chỉ là mức trung bình.",
+    "rule2Title": "Lượt chưa dùng đặt lại sau mỗi 30 ngày",
+    "rule2Desc": "Hết mỗi chu kỳ 30 ngày, hạn mức mới được cấp và lượt trả phí chưa dùng sẽ hết hạn (không cộng dồn). Lượt thưởng kênh Telegram & WhatsApp cùng lượt thưởng giới thiệu không bao giờ hết hạn.",
+    "rule3Title": "Cấp theo từng tháng với gói Quý & Năm",
+    "rule3Desc": "Gói 3 tháng và 12 tháng cấp lượt theo từng chu kỳ 30 ngày (300 / 1.000 / 3.000 mỗi tháng) chứ không cấp dồn một lần.",
+    "apiPricingBtn": "Bảng giá API"
   },
   "blog": {
     "badge": "Nhật Ký Tveezal BG",
@@ -932,7 +964,7 @@
     "post1Cta": "Trải nghiệm ngay",
     "post2Tag": "Mẹo Bán Hàng TMĐT",
     "post2Title": "Tăng Tỷ Lệ Chốt Đơn Shopify & Amazon Nhờ Phông Nền Trắng Tinh Khiết",
-    "post2Body": "Ảnh tách nền sản phẩm sạch sẽ gia tăng niềm tin người mua và đáp ứng trọn vẹn quy chuẩn khắt khe từ sàn thương mại điện tử. Xem cách xử lý lô 10 ảnh giúp chủ shop tiết kiệm hàng giờ chỉnh tay.",
+    "post2Body": "Ảnh tách nền sản phẩm sạch sẽ gia tăng niềm tin người mua và đáp ứng trọn vẹn quy chuẩn khắt khe từ sàn thương mại điện tử. Xem cách xử lý lô 5 ảnh giúp chủ shop tiết kiệm hàng giờ chỉnh tay.",
     "post2Cta": "Khám phá Gói VIP"
   },
   "privacy": {
@@ -957,7 +989,7 @@
     "sec1Title": "1. Chấp nhận Điều khoản & Thỏa thuận",
     "sec1Body": "Khi truy cập trang web này hoặc sử dụng công cụ xóa phông nền và chỉnh ảnh studio, bạn đồng ý tuân thủ các Điều khoản và Điều kiện tại đây. Nếu không đồng ý với bất kỳ phần nào, vui lòng ngừng sử dụng dịch vụ.",
     "sec2Title": "2. Lượt sử dụng, Thẻ VIP & Thanh toán",
-    "sec2Body": "Tveezal BG cung cấp 5 ảnh tách nền HD miễn phí mỗi ngày cho khách truy cập và các thẻ VIP mua một lần tùy chọn cho nhu cầu hạn mức tháng lớn hơn cùng tải lên lô 10 ảnh. Thẻ VIP không tự động trừ tiền và không hoàn tiền khi lượt đã được sử dụng.",
+    "sec2Body": "Tveezal BG cung cấp 5 ảnh tách nền HD miễn phí mỗi ngày cho khách truy cập và các thẻ VIP mua một lần tùy chọn cho nhu cầu hạn mức tháng lớn hơn cùng tải lên lô 5 ảnh. Thẻ VIP không tự động trừ tiền và không hoàn tiền khi lượt đã được sử dụng.",
     "sec3Title": "3. Quyền Sở hữu Trí tuệ của Người dùng",
     "sec3Body": "Bạn giữ 100% bản quyền, quyền thương mại và toàn quyền sở hữu đối với mọi bức ảnh gốc cũng như ảnh tách nền PNG hoặc JPG đã xuất qua Tveezal BG.",
     "sec4Title": "4. Hành vi Bị cấm & Sử dụng Hợp lý",
@@ -969,7 +1001,7 @@
     "badge": "Về Tveezal BG",
     "h1": "Xây Dựng Để Tách Nền Ảnh Nhanh & Đủ Độ Nét Gốc",
     "p1": "Tveezal BG ra đời dành cho chủ shop trực tuyến, tiệm ảnh thẻ, nhà sáng tạo nội dung và mọi người dùng muốn có ảnh tách nền gọn gàng ở chuẩn 100% HD Gốc mà không phải trả hóa đơn phần mềm đắt đỏ hằng tháng.",
-    "p2": "Nhờ khả năng chỉnh sửa tức thì trên trình duyệt, bộ mẫu Trắng Tinh Khiết (#FFFFFF) và Xanh Hộ Chiếu, xử lý hàng loạt VIP 10 ảnh cùng kết nối Bot Telegram @TveezalBgBot đồng bộ, mọi quy trình ảnh đều trở nên đơn giản, riêng tư và nhanh chóng.",
+    "p2": "Nhờ khả năng chỉnh sửa tức thì trên trình duyệt, bộ mẫu Trắng Tinh Khiết (#FFFFFF) và Xanh Hộ Chiếu, xử lý hàng loạt VIP 5 ảnh cùng kết nối Bot Telegram @TveezalBgBot đồng bộ, mọi quy trình ảnh đều trở nên đơn giản, riêng tư và nhanh chóng.",
     "cta": "Bắt đầu Xóa Phông Nền"
   },
   "contact": {
@@ -1057,12 +1089,12 @@
     },
     "bulk-background-remover": {
       "badge": "Chế độ Lô VIP",
-      "h1": "Xóa Phông Nền Hàng Loạt Tới 10 Ảnh Cùng Lúc",
-      "subtitle": "Tải lên và làm sạch cùng lúc 10 ảnh danh mục sản phẩm, xe cộ hoặc chân dung trong một lô đồng bộ — giữ nguyên vẹn độ nét 100% Full-HD Gốc cho mọi tệp.",
-      "imageAlt": "10 ảnh tách nền sản phẩm sắp xếp trên lưới trong suốt trong Chế độ Lô VIP",
+      "h1": "Xóa Phông Nền Hàng Loạt Tới 5 Ảnh Cùng Lúc",
+      "subtitle": "Tải lên và làm sạch cùng lúc 5 ảnh danh mục sản phẩm, xe cộ hoặc chân dung trong một lô đồng bộ — giữ nguyên vẹn độ nét 100% Full-HD Gốc cho mọi tệp.",
+      "imageAlt": "5 ảnh tách nền sản phẩm sắp xếp trên lưới trong suốt trong Chế độ Lô VIP",
       "highlights": [
         {
-          "title": "10 Ảnh Tải Lên Đồng Thời",
+          "title": "5 Ảnh Tải Lên Đồng Thời",
           "desc": "Ngừng tách từng mã hàng lẻ tẻ — xử lý cả bộ sưu tập trong một hàng đợi duy nhất."
         },
         {
@@ -1074,10 +1106,10 @@
           "desc": "Chuẩn hóa đồng bộ bộ ảnh sàn TMĐT cho Amazon, Flipkart và Shopify."
         }
       ],
-      "longCopyHeading": "Mở Rộng Quy Mô Gian Hàng TMĐT & Sản Xuất Danh Mục Với Chế Độ Lô 10 Ảnh",
+      "longCopyHeading": "Mở Rộng Quy Mô Gian Hàng TMĐT & Sản Xuất Danh Mục Với Chế Độ Lô 5 Ảnh",
       "longCopy": [
         "Khi tung ra bộ sưu tập thời trang mới, dòng giày dép theo mùa, gian hàng đồ điện tử hay danh sách xe đã qua sử dụng, việc xóa nền cho năm mươi đến hai trăm bức ảnh theo kiểu tải từng tệp một tiêu tốn nguyên một ngày làm việc. Chuyển cửa sổ liên tục và chờ đợi từng lượt tải khiến tiến độ lên kệ chậm lại ngay thời điểm doanh thu phụ thuộc vào tốc độ.",
-        "Chế độ Lô VIP của Tveezal BG xóa bỏ thao tác lặp lại bằng cách cho phép bạn chọn và xếp hàng tối đa 10 ảnh JPG, PNG hoặc WEBP độ nét cao cùng lúc trong một lượt chạy. Mọi ảnh trong lô đều bảo toàn 100% chi tiết camera gốc mà không làm nhòe chữ nhỏ trên bao bì.",
+        "Chế độ Lô VIP của Tveezal BG xóa bỏ thao tác lặp lại bằng cách cho phép bạn chọn và xếp hàng tối đa 5 ảnh JPG, PNG hoặc WEBP độ nét cao cùng lúc trong một lượt chạy. Mọi ảnh trong lô đều bảo toàn 100% chi tiết camera gốc mà không làm nhòe chữ nhỏ trên bao bì.",
         "Thay vì tính phí doanh nghiệp đắt đỏ trên từng ảnh hay tự động gia hạn hằng tháng, các thẻ VIP trả một lần của chúng tôi có giá từ ₹69/tháng (VIP Basic cho 1.000 ảnh), ₹119/tháng (VIP Plus cho 2.500 ảnh) và ₹199/tháng (VIP Pro Studio cho 5.000 ảnh), đồng bộ liền mạch giữa máy tính và Telegram @TveezalBgBot.",
         "Hãy tận dụng xử lý hàng loạt để đồng bộ ảnh giày dép, mỹ phẩm, đồng hồ, nội thất, hành lý và xe trưng bày trên cùng khung Trắng Tinh Khiết (#FFFFFF) hoặc thẻ sản phẩm PNG trong suốt cho Shopify, Meesho, Etsy và catalogue PDF.",
         "Mọi ảnh xử lý trong phiên lô đều được ưu tiên tốc độ dựng hình, không dính quảng cáo trong Studio Editor, không tự gia hạn ngoài ý muốn và tự động dọn bộ nhớ đệm theo thời gian thực để mẫu sản phẩm mới luôn được bảo mật tuyệt đối."
@@ -1085,11 +1117,11 @@
       "faqs": [
         {
           "q": "Tôi có thể tải lên bao nhiêu ảnh trong một lô VIP?",
-          "a": "Thành viên VIP Basic, VIP Plus và VIP Pro có thể tải lên và xử lý đồng thời tối đa 10 ảnh độ phân giải cao trong mỗi lô."
+          "a": "Thành viên VIP Basic, VIP Plus và VIP Pro có thể tải lên và xử lý đồng thời tối đa 5 ảnh độ phân giải cao trong mỗi lô."
         },
         {
           "q": "Chế độ hàng loạt có nén hay hạ kích thước ảnh PNG xuất ra không?",
-          "a": "Không bao giờ. Từng ảnh tách nền trong lô 10 ảnh đều giữ 100% độ phân giải gốc và độ sắc nét đường biên."
+          "a": "Không bao giờ. Từng ảnh tách nền trong lô 5 ảnh đều giữ 100% độ phân giải gốc và độ sắc nét đường biên."
         },
         {
           "q": "Các gói xử lý lô VIP có tự động trừ tiền mỗi tháng không?",
@@ -1100,7 +1132,7 @@
           "a": "Có! Liên kết tài khoản Google và Telegram sẽ chia sẻ quyền xử lý lô hằng tháng và quỹ lượt sử dụng mượt mà trên cả hai nền tảng."
         }
       ],
-      "ctaLabel": "Bắt Đầu Xử Lý Lô 10 Ảnh (VIP)"
+      "ctaLabel": "Bắt Đầu Xử Lý Lô 5 Ảnh (VIP)"
     },
     "ecommerce-background-remover": {
       "badge": "Amazon • Flipkart • Shopify",
@@ -1126,7 +1158,7 @@
         "Người mua hàng trực tuyến lướt kết quả tìm kiếm cực nhanh và thường nhấn vào những sản phẩm có ảnh đại diện phô bày chi tiết sống động trên nền Trắng Tinh Khiết (#FFFFFF) thoáng sạch. Các sàn lớn áp đặt bộ lọc kiểm duyệt nền trắng rất gắt gao đối với ảnh chính, từ chối ảnh mặt bàn tối hay phòng kho ám vàng ngay trước khi sản phẩm kịp hiển thị.",
         "Tveezal BG trang bị cho nhà bán lẻ, thương hiệu D2C và cửa hàng boutique một không gian trình duyệt tốc độ cao thiết kế theo đúng tiêu chuẩn sàn TMĐT. Chỉ cần tải lên ảnh chụp bằng điện thoại của mỹ phẩm, chai dưỡng da thủy tinh, túi da, giày hoặc đồ gia dụng để thấy mặt bàn lộn xộn biến mất trong vài giây.",
         "Chuyển thẳng sang Trắng Tinh Khiết (#FFFFFF) cho ảnh chính Amazon và Flipkart, xuất PNG trong suốt đặt vào banner khuyến mãi Shopify theo mùa, hoặc bật Bóng Đổ Chân Thực để chai gốm và đồng hồ giữ độ bám bề mặt 3D tự nhiên.",
-        "Cần cập nhật hàng loạt mã SKU theo mùa? Chế độ Lô VIP từ ₹69/tháng cho phép người bán xử lý tối đa 10 góc chụp sản phẩm trong một lần chạy ở nguyên độ phân giải HD gốc, cắt giảm mạnh chi phí chụp sửa thuê ngoài.",
+        "Cần cập nhật hàng loạt mã SKU theo mùa? Chế độ Lô VIP từ ₹69/tháng cho phép người bán xử lý tối đa 5 góc chụp sản phẩm trong một lần chạy ở nguyên độ phân giải HD gốc, cắt giảm mạnh chi phí chụp sửa thuê ngoài.",
         "Với 5 ảnh tách nền miễn phí mỗi ngày ngay trên trình duyệt cùng đồng bộ đa thiết bị trong @TveezalBgBot trên Telegram, đội ngũ TMĐT xuất bản gian hàng sạch đẹp mỗi ngày mà vẫn bảo mật tuyệt đối mẫu hàng chưa ra mắt."
       ],
       "faqs": [
@@ -1144,7 +1176,7 @@
         },
         {
           "q": "Cách nhanh nhất để chỉnh sửa hàng chục mã hàng SKU là gì?",
-          "a": "Kích hoạt một gói VIP từ ₹69/tháng để mở khóa Xử lý Hàng loạt 10 Ảnh và hàng đợi ưu tiên studio."
+          "a": "Kích hoạt một gói VIP từ ₹69/tháng để mở khóa Xử lý Hàng loạt 5 Ảnh và hàng đợi ưu tiên studio."
         }
       ],
       "ctaLabel": "Làm Sạch Ảnh Sản Phẩm Ngay"
@@ -1211,7 +1243,7 @@
           "desc": "Giữ lại độ phản chiếu tự nhiên trên nắp capo và lưới tản nhiệt mạ crôm."
         },
         {
-          "title": "Hỗ Trợ Xử Lý Lô 10 Ảnh Xe",
+          "title": "Hỗ Trợ Xử Lý Lô 5 Ảnh Xe",
           "desc": "Làm sạch trọn bộ ảnh chụp vòng quanh xe cùng lúc với Chế độ Lô VIP."
         }
       ],
@@ -1220,7 +1252,7 @@
         "Các sàn mua bán ô tô, đại lý xe lướt chính hãng, cửa hàng mô tô và hãng cho thuê xe hiểu rõ rằng ảnh studio sạch đẹp giúp bán xe nhanh hơn và tạo dựng uy tín cao hơn hẳn những tấm hình chụp vội vướng đường dây điện, cọc tiêu cam, xe tải đỗ kế bên và nền bê tông loang lổ.",
         "Tveezal BG cho phép thợ ảnh đại lý chụp nhanh bộ ảnh vòng quanh xe ngay ngoài bãi, tải lên hoặc kéo thả vào trang này để xóa sạch hàng rào, biển hiệu và bối cảnh rối mắt trong 3 đến 6 giây — giữ trọn gai lốp, nan mâm đúc hợp kim, giá nóc và màu sơn bóng bẩy.",
         "Xuất xe hơi và xe máy đã tách thành file PNG trong suốt để ghép lên khung nền showroom chuẩn của đại lý, phủ nền Trắng Tinh Khiết hoặc Đen Than Chì cho trang rao vặt, hoặc kéo thanh làm mờ phông nền DSLR để làm dịu bãi xe thực tế mà thân xe vẫn sắc nét tuyệt đối.",
-        "Các đại lý đăng tải nhiều góc ngoại thất và nội thất mỗi ngày có thể kích hoạt Chế độ Lô VIP từ ₹69/tháng để làm sạch tới 10 ảnh xe mỗi lượt ở đủ độ phân giải HD gốc, giảm đáng kể chi phí thuê chỉnh ảnh.",
+        "Các đại lý đăng tải nhiều góc ngoại thất và nội thất mỗi ngày có thể kích hoạt Chế độ Lô VIP từ ₹69/tháng để làm sạch tới 5 ảnh xe mỗi lượt ở đủ độ phân giải HD gốc, giảm đáng kể chi phí thuê chỉnh ảnh.",
         "Dù vận hành cửa hàng xe máy địa phương hay quản lý kho xe liên vùng qua web và Telegram @TveezalBgBot, mọi hình ảnh đều xuất nhanh không logo chìm và không cần vẽ vùng chọn thủ công."
       ],
       "faqs": [
@@ -1233,8 +1265,8 @@
           "a": "Mọi ảnh xuất ra giữ 100% kích thước gốc của máy ảnh (hỗ trợ Full-HD và 4K) nên khách mua phóng to soi chi tiết trên trang rao vặt vẫn rõ nét."
         },
         {
-          "q": "Tôi có thể xóa phông cho trọn bộ 10 ảnh chụp quanh xe cùng lúc không?",
-          "a": "Có! Nâng cấp bất kỳ gói VIP nào từ ₹69/tháng để mở khóa Chế độ Lô 10 Ảnh."
+          "q": "Tôi có thể xóa phông cho trọn bộ 5 ảnh chụp quanh xe cùng lúc không?",
+          "a": "Có! Nâng cấp bất kỳ gói VIP nào từ ₹69/tháng để mở khóa Chế độ Lô 5 Ảnh."
         },
         {
           "q": "Tính năng làm mờ nền có hiệu quả cho ảnh xe chụp ngoài trời không?",
@@ -1292,6 +1324,68 @@
     }
   },
   "nav": {
-    "removeBackground": "Xóa nền"
+    "removeBackground": "Xóa nền",
+    "apiPlans": "Gói API"
+  },
+  "apiPricing": {
+    "badge": "API Lập trình viên · 100% HD Gốc",
+    "h1": "Bảng giá API minh bạch & dễ dự đoán",
+    "subtitle": "Tự động xóa nền chuẩn 100% HD gốc trong ứng dụng hoặc cửa hàng của bạn. Chuyển đổi INR (₹) và USD ($), tiết kiệm hơn với gói Quý hoặc Năm.",
+    "backToUserPlans": "Quay lại Gói Người dùng",
+    "starterName": "API Starter",
+    "starterDesc": "Cho ứng dụng độc lập, bản thử nghiệm và dự án tự động.",
+    "starterQuota": "500 lượt gọi API / tháng (~17/ngày TB)",
+    "starterRpm": "Giới hạn 15 RPM",
+    "starterCta": "Chọn API Starter",
+    "growthName": "API Growth",
+    "growthDesc": "Cho cửa hàng thực tế, luồng SaaS và đội ngũ phát triển.",
+    "growthQuota": "1.500 lượt gọi API / tháng (~50/ngày TB)",
+    "growthRpm": "Giới hạn 30 RPM",
+    "growthCta": "Chọn API Growth",
+    "scaleName": "API Scale",
+    "scaleDesc": "Giá tốt nhất mỗi lượt gọi cho danh mục & nền tảng lớn.",
+    "scaleQuota": "4.000 lượt gọi API / tháng (~133/ngày TB)",
+    "scaleRpm": "Giới hạn 60 RPM",
+    "scaleCta": "Chọn API Scale",
+    "bestValueCallTag": "Giá tốt nhất mỗi lượt gọi",
+    "sharedFeat1": "Phản hồi PNG & WebP chuẩn 100% HD gốc",
+    "sharedFeat2": "Cấp theo chu kỳ 30 ngày — không khóa theo ngày",
+    "sharedFeat3": "Endpoint REST xác thực bằng khóa API",
+    "sharedFeat4": "Tự động xóa ảnh tải lên, không lưu trữ",
+    "resetRpmNote": "Chu kỳ 30 ngày · lượt chưa dùng đặt lại hàng tháng (không cộng dồn) · áp dụng RPM",
+    "totalCallsAcrossPeriod": "Tổng {total} lượt gọi trong {months} tháng ({monthly}/tháng)",
+    "rulesHeading": "Cách hoạt động của lượt gọi API, đặt lại & RPM",
+    "rulesSub": "Hạn mức rõ ràng theo chu kỳ 30 ngày và giới hạn tốc độ ổn định.",
+    "rule1Title": "Cấp theo từng chu kỳ 30 ngày",
+    "rule1Desc": "Lượt gọi API (500, 1.500 hoặc 4.000) được cấp cho mỗi chu kỳ 30 ngày. Ở gói Quý và Năm, lượt được cấp theo từng tháng—con số mỗi ngày (~17, ~50, ~133/ngày) chỉ là mức trung bình.",
+    "rule2Title": "Đặt lại sau mỗi 30 ngày (không cộng dồn)",
+    "rule2Desc": "Cuối mỗi chu kỳ 30 ngày, hạn mức tháng mới được cấp và lượt gọi API chưa dùng sẽ hết hạn, không cộng dồn sang chu kỳ sau.",
+    "rule3Title": "Áp dụng giới hạn tốc độ RPM",
+    "rule3Desc": "Giới hạn yêu cầu mỗi phút (RPM) đảm bảo độ trễ thấp: 15 RPM cho API Starter, 30 RPM cho API Growth và 60 RPM cho API Scale.",
+    "faqBadge": "Câu hỏi thường gặp về API",
+    "faqHeading": "Giải đáp về Bảng giá API",
+    "faqSub": "Thông tin về đặt lại 30 ngày, giới hạn RPM, ưu đãi gói Quý/Năm và thanh toán.",
+    "faqs": [
+      {
+        "q": "1. Lượt gọi API chưa dùng có cộng dồn sang tháng sau không?",
+        "a": "Không. Lượt gọi được cấp theo chu kỳ 30 ngày và phần chưa dùng sẽ đặt lại khi chu kỳ mới bắt đầu."
+      },
+      {
+        "q": "2. Giới hạn RPM của mỗi gói API là bao nhiêu?",
+        "a": "API Starter là 15 RPM, API Growth là 30 RPM và API Scale là 60 RPM."
+      },
+      {
+        "q": "3. Gói Quý và Năm cấp lượt gọi như thế nào?",
+        "a": "Được cấp theo từng tháng mỗi chu kỳ 30 ngày (500 / 1.500 / 4.000 mỗi tháng) và đặt lại hàng tháng."
+      },
+      {
+        "q": "4. Gói Quý và Năm tiết kiệm được bao nhiêu?",
+        "a": "Gói Quý tiết kiệm ₹98 ($1.48)–₹398 ($4.98); gói Năm tiết kiệm ₹739 ($10.89)–₹2,889 ($36.89)."
+      },
+      {
+        "q": "5. Ảnh gửi qua API có bị lưu lại không?",
+        "a": "Không bao giờ. Ảnh chỉ dùng để tách nền và tự động xóa ngay sau khi trả kết quả."
+      }
+    ]
   }
 }

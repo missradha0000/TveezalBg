@@ -27,18 +27,31 @@
     "popularToolsTitle": "Popüler Araçlar & Telegram",
     "legalSupportTitle": "Yasal & Destek",
     "telegramBotLink": "Telegram Botu (@TveezalBgBot)",
-    "claimChannelReward": "Kanal Ödülünü Al (+2)",
+    "claimChannelReward": "Telegram Kanalı: Emotch Deals (@emotch)",
     "navTelegramBot": "Telegram Botu",
     "breadcrumbAria": "İçerik haritası",
-    "cookieBannerText": "Seçtiğiniz dili hatırlamak ve düzenleme alanını hızlı tutmak için zorunlu bir tercih çerezi kullanıyoruz. Yüklenen fotoğraflar işlemden hemen sonra otomatik olarak silinir.",
-    "cookieAccept": "Tercihleri Kabul Et",
+    "cookieBannerText": "Dil tercihi, çalışma alanı durumu ve kayıt olmadan ücretsiz 5 görsel limitini veya kredi bakiyesini takip etmek için zorunlu depolama/çerezler kullanıyoruz. İsteğe bağlı analiz ve reklam çerezleri Tveezal BG’yi ücretsiz tutmamıza yardımcı olur.",
+    "cookieAccept": "Tümünü Kabul Et",
     "cookieLearnMore": "Gizlilik Politikası",
-    "softAppDesc": "%100 Orijinal HD Şeffaf PNG dekupe çıktıları, Saf Beyaz e-ticaret ürün arka planları, Pasaport Mavisi vesikalık fotoğraflar ve 10 görsellik grup işleme sunan ücretsiz çevrimiçi arka plan kaldırıcı.",
+    "softAppDesc": "%100 Orijinal HD Şeffaf PNG dekupe çıktıları, Saf Beyaz e-ticaret ürün arka planları, Pasaport Mavisi vesikalık fotoğraflar ve 5 görsellik grup işleme sunan ücretsiz çevrimiçi arka plan kaldırıcı.",
     "shareBtn": "Paylaş",
     "shareTveezal": "Tveezal BG'yi Paylaş",
     "shareWebsite": "Web Sitesini Paylaş",
     "shareTitle": "Tveezal BG – Ücretsiz %100 Orijinal HD Arka Plan Kaldırıcı",
-    "openMenuAria": "Menüyü aç"
+    "openMenuAria": "Menüyü aç",
+    "cookieTitle": "Çerez ve Gizlilik Bildirimi",
+    "cookiePhotoNote": "Yüklenen fotoğraflar yalnızca arka planı kaldırmak için işlenir ve otomatik olarak silinir.",
+    "cookieEssentialOnly": "Yalnızca Zorunlu",
+    "cookieManage": "Tercihleri Yönet",
+    "cookieSavePrefs": "Tercihleri Kaydet",
+    "cookieTermsLink": "Koşullar",
+    "cookiePrefEssentialTitle": "Zorunlu Depolama ve Çerezler",
+    "cookiePrefEssentialDesc": "Dil, çalışma alanı durumu ve ücretsiz 5 görsel limiti / kredi bakiyesi.",
+    "cookiePrefAnalyticsTitle": "Analitik",
+    "cookiePrefAnalyticsDesc": "Hızı ve kararlılığı artırmak için anonim kullanım verileri.",
+    "cookiePrefAdsTitle": "Reklamlar",
+    "cookiePrefAdsDesc": "Ücretsiz HD araçları erişilebilir tutmak için alakalı reklamlar (Google AdSense dahil).",
+    "cookieAlwaysOn": "Her zaman açık"
   },
   "meta": {
     "home": {
@@ -48,7 +61,7 @@
     },
     "features": {
       "title": "Arka Plan Kaldırma Özellikleri & Toplu İşlem – Tveezal BG",
-      "metaDescription": "Tveezal BG özellikleri: %100 Orijinal HD, 10’lu toplu mod, Amazon, Flipkart, Shopify & Meesho ayarları, Hindistan/ABD vesikalık ve API bekleme listesi.",
+      "metaDescription": "Tveezal BG özellikleri: %100 Orijinal HD, 5’lu toplu mod, Amazon, Flipkart, Shopify & Meesho ayarları, Hindistan/ABD vesikalık ve API bekleme listesi.",
       "breadcrumbLabel": "Özellikler"
     },
     "pricing": {
@@ -87,8 +100,8 @@
       "breadcrumbLabel": "Mavi Arka Plan Vesikalık"
     },
     "bulk-background-remover": {
-      "title": "Toplu Arka Plan Kaldırma (10 Fotoğraf) – Tveezal BG",
-      "metaDescription": "Tek grupta 10 adede kadar ürün, araç veya portre fotoğrafını %100 Orijinal HD çözünürlükte işleyin. Tveezal BG VIP Grup Modu ile katalog sürenizi kısaltın.",
+      "title": "Toplu Arka Plan Kaldırma (5 Fotoğraf) – Tveezal BG",
+      "metaDescription": "Tek grupta 5 adede kadar ürün, araç veya portre fotoğrafını %100 Orijinal HD çözünürlükte işleyin. Tveezal BG VIP Grup Modu ile katalog sürenizi kısaltın.",
       "breadcrumbLabel": "Toplu Arka Plan Kaldırma"
     },
     "ecommerce-background-remover": {
@@ -110,6 +123,11 @@
       "title": "Dijital İmza Arka Plan Kaldırıcı HD – Tveezal BG",
       "metaDescription": "Kağıt üzerindeki tükenmez kalem imzalarını PDF sözleşmeler, faturalar ve resmi formlar için %100 Orijinal HD net Şeffaf PNG'ye ücretsiz dönüştürün.",
       "breadcrumbLabel": "İmza Dekupe"
+    },
+    "api-pricing": {
+      "title": "API Fiyatlandırma ve Geliştirici Planları – Tveezal BG",
+      "metaDescription": "INR ve USD cinsinden Tveezal BG API fiyatlarını inceleyin: API Starter (500), API Growth (1.500) ve API Scale (4.000 çağrı/ay) Aylık, 3 Aylık ve Yıllık planlarla.",
+      "breadcrumbLabel": "API Planları"
     }
   },
   "auth": {
@@ -122,7 +140,7 @@
     "creditsLeft": "{count, plural, =0 {0 HD kredi kaldı} one {1 HD kredi kaldı} other {# HD kredi kaldı}}",
     "walletLabel": "Davet Cüzdanı:",
     "channelClaimed": "Telegram Kanalı Alındı (+2)",
-    "joinChannelBtn": "Telegram Kanalına Katıl (+2 Kredi)",
+    "joinChannelBtn": "Telegram Kanalı: Emotch Deals (@emotch)",
     "referralsMenuBtn": "Davetlerim & Ödüller",
     "upgradeVipBtn": "VIP Pro'ya Yükselt",
     "logout": "Çıkış Yap"
@@ -160,7 +178,7 @@
     "heroSubtitle": "Herhangi bir portreyi, ürün çekimini, aracı veya logoyu hesap açmadan doğrudan tarayıcınızda net Şeffaf PNG ya da stüdyo beyaz ve mavi arka plana dönüştürün.",
     "dropHint": "Buraya bir fotoğraf sürükleyin veya şu tuşlarla yapıştırın",
     "uploadBtn": "Görsel yükle",
-    "telegramReward": "@EMOTCH Telegram Kanalına Katıl (+2 Kredi)",
+    "telegramReward": "Telegram Kanalı: Emotch Deals (@emotch)",
     "originalLabel": "Orijinal",
     "removedLabel": "Arka Plan Kaldırıldı",
     "heroImageAlt": "Tveezal BG üzerinde portre arka plan kaldırma öncesi ve sonrası karşılaştırması",
@@ -309,13 +327,13 @@
       },
       {
         "title": "₹69'dan Başlayan Tek Seferlik VIP",
-        "desc": "Zorunlu otomatik ödeme olmadan tek grupta 10 görsellik toplu yükleme özelliğini açın."
+        "desc": "Zorunlu otomatik ödeme olmadan tek grupta 5 görsellik toplu yükleme özelliğini açın."
       }
     ],
-    "bulkHeading": "Tek grupta 10 fotoğrafa kadar işleyin",
-    "bulkBody": "Katalog görsellerini tek tek yüklemeyi bırakın. Tek bir VIP grubunda 10 adede kadar ürün, portre veya envanter fotoğrafını %100 orijinal çözünürlüğü koruyarak birlikte temizleyin.",
+    "bulkHeading": "Tek grupta 5 fotoğrafa kadar işleyin",
+    "bulkBody": "Katalog görsellerini tek tek yüklemeyi bırakın. Tek bir VIP grubunda 5 adede kadar ürün, portre veya envanter fotoğrafını %100 orijinal çözünürlüğü koruyarak birlikte temizleyin.",
     "bulkBtn": "Görselleri Yükle (VIP)",
-    "bulkGridAlt": "10 ürünlük toplu arka plan kaldırma vitrin ızgarası",
+    "bulkGridAlt": "5 ürünlük toplu arka plan kaldırma vitrin ızgarası",
     "testimonialsHeading": "Satıcıların, stüdyoların ve içerik üreticilerinin tercihi",
     "testimonialsSub": "Ekiplerin günlük yaratıcı işlerde Tveezal BG'yi nasıl kullandığını gösteren örnek değerlendirmeler.",
     "testimonials": [
@@ -380,7 +398,7 @@
       },
       {
         "q": "11. Aynı anda çok sayıda fotoğrafın arka planını kaldırmam gerekirse ne olur?",
-        "a": "Aylık ₹69'dan başlayan VIP planlar 10 Görsellik Grup Modunu açarak tek seferde 10 fotoğrafa kadar işlem yapmanızı sağlar."
+        "a": "Aylık ₹69'dan başlayan VIP planlar 5 Görsellik Grup Modunu açarak tek seferde 5 fotoğrafa kadar işlem yapmanızı sağlar."
       },
       {
         "q": "12. Sorularım veya geri bildirimlerim için destek ekibine nasıl ulaşırım?",
@@ -406,14 +424,17 @@
         "href": "/tr/arka-plan-bulaniklastirma"
       },
       {
-        "label": "10 Fotoğraflı Toplu Mod",
+        "label": "5 Fotoğraflı Toplu Mod",
         "href": "/tr/toplu-arka-plan-kaldirma"
       },
       {
         "label": "Stüdyo Günlüğü",
         "href": "/tr/blog"
       }
-    ]
+    ],
+    "officialChannelsLabel": "Emotch Deals · Alışveriş Fırsatları",
+    "telegramChannelLink": "Telegram Kanalı: Emotch Deals (@emotch)",
+    "whatsappChannelLink": "WhatsApp Kanalı: Emotch Deals"
   },
   "editor": {
     "processingAlt": "İşleniyor",
@@ -462,14 +483,14 @@
   },
   "modals": {
     "vipTitle": "VIP Özel Özelliği",
-    "vipDesc": "10 Görsellik Toplu İşleme, Sınırsız HD İndirme ve Reklamsız Stüdyo deneyimi VIP Pro üyelere özeldir.",
+    "vipDesc": "5 Görsellik Toplu İşleme, Sınırsız HD İndirme ve Reklamsız Stüdyo deneyimi VIP Pro üyelere özeldir.",
     "vipBtn": "VIP Fiyatlarını Görüntüle",
     "refTitle": "Davetler & Ödüller",
-    "refSub": "+2 kredi kazanmak için @EMOTCH Telegram kanalımıza katılın!",
+    "refSub": "Günlük alışveriş fırsatları için Telegram ve WhatsApp üzerindeki Emotch Deals kanallarımıza katılın.",
     "refChannelStatus": "Telegram Kanalı Durumu:",
     "refJoined": "Katıldı (+2 Kredi Eklendi)",
     "refNotJoined": "Henüz Katılmadı",
-    "refClaimBtn": "Telegram Kanalına (@EMOTCH) Katıl & +2 Kredi Al",
+    "refClaimBtn": "Telegram Kanalı: Emotch Deals (@emotch)",
     "refInviteLabel": "Özel Davet Bağlantınız:",
     "copyBtn": "Kopyala",
     "payTitle": "VIP Ödemesini Tamamla",
@@ -524,12 +545,12 @@
     "block2CtaSecondary": "Arka Plan Bulanıklaştır",
     "block3Alt": "Grup Dekupe Vitrini",
     "block3Badge": "%100 Orijinal HD Dekupe",
-    "block3Title": "Gerçek %100 Orijinal HD Kalite & 10 Fotoğraflı VIP Grup Modu",
+    "block3Title": "Gerçek %100 Orijinal HD Kalite & 5 Fotoğraflı VIP Grup Modu",
     "block3P1": "Çıktılarınızı küçülten veya yoğun biçimde sıkıştıran sıradan ücretsiz araçların aksine, Tveezal BG orijinal çözünürlüğün %100'ünü (Full-HD ve 4K) korur.",
-    "block3P2": "VIP üyeler hızlı grup işleme için aynı anda 10 fotoğrafa kadar toplu yükleme yapabilir ve kredilerini @TveezalBgBot ile eşitleyebilir.",
+    "block3P2": "VIP üyeler hızlı grup işleme için aynı anda 5 fotoğrafa kadar toplu yükleme yapabilir ve kredilerini @TveezalBgBot ile eşitleyebilir.",
     "block3Bullets": [
       "Küçültme olmadan Full-HD & 4K orijinal çözünürlük koruması",
-      "10 görseli aynı anda toplu yükleme ve işleme",
+      "5 görseli aynı anda toplu yükleme ve işleme",
       "Platformlar arası Telegram bot eşitlemesi ve günlük bonus krediler",
       "Öncelikli işleme sırasına sahip reklamsız stüdyo düzenleyici"
     ],
@@ -542,17 +563,17 @@
     "comparisonRows": [
       {
         "cap": "Günlük / Aylık HD Kotası",
-        "free": "Günde 5 ücretsiz kesim",
-        "basic": "1.000 / ay (35 / gün)",
-        "plus": "2.500 / ay (85 / gün)",
-        "pro": "5.000 / ay (170 / gün)"
+        "free": "5–6 Web + Telegram Ücretsiz",
+        "basic": "300 / ay (~10/gün)",
+        "plus": "1.000 / ay (~33/gün)",
+        "pro": "3.000 / ay (~100/gün)"
       },
       {
-        "cap": "10 Fotoğraflı Toplu Mod",
+        "cap": "5 Fotoğraflı Toplu Mod",
         "free": "Tek seferde 1 görsel",
-        "basic": "Partide 10 görsele kadar",
-        "plus": "Partide 10 görsele kadar",
-        "pro": "Partide 10 görsele kadar"
+        "basic": "Partide 5 görsele kadar",
+        "plus": "Partide 5 görsele kadar",
+        "pro": "Partide 5 görsele kadar"
       },
       {
         "cap": "Reklamsız Stüdyo",
@@ -578,9 +599,9 @@
       {
         "cap": "Tek Seferlik Fiyat (Otomatik Çekim Yok)",
         "free": "Sonsuza dek ₹0",
-        "basic": "₹69 / ay",
-        "plus": "₹119 / ay",
-        "pro": "₹199 / ay"
+        "basic": "₹79 / ay ($1.99)",
+        "plus": "₹149 / ay ($3.99)",
+        "pro": "₹299 / ay ($6.99)"
       }
     ],
     "formatsHeading": "Desteklenen Biçimler, Boyutlar ve Hız Sınırları",
@@ -606,8 +627,8 @@
       },
       {
         "spec": "Eşzamanlı Toplu Kapasite",
-        "std": "1 fotoğraf (Ücretsiz) • 10 fotoğraf (VIP)",
-        "note": "VIP Basic, VIP Plus ve VIP Pro’da 10 katalog fotoğrafını tek seferde işleyin"
+        "std": "1 fotoğraf (Ücretsiz) • 5 fotoğraf (VIP)",
+        "note": "VIP Basic, VIP Plus ve VIP Pro’da 5 katalog fotoğrafını tek seferde işleyin"
       },
       {
         "spec": "Ortalama İşlem Süresi",
@@ -656,8 +677,8 @@
       },
       {
         "platform": "Flipkart",
-        "spec": "Saf Beyaz #FFFFFF • 10’lu Toplu Hazır",
-        "desc": "Flipkart Seller Hub ürün görsellerini tek partide 10’ar 10’ar hazırlayın.",
+        "spec": "Saf Beyaz #FFFFFF • 5’lu Toplu Hazır",
+        "desc": "Flipkart Seller Hub ürün görsellerini tek partide 5’ar 5’ar hazırlayın.",
         "slug": "bulk-background-remover",
         "cta": "Toplu Modu Aç"
       },
@@ -726,7 +747,7 @@
       {
         "title": "E-Ticaret & Çevrimiçi Satıcılar",
         "p1": "Amazon, Flipkart, Meesho ve Shopify satıcıları platform kurallarına uymak ve alıcı güvenini artırmak için Saf Beyaz ürün görsellerine güvenir.",
-        "p2": "Ambalaj yazılarını bozmadan tüm mağaza kataloğunu dakikalar içinde temizlemek için 10 görsellik grup aracını kullanın.",
+        "p2": "Ambalaj yazılarını bozmadan tüm mağaza kataloğunu dakikalar içinde temizlemek için 5 görsellik grup aracını kullanın.",
         "slug": "remove-white-background",
         "cta": "Mağaza Görsellerini Temizle"
       },
@@ -749,7 +770,7 @@
         "p1": "Müşteri kampanyaları, ürün maketleri, el ilanları ve dijital reklamlar hazırlarken saatler süren elle maskelemeyi ortadan kaldırın.",
         "p2": "Full-HD ve 4K çözünürlük koruması hem sosyal medya akışlarında hem de büyük baskılarda netlik sağlar.",
         "slug": "bulk-background-remover",
-        "cta": "10 Fotoğrafı Toplu İşle"
+        "cta": "5 Fotoğrafı Toplu İşle"
       },
       {
         "title": "Otomotiv & Emlak Profesyonelleri",
@@ -804,7 +825,7 @@
       },
       {
         "q": "9. Ücretsiz tekli mod ile VIP Basic, VIP Plus ve VIP Pro arasındaki fark nedir?",
-        "a": "Ücretsiz ziyaretçiler günde 5 HD tekli kesim alırken; VIP Basic (₹69), VIP Plus (₹119) ve VIP Pro (₹199) 10’lu toplu işlem, reklamsız stüdyo ve aylık 1.000–5.000 kredi açar."
+        "a": "Ücretsiz ziyaretçiler günde 5 HD tekli kesim alırken; VIP Basic (₹69), VIP Plus (₹119) ve VIP Pro (₹199) 5’lu toplu işlem, reklamsız stüdyo ve aylık 1.000–5.000 kredi açar."
       },
       {
         "q": "10. İndirmeden önce Karşılaştırmak için Basılı Tut aracı nasıl çalışır?",
@@ -843,84 +864,95 @@
     "keyFeaturesHeading": "Temel özellikler"
   },
   "pricing": {
-    "badge": "Tveezal BG VIP Fiyatları & Planlar",
-    "h1": "Profesyonel Planınızı Seçin",
-    "subtitle": "%100 Orijinal HD çıktıları, 10 görsellik grup işlemeyi, öncelikli stüdyo kuyruğunu ve Telegram bot eşitlemesini sınırsız olarak açın.",
+    "badge": "%100 Orijinal HD Arka Plan Kaldırma · Fiyatlar",
+    "h1": "Sade ve Şeffaf HD Fiyatlandırma",
+    "subtitle": "%100 Orijinal HD stüdyo kalitesinde kesimler. INR (₹) ve USD ($) arasında geçiş yapın, 3 Aylık veya Yıllık planlarla tasarruf edin.",
     "billingMonthly": "Aylık",
-    "billingQuarterly": "3 Aylık (-%15)",
-    "billingYearly": "Yıllık (-%30)",
-    "periodMonthly": "aylık",
-    "periodQuarterly": "3 aylık",
-    "periodYearly": "yıllık",
+    "billingQuarterly": "3 Aylık",
+    "billingYearly": "Yıllık (12 Ay)",
+    "periodMonthly": "ay",
+    "periodQuarterly": "3 ay",
+    "periodYearly": "12 ay",
     "currencyInr": "INR (₹)",
     "currencyUsd": "USD ($)",
-    "mostPopular": "En Popüler Seçim",
-    "basicName": "VIP Temel",
-    "basicQuota": "Aylık 1.000 HD Görsel (günlük 35'e kadar)",
-    "basicCta": "VIP Temel'i Seç",
-    "plusName": "VIP Plus",
-    "plusQuota": "Aylık 2.500 HD Görsel (günlük 85'e kadar)",
-    "plusCta": "VIP Plus'ı Seç",
-    "proName": "VIP Pro",
-    "proQuota": "Aylık 5.000 HD Görsel (günlük 170'e kadar)",
-    "proCta": "VIP Pro'yu Seç",
-    "sharedFeat1": "%100 Orijinal Full-HD Çözünürlük",
-    "sharedFeat2": "10 Görsellik Toplu Yükleme",
-    "sharedFeat3": "Reklamsız Stüdyo Deneyimi",
-    "sharedFeat4": "Web Sitesi + Telegram Eşitlemesi",
-    "faqBadge": "Faturalama & Plan Rehberi",
-    "faqHeading": "Fiyatlandırma Hakkında Sık Sorulan Sorular",
-    "faqSub": "Tek seferlik ödemeler, aylık HD kotaları, platform eşitlemesi ve kabul edilen ödeme yöntemleri hakkında net yanıtlar.",
+    "mostPopular": "En Popüler",
+    "basicName": "Starter",
+    "basicQuota": "Aylık 300 HD kredi (günlük ~10 ort.)",
+    "basicCta": "Starter Seç",
+    "plusName": "Pro",
+    "plusQuota": "Aylık 1.000 HD kredi (günlük ~33 ort.)",
+    "plusCta": "Pro Seç",
+    "proName": "Business",
+    "proQuota": "Aylık 3.000 HD kredi (günlük ~100 ort.)",
+    "proCta": "Business Seç",
+    "sharedFeat1": "%100 Orijinal HD kesimler",
+    "sharedFeat2": "30 gün esnek kullanım — günlük kilit yok",
+    "sharedFeat3": "5 görsellik toplu işleme",
+    "sharedFeat4": "Web Stüdyo + Telegram Bot senkronizasyonu",
+    "faqBadge": "Faturalama ve Kredi SSS",
+    "faqHeading": "Fiyatlandırma Hakkında Sık Sorulanlar",
+    "faqSub": "HD kredileri, 30 günlük sıfırlama, 3 aylık/yıllık tanımlama ve INR/USD ödemeleri hakkında yanıtlar.",
     "faqs": [
       {
-        "q": "1. Her ay kartımdan otomatik olarak ücret çekilecek mi?",
-        "a": "Hayır! Tüm Tveezal BG planları (Aylık, 3 Aylık ve Yıllık) sıfır otomatik çekimli tek seferlik ödemelerdir. Yalnızca siz yenilemeyi seçerseniz ödersiniz."
+        "q": "1. Starter, Pro veya Business planlarında günlük limit var mı?",
+        "a": "Hayır! Günlük kilit yoktur. Aylık 300, 1.000 veya 3.000 HD kredinizi 30 günlük döngüde dilediğiniz zaman kullanabilirsiniz."
       },
       {
-        "q": "2. Satın aldıktan sonra planımı iptal edip iade alabilir miyim?",
-        "a": "Satın alma tamamlandıktan sonra dönem ortasında iptal veya iade yapılamaz; süreniz dolana kadar aktif kalır. Otomatik yenileme olmadığı için yeni plan almamanız yeterlidir."
+        "q": "2. Kullanılmayan aylık krediler sonraki aya devreder mi?",
+        "a": "Hayır. Her 30 günlük döngü sonunda kalan plan kredileri sıfırlanır ve yeni kota tanımlanır. Ancak Telegram ve WhatsApp kanal bonus kredileri ile davet bonus kredileri asla sona ermez."
       },
       {
-        "q": "3. Aylık fotoğraf kotam nasıl işliyor?",
-        "a": "Aktif planınız yüksek hız sunmak için adil günlük kullanım sınırıyla (35 / 85 / 170) birlikte ayda 1.000 (VIP Temel), 2.500 (VIP Plus) veya 5.000 (VIP Pro) HD dekupe sunar."
+        "q": "3. 3 Aylık ve Yıllık planlarda krediler nasıl tanımlanır?",
+        "a": "Peşin toplu değil, her 30 günde bir ay ay (300 / 1.000 / 3.000) tanımlanır ve yenilenir; 3 ayda toplam 900/3.000/9.000, 12 ayda 3.600/12.000/36.000 kredi eder."
       },
       {
-        "q": "4. Kullanılmayan aylık krediler bir sonraki aya devreder mi?",
-        "a": "Aylık plan kotaları aktif 30 günlük döngü için geçerlidir ve devretmez. Ancak Davet Programımız üzerinden kazandığınız ekstra bonus kredilerin süresi asla dolmaz!"
+        "q": "4. Ücretsiz Pakette (₹0 / $0) neler var?",
+        "a": "Webde 5–6 ücretsiz HD kesim ve @TveezalBgBot ücretsiz katmanı (günde 2 + 1 kanal + benzersiz davet başına 1, süresiz)."
       },
       {
-        "q": "5. Tek bir VIP planı hem Web Sitesinde hem Telegram Botunda birlikte çalışır mı?",
-        "a": "Evet! Tek bir VIP aboneliği iki platformda aynı anda çalışır. Kota ve 10 görsellik grup erişimini paylaşmak için Google ve Telegram hesaplarınızı bağlayın."
+        "q": "5. 3 Aylık ve Yıllık ödemede ne kadar tasarruf ederim?",
+        "a": "3 Aylıkta Starter ₹38 ($0.98), Pro ₹68 ($1.98), Business ₹148 ($2.98); Yıllıkta ₹299 ($6.89), ₹539 ($14.89), ₹1.089 ($24.89) tasarruf edersiniz."
       },
       {
-        "q": "6. Ay ortasında VIP Temel'den VIP Plus veya VIP Pro'ya geçersem ne olur?",
-        "a": "Üst pakete geçtiğinizde yeni günlük ve aylık HD kotalarınız anında açılır ve hemen daha fazla görsel işleyebilirsiniz."
+        "q": "6. Hangi planlarda Öncelikli Sıra bulunur?",
+        "a": "Pro (En Popüler) ve Business planları hızlı HD işleme için Öncelikli Sıra içerir."
       },
       {
-        "q": "7. Hindistan'da ve uluslararası alanda hangi ödeme yöntemleri kabul ediliyor?",
-        "a": "Hindistan'da Razorpay üzerinden anında UPI ve tüm Banka/Kredi kartlarını kabul ediyoruz. Uluslararası kullanıcılar PayPal ve tüm büyük kartlarla ödeyebilir."
+        "q": "7. Otomatik yenileme (auto-debit) var mı?",
+        "a": "Hayır. Tüm planlar seçilen dönem için tek seferlik ödemedir."
       },
       {
-        "q": "8. Gösterilen fiyatta gizli vergi veya ek ücret var mı?",
-        "a": "Gizli sürpriz yok! Fiyat kartında yazan tutar ödeme ekranındaki şeffaf toplam ücrettir."
-      },
-      {
-        "q": "9. 3 Aylık ve Yıllık planlarla ne kadar tasarruf ederim?",
-        "a": "3 Aylık ödeme aylık fiyatlara göre anında %15 tasarruf sağlarken, Yıllık ödeme en büyük %30 indirimimizi sunar."
-      },
-      {
-        "q": "10. 10 Görsellik Grup İşleme özelliğinde neler yer alıyor?",
-        "a": "Tüm VIP planlarında (Temel, Plus ve Pro) özel olarak sunulan Grup Modu, tek tek yüklemek yerine aynı anda 10 fotoğrafa kadar yükleyip temizlemenizi sağlar."
-      },
-      {
-        "q": "11. Günlük limitim dolduğunda Web Sitesi ve Telegram arasında geçiş yapabilir miyim?",
-        "a": "Günlük ve aylık kotalarınız bağlı Web + Telegram hesabınız üzerinden düzenli takip edilir ve bonus davet kredileri ihtiyaç anında her zaman hazırdır."
-      },
-      {
-        "q": "12. Ödeme makbuzumu ve VIP durumumu nasıl doğrularım?",
-        "a": "Ödeme tamamlandığı anda profil rozetiniz VIP olarak güncellenir ve güncel kredi bakiyeniz hem üst çubukta hem 3 noktalı menüde görünür."
+        "q": "8. INR ve USD için hangi ödeme yöntemleri geçerlidir?",
+        "a": "Hindistan’da Razorpay ile UPI ve kartlar (INR ₹); globalde PayPal ve uluslararası kartlar (USD $) desteklenir."
       }
-    ]
+    ],
+    "billingSaveQuarterlyTag": "%17’ye kadar tasarruf",
+    "billingSaveYearlyTag": "%31’e kadar tasarruf",
+    "bestValueTag": "Görsel başına en iyi değer",
+    "starterDesc": "İçerik üreticileri, öğrenciler ve günlük HD düzenlemeler için.",
+    "proDesc": "Aktif tasarımcılar, fotoğraf stüdyoları ve büyüyen markalar için.",
+    "businessDesc": "E-ticaret satıcıları ve yüksek hacim için görsel başına en iyi değer.",
+    "saveBadge": "Aylığa göre {amount} tasarruf",
+    "monthlyEquiv": "Aylık ortalama {amount}",
+    "totalAcrossPeriod": "{months} ayda toplam {total} ({monthly}/ay)",
+    "dualCurrencyNote": "Ayrıca {otherPrice}",
+    "monthlyResetNote": "30 günlük döngü · kullanılmayan krediler aylık sıfırlanır",
+    "priorityQueueFeat": "Öncelikli işleme sırası",
+    "freeTitle": "Ücretsiz Paket",
+    "freeBadge": "Ücretsiz Başla · Kart Gerekmez",
+    "freeWebLimit": "Webde %100 orijinal kalitede 5–6 ücretsiz HD görsel",
+    "freeTgLimit": "Telegram Bot: Günde 2 + 1 kanal katılımı + benzersiz davet başına 1 (süresiz)",
+    "freeWebCta": "Webde Ücretsiz Dene",
+    "freeTgCta": "Telegram Botunu Aç",
+    "rulesHeading": "Krediler ve Aylık Sıfırlama Nasıl Çalışır?",
+    "rulesSub": "Gizli günlük kilit olmadan net ve öngörülebilir kredi kuralları.",
+    "rule1Title": "30 günlük döngüde özgürce harcayın",
+    "rule1Desc": "Aylık 300, 1.000 veya 3.000 kredinizi 30 gün içinde dilediğiniz zaman kullanın. Günlük rakamlar (~10, ~33, ~100) yalnızca ortalamadır; günlük sınır yoktur.",
+    "rule2Title": "Kullanılmayan krediler her 30 günde sıfırlanır",
+    "rule2Desc": "Her 30 günlük döngü sonunda yeni aylık kota tanımlanır ve kalan plan kredileri devretmeden sıfırlanır. Telegram ve WhatsApp kanal bonus kredileri ile davet bonus kredileri asla sona ermez.",
+    "rule3Title": "3 Aylık ve Yıllık planlarda ay ay tanımlama",
+    "rule3Desc": "3 ve 12 aylık planlarda krediler peşin toplu verilmez; her 30 günlük döngüde ay ay (300 / 1.000 / 3.000) tanımlanır ve yenilenir.",
+    "apiPricingBtn": "API Fiyatları"
   },
   "blog": {
     "badge": "Tveezal BG Günlüğü",
@@ -932,7 +964,7 @@
     "post1Cta": "Hemen deneyin",
     "post2Tag": "E-Ticaret İpuçları",
     "post2Title": "Saf Beyaz Arka Planlarla Shopify & Amazon Satışlarını Artırma",
-    "post2Body": "Temiz ürün dekupeleri müşteri güvenini yükseltir ve pazar yeri kurallarını karşılar. Aynı anda 10 görseli toplu işlemenin mağaza sahiplerine saatler nasıl kazandırdığını keşfedin.",
+    "post2Body": "Temiz ürün dekupeleri müşteri güvenini yükseltir ve pazar yeri kurallarını karşılar. Aynı anda 5 görseli toplu işlemenin mağaza sahiplerine saatler nasıl kazandırdığını keşfedin.",
     "post2Cta": "VIP Planları İncele"
   },
   "privacy": {
@@ -957,7 +989,7 @@
     "sec1Title": "1. Koşulların Kabulü",
     "sec1Body": "Bu web sitesine erişerek veya arka plan kaldırma ve stüdyo düzenleme araçlarımızı kullanarak bu Koşullara uymayı kabul edersiniz. Herhangi bir bölümü kabul etmiyorsanız lütfen kullanımı durdurun.",
     "sec2Title": "2. Krediler, VIP Paketler & Faturalama",
-    "sec2Body": "Tveezal BG ücretsiz ziyaretçiler için günlük 5 ücretsiz HD dekupe hakkı ile daha yüksek aylık kotalar ve 10 görsellik toplu yükleme sunan isteğe bağlı tek seferlik VIP paketler sağlar. VIP paketlerde otomatik çekim yoktur.",
+    "sec2Body": "Tveezal BG ücretsiz ziyaretçiler için günlük 5 ücretsiz HD dekupe hakkı ile daha yüksek aylık kotalar ve 5 görsellik toplu yükleme sunan isteğe bağlı tek seferlik VIP paketler sağlar. VIP paketlerde otomatik çekim yoktur.",
     "sec3Title": "3. Kullanıcı Fikri Mülkiyeti & Sahipliği",
     "sec3Body": "Tveezal BG aracılığıyla oluşturduğunuz tüm orijinal fotoğraflar ve dışa aktarılan PNG ya da JPG çıktılar üzerindeki %100 telif, ticari hak ve tam mülkiyet size aittir.",
     "sec4Title": "4. Yasaklı Davranışlar & Adil Kullanım",
@@ -969,7 +1001,7 @@
     "badge": "Tveezal BG Hakkında",
     "h1": "Hızlı ve Tam Çözünürlüklü Dekupeler İçin Tasarlandı",
     "p1": "Tveezal BG; yüksek aylık yazılım faturaları ödemeden %100 Orijinal HD temiz dekupeler isteyen çevrimiçi mağaza sahipleri, kimlik fotoğraf merkezleri ve içerik üreticileri için geliştirilmiştir.",
-    "p2": "Anında tarayıcı düzenlemesi, Saf Beyaz (#FFFFFF) ve Pasaport Mavisi hazır ayarları, 10 görsellik VIP grup işleme ve @TveezalBgBot üzerinden eşitlenen Telegram erişimiyle her iş akışı hızlı ve gizli kalır.",
+    "p2": "Anında tarayıcı düzenlemesi, Saf Beyaz (#FFFFFF) ve Pasaport Mavisi hazır ayarları, 5 görsellik VIP grup işleme ve @TveezalBgBot üzerinden eşitlenen Telegram erişimiyle her iş akışı hızlı ve gizli kalır.",
     "cta": "Arka Plan Kaldırmaya Başla"
   },
   "contact": {
@@ -1057,12 +1089,12 @@
     },
     "bulk-background-remover": {
       "badge": "VIP Grup Modu",
-      "h1": "Tek Seferde 10 Fotoğrafa Kadar Toplu Arka Plan Kaldırıcı",
-      "subtitle": "Her dosyada %100 Orijinal Full-HD netliğini koruyarak 10 katalog, araç veya portre fotoğrafını tek eşzamanlı grupta yükleyip temizleyin.",
-      "imageAlt": "VIP Toplu Grup Modunda şeffaf ızgara üzerindeki 10 ürün dekupesi",
+      "h1": "Tek Seferde 5 Fotoğrafa Kadar Toplu Arka Plan Kaldırıcı",
+      "subtitle": "Her dosyada %100 Orijinal Full-HD netliğini koruyarak 5 katalog, araç veya portre fotoğrafını tek eşzamanlı grupta yükleyip temizleyin.",
+      "imageAlt": "VIP Toplu Grup Modunda şeffaf ızgara üzerindeki 5 ürün dekupesi",
       "highlights": [
         {
-          "title": "10 Eşzamanlı Yükleme",
+          "title": "5 Eşzamanlı Yükleme",
           "desc": "Ürünleri tek tek temizlemeyi bırakın — tüm koleksiyonları tek kuyrukta işleyin."
         },
         {
@@ -1074,10 +1106,10 @@
           "desc": "Amazon, Flipkart ve Shopify için eksiksiz pazar yeri serileri hazırlayın."
         }
       ],
-      "longCopyHeading": "10 Fotoğraflı Grup Modu ile E-Ticaret Vitrin ve Katalog Üretimini Hızlandırın",
+      "longCopyHeading": "5 Fotoğraflı Grup Modu ile E-Ticaret Vitrin ve Katalog Üretimini Hızlandırın",
       "longCopy": [
         "Yeni bir giyim koleksiyonu, sezonluk ayakkabı serisi, elektronik mağazası veya ikinci el araç ilanı açarken elli ya da iki yüz fotoğrafın arka planını tek tek kaldırmak bütün bir iş gününü tüketir.",
-        "Tveezal BG VIP Grup Modu, tek seferde 10 adede kadar yüksek çözünürlüklü JPG, PNG veya WEBP ürün, portre ya da araç fotoğrafını seçmenizi sağlayarak tekrarı bitirir; küçük ambalaj yazıları bozulmaz.",
+        "Tveezal BG VIP Grup Modu, tek seferde 5 adede kadar yüksek çözünürlüklü JPG, PNG veya WEBP ürün, portre ya da araç fotoğrafını seçmenizi sağlayarak tekrarı bitirir; küçük ambalaj yazıları bozulmaz.",
         "Kurumsal dosya başı ücretler veya zorunlu yenilemeler yerine tek seferlik VIP paketlerimiz ayda ₹69 (1.000 görsel VIP Temel), ₹119 (2.500 görsel VIP Plus) ve ₹199 (5.000 görsel VIP Pro Stüdyo) fiyatlarıyla @TveezalBgBot ile ortak çalışır.",
         "Ayakkabı, kozmetik, saat, mobilya ve galeri araçlarını Shopify, Meesho, Etsy ve katalog PDF'leri için tek tip Saf Beyaz (#FFFFFF) veya Şeffaf PNG tuvallere standartlaştırın.",
         "Her toplu oturumda öncelikli işleme hızı, reklamsız düzenleyici, sıfır otomatik çekim ve tam gizlilik için anında önbellek temizliği sunulur."
@@ -1085,11 +1117,11 @@
       "faqs": [
         {
           "q": "Tek bir VIP grubunda kaç görsel yükleyebilirim?",
-          "a": "VIP Temel, VIP Plus ve VIP Pro üyeleri her grupta aynı anda 10 adede kadar yüksek çözünürlüklü fotoğraf yükleyip işleyebilir."
+          "a": "VIP Temel, VIP Plus ve VIP Pro üyeleri her grupta aynı anda 5 adede kadar yüksek çözünürlüklü fotoğraf yükleyip işleyebilir."
         },
         {
           "q": "Grup modu dışa aktarılan PNG'leri sıkıştırır veya küçültür mü?",
-          "a": "Asla. 10 görsellik grubunuzdaki her dekupe %100 orijinal çözünürlüğünü ve kenar keskinliğini korur."
+          "a": "Asla. 5 görsellik grubunuzdaki her dekupe %100 orijinal çözünürlüğünü ve kenar keskinliğini korur."
         },
         {
           "q": "VIP grup planları her ay otomatik olarak yenilenir mi?",
@@ -1100,7 +1132,7 @@
           "a": "Evet! Google ve Telegram'ı bağladığınızda aylık grup erişiminiz ve kredi havuzunuz iki platformda paylaşılır."
         }
       ],
-      "ctaLabel": "10 Görsellik Grubu Başlat (VIP)"
+      "ctaLabel": "5 Görsellik Grubu Başlat (VIP)"
     },
     "ecommerce-background-remover": {
       "badge": "Amazon • Flipkart • Shopify",
@@ -1126,7 +1158,7 @@
         "Çevrimiçi alışveriş yapanlar arama sonuçlarını hızla kaydırır ve düzenli Saf Beyaz (#FFFFFF) zemin üzerinde canlı ürün detayları gösteren ilanlara tıklar. Büyük platformlar loş depo masalarını ve kirli ışık kutusu birleşimlerini anında reddeder.",
         "Tveezal BG perakende satıcılarına, D2C markalara ve butiklere pazar yeri gereksinimlerine göre tasarlanmış hızlı bir tarayıcı alanı sunar. Kozmetik, cam şişe, deri çanta veya mutfak gereçlerini telefondan yükleyin ve dağınık masayı saniyeler içinde silin.",
         "Zorunlu ana fotoğraflar için Saf Beyaz (#FFFFFF) seçin, Shopify kampanya banner'ları için Şeffaf PNG alın ya da saatlere 3B temas derinliği kazandırmak için Gerçekçi Alt Gölge ekleyin.",
-        "Tüm sezonluk ürün kodlarını mı yüklemeniz gerekiyor? Ayda ₹69'dan başlayan VIP Grup Modu tek seferde 10 ürün açısını %100 Orijinal HD olarak temizlemenizi sağlar.",
+        "Tüm sezonluk ürün kodlarını mı yüklemeniz gerekiyor? Ayda ₹69'dan başlayan VIP Grup Modu tek seferde 5 ürün açısını %100 Orijinal HD olarak temizlemenizi sağlar.",
         "Tarayıcıda günlük 5 ücretsiz dekupe ve Telegram'daki @TveezalBgBot eşitlemesi ile e-ticaret ekipleri vitrinlerini çok daha hızlı günceller."
       ],
       "faqs": [
@@ -1144,7 +1176,7 @@
         },
         {
           "q": "Onlarca katalog ürününü düzenlemenin en hızlı yolu nedir?",
-          "a": "10 Görsellik Toplu İşleme ve öncelikli stüdyo kuyruğunu açmak için ayda ₹69'dan başlayan bir VIP paketi etkinleştirin."
+          "a": "5 Görsellik Toplu İşleme ve öncelikli stüdyo kuyruğunu açmak için ayda ₹69'dan başlayan bir VIP paketi etkinleştirin."
         }
       ],
       "ctaLabel": "Ürün Fotoğrafını Şimdi Temizle"
@@ -1211,7 +1243,7 @@
           "desc": "Kaput üzerindeki parlak yansımaları ve krom ızgaraları gerçekçi tutar."
         },
         {
-          "title": "10 Araçlık Grup Yüklemeye Hazır",
+          "title": "5 Araçlık Grup Yüklemeye Hazır",
           "desc": "VIP Grup Modu ile aracın tam çevre fotoğraf serisini birlikte temizleyin."
         }
       ],
@@ -1220,7 +1252,7 @@
         "Otomobil ilan siteleri, yetkili ikinci el galeriler, motosiklet mağazaları ve kiralama filoları temiz stüdyo fotoğraflarının direkler, dubalar ve park etmiş minibüslerle dolu çekimlerden çok daha hızlı satış getirdiğini bilir.",
         "Tveezal BG, galeri fotoğrafçılarının açık alanda aracın etrafında tur çekimleri yapıp sayfaya yüklemesine ve üç ila altı saniye içinde çitleri ve çevre araçları kaldırmasına olanak tanır — lastik dişleri ve jant kolları korunur.",
         "Ayrılan otomobil ve motosikletleri standart galeri şablonlarına koymak için kayıpsız Şeffaf PNG olarak alın, ilan portalları için Saf Beyaz ya da Kömür Siyahı seçin veya otoparkı yumuşatmak için DSLR arka plan bulanıklaştırma kullanın.",
-        "Her gün çok sayıda dış ve iç açı yükleyen büyük galeriler, tam orijinal HD çözünürlükte tek seferde 10 araç fotoğrafını temizlemek için ayda ₹69'dan başlayan VIP Grup Modunu açabilir.",
+        "Her gün çok sayıda dış ve iç açı yükleyen büyük galeriler, tam orijinal HD çözünürlükte tek seferde 5 araç fotoğrafını temizlemek için ayda ₹69'dan başlayan VIP Grup Modunu açabilir.",
         "İster yerel bir motosiklet dükkanı işletin ister @TveezalBgBot üzerinden bölgesel stok yönetin, her fotoğraf filigransız hızla dışa aktarılır."
       ],
       "faqs": [
@@ -1233,8 +1265,8 @@
           "a": "Her çıktı %100 orijinal kamera boyutlarını (Full-HD ve 4K destekli) korur, böylece ilanlardaki yakınlaştırma kristal netliğinde kalır."
         },
         {
-          "q": "Tek seferde 10 açılık bir araç fotoğraf setinin arka planını kaldırabilir miyim?",
-          "a": "Evet! 10 Görsellik Grup Modunu açmak için ayda ₹69'dan başlayan herhangi bir VIP planına geçin."
+          "q": "Tek seferde 5 açılık bir araç fotoğraf setinin arka planını kaldırabilir miyim?",
+          "a": "Evet! 5 Görsellik Grup Modunu açmak için ayda ₹69'dan başlayan herhangi bir VIP planına geçin."
         },
         {
           "q": "Arka plan bulanıklaştırma açık hava galeri çekimlerinde iyi çalışır mı?",
@@ -1292,6 +1324,68 @@
     }
   },
   "nav": {
-    "removeBackground": "Arka Planı Kaldır"
+    "removeBackground": "Arka Planı Kaldır",
+    "apiPlans": "API Planları"
+  },
+  "apiPricing": {
+    "badge": "Geliştirici API · %100 Orijinal HD",
+    "h1": "Şeffaf ve Öngörülebilir API Fiyatları",
+    "subtitle": "Uygulama ve mağazalarınızda %100 Orijinal HD arka plan kaldırmayı otomatikleştirin. INR (₹) ve USD ($) arasında geçiş yapıp 3 Aylık veya Yıllık planlarda tasarruf edin.",
+    "backToUserPlans": "Kullanıcı Planlarına Dön",
+    "starterName": "API Starter",
+    "starterDesc": "Bağımsız uygulamalar, prototipler ve otomasyon projeleri için.",
+    "starterQuota": "500 API çağrısı / ay (~17/gün ort.)",
+    "starterRpm": "15 RPM hız limiti",
+    "starterCta": "API Starter Seç",
+    "growthName": "API Growth",
+    "growthDesc": "Canlı mağazalar, SaaS akışları ve büyüyen ekipler için.",
+    "growthQuota": "1.500 API çağrısı / ay (~50/gün ort.)",
+    "growthRpm": "30 RPM hız limiti",
+    "growthCta": "API Growth Seç",
+    "scaleName": "API Scale",
+    "scaleDesc": "Yüksek hacimli katalog ve platformlar için çağrı başına en iyi değer.",
+    "scaleQuota": "4.000 API çağrısı / ay (~133/gün ort.)",
+    "scaleRpm": "60 RPM hız limiti",
+    "scaleCta": "API Scale Seç",
+    "bestValueCallTag": "Çağrı başına en iyi değer",
+    "sharedFeat1": "%100 Orijinal HD PNG ve WebP yanıtları",
+    "sharedFeat2": "30 günlük döngü — günlük kilit yok",
+    "sharedFeat3": "API anahtarlı REST uç noktası",
+    "sharedFeat4": "Depolama olmadan otomatik silme",
+    "resetRpmNote": "30 günlük döngü · kullanılmayan çağrılar her ay sıfırlanır (devretmez) · RPM limiti geçerlidir",
+    "totalCallsAcrossPeriod": "{months} ayda toplam {total} çağrı ({monthly}/ay)",
+    "rulesHeading": "API Çağrıları, Sıfırlama ve RPM Nasıl Çalışır?",
+    "rulesSub": "Net 30 günlük döngüler ve kararlı hız limitleriyle şeffaf geliştirici kotaları.",
+    "rule1Title": "30 günlük döngü başına tanımlanır",
+    "rule1Desc": "API çağrıları (500, 1.500 veya 4.000) 30 günlük döngü başına verilir. 3 Aylık ve Yıllık planlarda çağrılar ay ay tanımlanır—günlük sayılar (~17, ~50, ~133/gün) yalnızca ortalamadır.",
+    "rule2Title": "Kullanılmayan çağrılar 30 günde bir sıfırlanır",
+    "rule2Desc": "Her 30 günlük döngü sonunda yeni aylık kota tanımlanır ve kullanılmayan API çağrıları devretmeden sıfırlanır.",
+    "rule3Title": "RPM hız limitleri uygulanır",
+    "rule3Desc": "Dakika başına istek (RPM) sınırları düşük gecikme sağlar: API Starter 15 RPM, API Growth 30 RPM, API Scale 60 RPM.",
+    "faqBadge": "API SSS",
+    "faqHeading": "Sıkça Sorulan API Soruları",
+    "faqSub": "30 günlük sıfırlama, RPM limitleri, 3 aylık/yıllık tasarruf ve ödeme yanıtları.",
+    "faqs": [
+      {
+        "q": "1. Kullanılmayan aylık API çağrıları sonraki aya devreder mi?",
+        "a": "Hayır. Çağrılar 30 günlük döngü başına verilir ve kalan çağrılar döngü sonunda sıfırlanır."
+      },
+      {
+        "q": "2. Her API planında RPM hız limiti nedir?",
+        "a": "API Starter 15 RPM, API Growth 30 RPM ve API Scale 60 RPM içerir."
+      },
+      {
+        "q": "3. 3 Aylık ve Yıllık API planlarında çağrılar nasıl verilir?",
+        "a": "30 günlük döngüler halinde ay ay (500 / 1.500 / 4.000) tanımlanır ve 30 günde bir sıfırlanır."
+      },
+      {
+        "q": "4. 3 Aylık ve Yıllık ödemede ne kadar tasarruf ederim?",
+        "a": "3 Aylıkta ₹98 ($1.48)–₹398 ($4.98), Yıllıkta ₹739 ($10.89)–₹2,889 ($36.89) tasarruf edersiniz."
+      },
+      {
+        "q": "5. API ile gönderilen görseller saklanır mı?",
+        "a": "Asla. Görseller yalnızca arka planı kaldırmak için işlenir ve hemen otomatik silinir."
+      }
+    ]
   }
 }

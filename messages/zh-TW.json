@@ -27,18 +27,31 @@
     "popularToolsTitle": "熱門工具與 Telegram",
     "legalSupportTitle": "條款與客服支援",
     "telegramBotLink": "Telegram 機器人 (@TveezalBgBot)",
-    "claimChannelReward": "領取頻道獎勵 (+2)",
+    "claimChannelReward": "Telegram 頻道：Emotch Deals (@emotch)",
     "navTelegramBot": "Telegram 機器人",
     "breadcrumbAria": "頁面路徑",
-    "cookieBannerText": "我們使用必要的偏好設定 Cookie 來記住您所選的介面語言，並維持編輯工作區順暢運作。您上傳的照片會在處理完成後自動刪除。",
-    "cookieAccept": "接受偏好設定",
+    "cookieBannerText": "我們使用必要的儲存空間與 Cookie 來記住語言偏好、工作區狀態，以及免註冊追蹤免費 5 張上限或額度餘額。選用的分析與廣告 Cookie 有助於維持 Tveezal BG 免費服務。",
+    "cookieAccept": "全部接受",
     "cookieLearnMore": "隱私權政策",
-    "softAppDesc": "免費線上背景移除工具，提供 100% 原圖 HD 透明 PNG 去背圖、電商純白色商品背景、證件藍證件照與單次 10 張批次處理功能。",
+    "softAppDesc": "免費線上背景移除工具，提供 100% 原圖 HD 透明 PNG 去背圖、電商純白色商品背景、證件藍證件照與單次 5 張批次處理功能。",
     "shareBtn": "分享",
     "shareTveezal": "分享 Tveezal BG",
     "shareWebsite": "分享網站",
     "shareTitle": "Tveezal BG – 免費100%原畫質HD去背工具",
-    "openMenuAria": "開啟選單"
+    "openMenuAria": "開啟選單",
+    "cookieTitle": "Cookie 與隱私權聲明",
+    "cookiePhotoNote": "上傳的照片僅用於移除背景，處理完成後即自動刪除。",
+    "cookieEssentialOnly": "僅限必要",
+    "cookieManage": "管理偏好",
+    "cookieSavePrefs": "儲存偏好",
+    "cookieTermsLink": "服務條款",
+    "cookiePrefEssentialTitle": "必要儲存空間與 Cookie",
+    "cookiePrefEssentialDesc": "語言、工作區狀態及免費 5 張上限／額度餘額（一律啟用）。",
+    "cookiePrefAnalyticsTitle": "使用分析",
+    "cookiePrefAnalyticsDesc": "匿名使用統計，協助提升速度與穩定度。",
+    "cookiePrefAdsTitle": "廣告服務",
+    "cookiePrefAdsDesc": "相關廣告（含 Google AdSense），支持免費高清工具持續營運。",
+    "cookieAlwaysOn": "一律啟用"
   },
   "meta": {
     "home": {
@@ -48,7 +61,7 @@
     },
     "features": {
       "title": "背景移除工具核心功能與批次處理 – Tveezal BG",
-      "metaDescription": "Tveezal BG 功能一覽：100% 原圖 HD 去背、10 張批次處理、Amazon/Flipkart/Shopify/Meesho 電商規範、印度/美國證件照尺寸與 API 候補名單。",
+      "metaDescription": "Tveezal BG 功能一覽：100% 原圖 HD 去背、5 張批次處理、Amazon/Flipkart/Shopify/Meesho 電商規範、印度/美國證件照尺寸與 API 候補名單。",
       "breadcrumbLabel": "功能介紹"
     },
     "pricing": {
@@ -87,8 +100,8 @@
       "breadcrumbLabel": "藍底證件照"
     },
     "bulk-background-remover": {
-      "title": "批次背景移除工具 (單次 10 張) – Tveezal BG",
-      "metaDescription": "單次同步批次最多可同時處理 10 張電商商品、車輛展示或人像照片，全程完整維持 100% 原圖 HD 高清畫質。善用 Tveezal BG VIP 批次模式大幅節省網拍賣場大量商品目錄整理時間。",
+      "title": "批次背景移除工具 (單次 5 張) – Tveezal BG",
+      "metaDescription": "單次同步批次最多可同時處理 5 張電商商品、車輛展示或人像照片，全程完整維持 100% 原圖 HD 高清畫質。善用 Tveezal BG VIP 批次模式大幅節省網拍賣場大量商品目錄整理時間。",
       "breadcrumbLabel": "批次背景移除"
     },
     "ecommerce-background-remover": {
@@ -110,6 +123,11 @@
       "title": "高清數位簽名背景移除工具 – Tveezal BG",
       "metaDescription": "將白紙或筆記本上拍攝的手寫墨水簽名瞬間轉成乾淨清晰的透明 PNG，在 Tveezal BG 免費輸出 100% 原圖 HD 電子簽名，直接無縫套用至 PDF 合約、發票收據與各類正式申辦文件表格。",
       "breadcrumbLabel": "簽名去背圖"
+    },
+    "api-pricing": {
+      "title": "API 價格與開發者方案 – Tveezal BG",
+      "metaDescription": "查看 Tveezal BG API 價格（支援 INR 與 USD）：API Starter（500次/月、15 RPM）、API Growth（1,500次/月、30 RPM）、API Scale（4,000次/月、60 RPM），提供月繳、季繳與年繳方案。",
+      "breadcrumbLabel": "API 方案"
     }
   },
   "auth": {
@@ -122,7 +140,7 @@
     "creditsLeft": "{count, plural, =0 {剩餘 0 點 HD 點數} other {剩餘 # 點 HD 點數}}",
     "walletLabel": "推薦錢包：",
     "channelClaimed": "已領取 Telegram 頻道獎勵 (+2)",
-    "joinChannelBtn": "加入 Telegram 頻道 (+2 點數)",
+    "joinChannelBtn": "Telegram 頻道：Emotch Deals (@emotch)",
     "referralsMenuBtn": "我的推薦與獎勵",
     "upgradeVipBtn": "升級至 VIP Pro",
     "logout": "登出"
@@ -160,7 +178,7 @@
     "heroSubtitle": "免註冊帳號，直接在瀏覽器中將人像、商品照、車輛或 Logo 轉換為清晰的透明 PNG，或切換棚拍級純白色與證件藍背景。",
     "dropHint": "將照片拖曳至此處，或使用快捷鍵貼上：",
     "uploadBtn": "上傳圖片",
-    "telegramReward": "加入 @EMOTCH Telegram 頻道 (+2 點數)",
+    "telegramReward": "Telegram 頻道：Emotch Deals (@emotch)",
     "originalLabel": "原圖",
     "removedLabel": "背景已移除",
     "heroImageAlt": "Tveezal BG 人像背景移除前後對比預覽",
@@ -309,13 +327,13 @@
       },
       {
         "title": "一次性 VIP 低至 ₹69",
-        "desc": "解鎖 10 張批次上傳處理權限，永久拒絕自動扣款。"
+        "desc": "解鎖 5 張批次上傳處理權限，永久拒絕自動扣款。"
       }
     ],
-    "bulkHeading": "單次批次處理高達 10 張照片",
-    "bulkBody": "不必再一張一張上傳商品目錄照。使用 VIP 批次模式即可一次同步處理 10 張商品、人像或庫存照片，全程維持 100% 原始解析度。",
+    "bulkHeading": "單次批次處理高達 5 張照片",
+    "bulkBody": "不必再一張一張上傳商品目錄照。使用 VIP 批次模式即可一次同步處理 5 張商品、人像或庫存照片，全程維持 100% 原始解析度。",
     "bulkBtn": "批次上傳圖片 (VIP)",
-    "bulkGridAlt": "10 張商品圖片批次去除背景展示網格",
+    "bulkGridAlt": "5 張商品圖片批次去除背景展示網格",
     "testimonialsHeading": "深受賣家、照相館與創作者信賴",
     "testimonialsSub": "以下範例社群心得展現團隊如何在日常工作流程中善用 Tveezal BG。",
     "testimonials": [
@@ -380,7 +398,7 @@
       },
       {
         "q": "11. 如果需要一次幫大量照片去背怎麼辦？",
-        "a": "每月 ₹69 起的 VIP 方案可開啟「10 張批次模式」，讓您單次同時處理多達 10 張照片。"
+        "a": "每月 ₹69 起的 VIP 方案可開啟「5 張批次模式」，讓您單次同時處理多達 5 張照片。"
       },
       {
         "q": "12. 有疑問或寶貴意見時該如何聯絡客服？",
@@ -406,14 +424,17 @@
         "href": "/zh-TW/blur-background"
       },
       {
-        "label": "10 張批次模式",
+        "label": "5 張批次模式",
         "href": "/zh-TW/bulk-background-remover"
       },
       {
         "label": "工作室部落格",
         "href": "/zh-TW/blog"
       }
-    ]
+    ],
+    "officialChannelsLabel": "Emotch Deals · 購物優惠",
+    "telegramChannelLink": "Telegram 頻道：Emotch Deals (@emotch)",
+    "whatsappChannelLink": "WhatsApp 頻道：Emotch Deals"
   },
   "editor": {
     "processingAlt": "處理中",
@@ -462,14 +483,14 @@
   },
   "modals": {
     "vipTitle": "VIP 專屬功能",
-    "vipDesc": "10 張批次處理、無限量 HD 下載與無廣告工作室專為 VIP Pro 會員保留。",
+    "vipDesc": "5 張批次處理、無限量 HD 下載與無廣告工作室專為 VIP Pro 會員保留。",
     "vipBtn": "瀏覽 VIP 價格頁面",
     "refTitle": "推薦與獎勵",
-    "refSub": "加入我們的 Telegram 頻道 @EMOTCH 即可領取 +2 點數！",
+    "refSub": "加入 Telegram 與 WhatsApp 上的 Emotch Deals 頻道，獲取每日購物優惠。",
     "refChannelStatus": "Telegram 頻道狀態：",
     "refJoined": "已加入 (+2 點數已匯入)",
     "refNotJoined": "尚未加入",
-    "refClaimBtn": "加入 Telegram 頻道 (@EMOTCH) 並領取 +2 點數",
+    "refClaimBtn": "Telegram 頻道：Emotch Deals (@emotch)",
     "refInviteLabel": "您的專屬邀請連結：",
     "copyBtn": "複製",
     "payTitle": "完成 VIP 結帳",
@@ -524,12 +545,12 @@
     "block2CtaSecondary": "體驗照片背景模糊",
     "block3Alt": "團體人像 100% 原圖 HD 去背圖展示",
     "block3Badge": "100% 原圖 HD 去背圖",
-    "block3Title": "貨真價實 100% 原圖 HD 畫質與 10 張 VIP 批次模式",
+    "block3Title": "貨真價實 100% 原圖 HD 畫質與 5 張 VIP 批次模式",
     "block3P1": "與眾多會在匯出時把檔案縮小或重度壓縮的免費站點不同，Tveezal BG 100% 維持原始圖片完整解析度（支援 Full-HD 與 4K）。",
-    "block3P2": "VIP 會員可單次同時上傳 10 張照片展開高速批次處理，並能跨網站與 Telegram 的 @TveezalBgBot 順暢同步點數。",
+    "block3P2": "VIP 會員可單次同時上傳 5 張照片展開高速批次處理，並能跨網站與 Telegram 的 @TveezalBgBot 順暢同步點數。",
     "block3Bullets": [
       "Full-HD 與 4K 原尺寸解析度完整保留（零降畫質）",
-      "單批高達 10 張圖片同時上傳及處理",
+      "單批高達 5 張圖片同時上傳及處理",
       "跨平台 Telegram 機器人同步與每日獎勵點數",
       "無廣告干擾編輯介面搭配優先算圖佇列"
     ],
@@ -542,17 +563,17 @@
     "comparisonRows": [
       {
         "cap": "每日 / 每月 HD 額度",
-        "free": "每日 5 張免費去背",
-        "basic": "1,000 張/月 (35張/日)",
-        "plus": "2,500 張/月 (85張/日)",
-        "pro": "5,000 張/月 (170張/日)"
+        "free": "網頁 5–6 張 + Telegram 免費",
+        "basic": "300 / 月（日均 ~10）",
+        "plus": "1,000 / 月（日均 ~33）",
+        "pro": "3,000 / 月（日均 ~100）"
       },
       {
-        "cap": "10 張批次模式",
+        "cap": "5 張批次模式",
         "free": "每次 1 張照片",
-        "basic": "每批最多 10 張",
-        "plus": "每批最多 10 張",
-        "pro": "每批最多 10 張"
+        "basic": "每批最多 5 張",
+        "plus": "每批最多 5 張",
+        "pro": "每批最多 5 張"
       },
       {
         "cap": "無廣告工作空間",
@@ -578,9 +599,9 @@
       {
         "cap": "單次購買（零自動扣款）",
         "free": "永久 ₹0",
-        "basic": "₹69 / 月",
-        "plus": "₹119 / 月",
-        "pro": "₹199 / 月"
+        "basic": "₹79 / 月 ($1.99)",
+        "plus": "₹149 / 月 ($3.99)",
+        "pro": "₹299 / 月 ($6.99)"
       }
     ],
     "formatsHeading": "支援格式、檔案大小與處理速率上限",
@@ -606,8 +627,8 @@
       },
       {
         "spec": "同步批次容量",
-        "std": "1 張 (免費) • 10 張 (VIP)",
-        "note": "VIP Basic、VIP Plus 與 VIP Pro 一次可處理 10 張型錄照片"
+        "std": "1 張 (免費) • 5 張 (VIP)",
+        "note": "VIP Basic、VIP Plus 與 VIP Pro 一次可處理 5 張型錄照片"
       },
       {
         "spec": "處理速度",
@@ -656,8 +677,8 @@
       },
       {
         "platform": "Flipkart",
-        "spec": "純白 #FFFFFF • 10 張批次就緒",
-        "desc": "一次批量準備 10 張符合 Flipkart Seller Hub 規範的商品主圖。",
+        "spec": "純白 #FFFFFF • 5 張批次就緒",
+        "desc": "一次批量準備 5 張符合 Flipkart Seller Hub 規範的商品主圖。",
         "slug": "bulk-background-remover",
         "cta": "開啟批次工具"
       },
@@ -726,7 +747,7 @@
       {
         "title": "電商賣家與網路品牌",
         "p1": "Amazon、Flipkart、Meesho 與 Shopify 店主依賴純白色商品清單照來達成平台上架規範並增強顧客購買信任。",
-        "p2": "搭配白色去背工作室與 10 張批次商品去背工具，數分鐘就能整理完整批型錄且清晰保有包裝標示。",
+        "p2": "搭配白色去背工作室與 5 張批次商品去背工具，數分鐘就能整理完整批型錄且清晰保有包裝標示。",
         "slug": "remove-white-background",
         "cta": "清理商店商品圖"
       },
@@ -749,7 +770,7 @@
         "p1": "於製作客戶提案素材、產品模型示意圖、行銷傳單與數位廣告時，省下數小時反覆遮罩描邊作業。",
         "p2": "Full-HD 與 4K 原尺寸保留能力確保同一資產兼顧社群貼文與大型實體印刷規格。",
         "slug": "bulk-background-remover",
-        "cta": "批次處理 10 張照片"
+        "cta": "批次處理 5 張照片"
       },
       {
         "title": "汽車買賣與房地產行銷顧問",
@@ -804,7 +825,7 @@
       },
       {
         "q": "9. 免費單張模式與 VIP Basic、VIP Plus、VIP Pro 有何差異？",
-        "a": "免費訪客每日可享 5 張 100% 原圖 HD 單張去背；VIP Basic (₹69)、VIP Plus (₹119) 與 VIP Pro (₹199) 解鎖 10 張批次、無廣告及每月 1,000–5,000 點數。"
+        "a": "免費訪客每日可享 5 張 100% 原圖 HD 單張去背；VIP Basic (₹69)、VIP Plus (₹119) 與 VIP Pro (₹199) 解鎖 5 張批次、無廣告及每月 1,000–5,000 點數。"
       },
       {
         "q": "10. 下載前如何使用「長按比較」檢查細節？",
@@ -843,84 +864,95 @@
     "keyFeaturesHeading": "核心功能"
   },
   "pricing": {
-    "badge": "Tveezal BG VIP 價格與會員方案",
-    "h1": "選擇符合需求的專業方案",
-    "subtitle": "無限制開通 100% 原圖 HD 匯出、10 張批次處理、優先算圖通道及 Telegram 機器人即時同步。",
-    "billingMonthly": "月繳方案",
-    "billingQuarterly": "季繳方案 (-15%)",
-    "billingYearly": "年繳方案 (-30%)",
-    "periodMonthly": "每月",
-    "periodQuarterly": "每季",
-    "periodYearly": "每年",
+    "badge": "100% 原圖高清去背 · 價格方案",
+    "h1": "清楚透明的高清價格方案",
+    "subtitle": "棚拍級 100% 原圖高清去背。支援 INR (₹) 與 USD ($) 切換，季付或年付省更多，30天內彈性使用額度。",
+    "billingMonthly": "月繳",
+    "billingQuarterly": "季繳 (3個月)",
+    "billingYearly": "年繳 (12個月)",
+    "periodMonthly": "月",
+    "periodQuarterly": "3個月",
+    "periodYearly": "12個月",
     "currencyInr": "INR (₹)",
     "currencyUsd": "USD ($)",
-    "mostPopular": "最受歡迎之選",
-    "basicName": "VIP Basic",
-    "basicQuota": "每月 1,000 張 HD 圖片（每日上限 35 張）",
-    "basicCta": "選擇 VIP Basic",
-    "plusName": "VIP Plus",
-    "plusQuota": "每月 2,500 張 HD 圖片（每日上限 85 張）",
-    "plusCta": "選擇 VIP Plus",
-    "proName": "VIP Pro",
-    "proQuota": "每月 5,000 張 HD 圖片（每日上限 170 張）",
-    "proCta": "選擇 VIP Pro",
-    "sharedFeat1": "100% 原始 Full-HD 高解析度",
-    "sharedFeat2": "單次 10 張大容量批次上傳",
-    "sharedFeat3": "零廣告純淨工作室體驗",
-    "sharedFeat4": "網站 + Telegram 跨端同步",
-    "faqBadge": "帳務與方案指引",
-    "faqHeading": "價格與會員常見問題",
-    "faqSub": "清楚了解單次性付費、每月 HD 額度、跨平台同步與多元支援付款管道。",
+    "mostPopular": "最受歡迎",
+    "basicName": "Starter",
+    "basicQuota": "300 高清額度 / 月（日均約 10 張）",
+    "basicCta": "選擇 Starter",
+    "plusName": "Pro",
+    "plusQuota": "1,000 高清額度 / 月（日均約 33 張）",
+    "plusCta": "選擇 Pro",
+    "proName": "Business",
+    "proQuota": "3,000 高清額度 / 月（日均約 100 張）",
+    "proCta": "選擇 Business",
+    "sharedFeat1": "100% 原圖高清去背",
+    "sharedFeat2": "30天彈性使用 — 無每日鎖定上限",
+    "sharedFeat3": "5 張圖片批次處理",
+    "sharedFeat4": "網頁版 + Telegram 機器人同步",
+    "faqBadge": "計費與額度常見問題",
+    "faqHeading": "價格常見問題",
+    "faqSub": "了解高清額度、30天重置、季繳/年繳逐月發放與 INR/USD 付款方式。",
     "faqs": [
       {
-        "q": "1. 購買後每個月會自動續費扣款嗎？",
-        "a": "絕不會！Tveezal BG 所有方案（月繳、季繳與年繳）皆屬一次性付款、絕無自動扣款。我們絕不擅自扣款，僅當您主動打算續約時再購買即可。"
+        "q": "1. Starter、Pro 或 Business 方案有每日上限嗎？",
+        "a": "沒有。無硬性每日限制，您可在 30 天週期內隨時使用全部 300 / 1,000 / 3,000 高清額度。"
       },
       {
-        "q": "2. 付款購置方案後能於期間內取消並退款嗎？",
-        "a": "方案購置成功後恕無法在期間內取消或退費，並會一路保持有效至當期週期結束。因為毫無自動扣款機制，到期後無須續買便不會再產生消費。"
+        "q": "2. 未使用的月度額度會遞延到下個月嗎？",
+        "a": "不會。每 30 天週期結束會核發新額度，未用完的付費額度將歸零失效。Telegram 與 WhatsApp 頻道獎勵額度以及推薦獎勵額度永不過期。"
       },
       {
-        "q": "3. 我的每月圖片處理額度如何計算？",
-        "a": "使用中方案每月會赋予您 1,000（VIP Basic）、2,500（VIP Plus）或 5,000（VIP Pro）張 100% 原圖 HD 去背圖額度，配合合理每日上限（每日 35 / 85 / 170 張）以維護流暢速度。"
+        "q": "3. 季繳與年繳的額度如何發放？",
+        "a": "每 30 天逐月發放 300 / 1,000 / 3,000 並按月重置，並非一次全部發放。3個月合計 900/3,000/9,000，12個月合計 3,600/12,000/36,000。"
       },
       {
-        "q": "4. 當月剩餘未用完的額度可結轉至下個月嗎？",
-        "a": "月方案額度限於當期 30 天有效期限內使用且不遞延累積；但透過推薦計畫贏得的獎勵點數則永久有效永不失效！"
+        "q": "4. 免費方案（₹0 / $0）包含什麼？",
+        "a": "網頁版提供 5–6 張免費原圖高清去背，@TveezalBgBot 每日 2 張 + 加入頻道 +1 + 每位有效推薦 +1（永不過期）。"
       },
       {
-        "q": "5. 一份 VIP 方案能否同時在網頁與 Telegram 機器人使用？",
-        "a": "可以！單一 VIP 會員權限即可在雙邊同步啟動。只要串聯 Google 與 Telegram 帳號，即可於 Tveezal BG 網站與 @TveezalBgBot 共用 HD 額度及 10 張批次權限。"
+        "q": "5. 季繳與年繳可節省多少費用？",
+        "a": "季繳可省 Starter ₹38 ($0.98)、Pro ₹68 ($1.98)、Business ₹148 ($2.98)；年繳可省 ₹299 ($6.89)、₹539 ($14.89)、₹1,089 ($24.89)。"
       },
       {
-        "q": "6. 在月度中途將 VIP Basic 升級成 VIP Plus 或 VIP Pro 會怎樣？",
-        "a": "當您升級到進階級距時，嶄新的每日與每月 HD 處理額度會立刻全面開啟，讓您馬上能製作更多照片。"
+        "q": "6. 哪些方案包含優先佇列？",
+        "a": "Pro（最受歡迎）與 Business 方案均包含高清優先運算佇列，尖峰時段更快速。"
       },
       {
-        "q": "7. 印度本地與國際用戶分別可使用哪些支付方式？",
-        "a": "在印度，我們透過 Razorpay 支援即時 UPI 及各家銀行信用卡與簽帳金融卡；國際用戶則能安心使用 PayPal 及各大國際發卡組織信用卡。"
+        "q": "7. 會有自動扣款續訂嗎？",
+        "a": "不會。所有方案皆為單次付款，無自動扣款。"
       },
       {
-        "q": "8. 除了牌價顯示數字以外，結帳還會加收隱藏稅額或手續費嗎？",
-        "a": "沒有任何隱藏費用！價格卡片所標示之數值即是透明實付金額。"
-      },
-      {
-        "q": "9. 選用季繳和年繳能節省多少比例費用？",
-        "a": "選用季繳即較月繳直接省下 15% 費用，選用年繳方案更能獲得最高 30% 優惠折扣。"
-      },
-      {
-        "q": "10. 「10 張批次處理」功能具體包含哪些便利？",
-        "a": "此功能為全系列 VIP 方案（Basic、Plus 與 Pro）獨享，無須苦等單張上下傳，每次能夠一次送上 10 張圖片集中去背。"
-      },
-      {
-        "q": "11. 每日上限達標時可以在網站與 Telegram 間轉換額度繼續嗎？",
-        "a": "每日與每月額度均由串聯好的網站 + Telegram 帳戶共同計算，而儲備的推薦獎勵點數隨時可派上用場。"
-      },
-      {
-        "q": "12. 結帳完成後要如何核對收據與 VIP 資格狀態？",
-        "a": "完成付款瞬间，您的帳號頭像徽章便會直升級成 VIP，同時在頂部導覽列與三點選單內顯示更新後的額度資訊。"
+        "q": "8. INR 與 USD 支援哪些付款方式？",
+        "a": "印度支援 Razorpay（UPI 與刷卡，INR ₹）；全球支援 PayPal 與國際信用卡（USD $）。"
       }
-    ]
+    ],
+    "billingSaveQuarterlyTag": "最高省 17%",
+    "billingSaveYearlyTag": "最高省 31%",
+    "bestValueTag": "單張最超值",
+    "starterDesc": "適合創作者、學生與日常高清修圖。",
+    "proDesc": "適合設計師、攝影工作室與成長型品牌。",
+    "businessDesc": "電商賣家與大量出圖的單張最超值方案。",
+    "saveBadge": "比月繳省 {amount}",
+    "monthlyEquiv": "平均 {amount}/月",
+    "totalAcrossPeriod": "{months}個月共 {total}（每月 {monthly}）",
+    "dualCurrencyNote": "另有 {otherPrice}",
+    "monthlyResetNote": "30天週期 · 未使用額度每月歸零（不遞延）",
+    "priorityQueueFeat": "優先運算佇列",
+    "freeTitle": "免費方案",
+    "freeBadge": "免費開始 · 免綁信用卡",
+    "freeWebLimit": "網頁版 5–6 張 100% 原圖品質免費高清去背",
+    "freeTgLimit": "Telegram 機器人：每日 2 張 + 加入頻道 +1 + 每推薦 1 位好友 +1（永不過期）",
+    "freeWebCta": "網頁免費試用",
+    "freeTgCta": "開啟 Telegram 機器人",
+    "rulesHeading": "額度發放與每月重置規則",
+    "rulesSub": "透明可預期的額度規則，無任何隱藏每日限制。",
+    "rule1Title": "30天週期內自由彈性使用",
+    "rule1Desc": "您可在 30 天週期內隨時用完 300 / 1,000 / 3,000 額度。每日平均數（約 10 / 33 / 100 張）僅供參考，沒有硬性每日鎖定。",
+    "rule2Title": "未使用額度每 30 天重置",
+    "rule2Desc": "每 30 天週期結束會核發新月度額度，未用完的方案額度將失效歸零（不累計）。Telegram 與 WhatsApp 頻道獎勵額度以及推薦獎勵額度永不過期。",
+    "rule3Title": "季繳與年繳皆為逐月發放",
+    "rule3Desc": "季繳（3個月）與年繳（12個月）每 30 天逐月發放 300 / 1,000 / 3,000 額度並按月重置，並非一次發放全部額度。",
+    "apiPricingBtn": "API 價格"
   },
   "blog": {
     "badge": "Tveezal BG 工作室日誌",
@@ -932,7 +964,7 @@
     "post1Cta": "立即試用看看",
     "post2Tag": "電商銷售心法",
     "post2Title": "運用純白色背景大幅拉升 Shopify 與 Amazon 商品轉單率",
-    "post2Body": "簡潔清爽的去背商品照不光提高顧客信任感，更可輕鬆通過嚴格的電商上架標準。發掘單批處理 10 張照片能為店主省下多少手動修整時數。",
+    "post2Body": "簡潔清爽的去背商品照不光提高顧客信任感，更可輕鬆通過嚴格的電商上架標準。發掘單批處理 5 張照片能為店主省下多少手動修整時數。",
     "post2Cta": "探索 VIP 方案"
   },
   "privacy": {
@@ -957,7 +989,7 @@
     "sec1Title": "1. 條款之接受與同意",
     "sec1Body": "透過造訪本網站或利用我們的背景移除及編修功能，即代表您同意受本服務條款約束。倘若您不同意當中任何條文，敬請停止繼續使用。",
     "sec2Title": "2. 點數、VIP 通行證與帳務條文",
-    "sec2Body": "Tveezal BG 每天為免付費訪客提供 5 次免費 HD 去背額度，並提供一次性購買的 VIP 通行證以擴大月配額及啟用 10 張批次處理。VIP 通行證絕不執行自動扣款，且點數一旦開始耗用恕無法辦理退費。",
+    "sec2Body": "Tveezal BG 每天為免付費訪客提供 5 次免費 HD 去背額度，並提供一次性購買的 VIP 通行證以擴大月配額及啟用 5 張批次處理。VIP 通行證絕不執行自動扣款，且點數一旦開始耗用恕無法辦理退費。",
     "sec3Title": "3. 使用者智慧財產權與版權所有權",
     "sec3Body": "您對經由 Tveezal BG 加工的所有原始相片及匯出之 PNG、JPG 去背圖成品保有 100% 著作權、商業運用權以及完整擁有權。",
     "sec4Title": "4. 禁止不當行為與合理使用原則",
@@ -969,7 +1001,7 @@
     "badge": "關於 Tveezal BG",
     "h1": "為極速且完整高解析度的照片去背而建",
     "p1": "Tveezal BG 獻給網拍老闆、證件照中心、內容創作者與每位日常用戶，讓您無需負擔昂貴的軟體月費帳單就能收穫 100% 原圖 HD 高清去背成品。",
-    "p2": "整合即時瀏覽器編修、純白色 (#FFFFFF) 與證件藍預設、10 張 VIP 批次處理及透過 @TveezalBgBot 同步的 Telegram 機器人服務，令各式設計工作流程維持簡便、隱密且高效。",
+    "p2": "整合即時瀏覽器編修、純白色 (#FFFFFF) 與證件藍預設、5 張 VIP 批次處理及透過 @TveezalBgBot 同步的 Telegram 機器人服務，令各式設計工作流程維持簡便、隱密且高效。",
     "cta": "開始移除背景"
   },
   "contact": {
@@ -1057,12 +1089,12 @@
     },
     "bulk-background-remover": {
       "badge": "VIP 批次模式",
-      "h1": "單次同時為多達 10 張照片移除背景的批次工具",
-      "subtitle": "在一個同步作業批次裡一舉上傳並處理 10 張商品型錄、車行車照或肖像照片——全數保留 100% 原圖 Full-HD 清晰度。",
-      "imageAlt": "VIP 批次模式透明網格中同步完成去背的 10 件商品展示",
+      "h1": "單次同時為多達 5 張照片移除背景的批次工具",
+      "subtitle": "在一個同步作業批次裡一舉上傳並處理 5 張商品型錄、車行車照或肖像照片——全數保留 100% 原圖 Full-HD 清晰度。",
+      "imageAlt": "VIP 批次模式透明網格中同步完成去背的 5 件商品展示",
       "highlights": [
         {
-          "title": "10 張同步批次上傳",
+          "title": "5 張同步批次上傳",
           "desc": "再也不用針對商品單品重覆等候——單一佇列輕鬆搞定整套系列。"
         },
         {
@@ -1074,10 +1106,10 @@
           "desc": "輕鬆對齊 Amazon、Flipkart 與 Shopify 大宗貨品視覺標準。"
         }
       ],
-      "longCopyHeading": "運用 10 張批次模式大幅拓增電商賣場與商品目錄產能",
+      "longCopyHeading": "運用 5 張批次模式大幅拓增電商賣場與商品目錄產能",
       "longCopy": [
         "每當準備上架換季服飾系列、球鞋新品、3C 家電專區或是數十款認證中古車源頁面時，假若五十甚至兩百張實拍檔案全都必須逐一單張傳送處理，幾乎會占去整個寶貴的工作天，也耽誤了搶攻季節商機的速度。",
-        "Tveezal BG VIP 批次模式將這類重複勞動化繁為簡：只要在同一次作業挑選多達 10 張高畫質 JPG、PNG 或 WEBP 商品、人物或汽機車照片排入處理队列，每張照片都能維持原本攝影清晰度與商品包裝文字毫無減損。",
+        "Tveezal BG VIP 批次模式將這類重複勞動化繁為簡：只要在同一次作業挑選多達 5 張高畫質 JPG、PNG 或 WEBP 商品、人物或汽機車照片排入處理队列，每張照片都能維持原本攝影清晰度與商品包裝文字毫無減損。",
         "比起索取高昂單張計費的企业方案或強迫綁定月費續約，我們推出的單次買斷式 VIP 通行證每月只須 ₹69 起（VIP Basic 含 1,000 張、VIP Plus 含 2,500 張、VIP Pro Studio 含 5,000 張），且可與 Telegram 的 @TveezalBgBot 整合同步配額。",
         "批次回饋適用於鞋履、彩妝瓶、精品腕錶、居家家具、行李箱及展場汽車，迅速轉換成一致的純白色 (#FFFFFF) 網購規格圖或用於 Shopify、Meesho、Etsy 和產品 PDF 型錄之透明 PNG 圖檔。",
         "所有進入批次佇列的檔案都會配置 VIP 優先算圖速度，工作區絕無廣告干擾、到期絕不自動扣款，且工作完成當下便會自動釋放暫存確保尚未公布的商業原型絕對安全。"
@@ -1085,11 +1117,11 @@
       "faqs": [
         {
           "q": "單回 VIP 批次處理最高能夠一次送上幾張圖片？",
-          "a": "無論是 VIP Basic、VIP Plus 還是 VIP Pro 會員，每一批次都支援最高 10 張高解析相片同時上傳與去背處理。"
+          "a": "無論是 VIP Basic、VIP Plus 還是 VIP Pro 會員，每一批次都支援最高 5 張高解析相片同時上傳與去背處理。"
         },
         {
           "q": "使用批次模式的話會導致產出的 PNG 被壓縮畫質或縮小尺寸嗎？",
-          "a": "絕對不會。10 張批次內的任一去背成果均會完整保有 100% 原始尺寸及邊緣鋒利度。"
+          "a": "絕對不會。5 張批次內的任一去背成果均會完整保有 100% 原始尺寸及邊緣鋒利度。"
         },
         {
           "q": "VIP 批次專案會在下個月自動從我的帳戶續訂扣錢嗎？",
@@ -1100,7 +1132,7 @@
           "a": "沒問題！綁定 Google 跟 Telegram 帳號後，每月批次處理權限和總點數餘額都會即時互通共用。"
         }
       ],
-      "ctaLabel": "啟動 10 張批次處理 (VIP)"
+      "ctaLabel": "啟動 5 張批次處理 (VIP)"
     },
     "ecommerce-background-remover": {
       "badge": "Amazon • Flipkart • Shopify",
@@ -1126,7 +1158,7 @@
         "網路買家瀏覽清單速度很快，通常優先點選畫面純淨、在無干擾的純白色 (#FFFFFF) 畫布上秀出完整商品光彩的賣場。主要大型電商通道對商品首圖皆設下極為嚴苛的純白背景規則，昏暗倉庫桌面或偏黃桌面陰影常引起貨品審核退回。",
         "Tveezal BG 為零售店主、D2C 品牌及跨境賣場帶來專針對貨品規範訂造的快速網頁工作室。於店裡或辦公室拿手機對保養品、玻璃瓶、真皮手提包、球鞋與生活百貨拍照上傳，幾秒之間冗贅桌面立刻退散無形。",
         "瞬間變更為純正 #FFFFFF 達標 Amazon 跟 Flipkart 規範、存成透明 PNG 以利排版 Shopify 節日行銷橫幅，或開啟「真實陰影效果」幫陶瓶跟手錶建立貼近桌面的立體實感。",
-        "若急需一口氣上架多款當季 SKU 品項，每月僅需 ₹69 起的 VIP 批次模式容許單回同傳多達 10 個商品角度照，全部依原機高清解析度一同輸出，省大把外包接案修圖費。",
+        "若急需一口氣上架多款當季 SKU 品項，每月僅需 ₹69 起的 VIP 批次模式容許單回同傳多達 5 個商品角度照，全部依原機高清解析度一同輸出，省大把外包接案修圖費。",
         "善用瀏覽器每天免費 5 次試做額度與 @TveezalBgBot 跨端整合，電商經營隊伍能在嚴防未發行設計外流的同时快速刷新貨架形象。"
       ],
       "faqs": [
@@ -1144,7 +1176,7 @@
         },
         {
           "q": "面臨數十個品項 SKU 待修改，有哪個方式處理最迅速？",
-          "a": "開通每月 ₹69 起的 VIP 通行證，即刻解锁「10 張批次處理」及 VIP 優先快速佇列服務。"
+          "a": "開通每月 ₹69 起的 VIP 通行證，即刻解锁「5 張批次處理」及 VIP 優先快速佇列服務。"
         }
       ],
       "ctaLabel": "立即整理商品照背景"
@@ -1211,7 +1243,7 @@
           "desc": "將引擎蓋自然映照反光以及電鍍進氣水箱護罩表現得淋漓盡致。"
         },
         {
-          "title": "支援 10 張環車批次處理",
+          "title": "支援 5 張環車批次處理",
           "desc": "交由 VIP 批次模式一次同步搞定整車前、後、側面多角度相片組。"
         }
       ],
@@ -1220,7 +1252,7 @@
         "二手車商買賣網站、認證中古車展廳、機車行以及租車公司早已驗證：較諸充滿高壓電線、三角錐、鄰居貨車以及油漬水泥地的室外現拍圖，擁有統一簡潔背景的棚拍車照總是獲得更高瀏覽率並推動買氣加速成交。",
         "靠著 Tveezal BG，營業攝影人員只要直接在戶外整備車位拍妥 360 度環車畫面再拖入網頁，短短 3 到 6 秒系統便徹底清除鐵網圍牆、看板跟無關雜景，忠實守住胎面壓痕、鋁圈細爪、車頂行李架和漆面光感。",
         "既可以存成無損透明 PNG 直接放進經銷集團標準展廳樣板、加上純白或炭黑分類網站規範色底，還能透過內建「單眼級背景模糊」將原戶外場地瞬間軟化為長焦人像攝影等級，令愛車線條躍然而出。",
-        "每天有大量待售外觀和內裝車照得上架的大型車行，搭配每月 ₹69 起的 VIP 批次模式可一次把 10 張高解析汽車照集體搞定，大大減少繁複美編成本。",
+        "每天有大量待售外觀和內裝車照得上架的大型車行，搭配每月 ₹69 起的 VIP 批次模式可一次把 5 張高解析汽車照集體搞定，大大減少繁複美編成本。",
         "不管是地方車行或區域經銷網絡，在網頁和 Telegram @TveezalBgBot 均能隨時產出零浮水印且隨拿隨用的優異車輛販售圖片。"
       ],
       "faqs": [
@@ -1233,8 +1265,8 @@
           "a": "所有輸出皆保留 100% 相機拍攝原始像素規模（涵蓋 Full-HD 及 4K），供買家點擊放大檢視板金車況仍不見模糊。"
         },
         {
-          "q": "我有辦法一次為整台車的 10 張外觀照整組背景一起去背嗎？",
-          "a": "絕對可以！升級為每月 ₹69 起的任一 VIP 方案立即享受到 10 張批次處理模式帶來的效率。"
+          "q": "我有辦法一次為整台車的 5 張外觀照整組背景一起去背嗎？",
+          "a": "絕對可以！升級為每月 ₹69 起的任一 VIP 方案立即享受到 5 張批次處理模式帶來的效率。"
         },
         {
           "q": "假如不想直接換全白，只盼望將混亂的露天場地模糊化行嗎？",
@@ -1292,6 +1324,68 @@
     }
   },
   "nav": {
-    "removeBackground": "移除背景"
+    "removeBackground": "移除背景",
+    "apiPlans": "API 方案"
+  },
+  "apiPricing": {
+    "badge": "開發者 API · 100% 原圖高清去背",
+    "h1": "簡單透明的 API 價格方案",
+    "subtitle": "在您的應用程式、電商網站或流程中自動完成 100% 原圖高清去背。支援 INR (₹) 與 USD ($) 切換，季繳或年繳省更多。",
+    "backToUserPlans": "返回一般方案",
+    "starterName": "API Starter",
+    "starterDesc": "適合獨立應用、原型開發與自動化專案。",
+    "starterQuota": "500 次 API 呼叫 / 月（日均約 17 次）",
+    "starterRpm": "15 RPM 速率限制",
+    "starterCta": "選擇 API Starter",
+    "growthName": "API Growth",
+    "growthDesc": "適合線上商店、SaaS 流程與成長中團隊。",
+    "growthQuota": "1,500 次 API 呼叫 / 月（日均約 50 次）",
+    "growthRpm": "30 RPM 速率限制",
+    "growthCta": "選擇 API Growth",
+    "scaleName": "API Scale",
+    "scaleDesc": "大量商品目錄與高流量平台的單次最優價。",
+    "scaleQuota": "4,000 次 API 呼叫 / 月（日均約 133 次）",
+    "scaleRpm": "60 RPM 速率限制",
+    "scaleCta": "選擇 API Scale",
+    "bestValueCallTag": "單次呼叫最划算",
+    "sharedFeat1": "100% 原圖高清 PNG 與 WebP 回應",
+    "sharedFeat2": "每 30 天週期核發 — 無每日硬性鎖定",
+    "sharedFeat3": "具備 API Key 驗證的 REST 端點",
+    "sharedFeat4": "處理後自動刪除、零儲存留存",
+    "resetRpmNote": "30天週期 · 未用次數每月歸零（不累計）· 適用 RPM 速率限制",
+    "totalCallsAcrossPeriod": "{months} 個月共 {total} 次呼叫（每月 {monthly} 次）",
+    "rulesHeading": "API 呼叫額度、重置與 RPM 說明",
+    "rulesSub": "透明的 30 天計費週期與清楚的每分鐘速率限制。",
+    "rule1Title": "按 30 天週期核發",
+    "rule1Desc": "API 呼叫額度（500 / 1,500 / 4,000 次）按 30 天週期核發。季繳與年繳方案皆逐月發放，日均數字（約 17 / 50 / 133 次）僅供參考。",
+    "rule2Title": "未用次數每 30 天重置（不累計）",
+    "rule2Desc": "每個 30 天週期結束時核發新月度額度，未使用的 API 呼叫將失效歸零，不累計至下期。",
+    "rule3Title": "適用 RPM 速率限制",
+    "rule3Desc": "每分鐘請求數（RPM）限制確保穩定回應：API Starter 為 15 RPM，API Growth 為 30 RPM，API Scale 為 60 RPM。",
+    "faqBadge": "API 常見問題",
+    "faqHeading": "API 計費與限額常見問題",
+    "faqSub": "了解 30 天重置、RPM 限制、季繳/年繳省費與 INR/USD 付款。",
+    "faqs": [
+      {
+        "q": "1. 未使用的月度 API 呼叫會累計到下個月嗎？",
+        "a": "不會。API 呼叫按 30 天週期核發，週期結束時未用完的次數會歸零重置。"
+      },
+      {
+        "q": "2. 各 API 方案的 RPM 限制為何？",
+        "a": "API Starter 為 15 RPM，API Growth 為 30 RPM，API Scale 為 60 RPM。"
+      },
+      {
+        "q": "3. 季繳與年繳方案如何發放呼叫次數？",
+        "a": "按 30 天週期逐月核發（每月 500 / 1,500 / 4,000 次）並每 30 天重置。"
+      },
+      {
+        "q": "4. 季繳與年繳可節省多少費用？",
+        "a": "季繳可省 ₹98 ($1.48) 至 ₹398 ($4.98)，年繳可省 ₹739 ($10.89) 至 ₹2,889 ($36.89)。"
+      },
+      {
+        "q": "5. 透過 API 上傳的圖片會被保存嗎？",
+        "a": "絕不會。圖片僅用於去除背景，回傳結果後立即自動刪除。"
+      }
+    ]
   }
 }
