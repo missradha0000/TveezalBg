@@ -442,27 +442,40 @@ export function buildAbsoluteUrl(view, lang) {
   return `${SITE_ORIGIN}${buildLocalizedPath(view, lang)}`;
 }
 
+export function buildBlogArticlePath(articleSlug, lang) {
+  const base = buildLocalizedPath('blog', lang);
+  if (!articleSlug) return base;
+  return `${base}/${encodeURIComponent(articleSlug)}`;
+}
+
+export function buildBlogArticleAbsoluteUrl(articleSlug, lang) {
+  return `${SITE_ORIGIN}${buildBlogArticlePath(articleSlug, lang)}`;
+}
+
 export function parseLocalizedRoute(pathname) {
   const clean = (pathname || '/').replace(/\/+$/, '') || '/';
   if (clean === '/') {
-    return { view: 'home', lang: 'en', wasEnPrefix: false };
+    return { view: 'home', lang: 'en', wasEnPrefix: false, blogSlug: null };
   }
   const parts = clean.slice(1).split('/').filter(Boolean);
   let lang = 'en';
   let slug = parts[0] || '';
+  let subSlug = parts[1] || null;
   let wasEnPrefix = false;
 
   if (parts[0] === 'en') {
     lang = 'en';
     slug = parts[1] || '';
+    subSlug = parts[2] || null;
     wasEnPrefix = true;
   } else if (parts[0] && SUPPORTED_LANGS.includes(parts[0])) {
     lang = parts[0];
     slug = parts[1] || '';
+    subSlug = parts[2] || null;
   }
 
   if (!slug) {
-    return { view: 'home', lang, wasEnPrefix };
+    return { view: 'home', lang, wasEnPrefix, blogSlug: null };
   }
 
   for (const view of ALL_VIEWS) {
@@ -472,9 +485,14 @@ export function parseLocalizedRoute(pathname) {
       slugsForView.en === slug ||
       Object.values(slugsForView).includes(slug)
     ) {
-      return { view, lang, wasEnPrefix };
+      return {
+        view,
+        lang,
+        wasEnPrefix,
+        blogSlug: view === 'blog' && subSlug ? decodeURIComponent(subSlug) : null,
+      };
     }
   }
 
-  return { view: 'home', lang, wasEnPrefix };
+  return { view: 'home', lang, wasEnPrefix, blogSlug: null };
 }

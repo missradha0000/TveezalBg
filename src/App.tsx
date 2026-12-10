@@ -39,12 +39,19 @@ import bulk10GridImg from './assets/images/tveezal-bg-bulk-10-grid.webp';
 import { Logo } from './components/Logo';
 import { PricingSection } from './components/PricingSection';
 import { ApiPricingSection } from './components/ApiPricingSection';
+import { AboutSection } from './components/AboutSection';
+import { BlogSection } from './components/BlogSection';
+import { TermsSection } from './components/TermsSection';
+import { PrivacySection } from './components/PrivacySection';
 import { CookieConsentBanner } from './components/CookieConsentBanner';
+import { getBlogArticleBySlug } from './data/blogArticles.mjs';
 import { TOOL_MEDIA_CONFIG } from './toolLandingPages';
 import {
   ALL_VIEWS,
   applyDocumentLocale,
   buildAbsoluteUrl,
+  buildBlogArticleAbsoluteUrl,
+  buildBlogArticlePath,
   buildLocalizedPath,
   CanonicalView,
   formatLocaleCurrency,
@@ -164,6 +171,7 @@ interface ExternalSdkWindow extends Window {
 interface AppProps {
   initialView?: AppView;
   initialLang?: SupportedLang;
+  initialBlogSlug?: string | null;
   initialMessages?: LocaleMessages;
 }
 
@@ -216,19 +224,25 @@ function resolveActiveView(slug: string): AppView {
 export default function App({
   initialView,
   initialLang,
+  initialBlogSlug,
   initialMessages,
 }: AppProps) {
   const fallbackRoute =
     typeof window !== 'undefined'
       ? parseLocalizedRoute(window.location.pathname)
-      : { view: 'home' as AppView, lang: 'en' as SupportedLang, wasEnPrefix: false };
+      : { view: 'home' as AppView, lang: 'en' as SupportedLang, wasEnPrefix: false, blogSlug: null };
 
   const startView = initialView ?? (fallbackRoute.view as AppView);
   const startLang = initialLang ?? (fallbackRoute.lang as SupportedLang);
+  const startBlogSlug =
+    initialBlogSlug !== undefined ? initialBlogSlug : fallbackRoute.blogSlug ?? null;
 
   // Navigation / Views & Language
   const [currentView, setCurrentView] = useState<AppView>(startView);
   const [lang, setLang] = useState<SupportedLang>(startLang);
+  const [activeBlogSlug, setActiveBlogSlug] = useState<string | null>(
+    startView === 'blog' ? startBlogSlug : null
+  );
   const [messages, setMessages] = useState<LocaleMessages>(
     () => initialMessages ?? getCachedMessages(startLang)
   );
@@ -240,7 +254,12 @@ export default function App({
 
   const [cookieAccepted, setCookieAccepted] = useState<boolean>(() => hasCookieConsent());
 
-  const applyAndSwitchLocale = async (nextView: AppView, nextLang: SupportedLang, persistCookie = false) => {
+  const applyAndSwitchLocale = async (
+    nextView: AppView,
+    nextLang: SupportedLang,
+    persistCookie = false,
+    nextBlogSlug: string | null = null
+  ) => {
     const loaded = await loadLocaleMessages(nextLang);
     applyDocumentLocale(nextLang);
     if (persistCookie) {
@@ -250,21 +269,36 @@ export default function App({
     setLang(nextLang);
     setSelectedWorldLang(nextLang);
     setCurrentView(nextView);
+    setActiveBlogSlug(nextView === 'blog' ? nextBlogSlug : null);
   };
 
-  const navigateTo = async (nextView: AppView, nextLang: SupportedLang = lang, persistCookie = false) => {
+  const navigateTo = async (
+    nextView: AppView,
+    nextLang: SupportedLang = lang,
+    persistCookie = false,
+    nextBlogSlug: string | null = null
+  ) => {
+    const resolvedBlogSlug = nextView === 'blog' ? nextBlogSlug : null;
     if (typeof window !== 'undefined') {
-      const targetPath = buildLocalizedPath(nextView, nextLang);
+      const targetPath =
+        nextView === 'blog' && resolvedBlogSlug
+          ? buildBlogArticlePath(resolvedBlogSlug, nextLang)
+          : buildLocalizedPath(nextView, nextLang);
       if (window.location.pathname !== targetPath) {
         window.history.pushState({}, '', targetPath);
       }
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
-    await applyAndSwitchLocale(nextView, nextLang, persistCookie);
+    await applyAndSwitchLocale(nextView, nextLang, persistCookie, resolvedBlogSlug);
   };
 
+  const getCurrentLocaleHref = (code: SupportedLang) =>
+    currentView === 'blog' && activeBlogSlug
+      ? buildBlogArticlePath(activeBlogSlug, code)
+      : buildLocalizedPath(currentView, code);
+
   const handleSelectWorldLanguage = async (code: WorldLanguageCode) => {
-    await navigateTo(currentView, code, true);
+    await navigateTo(currentView, code, true, currentView === 'blog' ? activeBlogSlug : null);
   };
 
   useEffect(() => {
@@ -285,10 +319,15 @@ export default function App({
       const parsed = parseLocalizedRoute(window.location.pathname);
       const nextView = parsed.view as AppView;
       const nextLang = parsed.lang as SupportedLang;
+      const nextBlogSlug = parsed.blogSlug ?? null;
       if (parsed.wasEnPrefix) {
-        window.history.replaceState({}, '', buildLocalizedPath(nextView, 'en'));
+        const cleanPath =
+          nextView === 'blog' && nextBlogSlug
+            ? buildBlogArticlePath(nextBlogSlug, 'en')
+            : buildLocalizedPath(nextView, 'en');
+        window.history.replaceState({}, '', cleanPath);
       }
-      await applyAndSwitchLocale(nextView, nextLang, false);
+      await applyAndSwitchLocale(nextView, nextLang, false, nextBlogSlug);
     };
     window.addEventListener('popstate', onPopState);
     return () => window.removeEventListener('popstate', onPopState);
@@ -460,10 +499,14 @@ export default function App({
 
   // Sync <title>, meta description, OG tags, canonical, all 24 hreflang + x-default, and localized JSON-LD
   useEffect(() => {
+    const activeBlogArticle =
+      currentView === 'blog' && activeBlogSlug ? getBlogArticleBySlug(activeBlogSlug) : undefined;
     const metaEntry = m.meta[currentView] || m.meta.home;
-    const pageTitle = metaEntry.title;
-    const pageDesc = metaEntry.metaDescription;
-    const canonicalUrl = buildAbsoluteUrl(currentView, lang);
+    const pageTitle = activeBlogArticle ? activeBlogArticle.metaTitle : metaEntry.title;
+    const pageDesc = activeBlogArticle ? activeBlogArticle.metaDescription : metaEntry.metaDescription;
+    const canonicalUrl = activeBlogArticle
+      ? buildBlogArticleAbsoluteUrl(activeBlogArticle.slug, lang)
+      : buildAbsoluteUrl(currentView, lang);
     const langMeta = getLangMeta(lang);
 
     applyDocumentLocale(lang);
@@ -494,6 +537,7 @@ export default function App({
     const softwareAppId = `${SITE_ORIGIN}/#software`;
 
     upsertMeta('name', 'description', pageDesc);
+    upsertMeta('property', 'og:type', activeBlogArticle ? 'article' : 'website');
     upsertMeta('property', 'og:title', pageTitle);
     upsertMeta('property', 'og:description', pageDesc);
     upsertMeta('property', 'og:url', canonicalUrl);
@@ -522,14 +566,18 @@ export default function App({
       upsertLink(
         `link[rel="alternate"][hreflang="${altLang}"]`,
         'alternate',
-        buildAbsoluteUrl(currentView, altLang),
+        activeBlogArticle
+          ? buildBlogArticleAbsoluteUrl(activeBlogArticle.slug, altLang)
+          : buildAbsoluteUrl(currentView, altLang),
         altLang
       );
     });
     upsertLink(
       'link[rel="alternate"][hreflang="x-default"]',
       'alternate',
-      buildAbsoluteUrl(currentView, 'en'),
+      activeBlogArticle
+        ? buildBlogArticleAbsoluteUrl(activeBlogArticle.slug, 'en')
+        : buildAbsoluteUrl(currentView, 'en'),
       'x-default'
     );
 
@@ -562,6 +610,30 @@ export default function App({
       });
     }
 
+    if (activeBlogArticle) {
+      appendJsonLd({
+        '@context': 'https://schema.org',
+        '@type': 'BlogPosting',
+        headline: activeBlogArticle.title,
+        description: activeBlogArticle.metaDescription,
+        datePublished: activeBlogArticle.publishedAt,
+        dateModified: activeBlogArticle.publishedAt,
+        inLanguage: langMeta.htmlLang,
+        url: canonicalUrl,
+        mainEntityOfPage: canonicalUrl,
+        image: ogImageUrl,
+        keywords: activeBlogArticle.keywords.join(', '),
+        author: {
+          '@type': 'Organization',
+          name: m.common.brandName,
+        },
+        publisher: {
+          '@type': 'Organization',
+          name: m.common.brandName,
+        },
+      });
+    }
+
     const homeLabel = m.meta.home.breadcrumbLabel;
     const breadcrumbItems: Array<{ '@type': 'ListItem'; position: number; name: string; item: string }> = [
       {
@@ -573,7 +645,20 @@ export default function App({
     ];
 
     if (currentView !== 'home') {
-      if (isToolSlug(currentView)) {
+      if (activeBlogArticle) {
+        breadcrumbItems.push({
+          '@type': 'ListItem',
+          position: 2,
+          name: m.meta.blog.breadcrumbLabel,
+          item: buildAbsoluteUrl('blog', lang),
+        });
+        breadcrumbItems.push({
+          '@type': 'ListItem',
+          position: 3,
+          name: activeBlogArticle.title,
+          item: canonicalUrl,
+        });
+      } else if (isToolSlug(currentView)) {
         breadcrumbItems.push({
           '@type': 'ListItem',
           position: 2,
@@ -660,7 +745,7 @@ export default function App({
         })),
       });
     }
-  }, [currentView, lang, m]);
+  }, [currentView, activeBlogSlug, lang, m]);
 
   useEffect(() => {
     const handlePaste = (e: ClipboardEvent) => {
@@ -1261,7 +1346,7 @@ export default function App({
               onSelect={handleSelectWorldLanguage}
               variant="navbar"
               labels={languageDropdownLabels}
-              getLocaleHref={(code) => buildLocalizedPath(currentView, code)}
+              getLocaleHref={getCurrentLocaleHref}
             />
 
             <button
@@ -1422,7 +1507,7 @@ export default function App({
                 }}
                 variant="drawer"
                 labels={languageDropdownLabels}
-                getLocaleHref={(code) => buildLocalizedPath(currentView, code)}
+                getLocaleHref={getCurrentLocaleHref}
                 nativeNamesOnly
               />
             </div>
@@ -3392,148 +3477,85 @@ export default function App({
 
         {/* ---------------- VIEW 4: BLOG PAGE ---------------- */}
         {currentView === 'blog' && (
-          <div className="py-8 space-y-12 max-w-4xl mx-auto">
-            <div className="text-center space-y-4">
-              <div className="inline-flex items-center gap-2 bg-[#FBBF24]/20 border border-[#FBBF24] px-4 py-1.5 rounded-full text-xs font-extrabold text-[#18181B]">
-                <BookOpen className="w-4 h-4 text-[#FBBF24]" />
-                {m.blog.badge}
-              </div>
-              <h1 className="text-4xl sm:text-5xl font-extrabold text-[#18181B]">{m.blog.h1}</h1>
-              <p className="text-gray-700 text-sm sm:text-base">{m.blog.subtitle}</p>
-            </div>
-
-            <div className="grid grid-cols-1 gap-8 pt-4">
-              <div className="bg-white rounded-3xl p-8 shadow-xl border border-gray-100 space-y-4">
-                <span className="text-xs font-bold text-purple-600 bg-purple-50 px-3 py-1 rounded-full">
-                  {m.blog.post1Tag}
-                </span>
-                <h3 className="text-2xl font-extrabold text-[#18181B]">{m.blog.post1Title}</h3>
-                <p className="text-xs text-gray-600 leading-relaxed">{m.blog.post1Body}</p>
-                <button
-                  onClick={() => navigateTo('home', lang)}
-                  className="text-xs font-bold text-[#18181B] flex items-center gap-1 hover:underline"
-                >
-                  {m.blog.post1Cta} <ArrowRight className="w-3.5 h-3.5 rtl:rotate-180" />
-                </button>
-              </div>
-
-              <div className="bg-white rounded-3xl p-8 shadow-xl border border-gray-100 space-y-4">
-                <span className="text-xs font-bold text-emerald-600 bg-emerald-50 px-3 py-1 rounded-full">
-                  {m.blog.post2Tag}
-                </span>
-                <h3 className="text-2xl font-extrabold text-[#18181B]">{m.blog.post2Title}</h3>
-                <p className="text-xs text-gray-600 leading-relaxed">{m.blog.post2Body}</p>
-                <button
-                  onClick={() => navigateTo('pricing', lang)}
-                  className="text-xs font-bold text-[#18181B] flex items-center gap-1 hover:underline"
-                >
-                  {m.blog.post2Cta} <ArrowRight className="w-3.5 h-3.5 rtl:rotate-180" />
-                </button>
-              </div>
-            </div>
-          </div>
+          <BlogSection
+            lang={lang}
+            blog={m.blog}
+            activeArticleSlug={activeBlogSlug}
+            onOpenArticle={(slug) => navigateTo('blog', lang, false, slug)}
+            onBackToAllBlogs={() => navigateTo('blog', lang, false, null)}
+            onNavigateHome={() => {
+              navigateTo('home', lang);
+              setCurrentImage(null);
+              setOriginalImage(null);
+            }}
+            onNavigatePricing={() => navigateTo('pricing', lang)}
+            onNavigateApiPricing={() => navigateTo('api-pricing', lang)}
+          />
         )}
 
         {/* ---------------- VIEW 5: PRIVACY POLICY PAGE ---------------- */}
         {currentView === 'privacy' && (
-          <div className="py-12 space-y-8 max-w-4xl mx-auto bg-white rounded-3xl p-8 sm:p-12 shadow-xl border border-gray-100">
-            <h1 className="text-3xl font-extrabold text-[#18181B]">{m.privacy.h1}</h1>
-            <p className="text-xs text-gray-500">
-              {formatMessage(m.privacy.updatedLabel, lang, { date: formattedUpdatedDate })}
-            </p>
-
-            <div className="space-y-6 text-xs text-gray-700 leading-relaxed font-medium">
-              <p>{m.privacy.intro}</p>
-
-              <h3 className="font-extrabold text-sm text-[#18181B] pt-3">{m.privacy.sec1Title}</h3>
-              <p>{m.privacy.sec1Body}</p>
-
-              <h3 className="font-extrabold text-sm text-[#18181B] pt-3">{m.privacy.sec2Title}</h3>
-              <p>{m.privacy.sec2Body}</p>
-
-              <h3 className="font-extrabold text-sm text-[#18181B] pt-3">{m.privacy.sec3Title}</h3>
-              <p>{m.privacy.sec3Body}</p>
-
-              <h3 className="font-extrabold text-sm text-[#18181B] pt-3">{m.privacy.sec4Title}</h3>
-              <p>{m.privacy.sec4Body}</p>
-
-              <h3 className="font-extrabold text-sm text-[#18181B] pt-3">{m.privacy.sec5Title}</h3>
-              <p>{m.privacy.sec5Body}</p>
-
-              <div className="pt-6">
-                <button
-                  onClick={() => navigateTo('home', lang)}
-                  className="bg-[#18181B] text-white px-6 py-3 rounded-2xl font-bold text-xs shadow-lg transition"
-                >
-                  {m.common.backToHome}
-                </button>
-              </div>
-            </div>
-          </div>
+          <PrivacySection
+            lang={lang}
+            privacy={m.privacy}
+            common={m.common}
+            home={t}
+            formattedUpdatedDate={formattedUpdatedDate}
+            telegramBotUsername={CONFIG.TELEGRAM_BOT_USERNAME}
+            telegramChannelUrl={CONFIG.TELEGRAM_CHANNEL_URL}
+            whatsappChannelUrl={CONFIG.WHATSAPP_CHANNEL_URL}
+            onNavigateHome={() => {
+              navigateTo('home', lang);
+              setCurrentImage(null);
+              setOriginalImage(null);
+            }}
+            onNavigateTerms={() => navigateTo('terms', lang)}
+            onNavigateContact={() => navigateTo('contact', lang)}
+          />
         )}
 
         {/* ---------------- VIEW 6: TERMS & CONDITIONS PAGE ---------------- */}
         {currentView === 'terms' && (
-          <div className="py-12 space-y-8 max-w-4xl mx-auto bg-white rounded-3xl p-8 sm:p-12 shadow-xl border border-gray-100">
-            <h1 className="text-3xl font-extrabold text-[#18181B]">{m.terms.h1}</h1>
-            <p className="text-xs text-gray-500">
-              {formatMessage(m.terms.updatedLabel, lang, { date: formattedUpdatedDate })}
-            </p>
-
-            <div className="space-y-6 text-xs text-gray-700 leading-relaxed font-medium">
-              <p>{m.terms.intro}</p>
-
-              <h3 className="font-extrabold text-sm text-[#18181B] pt-3">{m.terms.sec1Title}</h3>
-              <p>{m.terms.sec1Body}</p>
-
-              <h3 className="font-extrabold text-sm text-[#18181B] pt-3">{m.terms.sec2Title}</h3>
-              <p>{m.terms.sec2Body}</p>
-
-              <h3 className="font-extrabold text-sm text-[#18181B] pt-3">{m.terms.sec3Title}</h3>
-              <p>{m.terms.sec3Body}</p>
-
-              <h3 className="font-extrabold text-sm text-[#18181B] pt-3">{m.terms.sec4Title}</h3>
-              <p>{m.terms.sec4Body}</p>
-
-              <h3 className="font-extrabold text-sm text-[#18181B] pt-3">{m.terms.sec5Title}</h3>
-              <p>{m.terms.sec5Body}</p>
-
-              <div className="pt-6">
-                <button
-                  onClick={() => navigateTo('home', lang)}
-                  className="bg-[#18181B] text-white px-6 py-3 rounded-2xl font-bold text-xs shadow-lg transition"
-                >
-                  {m.common.backToHome}
-                </button>
-              </div>
-            </div>
-          </div>
+          <TermsSection
+            lang={lang}
+            terms={m.terms}
+            common={m.common}
+            home={t}
+            formattedUpdatedDate={formattedUpdatedDate}
+            telegramBotUsername={CONFIG.TELEGRAM_BOT_USERNAME}
+            telegramChannelUrl={CONFIG.TELEGRAM_CHANNEL_URL}
+            whatsappChannelUrl={CONFIG.WHATSAPP_CHANNEL_URL}
+            onNavigateHome={() => {
+              navigateTo('home', lang);
+              setCurrentImage(null);
+              setOriginalImage(null);
+            }}
+            onNavigatePrivacy={() => navigateTo('privacy', lang)}
+            onNavigatePricing={() => navigateTo('pricing', lang)}
+            onNavigateApiPricing={() => navigateTo('api-pricing', lang)}
+            onNavigateContact={() => navigateTo('contact', lang)}
+          />
         )}
 
         {/* ---------------- VIEW 7: ABOUT PAGE ---------------- */}
         {currentView === 'about' && (
-          <div className="py-12 space-y-8 max-w-4xl mx-auto bg-white rounded-3xl p-8 sm:p-12 shadow-xl border border-gray-100">
-            <span className="inline-block bg-[#FEFCE8] border border-[#FBBF24] text-[#18181B] text-xs font-extrabold px-3 py-1 rounded-full">
-              {m.about.badge}
-            </span>
-            <h1 className="text-3xl sm:text-4xl font-extrabold text-[#18181B]">{m.about.h1}</h1>
-            <div className="space-y-4 text-sm text-gray-700 leading-relaxed font-medium">
-              <p>{m.about.p1}</p>
-              <p>{m.about.p2}</p>
-            </div>
-            <div className="pt-2">
-              <a
-                href={buildLocalizedPath('home', lang)}
-                onClick={(e) => {
-                  e.preventDefault();
-                  navigateTo('home', lang);
-                }}
-                className="inline-flex items-center gap-2 bg-[#7C3AED] hover:bg-[#6D28D9] text-white px-6 py-3 rounded-2xl font-bold text-xs shadow-md transition"
-              >
-                {m.about.cta} <ArrowRight className="w-4 h-4 rtl:rotate-180" />
-              </a>
-            </div>
-          </div>
+          <AboutSection
+            lang={lang}
+            about={m.about}
+            common={m.common}
+            home={t}
+            telegramBotUsername={CONFIG.TELEGRAM_BOT_USERNAME}
+            telegramChannelUrl={CONFIG.TELEGRAM_CHANNEL_URL}
+            whatsappChannelUrl={CONFIG.WHATSAPP_CHANNEL_URL}
+            onNavigateHome={() => {
+              navigateTo('home', lang);
+              setCurrentImage(null);
+              setOriginalImage(null);
+            }}
+            onNavigatePricing={() => navigateTo('pricing', lang)}
+            onNavigateApiPricing={() => navigateTo('api-pricing', lang)}
+            onNavigateContact={() => navigateTo('contact', lang)}
+          />
         )}
 
         {/* ---------------- VIEW: CONTACT & PARTNERSHIPS PAGE ---------------- */}
@@ -4003,10 +4025,10 @@ export default function App({
               {(SUPPORTED_LANGS as SupportedLang[]).map((code) => (
                 <a
                   key={code}
-                  href={buildLocalizedPath(currentView, code)}
+                  href={getCurrentLocaleHref(code)}
                   onClick={(e) => {
                     e.preventDefault();
-                    navigateTo(currentView, code, true);
+                    navigateTo(currentView, code, true, currentView === 'blog' ? activeBlogSlug : null);
                   }}
                   className={`px-2 py-0.5 rounded-md border transition ${
                     lang === code

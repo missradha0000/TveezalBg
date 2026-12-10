@@ -6,7 +6,9 @@ import {
   SUPPORTED_LANGS,
   ALL_VIEWS,
   buildAbsoluteUrl,
+  buildBlogArticleAbsoluteUrl,
 } from '../src/routeManifest.mjs';
+import { BLOG_ARTICLES } from '../src/data/blogArticles.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -88,6 +90,35 @@ ${linksXml}
     }
   }
 
+  for (const article of BLOG_ARTICLES) {
+    const alternates = SUPPORTED_LANGS.map((altLang) => ({
+      hreflang: altLang,
+      href: buildBlogArticleAbsoluteUrl(article.slug, altLang),
+    }));
+    alternates.push({
+      hreflang: 'x-default',
+      href: buildBlogArticleAbsoluteUrl(article.slug, 'en'),
+    });
+
+    for (const lang of SUPPORTED_LANGS) {
+      const loc = buildBlogArticleAbsoluteUrl(article.slug, lang);
+      const linksXml = alternates
+        .map(
+          (alt) =>
+            `    <xhtml:link rel="alternate" hreflang="${alt.hreflang}" href="${escapeXml(alt.href)}" />`
+        )
+        .join('\n');
+
+      urlEntries.push(`  <url>
+    <loc>${escapeXml(loc)}</loc>
+    <lastmod>${article.publishedAt || today}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+${linksXml}
+  </url>`);
+    }
+  }
+
   if (urlEntries.length <= MAX_URLS_PER_SITEMAP) {
     fs.writeFileSync(path.join(publicDir, 'sitemap.xml'), wrapUrlset(urlEntries), 'utf8');
     const robotsTxt = `User-agent: *
@@ -97,7 +128,7 @@ Sitemap: ${SITE_ORIGIN}/sitemap.xml
 `;
     fs.writeFileSync(path.join(publicDir, 'robots.txt'), robotsTxt, 'utf8');
     console.log(
-      `Generated public/sitemap.xml (${urlEntries.length} URLs across ${SUPPORTED_LANGS.length} locales x ${ALL_VIEWS.length} views) and public/robots.txt`
+      `Generated public/sitemap.xml (${urlEntries.length} URLs across ${SUPPORTED_LANGS.length} locales x ${ALL_VIEWS.length} views + ${BLOG_ARTICLES.length} blog articles) and public/robots.txt`
     );
   } else {
     const chunkFiles = [];

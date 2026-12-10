@@ -10,7 +10,10 @@ import {
   ROUTE_SLUGS,
   buildLocalizedPath,
   buildAbsoluteUrl,
+  buildBlogArticlePath,
+  buildBlogArticleAbsoluteUrl,
 } from '../src/routeManifest.mjs';
+import { BLOG_ARTICLES } from '../src/data/blogArticles.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -564,11 +567,19 @@ function buildStaticBodyFallback(view, lang, msg) {
     } else if (view === 'blog') {
       h1Text = msg.blog.h1;
       subtitleText = msg.blog.subtitle;
-      paragraphs.push(msg.blog.post1Title, msg.blog.post1Body, msg.blog.post2Title, msg.blog.post2Body);
+      for (const article of BLOG_ARTICLES) {
+        paragraphs.push(`${article.title} — ${article.summary}`);
+      }
     } else if (view === 'about') {
       h1Text = msg.about.h1;
-      subtitleText = msg.common.tagline;
-      paragraphs.push(msg.about.p1, msg.about.p2);
+      subtitleText = msg.about.p1;
+      paragraphs.push(
+        `${msg.about.sec1Title}: ${msg.about.sec1Body}`,
+        `${msg.about.sec2Title}: ${msg.about.sec2Body}`,
+        `${msg.about.sec3Title}: ${msg.about.sec3Body}`,
+        `${msg.about.sec4Title}: ${msg.about.sec4Body}`,
+        msg.about.emotchNote
+      );
     } else if (view === 'contact') {
       h1Text = msg.contact.h1;
       subtitleText = msg.contact.subtitle;
@@ -578,22 +589,39 @@ function buildStaticBodyFallback(view, lang, msg) {
       subtitleText = msg.privacy.updatedLabel.replace(/\{date\}/g, formattedLegalDate);
       paragraphs.push(
         msg.privacy.intro,
-        msg.privacy.sec1Body,
-        msg.privacy.sec2Body,
-        msg.privacy.sec3Body,
-        msg.privacy.sec4Body,
-        msg.privacy.sec5Body
+        `${msg.privacy.sec1Title}: ${msg.privacy.sec1Body}`,
+        `${msg.privacy.sec2Title}: ${msg.privacy.sec2Body}`,
+        `${msg.privacy.sec3Title}: ${msg.privacy.sec3Body}`,
+        msg.privacy.autoDeleteHighlight,
+        `${msg.privacy.sec4Title}: ${msg.privacy.sec4Body}`,
+        `${msg.privacy.sec5Title}: ${msg.privacy.sec5Body}`,
+        `${msg.privacy.sec6Title}: ${msg.privacy.sec6Body}`,
+        `${msg.privacy.sec7Title}: ${msg.privacy.sec7Body}`,
+        `${msg.privacy.sec8Title}: ${msg.privacy.sec8Body}`
       );
     } else if (view === 'terms') {
       h1Text = msg.terms.h1;
       subtitleText = msg.terms.updatedLabel.replace(/\{date\}/g, formattedLegalDate);
       paragraphs.push(
         msg.terms.intro,
-        msg.terms.sec1Body,
-        msg.terms.sec2Body,
-        msg.terms.sec3Body,
-        msg.terms.sec4Body,
-        msg.terms.sec5Body
+        `${msg.terms.sec1Title}: ${msg.terms.sec1Body}`,
+        `${msg.terms.sec2Title}: ${msg.terms.sec2Body}`,
+        `${msg.terms.sec3Title}: ${msg.terms.sec3Body}`,
+        `${msg.terms.sec4Title}: ${msg.terms.sec4Body}`,
+        `${msg.terms.sec5Title}: ${msg.terms.sec5Body}`,
+        `${msg.terms.sec6Title}: ${msg.terms.sec6Body}`,
+        `${msg.terms.sec7Title}: ${msg.terms.sec7Body}`,
+        `${msg.terms.sec8Title}: ${msg.terms.sec8Body}`,
+        `${msg.terms.sec9Title}: ${msg.terms.sec9Body}`,
+        `${msg.terms.sec10Title}: ${msg.terms.sec10Body}`,
+        `${msg.terms.sec11Title}: ${msg.terms.sec11Body}`,
+        `${msg.terms.sec12Title}: ${msg.terms.sec12Body}`,
+        `${msg.terms.sec13Title}: ${msg.terms.sec13Body}`,
+        `${msg.terms.sec14Title}: ${msg.terms.sec14Body}`,
+        `${msg.terms.sec15Title}: ${msg.terms.sec15Body}`,
+        `${msg.terms.sec16Title}: ${msg.terms.sec16Body}`,
+        `${msg.terms.sec17Title}: ${msg.terms.sec17Body}`,
+        `${msg.terms.sec18Title}: ${msg.terms.sec18Body}`
       );
     } else if (TOOL_SLUGS.includes(view)) {
       const tool = msg.tools[view];
@@ -766,6 +794,148 @@ function buildEnRedirectStub(view, enMsg) {
 `;
 }
 
+function buildBlogArticleHtmlPage(templateHtml, article, lang, msg) {
+  const langMeta = LANG_LABELS[lang];
+  const canonicalUrl = buildBlogArticleAbsoluteUrl(article.slug, lang);
+  const titleEsc = escapeHtml(article.metaTitle);
+  const descEsc = escapeHtml(article.metaDescription);
+  const dir = langMeta.rtl ? 'rtl' : 'ltr';
+
+  const alternateLinks = SUPPORTED_LANGS.map(
+    (altLang) =>
+      `<link rel="alternate" hreflang="${altLang}" href="${escapeHtml(buildBlogArticleAbsoluteUrl(article.slug, altLang))}" />`
+  );
+  alternateLinks.push(
+    `<link rel="alternate" hreflang="x-default" href="${escapeHtml(buildBlogArticleAbsoluteUrl(article.slug, 'en'))}" />`
+  );
+
+  const ogAlternates = SUPPORTED_LANGS.filter((alt) => alt !== lang).map(
+    (alt) => `<meta property="og:locale:alternate" content="${LANG_LABELS[alt].locale}" />`
+  );
+
+  const jsonLdScripts = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BlogPosting',
+      headline: article.title,
+      description: article.metaDescription,
+      datePublished: article.publishedAt,
+      dateModified: article.publishedAt,
+      inLanguage: langMeta.htmlLang,
+      url: canonicalUrl,
+      mainEntityOfPage: canonicalUrl,
+      image: OG_IMAGE_URL,
+      keywords: article.keywords.join(', '),
+      author: { '@type': 'Organization', name: msg.common.brandName },
+      publisher: { '@type': 'Organization', name: msg.common.brandName },
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: msg.meta.home.breadcrumbLabel,
+          item: buildAbsoluteUrl('home', lang),
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: msg.meta.blog.breadcrumbLabel,
+          item: buildAbsoluteUrl('blog', lang),
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: article.title,
+          item: canonicalUrl,
+        },
+      ],
+    },
+  ]
+    .map((payload) => `<script type="application/ld+json">${JSON.stringify(payload)}</script>`)
+    .join('\n    ');
+
+  let html = templateHtml;
+  html = html.replace(/<html\b[^>]*>/i, `<html lang="${langMeta.htmlLang}" dir="${dir}">`);
+  html = html.replace(/<title>[\s\S]*?<\/title>/i, `<title>${titleEsc}</title>`);
+  html = html.replace(
+    /<meta\s+name="description"\s+content="[^"]*"\s*\/?>/i,
+    `<meta name="description" content="${descEsc}" />`
+  );
+  html = html.replace(
+    /<link\s+rel="canonical"\s+href="[^"]*"\s*\/?>/i,
+    `<link rel="canonical" href="${escapeHtml(canonicalUrl)}" />`
+  );
+  html = html.replace(
+    /<meta\s+property="og:locale"\s+content="[^"]*"\s*\/?>/i,
+    `<meta property="og:locale" content="${langMeta.locale}" />`
+  );
+  html = html.replace(
+    /<meta\s+property="og:url"\s+content="[^"]*"\s*\/?>/i,
+    `<meta property="og:url" content="${escapeHtml(canonicalUrl)}" />`
+  );
+  html = html.replace(
+    /<meta\s+property="og:title"\s+content="[^"]*"\s*\/?>/i,
+    `<meta property="og:title" content="${titleEsc}" />`
+  );
+  html = html.replace(
+    /<meta\s+property="og:description"\s+content="[^"]*"\s*\/?>/i,
+    `<meta property="og:description" content="${descEsc}" />`
+  );
+  html = html.replace(
+    /<meta\s+property="og:image"\s+content="[^"]*"\s*\/?>/i,
+    `<meta property="og:image" content="${OG_IMAGE_URL}" />`
+  );
+  html = html.replace(
+    /<meta\s+name="twitter:title"\s+content="[^"]*"\s*\/?>/i,
+    `<meta name="twitter:title" content="${titleEsc}" />`
+  );
+  html = html.replace(
+    /<meta\s+name="twitter:description"\s+content="[^"]*"\s*\/?>/i,
+    `<meta name="twitter:description" content="${descEsc}" />`
+  );
+  html = html.replace(
+    /<meta\s+name="twitter:image"\s+content="[^"]*"\s*\/?>/i,
+    `<meta name="twitter:image" content="${OG_IMAGE_URL}" />`
+  );
+  html = html.replace(
+    /<link\s+id="tveezal-locale-font"\s+href="[^"]*"\s+rel="stylesheet"\s*\/?>/i,
+    `<link id="tveezal-locale-font" href="${escapeHtml(langMeta.fontUrl)}" rel="stylesheet" />`
+  );
+
+  const headInject = `\n    <meta property="og:type" content="article" />\n    ${alternateLinks.join('\n    ')}\n    ${ogAlternates.join('\n    ')}\n    ${jsonLdScripts}\n  </head>`;
+  html = html.replace(/<\/head>/i, headInject);
+
+  const sectionsHtml = article.sections
+    .map(
+      (sec) =>
+        `<section><h2>${escapeHtml(sec.heading)}</h2>${sec.paragraphs
+          .map((p) => `<p>${escapeHtml(p)}</p>`)
+          .join('')}${
+          sec.steps
+            ? `<ol>${sec.steps.map((s) => `<li>${escapeHtml(s)}</li>`).join('')}</ol>`
+            : ''
+        }</section>`
+    )
+    .join('\n');
+
+  const staticFallback = `<div dir="${dir}" lang="${langMeta.htmlLang}" style="max-width:900px;margin:0 auto;padding:24px;">
+      <p><a href="${escapeHtml(buildLocalizedPath('blog', lang))}">${escapeHtml(msg.blog.backToAll)}</a></p>
+      <article>
+        <h1>${escapeHtml(article.title)}</h1>
+        <p>${escapeHtml(article.summary)}</p>
+        ${sectionsHtml}
+        <p><strong>${escapeHtml(msg.blog.keyTakeaway)}:</strong> ${escapeHtml(article.takeaway)}</p>
+      </article>
+      <p><a href="${escapeHtml(buildLocalizedPath('home', lang))}">${escapeHtml(msg.blog.ctaTryNow)}</a> · <a href="${escapeHtml(buildLocalizedPath('pricing', lang))}">${escapeHtml(msg.blog.ctaViewPricing)}</a></p>
+    </div>`;
+
+  html = html.replace(/<div id="root"><\/div>/i, `<div id="root">${staticFallback}</div>`);
+  return html;
+}
+
 function prerenderAllRoutes() {
   const baseTemplatePath = path.join(distDir, 'index.html');
   if (!fs.existsSync(baseTemplatePath)) {
@@ -787,6 +957,23 @@ function prerenderAllRoutes() {
     }
   }
 
+  // Prerender all 20 individual blog articles across all 24 locales
+  let blogArticleCount = 0;
+  for (const lang of SUPPORTED_LANGS) {
+    const msg = allMessages[lang];
+    const blogSlugSegment = ROUTE_SLUGS.blog[lang] ?? ROUTE_SLUGS.blog.en;
+    for (const article of BLOG_ARTICLES) {
+      const outPath =
+        lang === 'en'
+          ? path.join(distDir, blogSlugSegment, article.slug, 'index.html')
+          : path.join(distDir, lang, blogSlugSegment, article.slug, 'index.html');
+      fs.mkdirSync(path.dirname(outPath), { recursive: true });
+      const html = buildBlogArticleHtmlPage(templateHtml, article, lang, msg);
+      fs.writeFileSync(outPath, html, 'utf8');
+      blogArticleCount++;
+    }
+  }
+
   // Emit static /en/... redirect stubs pointing canonically to /...
   let redirectStubsCount = 0;
   const enMsg = allMessages.en;
@@ -801,7 +988,7 @@ function prerenderAllRoutes() {
   }
 
   console.log(
-    `Prerendered ${renderedCount} canonical localized SEO HTML pages (${ALL_VIEWS.length} views x ${SUPPORTED_LANGS.length} locales) + ${redirectStubsCount} /en redirect stubs into dist/ (origin: ${SITE_ORIGIN}).`
+    `Prerendered ${renderedCount} canonical localized SEO HTML pages (${ALL_VIEWS.length} views x ${SUPPORTED_LANGS.length} locales) + ${blogArticleCount} blog article pages (${BLOG_ARTICLES.length} articles x ${SUPPORTED_LANGS.length} locales) + ${redirectStubsCount} /en redirect stubs into dist/ (origin: ${SITE_ORIGIN}).`
   );
 }
 

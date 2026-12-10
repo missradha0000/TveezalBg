@@ -11,6 +11,8 @@ import {
   ROUTE_SLUGS,
   buildLocalizedPath,
   buildAbsoluteUrl,
+  buildBlogArticlePath,
+  buildBlogArticleAbsoluteUrl,
   parseLocalizedRoute,
 } from '../routeManifest.mjs';
 
@@ -73,6 +75,8 @@ export {
   ROUTE_SLUGS,
   buildLocalizedPath,
   buildAbsoluteUrl,
+  buildBlogArticlePath,
+  buildBlogArticleAbsoluteUrl,
   parseLocalizedRoute,
 };
 

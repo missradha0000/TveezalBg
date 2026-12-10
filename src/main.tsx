@@ -3,6 +3,7 @@ import App from './App.tsx';
 import './index.css';
 import {
   applyDocumentLocale,
+  buildBlogArticlePath,
   buildLocalizedPath,
   CanonicalView,
   loadLocaleMessages,
@@ -14,9 +15,14 @@ async function bootstrap() {
   const parsed = parseLocalizedRoute(window.location.pathname);
   const view = parsed.view as CanonicalView;
   const lang = parsed.lang as SupportedLang;
+  const blogSlug = parsed.blogSlug ?? null;
 
   if (parsed.wasEnPrefix) {
-    window.history.replaceState({}, '', buildLocalizedPath(view, 'en'));
+    const cleanPath =
+      view === 'blog' && blogSlug
+        ? buildBlogArticlePath(blogSlug, 'en')
+        : buildLocalizedPath(view, 'en');
+    window.history.replaceState({}, '', cleanPath);
   }
 
   applyDocumentLocale(lang);
@@ -26,6 +32,7 @@ async function bootstrap() {
     <App
       initialView={view}
       initialLang={lang}
+      initialBlogSlug={blogSlug}
       initialMessages={initialMessages}
     />
   );
